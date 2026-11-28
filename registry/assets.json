@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "AD-0001",
+      "slug": "high-contrast-landing-page",
+      "version": "0.1.0",
+      "status": "prototype",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/high-contrast-landing-page",
+      "spec": "references/high-contrast-landing-page.md",
+      "entry": "pilots/high-contrast-landing-page/index.html",
+      "stack": "HTML/CSS/JS",
+      "sourceLicense": "CC0 prompt content only",
+      "codeLicense": "pending owner decision",
+      "commercialClearance": false,
+      "review": {
+        "visual": null,
+        "accessibility": null,
+        "performance": null,
+        "security": null,
+        "approvedBy": null
+      },
+      "evidence": null
+    },
+    {
+      "id": "AD-0002",
+      "slug": "ai-system-configuration-console",
+      "version": "0.1.0",
+      "status": "prototype",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ai-system-configuration-console",
+      "spec": "references/ai-system-configuration-console.md",
+      "entry": "pilots/ai-system-configuration-console/index.html",
+      "stack": "HTML/CSS/JS",
+      "sourceLicense": "CC0 prompt content only",
+      "codeLicense": "pending owner decision",
+      "commercialClearance": false,
+      "review": {
+        "visual": null,
+        "accessibility": null,
+        "performance": null,
+        "security": null,
+        "approvedBy": null
+      },
+      "evidence": null
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Commercial pathway (proposal)
+
+Internal service first: reusable components and design systems for AtlasHub/GWD. External services through the appropriate existing commercial entity subject to owner approval: rapid landing pages, frontend redesign, dashboards, design-system packages, creative/motion. Productized licensing/templates only after rights and demand validation. Do not resell third-party assets or imply ownership of their IP.
+
+Quote by scope, revisions, integration, accessibility, maintenance and rights; use actual cost and margin data before defining prices. Keep client work separate; no confidential code or assets enter shared library without written clearance. Original code license and customer contract terms remain owner decisions. Repository is private; no public release approved.

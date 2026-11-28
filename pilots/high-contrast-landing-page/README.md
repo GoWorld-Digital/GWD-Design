@@ -1,0 +1,3 @@
+# AD-0001 — high-contrast-landing-page
+
+Version 0.1.0, prototype. Open index.html via repository HTTP server. Source: https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/high-contrast-landing-page. Original independent HTML/CSS/JS implementation with system fonts and synthetic content, no external dependencies or assets. It is not a pixel-perfect recreation and browser, visual, accessibility and performance tests remain pending. The typography substitutes system fonts; showcase uses original CSS geometry; contact is a section, not a live form. See docs/BENCHMARK.md and docs/QUALITY.md.

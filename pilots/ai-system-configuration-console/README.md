@@ -1,0 +1,3 @@
+# AD-0002 — ai-system-configuration-console
+
+Version 0.1.0, prototype. Open index.html via repository HTTP server. Source: https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ai-system-configuration-console. Original independent HTML/CSS/JS implementation with system fonts and synthetic content, no external dependencies or assets. It is not a pixel-perfect recreation and browser, visual, accessibility and performance tests remain pending. The controls update local state only; no authentication, model inference, infrastructure or actual logs. See docs/BENCHMARK.md and docs/QUALITY.md.

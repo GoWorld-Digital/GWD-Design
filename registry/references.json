@@ -1,0 +1,987 @@
+{
+  "schemaVersion": 1,
+  "source": "sergiomonteiro-atlas/design-prompts",
+  "revision": "6c60906945208df5aa2187f19f8ddfe9b2948aa0",
+  "entries": [
+    {
+      "slug": "account-setup-flow-goals-interests-card-based",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/account-setup-flow-goals-interests-card-based",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "acid-yellow-neo-brutalist-mega-footer",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/acid-yellow-neo-brutalist-mega-footer",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "ai-system-configuration-console",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ai-system-configuration-console",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": "pilots/ai-system-configuration-console/index.html"
+    },
+    {
+      "slug": "architectural-type-system-style",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/architectural-type-system-style",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "atelier-design-spoken-into-being-editorial-serif-burgundy",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/atelier-design-spoken-into-being-editorial-serif-burgundy",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "atelier-early-access-waitlist-minimal-graphite",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/atelier-early-access-waitlist-minimal-graphite",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "atlas-studio-charting-your-account-step-one-of-three",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/atlas-studio-charting-your-account-step-one-of-three",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "aura-audio-showroom",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/aura-audio-showroom",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "aurora-glass-sign-in-to-the-canvas",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/aurora-glass-sign-in-to-the-canvas",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "babybites-sophisticated-palette",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/babybites-sophisticated-palette",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "bold-editorial-design-style",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/bold-editorial-design-style",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "bold-editorial-studio-style",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/bold-editorial-studio-style",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "bold-editorial-style",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/bold-editorial-style",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "brutalist-e-commerce-page",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/brutalist-e-commerce-page",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "brutalist-style-ecommerce-page",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/brutalist-style-ecommerce-page",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "calendar-ui-warm-editorial-week-planner",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/calendar-ui-warm-editorial-week-planner",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "card-grid-browse",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/card-grid-browse",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "card-swap",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/card-swap",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "champagne-noir-paywall-65a2fd",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/champagne-noir-paywall-65a2fd",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "chrome-extension-landing-page",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/chrome-extension-landing-page",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "cinematic-editorial-newsletter-email",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cinematic-editorial-newsletter-email",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "cinematic-grayscale-newsletter-email",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cinematic-grayscale-newsletter-email",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "cinematic-noir-style",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cinematic-noir-style",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "cinematic-style",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cinematic-style",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "claymorphism-mobile-app-pastel-habit-tracker-home",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/claymorphism-mobile-app-pastel-habit-tracker-home",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "coral-gradient-product-launch-email",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/coral-gradient-product-launch-email",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "counter",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/counter",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "coverflow-carousels-that-turn-heads-dark-coverflow-aurora",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/coverflow-carousels-that-turn-heads-dark-coverflow-aurora",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "cream-and-sky-playful-saas-pricing",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cream-and-sky-playful-saas-pricing",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "cream-paper-and-coral-mega-footer",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cream-paper-and-coral-mega-footer",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "create-your-account-promptly-split-image-emerald-sign-up",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/create-your-account-promptly-split-image-emerald-sign-up",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "deep-red-style-5b01cb",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/deep-red-style-5b01cb",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "design-at-the-speed-of-thought-editorial-split-sign-up",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/design-at-the-speed-of-thought-editorial-split-sign-up",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "disruptor-beta-launch",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/disruptor-beta-launch",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "editorial-cream-ink-two-path-saas-pricing-3dee65",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-cream-ink-two-path-saas-pricing-3dee65",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "editorial-crimson-dev-tool-pricing",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-crimson-dev-tool-pricing",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "editorial-feature-announcement",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-feature-announcement",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "editorial-image-lightbox",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-image-lightbox",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "editorial-music-player-now-playing",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-music-player-now-playing",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "editorial-saas-onboarding",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-saas-onboarding",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "editorial-serif-receipt-email",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-serif-receipt-email",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "editorial-violet-saas-pricing-matrix",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-violet-saas-pricing-matrix",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "electric-blue-studio-pricing-188a8f",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/electric-blue-studio-pricing-188a8f",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "electric-dark-usage-based-pricing-calculator-20e556",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/electric-dark-usage-based-pricing-calculator-20e556",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "electric-lime-single-plan-saas-pricing",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/electric-lime-single-plan-saas-pricing",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "emerald-4-tier-saas-pricing-table",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/emerald-4-tier-saas-pricing-table",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "exploded-view-assembly",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/exploded-view-assembly",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "fintech-wallet-mobile-home-screen",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/fintech-wallet-mobile-home-screen",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "folded-paper-club-invite-email",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/folded-paper-club-invite-email",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "force-field-background",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/force-field-background",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "forge-launch-waitlist-dark-warm-ember",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/forge-launch-waitlist-dark-warm-ember",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "formcraft-workspace-settings-cobalt-two-column",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/formcraft-workspace-settings-cobalt-two-column",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "forms-that-feel-effortless-to-fill-fieldcraft",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/forms-that-feel-effortless-to-fill-fieldcraft",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "foundry-your-saas-site-designed-before-you-write-a-line",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/foundry-your-saas-site-designed-before-you-write-a-line",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "gen-z-social-app",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/gen-z-social-app",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "gesture-first-navigation-system",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/gesture-first-navigation-system",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "ghost-cursor",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ghost-cursor",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "glassmorphism-dashboard-frosted-sunrise-analytics-ui",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/glassmorphism-dashboard-frosted-sunrise-analytics-ui",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "glassmorphism-style",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/glassmorphism-style",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "glow-cursor-button",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/glow-cursor-button",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "gooey-gradient-background",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/gooey-gradient-background",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "graphic-comparison-report",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/graphic-comparison-report",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "gridwright-design-the-web-type-the-prompt-swiss-grid-signal-red",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/gridwright-design-the-web-type-the-prompt-swiss-grid-signal-red",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "high-contrast-landing-page",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/high-contrast-landing-page",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": "pilots/high-contrast-landing-page/index.html"
+    },
+    {
+      "slug": "high-energy-onboarding",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/high-energy-onboarding",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "horizontal-gallery",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/horizontal-gallery",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "hover-reveal-effect",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/hover-reveal-effect",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "hyper-saturated-fluid",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/hyper-saturated-fluid",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "hyper-speed-loading-state",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/hyper-speed-loading-state",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "hyperspeed-background",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/hyperspeed-background",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "ink-and-acid-mono-sitemap-footer",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ink-and-acid-mono-sitemap-footer",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "interactive-card-stack",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/interactive-card-stack",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "interactive-folder",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/interactive-folder",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "kinetic-orange-style",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/kinetic-orange-style",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "laboratory-skincare",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/laboratory-skincare",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "landing-page-local-small-business",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/landing-page-local-small-business",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "landing-page-real-estate",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/landing-page-real-estate",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "ledgerline-deep-teal-mint-fintech-startup-dashboard-hero",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ledgerline-deep-teal-mint-fintech-startup-dashboard-hero",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "light-beam-button",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/light-beam-button",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "light-rays-background",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/light-rays-background",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "lightning-background",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/lightning-background",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "loam-warm-earthy-organic-agency-website",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/loam-warm-earthy-organic-agency-website",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "loop-say-hello-we-dont-bite-friendly-illustrated-sky",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/loop-say-hello-we-dont-bite-friendly-illustrated-sky",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "lumina-saas-landing-page",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/lumina-saas-landing-page",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "luxury-focused-design-system",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/luxury-focused-design-system",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "midnight-editorial-style-5f0a22",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/midnight-editorial-style-5f0a22",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "midnight-navy-fintech-pricing-656a6d",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/midnight-navy-fintech-pricing-656a6d",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "minimalist-beta-capture",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/minimalist-beta-capture",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "minimalist-wireframe-login",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/minimalist-wireframe-login",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "modal-design-success-celebration-pastel-legibility-fixed-9fbd65",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/modal-design-success-celebration-pastel-legibility-fixed-9fbd65",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "modal-design-success-celebration-pastel-legibility-fixed",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/modal-design-success-celebration-pastel-legibility-fixed",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "momentum-ship-your-startup-launch-before-the-idea-cools",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/momentum-ship-your-startup-launch-before-the-idea-cools",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "mosaic-grid-architecture-style",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/mosaic-grid-architecture-style",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "movie-poster-film-premiere-invite-email",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/movie-poster-film-premiere-invite-email",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "multi-step-form-flow",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/multi-step-form-flow",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "nature-inspired-style",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/nature-inspired-style",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "neon-velocity-countdown",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/neon-velocity-countdown",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "neumorphism",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/neumorphism",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "neural-noir-interface-style",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/neural-noir-interface-style",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "palette-social-first-friendly-sign-up",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/palette-social-first-friendly-sign-up",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "parallax-stars-background",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/parallax-stars-background",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "pill-nav",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/pill-nav",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "plume-sign-in-to-your-design-canvas",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/plume-sign-in-to-your-design-canvas",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "prism-frosted-glass-pastel-agency-studio",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/prism-frosted-glass-pastel-agency-studio",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "questions-set-in-serif-an-editorial-faq",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/questions-set-in-serif-an-editorial-faq",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "red-noir-style",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/red-noir-style",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "red-on-cream-editorial-announcement-email",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/red-on-cream-editorial-announcement-email",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "rolodex-text",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/rolodex-text",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "saas-landing-page-for-developer-tool",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/saas-landing-page-for-developer-tool",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "scroll-journey-line",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/scroll-journey-line",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "sectioned-index-page",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/sectioned-index-page",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "send-us-the-brief-brutalist-contact-form",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/send-us-the-brief-brutalist-contact-form",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "shiny-text",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/shiny-text",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "sign-in-to-verdant-classic-split-emerald",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/sign-in-to-verdant-classic-split-emerald",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "skeuomorphism-music-player-tactile-leather-and-brass-now-playing-ui",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/skeuomorphism-music-player-tactile-leather-and-brass-now-playing-ui",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "slate-roi-calculator-pricing",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/slate-roi-calculator-pricing",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "softly-digital-wellness-app",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/softly-digital-wellness-app",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "sunset-glow-wordmark-mega-footer",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/sunset-glow-wordmark-mega-footer",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "super-shampoo-high-conversion-lp",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/super-shampoo-high-conversion-lp",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "superdesign-editorial-waitlist",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/superdesign-editorial-waitlist",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "superdesign-setup-inline-preview",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/superdesign-setup-inline-preview",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "swiss-grid-agency-layout",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/swiss-grid-agency-layout",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "synapse",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/synapse",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "system-initialization-trust-and-transparency",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/system-initialization-trust-and-transparency",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "system-interface-feature-announcement",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/system-interface-feature-announcement",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "tablekit-the-data-table-your-team-actually-wants-to-live-in",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/tablekit-the-data-table-your-team-actually-wants-to-live-in",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "teal-on-ink-newsletter-mega-footer",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/teal-on-ink-newsletter-mega-footer",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "technical-system-onboarding",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/technical-system-onboarding",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "the-atelier-brief-an-editorial-intake-form-set-like-a-letter",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/the-atelier-brief-an-editorial-intake-form-set-like-a-letter",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "the-quote-set-in-burgundy",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/the-quote-set-in-burgundy",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "the-stacking-cards-effect",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/the-stacking-cards-effect",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "tubes-interactive-background",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/tubes-interactive-background",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "typing-animation",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/typing-animation",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "validar-forms-that-catch-mistakes-before-they-cost-you",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/validar-forms-that-catch-mistakes-before-they-cost-you",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "verdance-agency-website-design-studio-dark-emerald",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/verdance-agency-website-design-studio-dark-emerald",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "verify-its-you-aperture-otp-2fa-graphite-platinum",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/verify-its-you-aperture-otp-2fa-graphite-platinum",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "volt-electric-lime-fitness-dashboard-a7544c",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/volt-electric-lime-fitness-dashboard-a7544c",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "warm-terracotta-ai-chat-interface",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/warm-terracotta-ai-chat-interface",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "welcome-back-lumen-centered-card-true-cobalt",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/welcome-back-lumen-centered-card-true-cobalt",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    },
+    {
+      "slug": "workspace-settings-formcraft-two-column-cobalt",
+      "source": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/workspace-settings-formcraft-two-column-cobalt",
+      "status": "reference",
+      "licenseReview": "required before reuse",
+      "pilot": null
+    }
+  ]
+}
