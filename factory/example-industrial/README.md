@@ -1,0 +1,3 @@
+# Industrial concept — fictional example
+A generic landing-page starter for a fictional industrial maintenance company. Original HTML/CSS/SVG, no external libraries or assets. Inspired at a high level by editorial hierarchy and industrial grids; not a reproduction of an upstream design. All content is invented for demonstration, not an actual lead. CTA opens a local simulated contact dialog and submits nothing.
+Open index.html through repository HTTP server. Browser QA, visual review and licensing decision for original code remain pending. Do not present as certified or use as a real client site without adaptation and approval.
