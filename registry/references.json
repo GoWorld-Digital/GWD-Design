@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "source": "sergiomonteiro-atlas/design-prompts",
   "revision": "6c60906945208df5aa2187f19f8ddfe9b2948aa0",
   "entries": [
@@ -21,7 +21,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/account-setup-flow-goals-interests-card-based/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/account-setup-flow-goals-interests-card-based/README.md",
+      "systemPath": "systems/account-setup-flow-goals-interests-card-based/DESIGN.md",
+      "systemManifestPath": "systems/account-setup-flow-goals-interests-card-based/manifest.json",
+      "visualScore": 5,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "acid-yellow-neo-brutalist-mega-footer",
@@ -41,7 +47,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/acid-yellow-neo-brutalist-mega-footer/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/acid-yellow-neo-brutalist-mega-footer/README.md",
+      "systemPath": "systems/acid-yellow-neo-brutalist-mega-footer/DESIGN.md",
+      "systemManifestPath": "systems/acid-yellow-neo-brutalist-mega-footer/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "ai-system-configuration-console",
@@ -61,7 +73,13 @@
       "category": "Dashboards / SaaS",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ai-system-configuration-console/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/ai-system-configuration-console/README.md",
+      "systemPath": "systems/ai-system-configuration-console/DESIGN.md",
+      "systemManifestPath": "systems/ai-system-configuration-console/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "architectural-type-system-style",
@@ -81,7 +99,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/architectural-type-system-style/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/architectural-type-system-style/README.md",
+      "systemPath": "systems/architectural-type-system-style/DESIGN.md",
+      "systemManifestPath": "systems/architectural-type-system-style/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "atelier-design-spoken-into-being-editorial-serif-burgundy",
@@ -101,7 +125,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/atelier-design-spoken-into-being-editorial-serif-burgundy/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/atelier-design-spoken-into-being-editorial-serif-burgundy/README.md",
+      "systemPath": "systems/atelier-design-spoken-into-being-editorial-serif-burgundy/DESIGN.md",
+      "systemManifestPath": "systems/atelier-design-spoken-into-being-editorial-serif-burgundy/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "atelier-early-access-waitlist-minimal-graphite",
@@ -121,7 +151,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/atelier-early-access-waitlist-minimal-graphite/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/atelier-early-access-waitlist-minimal-graphite/README.md",
+      "systemPath": "systems/atelier-early-access-waitlist-minimal-graphite/DESIGN.md",
+      "systemManifestPath": "systems/atelier-early-access-waitlist-minimal-graphite/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "atlas-studio-charting-your-account-step-one-of-three",
@@ -141,7 +177,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/atlas-studio-charting-your-account-step-one-of-three/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/atlas-studio-charting-your-account-step-one-of-three/README.md",
+      "systemPath": "systems/atlas-studio-charting-your-account-step-one-of-three/DESIGN.md",
+      "systemManifestPath": "systems/atlas-studio-charting-your-account-step-one-of-three/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "aura-audio-showroom",
@@ -161,7 +203,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/aura-audio-showroom/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/aura-audio-showroom/README.md",
+      "systemPath": "systems/aura-audio-showroom/DESIGN.md",
+      "systemManifestPath": "systems/aura-audio-showroom/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "aurora-glass-sign-in-to-the-canvas",
@@ -181,7 +229,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/aurora-glass-sign-in-to-the-canvas/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/aurora-glass-sign-in-to-the-canvas/README.md",
+      "systemPath": "systems/aurora-glass-sign-in-to-the-canvas/DESIGN.md",
+      "systemManifestPath": "systems/aurora-glass-sign-in-to-the-canvas/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "babybites-sophisticated-palette",
@@ -201,7 +255,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/babybites-sophisticated-palette/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/babybites-sophisticated-palette/README.md",
+      "systemPath": "systems/babybites-sophisticated-palette/DESIGN.md",
+      "systemManifestPath": "systems/babybites-sophisticated-palette/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "bold-editorial-design-style",
@@ -221,7 +281,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/bold-editorial-design-style/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/bold-editorial-design-style/README.md",
+      "systemPath": "systems/bold-editorial-design-style/DESIGN.md",
+      "systemManifestPath": "systems/bold-editorial-design-style/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "bold-editorial-studio-style",
@@ -241,7 +307,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/bold-editorial-studio-style/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/bold-editorial-studio-style/README.md",
+      "systemPath": "systems/bold-editorial-studio-style/DESIGN.md",
+      "systemManifestPath": "systems/bold-editorial-studio-style/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "bold-editorial-style",
@@ -261,7 +333,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/bold-editorial-style/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/bold-editorial-style/README.md",
+      "systemPath": "systems/bold-editorial-style/DESIGN.md",
+      "systemManifestPath": "systems/bold-editorial-style/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "brutalist-e-commerce-page",
@@ -281,7 +359,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/brutalist-e-commerce-page/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/brutalist-e-commerce-page/README.md",
+      "systemPath": "systems/brutalist-e-commerce-page/DESIGN.md",
+      "systemManifestPath": "systems/brutalist-e-commerce-page/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "brutalist-style-ecommerce-page",
@@ -301,7 +385,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/brutalist-style-ecommerce-page/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/brutalist-style-ecommerce-page/README.md",
+      "systemPath": "systems/brutalist-style-ecommerce-page/DESIGN.md",
+      "systemManifestPath": "systems/brutalist-style-ecommerce-page/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "calendar-ui-warm-editorial-week-planner",
@@ -321,7 +411,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/calendar-ui-warm-editorial-week-planner/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/calendar-ui-warm-editorial-week-planner/README.md",
+      "systemPath": "systems/calendar-ui-warm-editorial-week-planner/DESIGN.md",
+      "systemManifestPath": "systems/calendar-ui-warm-editorial-week-planner/manifest.json",
+      "visualScore": null,
+      "sourceVisualFlag": null,
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "card-grid-browse",
@@ -341,7 +437,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/card-grid-browse/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/card-grid-browse/README.md",
+      "systemPath": "systems/card-grid-browse/DESIGN.md",
+      "systemManifestPath": "systems/card-grid-browse/manifest.json",
+      "visualScore": 5,
+      "sourceVisualFlag": "janky-broken",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "card-swap",
@@ -367,7 +469,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/card-swap/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/card-swap/README.md",
+      "systemPath": "systems/card-swap/DESIGN.md",
+      "systemManifestPath": "systems/card-swap/manifest.json",
+      "visualScore": 5,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "champagne-noir-paywall-65a2fd",
@@ -387,7 +495,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/champagne-noir-paywall-65a2fd/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/champagne-noir-paywall-65a2fd/README.md",
+      "systemPath": "systems/champagne-noir-paywall-65a2fd/DESIGN.md",
+      "systemManifestPath": "systems/champagne-noir-paywall-65a2fd/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "chrome-extension-landing-page",
@@ -407,7 +521,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/chrome-extension-landing-page/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/chrome-extension-landing-page/README.md",
+      "systemPath": "systems/chrome-extension-landing-page/DESIGN.md",
+      "systemManifestPath": "systems/chrome-extension-landing-page/manifest.json",
+      "visualScore": 5,
+      "sourceVisualFlag": "wireframe-placeholder",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "cinematic-editorial-newsletter-email",
@@ -427,7 +547,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cinematic-editorial-newsletter-email/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/cinematic-editorial-newsletter-email/README.md",
+      "systemPath": "systems/cinematic-editorial-newsletter-email/DESIGN.md",
+      "systemManifestPath": "systems/cinematic-editorial-newsletter-email/manifest.json",
+      "visualScore": null,
+      "sourceVisualFlag": null,
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "cinematic-grayscale-newsletter-email",
@@ -447,7 +573,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cinematic-grayscale-newsletter-email/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/cinematic-grayscale-newsletter-email/README.md",
+      "systemPath": "systems/cinematic-grayscale-newsletter-email/DESIGN.md",
+      "systemManifestPath": "systems/cinematic-grayscale-newsletter-email/manifest.json",
+      "visualScore": null,
+      "sourceVisualFlag": null,
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "cinematic-noir-style",
@@ -467,7 +599,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cinematic-noir-style/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/cinematic-noir-style/README.md",
+      "systemPath": "systems/cinematic-noir-style/DESIGN.md",
+      "systemManifestPath": "systems/cinematic-noir-style/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "cinematic-style",
@@ -487,7 +625,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cinematic-style/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/cinematic-style/README.md",
+      "systemPath": "systems/cinematic-style/DESIGN.md",
+      "systemManifestPath": "systems/cinematic-style/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "claymorphism-mobile-app-pastel-habit-tracker-home",
@@ -507,7 +651,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/claymorphism-mobile-app-pastel-habit-tracker-home/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/claymorphism-mobile-app-pastel-habit-tracker-home/README.md",
+      "systemPath": "systems/claymorphism-mobile-app-pastel-habit-tracker-home/DESIGN.md",
+      "systemManifestPath": "systems/claymorphism-mobile-app-pastel-habit-tracker-home/manifest.json",
+      "visualScore": null,
+      "sourceVisualFlag": null,
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "coral-gradient-product-launch-email",
@@ -527,7 +677,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/coral-gradient-product-launch-email/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/coral-gradient-product-launch-email/README.md",
+      "systemPath": "systems/coral-gradient-product-launch-email/DESIGN.md",
+      "systemManifestPath": "systems/coral-gradient-product-launch-email/manifest.json",
+      "visualScore": null,
+      "sourceVisualFlag": null,
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "counter",
@@ -547,7 +703,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/counter/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/counter/README.md",
+      "systemPath": "systems/counter/DESIGN.md",
+      "systemManifestPath": "systems/counter/manifest.json",
+      "visualScore": 3,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "coverflow-carousels-that-turn-heads-dark-coverflow-aurora",
@@ -567,7 +729,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/coverflow-carousels-that-turn-heads-dark-coverflow-aurora/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/coverflow-carousels-that-turn-heads-dark-coverflow-aurora/README.md",
+      "systemPath": "systems/coverflow-carousels-that-turn-heads-dark-coverflow-aurora/DESIGN.md",
+      "systemManifestPath": "systems/coverflow-carousels-that-turn-heads-dark-coverflow-aurora/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "cream-and-sky-playful-saas-pricing",
@@ -587,7 +755,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cream-and-sky-playful-saas-pricing/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/cream-and-sky-playful-saas-pricing/README.md",
+      "systemPath": "systems/cream-and-sky-playful-saas-pricing/DESIGN.md",
+      "systemManifestPath": "systems/cream-and-sky-playful-saas-pricing/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "cream-paper-and-coral-mega-footer",
@@ -607,7 +781,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cream-paper-and-coral-mega-footer/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/cream-paper-and-coral-mega-footer/README.md",
+      "systemPath": "systems/cream-paper-and-coral-mega-footer/DESIGN.md",
+      "systemManifestPath": "systems/cream-paper-and-coral-mega-footer/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "create-your-account-promptly-split-image-emerald-sign-up",
@@ -627,7 +807,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/create-your-account-promptly-split-image-emerald-sign-up/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/create-your-account-promptly-split-image-emerald-sign-up/README.md",
+      "systemPath": "systems/create-your-account-promptly-split-image-emerald-sign-up/DESIGN.md",
+      "systemManifestPath": "systems/create-your-account-promptly-split-image-emerald-sign-up/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "deep-red-style-5b01cb",
@@ -647,7 +833,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/deep-red-style-5b01cb/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/deep-red-style-5b01cb/README.md",
+      "systemPath": "systems/deep-red-style-5b01cb/DESIGN.md",
+      "systemManifestPath": "systems/deep-red-style-5b01cb/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "design-at-the-speed-of-thought-editorial-split-sign-up",
@@ -667,7 +859,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/design-at-the-speed-of-thought-editorial-split-sign-up/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/design-at-the-speed-of-thought-editorial-split-sign-up/README.md",
+      "systemPath": "systems/design-at-the-speed-of-thought-editorial-split-sign-up/DESIGN.md",
+      "systemManifestPath": "systems/design-at-the-speed-of-thought-editorial-split-sign-up/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "disruptor-beta-launch",
@@ -687,7 +885,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/disruptor-beta-launch/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/disruptor-beta-launch/README.md",
+      "systemPath": "systems/disruptor-beta-launch/DESIGN.md",
+      "systemManifestPath": "systems/disruptor-beta-launch/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "editorial-cream-ink-two-path-saas-pricing-3dee65",
@@ -707,7 +911,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-cream-ink-two-path-saas-pricing-3dee65/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/editorial-cream-ink-two-path-saas-pricing-3dee65/README.md",
+      "systemPath": "systems/editorial-cream-ink-two-path-saas-pricing-3dee65/DESIGN.md",
+      "systemManifestPath": "systems/editorial-cream-ink-two-path-saas-pricing-3dee65/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "editorial-crimson-dev-tool-pricing",
@@ -727,7 +937,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-crimson-dev-tool-pricing/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/editorial-crimson-dev-tool-pricing/README.md",
+      "systemPath": "systems/editorial-crimson-dev-tool-pricing/DESIGN.md",
+      "systemManifestPath": "systems/editorial-crimson-dev-tool-pricing/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "editorial-feature-announcement",
@@ -747,7 +963,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-feature-announcement/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/editorial-feature-announcement/README.md",
+      "systemPath": "systems/editorial-feature-announcement/DESIGN.md",
+      "systemManifestPath": "systems/editorial-feature-announcement/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "editorial-image-lightbox",
@@ -767,7 +989,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-image-lightbox/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/editorial-image-lightbox/README.md",
+      "systemPath": "systems/editorial-image-lightbox/DESIGN.md",
+      "systemManifestPath": "systems/editorial-image-lightbox/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "editorial-music-player-now-playing",
@@ -787,7 +1015,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-music-player-now-playing/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/editorial-music-player-now-playing/README.md",
+      "systemPath": "systems/editorial-music-player-now-playing/DESIGN.md",
+      "systemManifestPath": "systems/editorial-music-player-now-playing/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "editorial-saas-onboarding",
@@ -807,7 +1041,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-saas-onboarding/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/editorial-saas-onboarding/README.md",
+      "systemPath": "systems/editorial-saas-onboarding/DESIGN.md",
+      "systemManifestPath": "systems/editorial-saas-onboarding/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "editorial-serif-receipt-email",
@@ -827,7 +1067,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-serif-receipt-email/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/editorial-serif-receipt-email/README.md",
+      "systemPath": "systems/editorial-serif-receipt-email/DESIGN.md",
+      "systemManifestPath": "systems/editorial-serif-receipt-email/manifest.json",
+      "visualScore": null,
+      "sourceVisualFlag": null,
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "editorial-violet-saas-pricing-matrix",
@@ -847,7 +1093,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/editorial-violet-saas-pricing-matrix/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/editorial-violet-saas-pricing-matrix/README.md",
+      "systemPath": "systems/editorial-violet-saas-pricing-matrix/DESIGN.md",
+      "systemManifestPath": "systems/editorial-violet-saas-pricing-matrix/manifest.json",
+      "visualScore": 5,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "electric-blue-studio-pricing-188a8f",
@@ -867,7 +1119,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/electric-blue-studio-pricing-188a8f/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/electric-blue-studio-pricing-188a8f/README.md",
+      "systemPath": "systems/electric-blue-studio-pricing-188a8f/DESIGN.md",
+      "systemManifestPath": "systems/electric-blue-studio-pricing-188a8f/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "electric-dark-usage-based-pricing-calculator-20e556",
@@ -887,7 +1145,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/electric-dark-usage-based-pricing-calculator-20e556/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/electric-dark-usage-based-pricing-calculator-20e556/README.md",
+      "systemPath": "systems/electric-dark-usage-based-pricing-calculator-20e556/DESIGN.md",
+      "systemManifestPath": "systems/electric-dark-usage-based-pricing-calculator-20e556/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "electric-lime-single-plan-saas-pricing",
@@ -907,7 +1171,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/electric-lime-single-plan-saas-pricing/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/electric-lime-single-plan-saas-pricing/README.md",
+      "systemPath": "systems/electric-lime-single-plan-saas-pricing/DESIGN.md",
+      "systemManifestPath": "systems/electric-lime-single-plan-saas-pricing/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "emerald-4-tier-saas-pricing-table",
@@ -927,7 +1197,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/emerald-4-tier-saas-pricing-table/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/emerald-4-tier-saas-pricing-table/README.md",
+      "systemPath": "systems/emerald-4-tier-saas-pricing-table/DESIGN.md",
+      "systemManifestPath": "systems/emerald-4-tier-saas-pricing-table/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "exploded-view-assembly",
@@ -959,7 +1235,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/exploded-view-assembly/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/exploded-view-assembly/README.md",
+      "systemPath": "systems/exploded-view-assembly/DESIGN.md",
+      "systemManifestPath": "systems/exploded-view-assembly/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "fintech-wallet-mobile-home-screen",
@@ -979,7 +1261,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/fintech-wallet-mobile-home-screen/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/fintech-wallet-mobile-home-screen/README.md",
+      "systemPath": "systems/fintech-wallet-mobile-home-screen/DESIGN.md",
+      "systemManifestPath": "systems/fintech-wallet-mobile-home-screen/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "folded-paper-club-invite-email",
@@ -999,7 +1287,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/folded-paper-club-invite-email/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/folded-paper-club-invite-email/README.md",
+      "systemPath": "systems/folded-paper-club-invite-email/DESIGN.md",
+      "systemManifestPath": "systems/folded-paper-club-invite-email/manifest.json",
+      "visualScore": null,
+      "sourceVisualFlag": null,
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "force-field-background",
@@ -1019,7 +1313,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/force-field-background/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/force-field-background/README.md",
+      "systemPath": "systems/force-field-background/DESIGN.md",
+      "systemManifestPath": "systems/force-field-background/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "forge-launch-waitlist-dark-warm-ember",
@@ -1039,7 +1339,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/forge-launch-waitlist-dark-warm-ember/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/forge-launch-waitlist-dark-warm-ember/README.md",
+      "systemPath": "systems/forge-launch-waitlist-dark-warm-ember/DESIGN.md",
+      "systemManifestPath": "systems/forge-launch-waitlist-dark-warm-ember/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "formcraft-workspace-settings-cobalt-two-column",
@@ -1059,7 +1365,13 @@
       "category": "Dashboards / SaaS",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/formcraft-workspace-settings-cobalt-two-column/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/formcraft-workspace-settings-cobalt-two-column/README.md",
+      "systemPath": "systems/formcraft-workspace-settings-cobalt-two-column/DESIGN.md",
+      "systemManifestPath": "systems/formcraft-workspace-settings-cobalt-two-column/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "forms-that-feel-effortless-to-fill-fieldcraft",
@@ -1079,7 +1391,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/forms-that-feel-effortless-to-fill-fieldcraft/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/forms-that-feel-effortless-to-fill-fieldcraft/README.md",
+      "systemPath": "systems/forms-that-feel-effortless-to-fill-fieldcraft/DESIGN.md",
+      "systemManifestPath": "systems/forms-that-feel-effortless-to-fill-fieldcraft/manifest.json",
+      "visualScore": 5,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "foundry-your-saas-site-designed-before-you-write-a-line",
@@ -1099,7 +1417,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/foundry-your-saas-site-designed-before-you-write-a-line/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/foundry-your-saas-site-designed-before-you-write-a-line/README.md",
+      "systemPath": "systems/foundry-your-saas-site-designed-before-you-write-a-line/DESIGN.md",
+      "systemManifestPath": "systems/foundry-your-saas-site-designed-before-you-write-a-line/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "gen-z-social-app",
@@ -1119,7 +1443,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/gen-z-social-app/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/gen-z-social-app/README.md",
+      "systemPath": "systems/gen-z-social-app/DESIGN.md",
+      "systemManifestPath": "systems/gen-z-social-app/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "gesture-first-navigation-system",
@@ -1139,7 +1469,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/gesture-first-navigation-system/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/gesture-first-navigation-system/README.md",
+      "systemPath": "systems/gesture-first-navigation-system/DESIGN.md",
+      "systemManifestPath": "systems/gesture-first-navigation-system/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "ghost-cursor",
@@ -1159,7 +1495,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ghost-cursor/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/ghost-cursor/README.md",
+      "systemPath": "systems/ghost-cursor/DESIGN.md",
+      "systemManifestPath": "systems/ghost-cursor/manifest.json",
+      "visualScore": 4,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "glassmorphism-dashboard-frosted-sunrise-analytics-ui",
@@ -1179,7 +1521,13 @@
       "category": "Dashboards / SaaS",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/glassmorphism-dashboard-frosted-sunrise-analytics-ui/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/glassmorphism-dashboard-frosted-sunrise-analytics-ui/README.md",
+      "systemPath": "systems/glassmorphism-dashboard-frosted-sunrise-analytics-ui/DESIGN.md",
+      "systemManifestPath": "systems/glassmorphism-dashboard-frosted-sunrise-analytics-ui/manifest.json",
+      "visualScore": null,
+      "sourceVisualFlag": null,
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "glassmorphism-style",
@@ -1199,7 +1547,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/glassmorphism-style/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/glassmorphism-style/README.md",
+      "systemPath": "systems/glassmorphism-style/DESIGN.md",
+      "systemManifestPath": "systems/glassmorphism-style/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "glow-cursor-button",
@@ -1219,7 +1573,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/glow-cursor-button/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/glow-cursor-button/README.md",
+      "systemPath": "systems/glow-cursor-button/DESIGN.md",
+      "systemManifestPath": "systems/glow-cursor-button/manifest.json",
+      "visualScore": 4,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "gooey-gradient-background",
@@ -1251,7 +1611,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/gooey-gradient-background/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/gooey-gradient-background/README.md",
+      "systemPath": "systems/gooey-gradient-background/DESIGN.md",
+      "systemManifestPath": "systems/gooey-gradient-background/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "graphic-comparison-report",
@@ -1271,7 +1637,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/graphic-comparison-report/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/graphic-comparison-report/README.md",
+      "systemPath": "systems/graphic-comparison-report/DESIGN.md",
+      "systemManifestPath": "systems/graphic-comparison-report/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "gridwright-design-the-web-type-the-prompt-swiss-grid-signal-red",
@@ -1291,7 +1663,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/gridwright-design-the-web-type-the-prompt-swiss-grid-signal-red/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/gridwright-design-the-web-type-the-prompt-swiss-grid-signal-red/README.md",
+      "systemPath": "systems/gridwright-design-the-web-type-the-prompt-swiss-grid-signal-red/DESIGN.md",
+      "systemManifestPath": "systems/gridwright-design-the-web-type-the-prompt-swiss-grid-signal-red/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "high-contrast-landing-page",
@@ -1311,7 +1689,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/high-contrast-landing-page/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/high-contrast-landing-page/README.md",
+      "systemPath": "systems/high-contrast-landing-page/DESIGN.md",
+      "systemManifestPath": "systems/high-contrast-landing-page/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "high-energy-onboarding",
@@ -1331,7 +1715,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/high-energy-onboarding/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/high-energy-onboarding/README.md",
+      "systemPath": "systems/high-energy-onboarding/DESIGN.md",
+      "systemManifestPath": "systems/high-energy-onboarding/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "horizontal-gallery",
@@ -1351,7 +1741,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/horizontal-gallery/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/horizontal-gallery/README.md",
+      "systemPath": "systems/horizontal-gallery/DESIGN.md",
+      "systemManifestPath": "systems/horizontal-gallery/manifest.json",
+      "visualScore": 4,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "hover-reveal-effect",
@@ -1377,7 +1773,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/hover-reveal-effect/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/hover-reveal-effect/README.md",
+      "systemPath": "systems/hover-reveal-effect/DESIGN.md",
+      "systemManifestPath": "systems/hover-reveal-effect/manifest.json",
+      "visualScore": 5,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "hyper-saturated-fluid",
@@ -1397,7 +1799,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/hyper-saturated-fluid/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/hyper-saturated-fluid/README.md",
+      "systemPath": "systems/hyper-saturated-fluid/DESIGN.md",
+      "systemManifestPath": "systems/hyper-saturated-fluid/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "hyper-speed-loading-state",
@@ -1417,7 +1825,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/hyper-speed-loading-state/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/hyper-speed-loading-state/README.md",
+      "systemPath": "systems/hyper-speed-loading-state/DESIGN.md",
+      "systemManifestPath": "systems/hyper-speed-loading-state/manifest.json",
+      "visualScore": 3,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "hyperspeed-background",
@@ -1443,7 +1857,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/hyperspeed-background/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/hyperspeed-background/README.md",
+      "systemPath": "systems/hyperspeed-background/DESIGN.md",
+      "systemManifestPath": "systems/hyperspeed-background/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "ink-and-acid-mono-sitemap-footer",
@@ -1463,7 +1883,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ink-and-acid-mono-sitemap-footer/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/ink-and-acid-mono-sitemap-footer/README.md",
+      "systemPath": "systems/ink-and-acid-mono-sitemap-footer/DESIGN.md",
+      "systemManifestPath": "systems/ink-and-acid-mono-sitemap-footer/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "interactive-card-stack",
@@ -1483,7 +1909,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/interactive-card-stack/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/interactive-card-stack/README.md",
+      "systemPath": "systems/interactive-card-stack/DESIGN.md",
+      "systemManifestPath": "systems/interactive-card-stack/manifest.json",
+      "visualScore": 3,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "interactive-folder",
@@ -1503,7 +1935,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/interactive-folder/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/interactive-folder/README.md",
+      "systemPath": "systems/interactive-folder/DESIGN.md",
+      "systemManifestPath": "systems/interactive-folder/manifest.json",
+      "visualScore": 4,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "kinetic-orange-style",
@@ -1523,7 +1961,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/kinetic-orange-style/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/kinetic-orange-style/README.md",
+      "systemPath": "systems/kinetic-orange-style/DESIGN.md",
+      "systemManifestPath": "systems/kinetic-orange-style/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "laboratory-skincare",
@@ -1543,7 +1987,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/laboratory-skincare/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/laboratory-skincare/README.md",
+      "systemPath": "systems/laboratory-skincare/DESIGN.md",
+      "systemManifestPath": "systems/laboratory-skincare/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "landing-page-local-small-business",
@@ -1563,7 +2013,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/landing-page-local-small-business/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/landing-page-local-small-business/README.md",
+      "systemPath": "systems/landing-page-local-small-business/DESIGN.md",
+      "systemManifestPath": "systems/landing-page-local-small-business/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "landing-page-real-estate",
@@ -1583,7 +2039,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/landing-page-real-estate/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/landing-page-real-estate/README.md",
+      "systemPath": "systems/landing-page-real-estate/DESIGN.md",
+      "systemManifestPath": "systems/landing-page-real-estate/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "ledgerline-deep-teal-mint-fintech-startup-dashboard-hero",
@@ -1603,7 +2065,13 @@
       "category": "Dashboards / SaaS",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ledgerline-deep-teal-mint-fintech-startup-dashboard-hero/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/ledgerline-deep-teal-mint-fintech-startup-dashboard-hero/README.md",
+      "systemPath": "systems/ledgerline-deep-teal-mint-fintech-startup-dashboard-hero/DESIGN.md",
+      "systemManifestPath": "systems/ledgerline-deep-teal-mint-fintech-startup-dashboard-hero/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "light-beam-button",
@@ -1623,7 +2091,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/light-beam-button/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/light-beam-button/README.md",
+      "systemPath": "systems/light-beam-button/DESIGN.md",
+      "systemManifestPath": "systems/light-beam-button/manifest.json",
+      "visualScore": 4,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "light-rays-background",
@@ -1649,7 +2123,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/light-rays-background/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/light-rays-background/README.md",
+      "systemPath": "systems/light-rays-background/DESIGN.md",
+      "systemManifestPath": "systems/light-rays-background/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "lightning-background",
@@ -1675,7 +2155,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/lightning-background/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/lightning-background/README.md",
+      "systemPath": "systems/lightning-background/DESIGN.md",
+      "systemManifestPath": "systems/lightning-background/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "loam-warm-earthy-organic-agency-website",
@@ -1695,7 +2181,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/loam-warm-earthy-organic-agency-website/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/loam-warm-earthy-organic-agency-website/README.md",
+      "systemPath": "systems/loam-warm-earthy-organic-agency-website/DESIGN.md",
+      "systemManifestPath": "systems/loam-warm-earthy-organic-agency-website/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "loop-say-hello-we-dont-bite-friendly-illustrated-sky",
@@ -1715,7 +2207,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/loop-say-hello-we-dont-bite-friendly-illustrated-sky/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/loop-say-hello-we-dont-bite-friendly-illustrated-sky/README.md",
+      "systemPath": "systems/loop-say-hello-we-dont-bite-friendly-illustrated-sky/DESIGN.md",
+      "systemManifestPath": "systems/loop-say-hello-we-dont-bite-friendly-illustrated-sky/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "lumina-saas-landing-page",
@@ -1735,7 +2233,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/lumina-saas-landing-page/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/lumina-saas-landing-page/README.md",
+      "systemPath": "systems/lumina-saas-landing-page/DESIGN.md",
+      "systemManifestPath": "systems/lumina-saas-landing-page/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "luxury-focused-design-system",
@@ -1755,7 +2259,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/luxury-focused-design-system/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/luxury-focused-design-system/README.md",
+      "systemPath": "systems/luxury-focused-design-system/DESIGN.md",
+      "systemManifestPath": "systems/luxury-focused-design-system/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "midnight-editorial-style-5f0a22",
@@ -1775,7 +2285,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/midnight-editorial-style-5f0a22/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/midnight-editorial-style-5f0a22/README.md",
+      "systemPath": "systems/midnight-editorial-style-5f0a22/DESIGN.md",
+      "systemManifestPath": "systems/midnight-editorial-style-5f0a22/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "midnight-navy-fintech-pricing-656a6d",
@@ -1795,7 +2311,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/midnight-navy-fintech-pricing-656a6d/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/midnight-navy-fintech-pricing-656a6d/README.md",
+      "systemPath": "systems/midnight-navy-fintech-pricing-656a6d/DESIGN.md",
+      "systemManifestPath": "systems/midnight-navy-fintech-pricing-656a6d/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "minimalist-beta-capture",
@@ -1815,7 +2337,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/minimalist-beta-capture/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/minimalist-beta-capture/README.md",
+      "systemPath": "systems/minimalist-beta-capture/DESIGN.md",
+      "systemManifestPath": "systems/minimalist-beta-capture/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "minimalist-wireframe-login",
@@ -1835,7 +2363,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/minimalist-wireframe-login/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/minimalist-wireframe-login/README.md",
+      "systemPath": "systems/minimalist-wireframe-login/DESIGN.md",
+      "systemManifestPath": "systems/minimalist-wireframe-login/manifest.json",
+      "visualScore": 5,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "modal-design-success-celebration-pastel-legibility-fixed-9fbd65",
@@ -1855,7 +2389,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/modal-design-success-celebration-pastel-legibility-fixed-9fbd65/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/modal-design-success-celebration-pastel-legibility-fixed-9fbd65/README.md",
+      "systemPath": "systems/modal-design-success-celebration-pastel-legibility-fixed-9fbd65/DESIGN.md",
+      "systemManifestPath": "systems/modal-design-success-celebration-pastel-legibility-fixed-9fbd65/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "modal-design-success-celebration-pastel-legibility-fixed",
@@ -1875,7 +2415,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/modal-design-success-celebration-pastel-legibility-fixed/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/modal-design-success-celebration-pastel-legibility-fixed/README.md",
+      "systemPath": "systems/modal-design-success-celebration-pastel-legibility-fixed/DESIGN.md",
+      "systemManifestPath": "systems/modal-design-success-celebration-pastel-legibility-fixed/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "momentum-ship-your-startup-launch-before-the-idea-cools",
@@ -1895,7 +2441,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/momentum-ship-your-startup-launch-before-the-idea-cools/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/momentum-ship-your-startup-launch-before-the-idea-cools/README.md",
+      "systemPath": "systems/momentum-ship-your-startup-launch-before-the-idea-cools/DESIGN.md",
+      "systemManifestPath": "systems/momentum-ship-your-startup-launch-before-the-idea-cools/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "mosaic-grid-architecture-style",
@@ -1915,7 +2467,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/mosaic-grid-architecture-style/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/mosaic-grid-architecture-style/README.md",
+      "systemPath": "systems/mosaic-grid-architecture-style/DESIGN.md",
+      "systemManifestPath": "systems/mosaic-grid-architecture-style/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "movie-poster-film-premiere-invite-email",
@@ -1935,7 +2493,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/movie-poster-film-premiere-invite-email/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/movie-poster-film-premiere-invite-email/README.md",
+      "systemPath": "systems/movie-poster-film-premiere-invite-email/DESIGN.md",
+      "systemManifestPath": "systems/movie-poster-film-premiere-invite-email/manifest.json",
+      "visualScore": null,
+      "sourceVisualFlag": null,
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "multi-step-form-flow",
@@ -1955,7 +2519,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/multi-step-form-flow/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/multi-step-form-flow/README.md",
+      "systemPath": "systems/multi-step-form-flow/DESIGN.md",
+      "systemManifestPath": "systems/multi-step-form-flow/manifest.json",
+      "visualScore": 5,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "nature-inspired-style",
@@ -1975,7 +2545,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/nature-inspired-style/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/nature-inspired-style/README.md",
+      "systemPath": "systems/nature-inspired-style/DESIGN.md",
+      "systemManifestPath": "systems/nature-inspired-style/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "neon-velocity-countdown",
@@ -1995,7 +2571,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/neon-velocity-countdown/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/neon-velocity-countdown/README.md",
+      "systemPath": "systems/neon-velocity-countdown/DESIGN.md",
+      "systemManifestPath": "systems/neon-velocity-countdown/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "neumorphism",
@@ -2015,7 +2597,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/neumorphism/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/neumorphism/README.md",
+      "systemPath": "systems/neumorphism/DESIGN.md",
+      "systemManifestPath": "systems/neumorphism/manifest.json",
+      "visualScore": 5,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "neural-noir-interface-style",
@@ -2035,7 +2623,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/neural-noir-interface-style/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/neural-noir-interface-style/README.md",
+      "systemPath": "systems/neural-noir-interface-style/DESIGN.md",
+      "systemManifestPath": "systems/neural-noir-interface-style/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "palette-social-first-friendly-sign-up",
@@ -2055,7 +2649,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/palette-social-first-friendly-sign-up/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/palette-social-first-friendly-sign-up/README.md",
+      "systemPath": "systems/palette-social-first-friendly-sign-up/DESIGN.md",
+      "systemManifestPath": "systems/palette-social-first-friendly-sign-up/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "parallax-stars-background",
@@ -2075,7 +2675,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/parallax-stars-background/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/parallax-stars-background/README.md",
+      "systemPath": "systems/parallax-stars-background/DESIGN.md",
+      "systemManifestPath": "systems/parallax-stars-background/manifest.json",
+      "visualScore": 4,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "pill-nav",
@@ -2095,7 +2701,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/pill-nav/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/pill-nav/README.md",
+      "systemPath": "systems/pill-nav/DESIGN.md",
+      "systemManifestPath": "systems/pill-nav/manifest.json",
+      "visualScore": 4,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "plume-sign-in-to-your-design-canvas",
@@ -2115,7 +2727,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/plume-sign-in-to-your-design-canvas/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/plume-sign-in-to-your-design-canvas/README.md",
+      "systemPath": "systems/plume-sign-in-to-your-design-canvas/DESIGN.md",
+      "systemManifestPath": "systems/plume-sign-in-to-your-design-canvas/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "prism-frosted-glass-pastel-agency-studio",
@@ -2135,7 +2753,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/prism-frosted-glass-pastel-agency-studio/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/prism-frosted-glass-pastel-agency-studio/README.md",
+      "systemPath": "systems/prism-frosted-glass-pastel-agency-studio/DESIGN.md",
+      "systemManifestPath": "systems/prism-frosted-glass-pastel-agency-studio/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "questions-set-in-serif-an-editorial-faq",
@@ -2155,7 +2779,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/questions-set-in-serif-an-editorial-faq/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/questions-set-in-serif-an-editorial-faq/README.md",
+      "systemPath": "systems/questions-set-in-serif-an-editorial-faq/DESIGN.md",
+      "systemManifestPath": "systems/questions-set-in-serif-an-editorial-faq/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "red-noir-style",
@@ -2175,7 +2805,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/red-noir-style/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/red-noir-style/README.md",
+      "systemPath": "systems/red-noir-style/DESIGN.md",
+      "systemManifestPath": "systems/red-noir-style/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "red-on-cream-editorial-announcement-email",
@@ -2195,7 +2831,13 @@
       "category": "Design systems / styles",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/red-on-cream-editorial-announcement-email/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/red-on-cream-editorial-announcement-email/README.md",
+      "systemPath": "systems/red-on-cream-editorial-announcement-email/DESIGN.md",
+      "systemManifestPath": "systems/red-on-cream-editorial-announcement-email/manifest.json",
+      "visualScore": null,
+      "sourceVisualFlag": null,
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "rolodex-text",
@@ -2215,7 +2857,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/rolodex-text/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/rolodex-text/README.md",
+      "systemPath": "systems/rolodex-text/DESIGN.md",
+      "systemManifestPath": "systems/rolodex-text/manifest.json",
+      "visualScore": 4,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "saas-landing-page-for-developer-tool",
@@ -2235,7 +2883,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/saas-landing-page-for-developer-tool/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/saas-landing-page-for-developer-tool/README.md",
+      "systemPath": "systems/saas-landing-page-for-developer-tool/DESIGN.md",
+      "systemManifestPath": "systems/saas-landing-page-for-developer-tool/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "scroll-journey-line",
@@ -2255,7 +2909,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/scroll-journey-line/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/scroll-journey-line/README.md",
+      "systemPath": "systems/scroll-journey-line/DESIGN.md",
+      "systemManifestPath": "systems/scroll-journey-line/manifest.json",
+      "visualScore": 3,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "sectioned-index-page",
@@ -2275,7 +2935,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/sectioned-index-page/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/sectioned-index-page/README.md",
+      "systemPath": "systems/sectioned-index-page/DESIGN.md",
+      "systemManifestPath": "systems/sectioned-index-page/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "send-us-the-brief-brutalist-contact-form",
@@ -2295,7 +2961,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/send-us-the-brief-brutalist-contact-form/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/send-us-the-brief-brutalist-contact-form/README.md",
+      "systemPath": "systems/send-us-the-brief-brutalist-contact-form/DESIGN.md",
+      "systemManifestPath": "systems/send-us-the-brief-brutalist-contact-form/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "shiny-text",
@@ -2315,7 +2987,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/shiny-text/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/shiny-text/README.md",
+      "systemPath": "systems/shiny-text/DESIGN.md",
+      "systemManifestPath": "systems/shiny-text/manifest.json",
+      "visualScore": 3,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "sign-in-to-verdant-classic-split-emerald",
@@ -2335,7 +3013,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/sign-in-to-verdant-classic-split-emerald/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/sign-in-to-verdant-classic-split-emerald/README.md",
+      "systemPath": "systems/sign-in-to-verdant-classic-split-emerald/DESIGN.md",
+      "systemManifestPath": "systems/sign-in-to-verdant-classic-split-emerald/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "skeuomorphism-music-player-tactile-leather-and-brass-now-playing-ui",
@@ -2355,7 +3039,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/skeuomorphism-music-player-tactile-leather-and-brass-now-playing-ui/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/skeuomorphism-music-player-tactile-leather-and-brass-now-playing-ui/README.md",
+      "systemPath": "systems/skeuomorphism-music-player-tactile-leather-and-brass-now-playing-ui/DESIGN.md",
+      "systemManifestPath": "systems/skeuomorphism-music-player-tactile-leather-and-brass-now-playing-ui/manifest.json",
+      "visualScore": null,
+      "sourceVisualFlag": null,
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "slate-roi-calculator-pricing",
@@ -2375,7 +3065,13 @@
       "category": "Pricing / commerce",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/slate-roi-calculator-pricing/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/slate-roi-calculator-pricing/README.md",
+      "systemPath": "systems/slate-roi-calculator-pricing/DESIGN.md",
+      "systemManifestPath": "systems/slate-roi-calculator-pricing/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "softly-digital-wellness-app",
@@ -2395,7 +3091,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/softly-digital-wellness-app/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/softly-digital-wellness-app/README.md",
+      "systemPath": "systems/softly-digital-wellness-app/DESIGN.md",
+      "systemManifestPath": "systems/softly-digital-wellness-app/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "sunset-glow-wordmark-mega-footer",
@@ -2415,7 +3117,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/sunset-glow-wordmark-mega-footer/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/sunset-glow-wordmark-mega-footer/README.md",
+      "systemPath": "systems/sunset-glow-wordmark-mega-footer/DESIGN.md",
+      "systemManifestPath": "systems/sunset-glow-wordmark-mega-footer/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "super-shampoo-high-conversion-lp",
@@ -2435,7 +3143,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/super-shampoo-high-conversion-lp/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/super-shampoo-high-conversion-lp/README.md",
+      "systemPath": "systems/super-shampoo-high-conversion-lp/DESIGN.md",
+      "systemManifestPath": "systems/super-shampoo-high-conversion-lp/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "superdesign-editorial-waitlist",
@@ -2455,7 +3169,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/superdesign-editorial-waitlist/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/superdesign-editorial-waitlist/README.md",
+      "systemPath": "systems/superdesign-editorial-waitlist/DESIGN.md",
+      "systemManifestPath": "systems/superdesign-editorial-waitlist/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "superdesign-setup-inline-preview",
@@ -2475,7 +3195,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/superdesign-setup-inline-preview/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/superdesign-setup-inline-preview/README.md",
+      "systemPath": "systems/superdesign-setup-inline-preview/DESIGN.md",
+      "systemManifestPath": "systems/superdesign-setup-inline-preview/manifest.json",
+      "visualScore": 5,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "swiss-grid-agency-layout",
@@ -2495,7 +3221,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/swiss-grid-agency-layout/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/swiss-grid-agency-layout/README.md",
+      "systemPath": "systems/swiss-grid-agency-layout/DESIGN.md",
+      "systemManifestPath": "systems/swiss-grid-agency-layout/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "synapse",
@@ -2521,7 +3253,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/synapse/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/synapse/README.md",
+      "systemPath": "systems/synapse/DESIGN.md",
+      "systemManifestPath": "systems/synapse/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "system-initialization-trust-and-transparency",
@@ -2541,7 +3279,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/system-initialization-trust-and-transparency/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/system-initialization-trust-and-transparency/README.md",
+      "systemPath": "systems/system-initialization-trust-and-transparency/DESIGN.md",
+      "systemManifestPath": "systems/system-initialization-trust-and-transparency/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "system-interface-feature-announcement",
@@ -2561,7 +3305,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/system-interface-feature-announcement/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/system-interface-feature-announcement/README.md",
+      "systemPath": "systems/system-interface-feature-announcement/DESIGN.md",
+      "systemManifestPath": "systems/system-interface-feature-announcement/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "tablekit-the-data-table-your-team-actually-wants-to-live-in",
@@ -2581,7 +3331,13 @@
       "category": "Dashboards / SaaS",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/tablekit-the-data-table-your-team-actually-wants-to-live-in/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/tablekit-the-data-table-your-team-actually-wants-to-live-in/README.md",
+      "systemPath": "systems/tablekit-the-data-table-your-team-actually-wants-to-live-in/DESIGN.md",
+      "systemManifestPath": "systems/tablekit-the-data-table-your-team-actually-wants-to-live-in/manifest.json",
+      "visualScore": 5,
+      "sourceVisualFlag": "generic-slop",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "teal-on-ink-newsletter-mega-footer",
@@ -2601,7 +3357,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/teal-on-ink-newsletter-mega-footer/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/teal-on-ink-newsletter-mega-footer/README.md",
+      "systemPath": "systems/teal-on-ink-newsletter-mega-footer/DESIGN.md",
+      "systemManifestPath": "systems/teal-on-ink-newsletter-mega-footer/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "technical-system-onboarding",
@@ -2621,7 +3383,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/technical-system-onboarding/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/technical-system-onboarding/README.md",
+      "systemPath": "systems/technical-system-onboarding/DESIGN.md",
+      "systemManifestPath": "systems/technical-system-onboarding/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "the-atelier-brief-an-editorial-intake-form-set-like-a-letter",
@@ -2641,7 +3409,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/the-atelier-brief-an-editorial-intake-form-set-like-a-letter/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/the-atelier-brief-an-editorial-intake-form-set-like-a-letter/README.md",
+      "systemPath": "systems/the-atelier-brief-an-editorial-intake-form-set-like-a-letter/DESIGN.md",
+      "systemManifestPath": "systems/the-atelier-brief-an-editorial-intake-form-set-like-a-letter/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "the-quote-set-in-burgundy",
@@ -2661,7 +3435,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/the-quote-set-in-burgundy/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/the-quote-set-in-burgundy/README.md",
+      "systemPath": "systems/the-quote-set-in-burgundy/DESIGN.md",
+      "systemManifestPath": "systems/the-quote-set-in-burgundy/manifest.json",
+      "visualScore": 8,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "the-stacking-cards-effect",
@@ -2693,7 +3473,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/the-stacking-cards-effect/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/the-stacking-cards-effect/README.md",
+      "systemPath": "systems/the-stacking-cards-effect/DESIGN.md",
+      "systemManifestPath": "systems/the-stacking-cards-effect/manifest.json",
+      "visualScore": 5,
+      "sourceVisualFlag": "janky-broken",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "tubes-interactive-background",
@@ -2713,7 +3499,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/tubes-interactive-background/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/tubes-interactive-background/README.md",
+      "systemPath": "systems/tubes-interactive-background/DESIGN.md",
+      "systemManifestPath": "systems/tubes-interactive-background/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "typing-animation",
@@ -2733,7 +3525,13 @@
       "category": "Motion / effects",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/typing-animation/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/typing-animation/README.md",
+      "systemPath": "systems/typing-animation/DESIGN.md",
+      "systemManifestPath": "systems/typing-animation/manifest.json",
+      "visualScore": 3,
+      "sourceVisualFlag": "sparse-empty",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "validar-forms-that-catch-mistakes-before-they-cost-you",
@@ -2753,7 +3551,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/validar-forms-that-catch-mistakes-before-they-cost-you/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/validar-forms-that-catch-mistakes-before-they-cost-you/README.md",
+      "systemPath": "systems/validar-forms-that-catch-mistakes-before-they-cost-you/DESIGN.md",
+      "systemManifestPath": "systems/validar-forms-that-catch-mistakes-before-they-cost-you/manifest.json",
+      "visualScore": 7,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "verdance-agency-website-design-studio-dark-emerald",
@@ -2773,7 +3577,13 @@
       "category": "Landing pages / websites",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/verdance-agency-website-design-studio-dark-emerald/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/verdance-agency-website-design-studio-dark-emerald/README.md",
+      "systemPath": "systems/verdance-agency-website-design-studio-dark-emerald/DESIGN.md",
+      "systemManifestPath": "systems/verdance-agency-website-design-studio-dark-emerald/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "verify-its-you-aperture-otp-2fa-graphite-platinum",
@@ -2793,7 +3603,13 @@
       "category": "Auth / onboarding / forms",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/verify-its-you-aperture-otp-2fa-graphite-platinum/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/verify-its-you-aperture-otp-2fa-graphite-platinum/README.md",
+      "systemPath": "systems/verify-its-you-aperture-otp-2fa-graphite-platinum/DESIGN.md",
+      "systemManifestPath": "systems/verify-its-you-aperture-otp-2fa-graphite-platinum/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "volt-electric-lime-fitness-dashboard-a7544c",
@@ -2813,7 +3629,13 @@
       "category": "Dashboards / SaaS",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/volt-electric-lime-fitness-dashboard-a7544c/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/volt-electric-lime-fitness-dashboard-a7544c/README.md",
+      "systemPath": "systems/volt-electric-lime-fitness-dashboard-a7544c/DESIGN.md",
+      "systemManifestPath": "systems/volt-electric-lime-fitness-dashboard-a7544c/manifest.json",
+      "visualScore": 9,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "warm-terracotta-ai-chat-interface",
@@ -2833,7 +3655,13 @@
       "category": "Dashboards / SaaS",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/warm-terracotta-ai-chat-interface/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/warm-terracotta-ai-chat-interface/README.md",
+      "systemPath": "systems/warm-terracotta-ai-chat-interface/DESIGN.md",
+      "systemManifestPath": "systems/warm-terracotta-ai-chat-interface/manifest.json",
+      "visualScore": null,
+      "sourceVisualFlag": null,
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "welcome-back-lumen-centered-card-true-cobalt",
@@ -2853,7 +3681,13 @@
       "category": "Components / other",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/welcome-back-lumen-centered-card-true-cobalt/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/welcome-back-lumen-centered-card-true-cobalt/README.md",
+      "systemPath": "systems/welcome-back-lumen-centered-card-true-cobalt/DESIGN.md",
+      "systemManifestPath": "systems/welcome-back-lumen-centered-card-true-cobalt/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "premium",
+      "systemStatus": "upstream draft / verify"
     },
     {
       "slug": "workspace-settings-formcraft-two-column-cobalt",
@@ -2873,7 +3707,14 @@
       "category": "Dashboards / SaaS",
       "categorySource": "provisional slug-based classification",
       "specUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/workspace-settings-formcraft-two-column-cobalt/README.md",
-      "previewRights": "reference only; redistribution not cleared"
+      "previewRights": "reference only; redistribution not cleared",
+      "promptPath": "prompts/workspace-settings-formcraft-two-column-cobalt/README.md",
+      "systemPath": "systems/workspace-settings-formcraft-two-column-cobalt/DESIGN.md",
+      "systemManifestPath": "systems/workspace-settings-formcraft-two-column-cobalt/manifest.json",
+      "visualScore": 6,
+      "sourceVisualFlag": "generic-slop",
+      "systemStatus": "upstream draft / verify"
     }
-  ]
+  ],
+  "sourceCheckout": "sources/design-prompts/"
 }

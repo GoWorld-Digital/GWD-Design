@@ -1,8 +1,8 @@
 ---
 name: atlas-design
-description: Research, implement, review and archive reusable UI, frontend and motion design assets using the Atlas Design registry. Use for design briefs, redesigns, components and design-system work.
+description: Research, implement, review and archive reusable UI, frontend and motion design assets using the GWD Design registry. Use for design briefs, redesigns, components and design-system work.
 ---
-# Atlas Design
+# GWD Design
 
 1. Read project AGENTS.md and approved brand tokens, clarify brief and target stack.
 2. Search registry/references.json by slug and registry/assets.json by category/status. Prefer certified, compatible, commercially cleared assets for external work.

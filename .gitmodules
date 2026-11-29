@@ -1,0 +1,3 @@
+[submodule "sources/design-prompts"]
+	path = sources/design-prompts
+	url = https://github.com/sergiomonteiro-atlas/design-prompts.git
