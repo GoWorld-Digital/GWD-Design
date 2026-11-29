@@ -1,5 +1,8 @@
-# Delivery roadmap
-
-P0 Foundation: pinned index, two prototypes, skill, governance, static catalog, validator. P1 Visual lab: screenshots 375/768/1440, Playwright interaction tests and baseline, independent QA; select motion and checkout examples. P2 Certified library: versioned export, token sets, React/Next adapters, preview deployment behind access control. P3 AtlasHQ/AtlasBot integration: issue handoff, scoped permissions, task evidence, Cortex indexing. P4 commercial pilot via GWD: service definitions, cost/margin, rights approval and customer acceptance. P5 optional studio/canvas, database or object storage only when justified.
-
-No autonomous production deployment or billing. Preserve simple Git-first architecture until actual usage warrants more.
+# GWD Design delivery roadmap
+P0 — Completed structural foundation and repository transfer: full pinned source submodule, 140-entry visual index, prompt/system reader, local metadata enrichment utility, two prototypes and solution factory templates.
+P1 — Validate actual recursive checkout, run enrichment and structural checks, browser QA at 375/768/1440, visual/media loading, copy/download and accessibility. Benchmark GWD website and two independent designs; evidence required.
+P2 — Certified library: versioned code export, token sets, adapters, access-controlled preview deployment after rights review.
+P3 — GWD production integration: scoped AtlasHQ/AtlasBot tasks, Cortex metadata, central workforce and AtlasInfra keys. No duplicate gateway or runtime.
+P4 — GWD service delivery: private PSI concepts, authorized customer proposals, cost/margin, rights and acceptance.
+P5 — Native studio/canvas, generation and iterative design, storage only when justified.
+Treg is a separate infrastructure evaluation, not a dependency. No autonomous production deployment or billing. No public deployment approved.

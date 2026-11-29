@@ -23,6 +23,22 @@ The public [design-prompts fork](https://github.com/sergiomonteiro-atlas/design-
 
 [Open the complete visual index](CATALOG.md) — includes every source entry, previews where an image exists, source prompt, system, and upstream visual score. Native gallery supports search, filters, selection/export, and on-demand text viewer for complete prompts and systems.
 
+
+<table>
+<tr>
+<td width="25%" align="center" valign="top"><a href="https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/high-contrast-landing-page/README.md"><img src="https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/high-contrast-landing-page/preview.png" width="200" alt="high contrast landing page"><br>high contrast landing page</a></td>
+<td width="25%" align="center" valign="top"><a href="https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/foundry-your-saas-site-designed-before-you-write-a-line/README.md"><img src="https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/foundry-your-saas-site-designed-before-you-write-a-line/preview.png" width="200" alt="foundry your saas site designed before you write a line"><br>foundry your saas site designed before you write a line</a></td>
+<td width="25%" align="center" valign="top"><a href="https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/loam-warm-earthy-organic-agency-website/README.md"><img src="https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/loam-warm-earthy-organic-agency-website/preview.png" width="200" alt="loam warm earthy organic agency website"><br>loam warm earthy organic agency website</a></td>
+<td width="25%" align="center" valign="top"><a href="https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/verdance-agency-website-design-studio-dark-emerald/README.md"><img src="https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/verdance-agency-website-design-studio-dark-emerald/preview.png" width="200" alt="verdance agency website design studio dark emerald"><br>verdance agency website design studio dark emerald</a></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ai-system-configuration-console/README.md"><img src="https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ai-system-configuration-console/preview.png" width="200" alt="ai system configuration console"><br>ai system configuration console</a></td>
+<td width="25%" align="center" valign="top"><a href="https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/lumina-saas-landing-page/README.md"><img src="https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/lumina-saas-landing-page/preview.png" width="200" alt="lumina saas landing page"><br>lumina saas landing page</a></td>
+<td width="25%" align="center" valign="top"><a href="https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/landing-page-local-small-business/README.md"><img src="https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/landing-page-local-small-business/preview.png" width="200" alt="landing page local small business"><br>landing page local small business</a></td>
+<td width="25%" align="center" valign="top"><a href="https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/swiss-grid-agency-layout/README.md"><img src="https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/swiss-grid-agency-layout/preview.png" width="200" alt="swiss grid agency layout"><br>swiss grid agency layout</a></td>
+</tr>
+</table>
+
 ## Production library
 
 - `registry/references.json`: source provenance and references, not certified code.

@@ -1,7 +1,7 @@
 # Website Solution Factory — v0.1
 Status: workflow and generic templates, not autonomous runtime. 2026-11-28.
 
-Scope: landing pages and institutional websites only. Existing PSI and engineering roles; no new team, platform, CRM integration or commercial outreach. Atlas-Design stores generic knowledge; all actual lead records and client-specific deliverables stay in the authorized PSI/engineering workspace.
+Scope: landing pages and institutional websites only. Existing Atlas-Intelligence PSI taskforce and GWD engineering roles; no new team, platform, CRM integration or commercial outreach. GWD Design stores generic knowledge; all actual lead records and client-specific deliverables stay in the authorized PSI/engineering workspace.
 
 ## Pipeline
 1. PSI hands over a qualified dossier (see PSI-HANDOFF-TEMPLATE.md). Verify official URL, evidence date, business context and gaps. Missing facts remain unknown. Reject or return incomplete dossiers.
@@ -10,7 +10,7 @@ Scope: landing pages and institutional websites only. Existing PSI and engineeri
 4. Implement one original responsive prototype in an isolated workspace/branch. Start from a certified asset if available (none certified at time of writing), otherwise independently implement. Use approved or original imagery and fonts, not upstream preview images in the client deliverable. No third-party trackers, live payments or external forms. For unsolicited demos, use neutral/authorized branding and clearly label "Conceito independente — não é o website oficial". Public business facts only; no fabricated testimonials, certifications, client logos or claims. CTA and form simulate locally, no transmission.
 5. Render on desktop/mobile; collect actual screenshots, verify navigation, CTA simulation, keyboard, focus, contrast, responsive layout, reduced motion, console errors, dependencies and rights. Follow docs/QUALITY.md and report failures. Review with an independent reviewer before handing over. Concept QA is not production certification.
 6. Prepare a commercial handoff using factory/templates/SALES-HANDOFF.md. Include private demo location, comparison with observed current site, proposed deliverables, limitations, indicative effort and approval status. Only authorized sales may contact leads after approval; no automatic outreach.
-7. After acceptance, extract generic reusable components separately under the existing asset lifecycle. No client material, personal data, lead IDs or private links in Atlas-Design. Maintain project ownership and licensing boundaries.
+7. After acceptance, extract generic reusable components separately under the existing asset lifecycle. No client material, personal data, lead IDs or private links in GWD Design. Maintain project ownership and licensing boundaries.
 
 ## Batch strategy
 Start with first 3 qualified dossiers representing different types of business. Develop one demo per dossier and evaluate actual time, costs and quality; improve templates before processing the remaining leads. Rank by opportunity score and readiness. No obligation to build 50 demos immediately. A lightweight direction board can be enough for lower-priority opportunities. Track separately: received, needs evidence, brief ready, design selected, prototype, review, approved for sales, returned/blocked.
