@@ -1,6 +1,6 @@
 # GWD-Design — Complete AI Reference & Verified Cleared Registry
 
-Schema Version: 1 | Generated: 2026-12-15T03:47:17Z
+Schema Version: 1 | Generated: 2026-12-15T03:56:23Z
 
 ## 1. GoWorld.Digital Design & Engineering Standards
 - **Dark-First Technical Studio Aesthetic:** Default canvas `#090a0d`, surface `#111318`, hairline borders `#262a34`, warm ink `#f4f1eb`, muted `#9ca3b3`, soft accent `#dce6fe`, strong focus/action `#93c5fd`.
