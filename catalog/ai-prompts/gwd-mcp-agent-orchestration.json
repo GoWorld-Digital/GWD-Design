@@ -1,0 +1,11 @@
+{
+  "id": "gwd-mcp-agent-orchestration",
+  "title": "MCP Agent Catalog & License-Gated Code Retrieval",
+  "category": "Agent Workflow",
+  "summary": "Standard operating workflow for AI coding agents querying the GWD-Design MCP server and llms.txt endpoints while honoring Commons Clause licensing firewalls.",
+  "frameworks": ["mcp", "typescript", "react", "json"],
+  "tags": ["mcp", "llms-txt", "agent", "governance", "license-gate"],
+  "license": "MIT",
+  "source": "gwd-original",
+  "prompt": "Follow this deterministic workflow when building interfaces via GWD-Design MCP or `/llms.txt`:\n\n1. DISCOVER SYSTEMS & COMPONENTS:\n   - Call `get_design_system(id: 'gwd-core-dark')` (or chosen system) to lock colors, typography, spacing, shadows, borders, motion, and accessibility constraints.\n   - Call `search_components(query, category, framework, status, commercialUse)` to locate relevant components and blocks.\n2. VERIFY CLEARANCE BEFORE CODE RETRIEVAL:\n   - Inspect `status` and `commercialUse` from `get_component(id)`.\n   - For `commercialUse: 'cleared'` (`GWD_ORIGINAL`, `PRODUCTION_READY`), call `get_component_code(id, language)` and `get_installation_instructions(id)` to pull verified code.\n   - For `commercialUse: 'restricted-no-redistribution'` (`REFERENCE · Link-Only`), `get_component_code` enforces a license firewall and refuses code emission. Instead call `get_component_prompt(id)` or `search_design_patterns` to study capabilities and implement cleanly from original GWD patterns.\n3. COMPOSE RELATED PARTS:\n   - Call `get_related_components(id)` to pair compatible hero/card/effect primitives and verify responsive + reduced-motion requirements before finishing."
+}

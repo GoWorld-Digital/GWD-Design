@@ -1,0 +1,108 @@
+{
+  "id": "dp-loam-warm-earthy-organic-agency-website",
+  "slug": "loam-warm-earthy-organic-agency-website",
+  "aliases": [
+    "design-prompts/loam-warm-earthy-organic-agency-website"
+  ],
+  "name": "Loam — Warm Earthy Organic Agency Website",
+  "shortDescription": "Warm earthy organic agency / studio website: sand + terracotta palette, Fraunces serif display type, organic leaf-blob shapes, sticky blurred nav, project-card grid, numbered services list,…",
+  "description": "Warm earthy organic agency / studio website: sand + terracotta palette, Fraunces serif display type, organic leaf-blob shapes, sticky blurred nav, project-card grid, numbered services list, and a terracotta contact block with a mock prompt form.",
+  "section": "blocks",
+  "sections": [
+    "blocks"
+  ],
+  "category": "Product showcases",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/loam-warm-earthy-organic-agency-website/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 47,
+  "visualScore": 9,
+  "deslopScore": 9,
+  "dependencies": [],
+  "tags": [
+    "Portfolios",
+    "design-prompts",
+    "cc0",
+    "agency-website",
+    "landing-page",
+    "organic",
+    "earthy",
+    "warm",
+    "terracotta",
+    "serif",
+    "studio",
+    "editorial",
+    "portfolio"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/loam-warm-earthy-organic-agency-website/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/loam-warm-earthy-organic-agency-website/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "{\"summary\": \"A warm, earthy, organic agency / studio website. Cozy sand-and-terracotta palette with olive and clay accents, a large Fraunces serif display headline (with one italic terracotta phrase underlined by a hand-drawn squiggle), Inter body text, and soft 'leaf-blob' organic border-radius shapes used for the hero photo, background washes, and cards. Sticky blurred nav, dark ink stats band, a 4-up project-card grid, a numbered services list, an about/values section with a photo + 3 value cards, a terracotta contact block with a mock form, and a dark footer. Subtle paper-grain texture over everything.\", \"style\": {\"description\": \"Warm earthy organic editorial. Grounded, handcrafted, slow-and-soft mood: sand/cream base (#efe7d8), terracotta primary action color (#c4633f), muted olive (#6b7048) and clay (#cf9a6f) accents, near-black warm ink for text (#2b251d). Fraunces serif for all headings (optical sizing, weights 600-700, with italics for emphasis), Inter for UI/body. Organic blobby radii (border-radius:'organic' = 2.5rem plus custom leaf-blob shapes), generous whitespace, soft layered shadows tinted by ink/terra, a faint radial-dot paper grain, and large blurred organic background washes behind sections.\", \"prompt\": \"Design in a warm earthy organic editorial style. Palette: sand base #efe7d8 (darker sand #e6dac5, lighter sand #f6f0e4), terracotta primary #c4633f (dark #a64f30), olive #6b7048 (dark #565a39), clay #cf9a6f (light #dcae84), warm ink text #2b251d (soft #5c5345). Headings use the Fraunces serif (font-optical-sizing:auto, weights 600/700, italic for one emphasized phrase); body and UI use Inter (400-700). Use organic blob border-radii: a reusable 'organic' radius of 2.5rem on cards and the contact form, plus irregular leaf-blob radii (e.g. 64% 36% 57% 43% / 47% 56% 44% 53%) for the hero photo, about photo and large blurred background washes. Apply a faint paper grain via a radial-dot background (rgba(43,37,29,0.035) 1px dots on a 4px grid). Use soft, warm-tinted layered shadows (shadow-ink/20, shadow-terra/25). Buttons are fully rounded pills; eyebrow labels are uppercase with wide 0.22em letter-spacing. Overall feel: handcrafted, grounded, unhurried, never cold or clinical.\"}, \"layout_and_structure\": {\"description\": \"Single-column long-form landing page, max-width 7xl (80rem) container with px-6 / lg:px-10 gutters. Top-down order: sticky blurred header nav, hero (12-col grid: 6 copy / 6 organic photo), dark ink stats band (4 stats), Selected Work (4-up card grid), Services (4 intro col + 8 list col, numbered rows), About/Values (5 photo / 7 values with 3 cards), terracotta Contact block (6 copy / 6 form card), dark footer (4 columns + bottom bar). Sections alternate sand / sandhi / ink / terra backgrounds for rhythm. Responsive: grids collapse to 1-2 cols on mobile, nav links hide behind lg, blob washes clip via overflow-hidden.\", \"prompts\": [{\"part\": \"Sticky nav\", \"prompt\": \"A sticky top header (z-50) with a translucent sand background (bg-sand/85) and backdrop blur+saturate. Inside a max-w-7xl row, height 72px: left = a circular terracotta badge with a leaf icon plus the 'Loam.' wordmark in Fraunces (the period in terracotta); center = horizontal text links (Work, Services, Studio, Contact) in muted ink, hidden below lg; right = a dark ink pill CTA 'Start a project' with an up-right arrow icon that darkens to terracotta on hover. Thin ink/10 bottom border.\"}, {\"part\": \"Hero\", \"prompt\": \"Two-column hero on a 12-col grid (lg:6/6) with two large blurred organic background washes (clay and olive blobs). Left: an olive-tinted pill eyebrow with a sparkle icon ('Agency websites, grown by prompt'), then a huge Fraunces 700 headline using clamp(2.6rem,5.4vw,4.6rem) with tight leading; one phrase ('made by hand,') is italic terracotta and underlined by a hand-drawn SVG squiggle stroke. Sub-paragraph in muted ink, then two pill CTAs (solid terracotta 'Grow your site' with arrow, outlined 'See the canvas' with a terracotta play icon), then an avatar stack (clay/olive/terra circles + a '+9k' ink chip) with 'Trusted by indie studios and product teams'. Right: a leaf-blob-shaped photo (aspect 6/5) with a soft gradient overlay, an absolutely-positioned 'prompt' chip card (sandhi, rounded-3xl) quoting an example prompt, and an olive 'Generated in 40s' pill with a plant icon floating at top-right.\"}, {\"part\": \"Stats band\", \"prompt\": \"A full-bleed dark ink band (bg-ink, text-sand). Inside max-w-7xl, a 4-up grid (2 cols on mobile) of stats: big Fraunces 700 numbers in light clay (#dcae84) like 1,240 / 94% / 40s / 9k+ where the unit (%/s/+) is a smaller muted clay, with an uppercase wide-tracked label beneath in sand/60. Vertical sand/15 dividers between columns on lg.\"}, {\"part\": \"Selected work grid\", \"prompt\": \"A 'Selected work' section on sand with a blurred terra background wash. Header row: terracotta eyebrow, a two-line Fraunces 700 heading ('Studios we grew from a single prompt'), and a right-aligned\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-loam-warm-earthy-organic-agency-website",
+    "name": "Loam — Warm Earthy Organic Agency Website",
+    "description": "Warm earthy organic agency / studio website: sand + terracotta palette, Fraunces serif display type, organic leaf-blob shapes, sticky blurred nav, project-card grid, numbered services list,…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Loam — Warm Earthy Organic Agency Website\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`loam-warm-earthy-organic-agency-website`, pinned `6c609069`)\n- **Category:** Portfolios (mapped: `Product showcases`)\n- **Industry:** Agency & Studio\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nWarm earthy organic agency / studio website: sand + terracotta palette, Fraunces serif display type, organic leaf-blob shapes, sticky blurred nav, project-card grid, numbered services list, and a terracotta contact block with a mock prompt form.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#efe7d8`, `#c4633f`, `#6b7048`, `#cf9a6f`, `#2b251d`, `#e6dac5`, `#f6f0e4`, `#a64f30`, `#565a39`, `#dcae84`\n- **Fonts:** None extracted (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Loam — Warm Earthy Organic Agency Website\n\n> Category: Portfolios  ·  Industry: Agency & Studio\n> Auto-scaffolded from prompt [`loam-warm-earthy-organic-agency-website`](../../prompts/loam-warm-earthy-organic-agency-website/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nWarm earthy organic editorial. Grounded, handcrafted, slow-and-soft mood: sand/cream base (#efe7d8), terracotta primary action color (#c4633f), muted olive (#6b7048) and clay (#cf9a6f) accents, near-black warm ink for text (#2b251d). Fraunces serif for all headings (optical sizing, weights 600-700, with italics for emphasis), Inter for UI/body. Organic blobby radii (border-radius:'organic' = 2.5rem plus custom leaf-blob shapes), generous whitespace, soft layered shadows tinted by ink/terra, a faint radial-dot paper grain, and large blurred organic background washes behind sections.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#efe7d8`\n- `#c4633f`\n- `#6b7048`\n- `#cf9a6f`\n- `#2b251d`\n- `#e6dac5`\n- `#f6f0e4`\n- `#a64f30`\n- `#565a39`\n- `#dcae84`\n- `#5c5345`\n\n## 3. Typography\n\n_REVIEW: no font families captured._\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\nDesign in a warm earthy organic editorial style. Palette: sand base #efe7d8 (darker sand #e6dac5, lighter sand #f6f0e4), terracotta primary #c4633f (dark #a64f30), olive #6b7048 (dark #565a39), clay #cf9a6f (light #dcae84), warm ink text #2b251d (soft #5c5345). Headings use the Fraunces serif (font-optical-sizing:auto, weights 600/700, italic for one emphasized phrase); body and UI use Inter (400-700). Use organic blob border-radii: a reusable 'organic' radius of 2.5rem on cards and the contact form, plus irregular leaf-blob radii (e.g. 64% 36% 57% 43% / 47% 56% 44% 53%) for the hero photo, about photo and large blurred background washes. Apply a faint paper grain via a radial-dot background (rgba(43,37,29,0.035) 1px dots on a 4px grid). Use soft, warm-tinted layered shadows (shadow-ink/20, shadow-terra/25). Buttons are fully rounded pills; eyebrow labels are uppercase with wi",
+  "relatedIds": [],
+  "industry": "Agency & Studio",
+  "author": "Jason Zhou",
+  "tokens": {
+    "colors": [
+      "#efe7d8",
+      "#c4633f",
+      "#6b7048",
+      "#cf9a6f",
+      "#2b251d",
+      "#e6dac5",
+      "#f6f0e4",
+      "#a64f30",
+      "#565a39",
+      "#dcae84"
+    ]
+  }
+}

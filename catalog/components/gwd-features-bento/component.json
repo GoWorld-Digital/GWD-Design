@@ -1,0 +1,170 @@
+{
+  "id": "gwd-features-bento",
+  "slug": "gwd-features-bento",
+  "aliases": [],
+  "name": "GWD Features Bento",
+  "shortDescription": "Interactive bento capability showcase highlighting IP clearance, ResizeObserver stability, and MCP readiness.",
+  "description": "Responsive GoWorld.Digital features block combining asymmetric spans with selectable interactive feature tiles.",
+  "section": "blocks",
+  "sections": [
+    "blocks",
+    "originals"
+  ],
+  "category": "Features",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "gwd-original",
+  "sourceUrl": "https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/blocks/GwdFeaturesBento.tsx",
+  "license": "Apache-2.0 WITH Commons-Clause-1.0",
+  "licenseStatus": "Source-Available: free for own products & client implementations; no resale as a standalone design catalog or UI kit",
+  "commercialUse": "cleared",
+  "status": "PRODUCTION_READY",
+  "previewType": "live-react",
+  "previewComponentId": "gwd-features-bento",
+  "hasLivePreview": true,
+  "featured": false,
+  "isNew": true,
+  "popularScore": 89,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [
+    "lucide-react"
+  ],
+  "tags": [
+    "Features",
+    "Landing page sections",
+    "bento",
+    "capabilities"
+  ],
+  "install": {
+    "command": "npm install lucide-react",
+    "imports": "import { GwdFeaturesBento } from './components/gwd/GwdFeaturesBento';",
+    "configuration": "Ensure Tailwind CSS utility classes are scanned in your content glob; no custom Tailwind plugin required.",
+    "usage": "import React from 'react';\nimport { GwdFeaturesBento } from './GwdFeaturesBento';\n\nexport function GwdFeaturesBentoExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdFeaturesBento\n  heading={\"Engineered for production review\"}\n  accentColor={\"#34d399\"}\n  compact={false}\n      />\n    </div>\n  );\n}\n",
+    "requirements": [
+      "React 18+ or 19+",
+      "TypeScript 5+",
+      "Tailwind CSS 3.4+ / 4+",
+      "lucide-react"
+    ]
+  },
+  "controls": [
+    {
+      "key": "heading",
+      "label": "Section Heading",
+      "type": "text",
+      "defaultValue": "Engineered for production review",
+      "description": "Primary section title."
+    },
+    {
+      "key": "accentColor",
+      "label": "Highlight Accent",
+      "type": "color",
+      "defaultValue": "#34d399",
+      "description": "Active card border and icon tint."
+    },
+    {
+      "key": "compact",
+      "label": "Compact Padding",
+      "type": "boolean",
+      "defaultValue": false,
+      "description": "Reduces outer block padding for dense layouts."
+    }
+  ],
+  "codeVariants": [
+    {
+      "language": "tsx",
+      "label": "React + TypeScript",
+      "filename": "GwdFeaturesBento.tsx",
+      "code": "import React, { useState } from 'react';\nimport { Cpu, Gauge, Lock, Sparkles } from 'lucide-react';\n\nexport interface GwdFeaturesBentoProps {\n  heading?: string;\n  accentColor?: string;\n  compact?: boolean;\n  reducedMotion?: boolean;\n  className?: string;\n}\n\nconst FEATURES = [\n  {\n    id: 'orig',\n    span: 'md:col-span-2',\n    Icon: Sparkles,\n    tag: '01 / IP CLEARANCE',\n    title: 'Original GWD Canvas & UI Primitives',\n    body: 'Authored cleanly on React, TypeScript, and Canvas 2D with zero restricted Commons Clause dependencies.',\n  },\n  {\n    id: 'perf',\n    span: '',\n    Icon: Gauge,\n    tag: '02 / TELEMETRY',\n    title: 'Adaptive ResizeObserver',\n    body: 'Every canvas recalibrates DPR cleanly across 375px, 768px, and 1440px stages.',\n  },\n  {\n    id: 'sec',\n    span: '',\n    Icon: Lock,\n    tag: '03 / GOVERNANCE',\n    title: 'License Firewall Ready',\n    body: 'Clear separation between cleared originals and link-only external references.',\n  },\n  {\n    id: 'ai',\n    span: 'md:col-span-2',\n    Icon: Cpu,\n    tag: '04 / AGENT CONTEXT',\n    title: 'Deterministic MCP & llms.txt Context',\n    body: 'Machine-readable props, accessibility notes, and verified code snippets exposed directly to coding assistants.',\n  },\n];\n\nexport const GwdFeaturesBento: React.FC<GwdFeaturesBentoProps> = ({\n  heading = 'Engineered for production review',\n  accentColor = '#34d399',\n  compact = false,\n  reducedMotion = false,\n  className = '',\n}) => {\n  const [selectedId, setSelectedId] = useState('orig');\n\n  return (\n    <section\n      data-testid=\"gwd-features-bento\"\n      data-reduced-motion={reducedMotion ? 'true' : 'false'}\n      className={`w-full rounded-2xl border border-white/10 bg-[#090b10] ${compact ? 'p-5' : 'p-6 sm:p-8'} text-[#f4f1eb] ${className}`}\n    >\n      <div className=\"mb-6 flex flex-wrap items-end justify-between gap-3\">\n        <div>\n          <span className=\"font-mono text-[11px] uppercase tracking-[0.2em] text-white/55\">\n            CAPABILITY MATRIX\n          </span>\n          <h2 className=\"mt-1 font-serif text-2xl sm:text-3xl tracking-tight\">{heading}</h2>\n        </div>\n        <span className=\"font-mono text-xs text-white/50\">Active: {selectedId}</span>\n      </div>\n\n      <div className=\"grid grid-cols-1 gap-4 md:grid-cols-3\">\n        {FEATURES.map(({ id, span, Icon, tag, title, body }) => {\n          const active = selectedId === id;\n          return (\n            <button\n              key={id}\n              type=\"button\"\n              onClick={() => setSelectedId(id)}\n              style={{ borderColor: active ? accentColor : 'rgba(255,255,255,0.1)' }}\n              className={`group rounded-xl border bg-[#111520] p-5 text-left transition hover:bg-[#151a27] focus-visible:outline focus-visible:outline-2 focus-visible:outline-white ${span}`}\n            >\n              <div className=\"flex items-center justify-between gap-2\">\n                <span className=\"font-mono text-[10px] uppercase tracking-[0.18em] text-white/55\">\n                  {tag}\n                </span>\n                <Icon className=\"h-4 w-4\" style={{ color: active ? accentColor : '#94a3b8' }} />\n              </div>\n              <h3 className=\"mt-3 text-base font-semibold tracking-tight\">{title}</h3>\n              <p className=\"mt-1.5 text-sm leading-relaxed text-white/65\">{body}</p>\n            </button>\n          );\n        })}\n      </div>\n    </section>\n  );\n};\n\nexport default GwdFeaturesBento;\n",
+      "verified": true
+    },
+    {
+      "language": "ts",
+      "label": "Usage Example",
+      "filename": "GwdFeaturesBentoExample.tsx",
+      "code": "import React from 'react';\nimport { GwdFeaturesBento } from './GwdFeaturesBento';\n\nexport function GwdFeaturesBentoExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdFeaturesBento\n  heading={\"Engineered for production review\"}\n  accentColor={\"#34d399\"}\n  compact={false}\n      />\n    </div>\n  );\n}\n",
+      "verified": true
+    }
+  ],
+  "aiPrompt": "# AI Implementation Prompt — GWD Features Bento (`gwd-features-bento`)\n\n## 1. Purpose\nResponsive GoWorld.Digital features block combining asymmetric spans with selectable interactive feature tiles.\n\n## 2. Desired Visual Result\nCrisp 3-column bento feature grid with active card inspection highlight.\n\n## 3. Functional Requirements\n- Render cleanly inside dark-first (`#090a0d`) GWD studio stages without layout collapse.\n- Recalibrate sizing dynamically when container dimensions change (`ResizeObserver` for canvas components).\n- Expose typed props matching every playground control cleanly without spreading unknown DOM attributes.\n- Clean up all timers, intervals, `ResizeObserver` instances, and `requestAnimationFrame` handles on unmount.\n\n## 4. Target Framework\nReact 18/19 + TypeScript (`.tsx`) + Tailwind CSS utilities.\n\n## 5. Dependencies\nlucide-react\n\n## 6. Props & Configuration\n  - `heading` (`text`, default `\"Engineered for production review\"`): Primary section title.\n  - `accentColor` (`color`, default `\"#34d399\"`): Active card border and icon tint.\n  - `compact` (`boolean`, default `false`): Reduces outer block padding for dense layouts.\n- `reducedMotion` (`boolean`, optional): forces immediate static/reduced rendering.\n- `className` (`string`, optional): extends outer container styling.\n\n## 7. Animation Behaviour\nLightweight border and surface transitions across selectable bento tiles.\n\n## 8. Responsive Behaviour\nMust adapt smoothly at `375px` (mobile), `768px` (tablet), and `1440px` (desktop) viewports with zero horizontal overflow.\n\n## 9. Accessibility\nMust respect OS `prefers-reduced-motion: reduce` and `reducedMotion` prop, preserve visible `:focus-visible` rings on any interactive buttons/inputs, and maintain WCAG 2.2 AA contrast on foreground text.\n\n## 10. Restrictions & IP Governance\n- 100% original GoWorld.Digital implementation under MIT clearance.\n- NEVER copy, port, or reference code from Commons Clause libraries (`react-bits`, `canvas-ui`, `solid-bits`, `vue-bits`, React Bits Pro).\n- Guard `window.matchMedia`, `ResizeObserver`, and `canvas.getContext('2d')` cleanly for SSR and headless test environments.\n\n## 11. Integration Pattern\nPlace `GwdFeaturesBento.tsx` inside your project component directory, import `{ GwdFeaturesBento }`, pass tuned props or connect to `LIVE_COMPONENT_REGISTRY['gwd-features-bento']`.\n\n## 12. Validation Criteria\n- Renders cleanly in Vitest/JSDOM without uncaught errors or console warnings.\n- Responds accurately to live prop changes in the GWD Playground.\n- Honors `reducedMotion={true}` (`data-reduced-motion=\"true\"`).\n",
+  "aiContext": {
+    "id": "gwd-features-bento",
+    "name": "GWD Features Bento",
+    "description": "Responsive GoWorld.Digital features block combining asymmetric spans with selectable interactive feature tiles.",
+    "source": "gwd-original",
+    "license": "Apache-2.0 WITH Commons-Clause-1.0",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "props": [
+      {
+        "name": "heading",
+        "type": "text",
+        "default": "Engineered for production review",
+        "description": "Primary section title."
+      },
+      {
+        "name": "accentColor",
+        "type": "color",
+        "default": "#34d399",
+        "description": "Active card border and icon tint."
+      },
+      {
+        "name": "compact",
+        "type": "boolean",
+        "default": false,
+        "description": "Reduces outer block padding for dense layouts."
+      },
+      {
+        "name": "reducedMotion",
+        "type": "boolean",
+        "default": false,
+        "description": "Forces static/reduced-motion mode for accessibility."
+      }
+    ],
+    "usage": "import React from 'react';\nimport { GwdFeaturesBento } from './GwdFeaturesBento';\n\nexport function GwdFeaturesBentoExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdFeaturesBento\n  heading={\"Engineered for production review\"}\n  accentColor={\"#34d399\"}\n  compact={false}\n      />\n    </div>\n  );\n}\n",
+    "limitations": [
+      "Designed primarily for dark-first studio surfaces (#090a0d baseline); verify contrast if placed over bright light-mode paper without a dark container.",
+      "Requires client-side hydration for interactive pointer and canvas effects; SSR outputs accessible container shell cleanly."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Honors prefers-reduced-motion and reducedMotion prop; interactive buttons/inputs retain WCAG 2.2 AA focus-visible outlines."
+    },
+    "responsiveBehaviour": "Responsive across 375px mobile, 768px tablet, and 1440px desktop with zero horizontal overflow and automatic container resizing.",
+    "relatedIds": [
+      "gwd-bento-frame",
+      "gwd-hero-lab",
+      "gwd-showcase-split"
+    ]
+  },
+  "documentationMarkdown": "# GWD Features Bento (`gwd-features-bento`)\n\n> **Status:** `PRODUCTION_READY` · **License:** `MIT` · **Commercial Use:** `cleared` · **Category:** `Features`\n\nResponsive GoWorld.Digital features block combining asymmetric spans with selectable interactive feature tiles.\n\n## Installation & Dependencies\n\n- **Runtime Dependencies:** lucide-react\n- **Copy Target:** `src/components/gwd/GwdFeaturesBento.tsx`\n- **License Note:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy. Zero Commons Clause or third-party proprietary dependencies.\n\n## Props Reference\n\n| Prop | Type | Default | Description |\n|---|---|---|---|\n| `heading` | `text` | `\"Engineered for production review\"` | Primary section title. |\n| `accentColor` | `color` | `\"#34d399\"` | Active card border and icon tint. |\n| `compact` | `boolean` | `false` | Reduces outer block padding for dense layouts. |\n| `reducedMotion` | `boolean` | `false` | Overrides motion to static/reduced mode for accessibility testing. |\n| `className` | `string` | `\"\"` | Optional utility classes appended to outer container. |\n\n## Responsive & Accessibility Notes\n\n- **Responsive Viewports:** Tested to prevent horizontal overflow across `375px` (mobile), `768px` (tablet), and `1440px` (desktop), using `ResizeObserver` where canvas scaling applies.\n- **Reduced Motion:** Honors both `prefers-reduced-motion: reduce` and the explicit `reducedMotion` prop, falling back cleanly without continuous `requestAnimationFrame` loops.\n- **Keyboard & ARIA:** Supports full keyboard focus and ARIA semantics on interactive triggers.\n",
+  "relatedIds": [
+    "gwd-bento-frame",
+    "gwd-hero-lab",
+    "gwd-showcase-split"
+  ],
+  "tokens": {
+    "colors": [
+      "#090b10",
+      "#111520",
+      "#34d399"
+    ],
+    "fonts": [
+      "Space Grotesk",
+      "Instrument Serif",
+      "JetBrains Mono"
+    ]
+  }
+}

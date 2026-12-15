@@ -1,0 +1,110 @@
+{
+  "id": "dp-midnight-editorial-style-5f0a22",
+  "slug": "midnight-editorial-style-5f0a22",
+  "aliases": [
+    "design-prompts/midnight-editorial-style-5f0a22"
+  ],
+  "name": "Midnight Editorial Style",
+  "shortDescription": "A premium, ultra-modern dark aesthetic featuring deep black backgrounds (#050505), massive 'Satoshi' typography for impact, and striking coral (#FF6B50) accents. Designed for high-end…",
+  "description": "A premium, ultra-modern dark aesthetic featuring deep black backgrounds (#050505), massive 'Satoshi' typography for impact, and striking coral (#FF6B50) accents. Designed for high-end agencies and portfolios that prioritize storytelling and visual drama.",
+  "section": "design-systems",
+  "sections": [
+    "design-systems",
+    "components"
+  ],
+  "category": "Layouts",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/midnight-editorial-style-5f0a22/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 81,
+  "visualScore": 6,
+  "deslopScore": 7,
+  "dependencies": [],
+  "tags": [
+    "Design Systems & Styles",
+    "design-prompts",
+    "cc0",
+    "landing page",
+    "page",
+    "style"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/midnight-editorial-style-5f0a22/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/midnight-editorial-style-5f0a22/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "This is a reference implementation of Midnight Editorial Style\n\n~~~html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Acme | AI Product Designer</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <script src=\"https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js\"></script>\n    <style>\n        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');\n\n        @font-face {\n            font-family: 'Satoshi';\n            src: url('https://vgbujcuwptvheqijyjbe.supabase.co/storage/v1/object/public/hmac-uploads/uploads/4aed2f49-a476-436f-bae8-f31aa18f46fa/1767920861040-60c1c779/Satoshi-Variable.woff2') format('woff2');\n            font-weight: 300 900;\n            font-display: swap;\n            font-style: normal;\n        }\n\n        :root {\n            --font-satoshi: 'Satoshi', 'Inter', sans-serif;\n            --color-bg: #050505;\n            --color-accent: #FF6B50;\n        }\n\n        body {\n            font-family: var(--font-satoshi);\n            background-color: var(--color-bg);\n            color: #ebebeb;\n            scroll-behavior: smooth;\n        }\n\n        .selection-coral::selection {\n            background-color: var(--color-accent);\n            color: white;\n        }\n\n        .glass-nav {\n            background: rgba(17, 17, 17, 0.8);\n            backdrop-filter: blur(12px);\n            border: 1px solid rgba(255, 255, 255, 0.1);\n        }\n\n        .hero-text {\n            font-size: 13vw;\n            line-height: 0.9;\n            letter-spacing: -0.05em;\n        }\n\n        @keyframes float {\n            0%, 100% { transform: translateY(0); }\n            50% { transform: translateY(-10px); }\n        }\n\n        .animate-float {\n            animation: float 4s ease-in-out infinite;\n        }\n\n        /* Scroll reveal simulation via intersection observer is typical but here we use utility classes for layout */\n    </style>\n</head>\n<body>\n    <div class=\"min-h-screen bg-[#050505] selection-coral overflow-x-hidden\">\n        \n        <!-- Top Navigation -->\n        <nav class=\"fixed top-0 left-0 right-0 z-[100] px-6 py-6 flex items-center justify-between text-sm font-medium tracking-tight\">\n            <div class=\"flex items-center gap-10\">\n                <a href=\"/\" id=\"nav-logo\" class=\"flex items-center group\">\n                    <div class=\"w-8 h-8 bg-white rounded flex items-center justify-center text-black font-extrabold text-xl transition-transform group-hover:rotate-12\">S.</div>\n                </a>\n                \n                <div class=\"hidden lg:flex items-center gap-8 text-[#888888]\">\n                    <a href=\"#\" id=\"nav-home-link\" class=\"hover:text-white transition-colors\">Home</a>\n                    <a href=\"#\" id=\"nav-about-link\" class=\"hover:text-white transition-colors\">About</a>\n                    <a href=\"#\" id=\"nav-work-link\" class=\"hover:text-white transition-colors\">Our Work</a>\n                    <a href=\"#\" id=\"nav-contact-link\" class=\"hover:text-white transition-colors\">Contact</a>\n                </div>\n            </div>\n\n            <div class=\"flex items-center gap-8\">\n                <a href=\"#\" id=\"nav-journal-link\" class=\"hidden md:block text-[#888888] hover:text-white transition-colors\">Our journal</a>\n                <a href=\"#\" id=\"nav-cta-btn\" class=\"px-5 py-2.5 bg-[#1a1a1a] hover:bg-white hover:text-black border border-[#333333] rounded-lg transition-all duration-300\">\n                    Get started\n                </a>\n            </div>\n        </nav>\n\n        <!-- Floating Bottom Navigation -->\n        <div class=\"fixed bottom-8 left-1/2 -translate-x-1/2 z-[110] hidden md:flex items-center gap-2 p-2 glass-nav rounded-2xl shadow-2xl\">\n            <div class=\"flex items-center gap-1 pr-4 border-r border-[#333333]\">\n                <button class=\"p-3 hover:bg-[#222222] rounded-xl transition-all group relative\" title=\"Dashboard\">\n                    <iconify-icon icon=\"lucide:layout-grid\" class=\"text-xl text-white\"></iconify-icon>\n                </button>\n                <button class=\"p-3 hover:bg-[#222222] rounded-xl transition-all group relative\" title=\"Global\">\n                    <iconify-icon icon=\"lucide:globe\" class=\"text-xl text-white\"></iconify-icon>\n                </button>\n                <button class=\"p-3 hover:bg-[#222222] rounded-xl transition-all group relative\" title=\"Mobile\">\n                    <iconify-icon icon=\"lucide:smartphone\" class=\"text-xl text-white\"></iconify-icon>\n                </button>\n                <button class=\"p-3 hover:bg-[#222222] rounded-xl transition-all group relative\" title=\"Services\">\n                    <iconify-icon icon=\"lucide:package\" class=\"text-xl text-white\"></iconify-icon>\n                </button>\n                <button class=\"p-3 hover:bg-[#222222] rounded-xl transition-all group relative\" title=\"Announcements\">\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-midnight-editorial-style-5f0a22",
+    "name": "Midnight Editorial Style",
+    "description": "A premium, ultra-modern dark aesthetic featuring deep black backgrounds (#050505), massive 'Satoshi' typography for impact, and striking coral (#FF6B50) accents. Designed for high-end…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Midnight Editorial Style\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`midnight-editorial-style-5f0a22`, pinned `6c609069`)\n- **Category:** Design Systems & Styles (mapped: `Layouts`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA premium, ultra-modern dark aesthetic featuring deep black backgrounds (#050505), massive 'Satoshi' typography for impact, and striking coral (#FF6B50) accents. Designed for high-end agencies and portfolios that prioritize storytelling and visual drama.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#050505`, `#FF6B50`, `#ebebeb`, `#888888`, `#1a1a1a`, `#333333`, `#222222`, `#E55A40`, `#666666`, `#111111`\n- **Fonts:** `Satoshi`, `Inter`, `Dashboard`, `Global`, `Mobile`, `Services` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Midnight Editorial Style\n\n> Category: Design Systems & Styles  ·  Industry: General\n> Auto-scaffolded from prompt [`midnight-editorial-style-5f0a22`](../../prompts/midnight-editorial-style-5f0a22/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nA premium, ultra-modern dark aesthetic featuring deep black backgrounds (#050505), massive 'Satoshi' typography for impact, and striking coral (#FF6B50) accents. Designed for high-end agencies and portfolios that prioritize storytelling and visual drama.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#050505`\n- `#FF6B50`\n- `#ebebeb`\n- `#888888`\n- `#1a1a1a`\n- `#333333`\n- `#222222`\n- `#E55A40`\n- `#666666`\n- `#111111`\n- `#161616`\n- `#444444`\n- `#4F46E5`\n- `#7C3AED`\n- `#e5e5e5`\n- `#f5f5f5`\n\n## 3. Typography\n\n- `Satoshi`\n- `Inter`\n- `Dashboard`\n- `Global`\n- `Mobile`\n- `Services`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- animation: float 4s ease-in-out infinite;\n- <div class=\"w-8 h-8 bg-white rounded flex items-center justify-center text-black font-extrabold text-xl transition-transform group-hover:rotate-12\">S\n- <a href=\"#\" id=\"nav-home-link\" class=\"hover:text-white transition-colors\">Home</a>\n- <a href=\"#\" id=\"nav-about-link\" class=\"hover:text-white transition-colors\">About</a>\n- <a href=\"#\" id=\"nav-work-link\" class=\"hover:text-white transition-colors\">Our Work</a>\n\n## 8. Voice & Brand\n\nA premium, ultra-modern dark aesthetic featuring deep black backgrounds (#050505), massive 'Satoshi' typography for impact, and striking coral (#FF6B50) accents. Designed for high-end agencies and portfolios that prioritize storytelling and visual drama.\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "tokens": {
+    "colors": [
+      "#050505",
+      "#FF6B50",
+      "#ebebeb",
+      "#888888",
+      "#1a1a1a",
+      "#333333",
+      "#222222",
+      "#E55A40",
+      "#666666",
+      "#111111"
+    ],
+    "fonts": [
+      "Satoshi",
+      "Inter",
+      "Dashboard",
+      "Global",
+      "Mobile",
+      "Services"
+    ]
+  }
+}

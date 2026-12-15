@@ -1,5 +1,6 @@
-# Commercial pathway (proposal)
+# Commercial pathway & Official Licensing
 
-Internal service first: reusable components and design systems for AtlasHub/GWD. External services through GoWorld.Digital's authorized commercial operation subject to owner approval: rapid landing pages, frontend redesign, dashboards, design-system packages, creative/motion. Productized licensing/templates only after rights and demand validation. Do not resell third-party assets or imply ownership of their IP.
-
-Quote by scope, revisions, integration, accessibility, maintenance and rights; use actual cost and margin data before defining prices. Keep client work separate; no confidential code or assets enter shared library without written clearance. Original code license and customer contract terms remain owner decisions. Repository is private; no public release approved.
+- **Original Code License:** GoWorld.Digital authored code (`web/`, `catalog/components/gwd-*`, `mcp/`, `scripts/`, `pilots/`, `factory/`) is licensed under **`Apache-2.0 WITH Commons-Clause-1.0`** (see root `LICENSE`, `NOTICE`, and `THIRD_PARTY_NOTICES.md`).
+- **Permitted Use:** Free to use, modify, and integrate in your own proprietary software products, internal tools, and bespoke client implementations (where client value comes from their overall product/application rather than reselling UI components as a catalog).
+- **Prohibited Without Separate Commercial License:** Selling, sublicensing, mirroring, or redistributing GWD-Design components, templates, or the catalog itself as a standalone UI kit, design catalog, template pack, or hosted component studio.
+- **Public Studio Boundary (`studio.goworld.digital`):** Public deployment uses `--public` build mode (`python scripts/build_catalog.py --public`), exposing only original GoWorld.Digital code/playgrounds, CC0 text specifications, and Apache-2.0 attributed craft/token assets while excluding upstream `sources/design-prompts/` reference-only screenshots/videos (`preview.*`). Keep client data strictly outside this repository.

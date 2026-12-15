@@ -1,0 +1,98 @@
+{
+  "id": "dp-hyperspeed-background",
+  "slug": "hyperspeed-background",
+  "aliases": [
+    "design-prompts/hyperspeed-background"
+  ],
+  "name": "Hyperspeed Background",
+  "shortDescription": "A high-performance, Three.js-based warp speed/hyperspeed background effect with customizable distortions, colors, and motion parameters. Supports multiple presets for different visual…",
+  "description": "A high-performance, Three.js-based warp speed/hyperspeed background effect with customizable distortions, colors, and motion parameters. Supports multiple presets for different visual styles.",
+  "section": "backgrounds",
+  "sections": [
+    "backgrounds",
+    "components"
+  ],
+  "category": "Backgrounds",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/hyperspeed-background/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 65,
+  "visualScore": 8,
+  "deslopScore": 2,
+  "dependencies": [],
+  "tags": [
+    "Animations & Backgrounds",
+    "design-prompts",
+    "cc0",
+    "animation",
+    "background"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/hyperspeed-background/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/hyperspeed-background/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "You are given a task to integrate an existing React component in the codebase\n\n~~~/README.md\n# Hyperspeed Background\n\nA high-performance warp speed/hyperspeed background effect built with Three.js and React. Features dynamic distortions, customizable color palettes, and interactive speed-up mechanics.\n\n## Features\n- **6 Built-in Presets**: From \"Turbulent\" to \"Deep\" space distortions.\n- **Interactive Speed**: Press and hold interaction to trigger warp speed.\n- **Three.js Powered**: Efficient WebGL rendering for smooth 60fps performance.\n- **Fully Customizable**: Control road width, island size, lane count, and complex color schemes.\n\n## Dependencies\n- `three`: ^0.160.0\n- `lucide-react`: latest\n- `framer-motion`: latest\n\n## Props\n| Prop | Type | Default | Description |\n|------|------|---------|-------------|\n| `effectOptions` | `HyperspeedOptions` | `DEFAULT_OPTIONS` | Configuration object for the Three.js effect |\n| `className` | `string` | `\"\"` | Additional CSS classes for the container |\n\n### HyperspeedOptions\n```typescript\ninterface HyperspeedOptions {\n  onSpeedUp?: () => void;\n  onSlowDown?: () => void;\n  distortion?: 'turbulentDistortion' | 'mountainDistortion' | 'xyDistortion' | 'LongRaceDistortion' | 'deepDistortion' | 'none';\n  length?: number;\n  roadWidth?: number;\n  islandWidth?: number;\n  lanesPerRoad?: number;\n  fov?: number;\n  fovSpeedUp?: number;\n  speedUp?: number;\n  colors?: {\n    roadColor: number;\n    islandColor: number;\n    background: number;\n    shoulderLines: number;\n    brokenLines: number;\n    leftCars: number[];\n    rightCars: number[];\n    sticks: number;\n  };\n  // ... and more geometric parameters\n}\n```\n\n## Usage\n```tsx\nimport { Hyperspeed, hyperspeedPresets } from '@/sd-components/a56948cd-644e-4457-bfed-94a964ee5903';\n\nfunction Example() {\n  return (\n    <div className=\"w-full h-screen\">\n      <Hyperspeed effectOptions={hyperspeedPresets.one} />\n    </div>\n  );\n}\n```\n~~~\n\n~~~/src/App.tsx\nimport React, { useState } from 'react';\nimport { Hyperspeed, hyperspeedPresets } from './Component';\nimport { RefreshCw, Play, FastForward, Info } from 'lucide-react';\nimport { motion, AnimatePresence } from 'framer-motion';\n\n/**\n * App Demo for Hyperspeed Background\n * Shows the background with a minimalist interface to switch presets\n * and demonstrate the speed-up interaction.\n */\nexport default function App() {\n  const [presetKey, setPresetKey] = useState<keyof typeof hyperspeedPresets>('one');\n  const [isSpeeding, setIsSpeeding] = useState(false);\n\n  return (\n    <div className=\"relative w-full h-screen bg-[#1A1A1B] text-[#F9F9F9] font-sans overflow-hidden\">\n      {/* The Hyperspeed Background */}\n      <Hyperspeed \n        effectOptions={{\n          ...hyperspeedPresets[presetKey],\n          onSpeedUp: () => setIsSpeeding(true),\n          onSlowDown: () => setIsSpeeding(false),\n        }} \n      />\n\n      {/* Minimalist Overlay UI */}\n      <div className=\"absolute inset-0 flex flex-col items-center justify-between p-12 pointer-events-none\">\n        \n        {/* Header */}\n        <motion.div \n          initial={{ opacity: 0, y: -20 }}\n          animate={{ opacity: 1, y: 0 }}\n          transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}\n          className=\"text-center\"\n        >\n          <h1 className=\"text-4xl md:text-6xl font-medium tracking-tight mb-2 uppercase italic font-black\">\n            Hyperspeed\n          </h1>\n          <p className=\"text-sm text-[#F9F9F9]/50 tracking-[0.2em] uppercase\">\n            Warp Speed Simulation • {presetKey.toUpperCase()}\n          </p>\n        </motion.div>\n\n        {/* Center Hint */}\n        <AnimatePresence mode=\"wait\">\n          {!isSpeeding && (\n            <motion.div \n              initial={{ opacity: 0, scale: 0.9 }}\n              animate={{ opacity: 1, scale: 1 }}\n              exit={{ opacity: 0, scale: 1.1 }}\n              className=\"flex flex-col items-center gap-4 bg-black/20 backdrop-blur-sm px-8 py-6 rounded-3xl border border-white/5 shadow-2xl\"\n            >\n              <div className=\"w-12 h-12 rounded-full border border-white/20 flex items-center justify-center animate-pulse\">\n                <Play size={20} fill=\"white\" className=\"ml-1\" />\n              </div>\n              <p className=\"text-sm font-medium opacity-80 uppercase tracking-widest\">\n                Press & Hold to Speed Up\n              </p>\n            </motion.div>\n          )}\n        </AnimatePresence>\n\n        {/* Preset Selector */}\n        <motion.div \n          initial={{ opacity: 0, y: 20 }}\n          animate={{ opacity: 1, y: 0 }}\n          transition={{ delay: 0.3, duration: 0.6 }}\n          className=\"w-full max-w-2xl pointer-events-auto\"\n        >\n          <div className=\"flex flex-wrap justify-center gap-3\">\n            {(Object.keys(hyperspeedPresets) as Array<keyof typeof hyperspeedPresets>).map((key) => (\n              <button\n                key={key}\n                onClick={() => setPresetKey(key)}\n                className={`\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-hyperspeed-background",
+    "name": "Hyperspeed Background",
+    "description": "A high-performance, Three.js-based warp speed/hyperspeed background effect with customizable distortions, colors, and motion parameters. Supports multiple presets for different visual…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Hyperspeed Background\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`hyperspeed-background`, pinned `6c609069`)\n- **Category:** Animations & Backgrounds (mapped: `Backgrounds`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA high-performance, Three.js-based warp speed/hyperspeed background effect with customizable distortions, colors, and motion parameters. Supports multiple presets for different visual styles.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#1A1A1B`, `#F9F9F9`\n- **Fonts:** `Turbulent`, `Deep`, `LongRaceDistortion` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Hyperspeed Background\n\n> Category: Animations & Backgrounds  ·  Industry: General\n> Auto-scaffolded from prompt [`hyperspeed-background`](../../prompts/hyperspeed-background/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nA high-performance, Three.js-based warp speed/hyperspeed background effect with customizable distortions, colors, and motion parameters. Supports multiple presets for different visual styles.\n\nSource: ReactBits\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#1A1A1B`\n- `#F9F9F9`\n\n## 3. Typography\n\n- `Turbulent`\n- `Deep`\n- `LongRaceDistortion`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- - `framer-motion`: latest\n- import { motion, AnimatePresence } from 'framer-motion';\n- <motion\n- transition={{ duration: 0\n- 6, ease: [0\n\n## 8. Voice & Brand\n\nA high-performance, Three.js-based warp speed/hyperspeed background effect with customizable distortions, colors, and motion parameters. Supports multiple presets for different visual styles.\n\nSource: ReactBits\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "tokens": {
+    "colors": [
+      "#1A1A1B",
+      "#F9F9F9"
+    ],
+    "fonts": [
+      "Turbulent",
+      "Deep",
+      "LongRaceDistortion"
+    ]
+  }
+}

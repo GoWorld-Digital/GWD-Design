@@ -1,0 +1,103 @@
+{
+  "id": "page-type-dashboards",
+  "slug": "page-type-dashboards",
+  "aliases": [
+    "page-types/dashboards"
+  ],
+  "name": "Page Type Blueprint — Dashboards",
+  "shortDescription": "CC0 structural page-type blueprint aggregated from 6 design-prompts specs (12 common sections).",
+  "description": "Style-agnostic structural page-type specification for Dashboards, derived from pinned submodule sources/design-prompts/page-types/dashboards/README.md (aggregated from 6 prompts). Pair with any GWD DesignSystemEntry to synthesize consistent sections and components.",
+  "section": "blocks",
+  "sections": [
+    "blocks",
+    "ai-design"
+  ],
+  "category": "Dashboards",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind",
+    "react"
+  ],
+  "source": "design-prompts/page-types/dashboards",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/page-types/dashboards",
+  "license": "CC0-1.0 / MIT",
+  "licenseStatus": "CC0-1.0 prompt structure / MIT repository docs from pinned design-prompts@6c609069",
+  "commercialUse": "cleared",
+  "status": "APPROVED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 67,
+  "visualScore": 8.5,
+  "deslopScore": 9,
+  "dependencies": [],
+  "tags": [
+    "page-type",
+    "blueprint",
+    "dashboards",
+    "cc0",
+    "architecture",
+    "sticky-nav",
+    "system-canvas-(left-65%)",
+    "inspector-sidebar-(right-35%)",
+    "settings-sections"
+  ],
+  "install": {
+    "command": "# Structural blueprint — pair sources/design-prompts/page-types/dashboards/README.md with a GWD Design System",
+    "imports": "// Source: sources/design-prompts/page-types/dashboards/README.md",
+    "configuration": "Bind tokens from catalog/design-systems/gwd-core-dark.json (or any DesignSystemEntry).",
+    "usage": "// Sections: Sticky nav, System Canvas (Left 65%), Inspector Sidebar (Right 35%), Settings Sections, Terminal Output Preview, Header",
+    "requirements": [
+      "Combine with a cleared DesignSystemEntry and GWD craft rules"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Build a Dashboards interface combining a selected GWD DesignSystemEntry with this CC0 structural blueprint. Recommended sections: Sticky nav, System Canvas (Left 65%), Inspector Sidebar (Right 35%), Settings Sections, Terminal Output Preview, Header, Step ring (hero), Stat chips. Common components: Active System Node, Console Range Slider, Action Trigger Button, Lime progress ring, Segmented chart toggle, Product dashboard mock, Floating virtual-card chip, Frosted teal glass surface. Enforce WCAG 2.2 AA contrast, keyboard operability, reduced-motion fallbacks, and responsive 375/768/1440px grids.",
+  "aiContext": {
+    "id": "page-type-dashboards",
+    "name": "Page Type Blueprint — Dashboards",
+    "description": "Style-agnostic page architecture for Dashboards aggregated from 6 prompts.",
+    "source": "design-prompts/page-types/dashboards",
+    "license": "CC0-1.0 / MIT",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind",
+      "react"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Pair with any DesignSystemEntry to generate a Dashboards page.",
+    "limitations": [
+      "Structural blueprint only; bring component implementations and design tokens"
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD craft-accessibility-baseline when implementing sections."
+    },
+    "responsiveBehaviour": "Stack columns gracefully at 375px, 2-column at 768px, full layout at 1440px.",
+    "relatedIds": [
+      "gwd-hero-lab",
+      "gwd-features-bento",
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# Page type — Dashboards\n\n> Structure axis. Style-agnostic: pair with any [system](../../systems/) to render.\n> Aggregated from 6 prompts in this repo.\n\n## What this page type is\n\nA reusable Dashboards generator. Bring a design system (colors, type, motion) and this\nskill supplies the structure — sections, layout, and the components users expect.\n\n## Common sections\n\n- Sticky nav  _(in 2 prompts)_\n- System Canvas (Left 65%)  _(in 1 prompts)_\n- Inspector Sidebar (Right 35%)  _(in 1 prompts)_\n- Settings Sections  _(in 1 prompts)_\n- Terminal Output Preview  _(in 1 prompts)_\n- Header  _(in 1 prompts)_\n- Step ring (hero)  _(in 1 prompts)_\n- Stat chips  _(in 1 prompts)_\n- Weekly chart  _(in 1 prompts)_\n- Health insights  _(in 1 prompts)_\n- Workouts list  _(in 1 prompts)_\n- Challenge card  _(in 1 prompts)_\n\n## Common components\n\n- Active System Node  _(in 1 prompts)_\n- Console Range Slider  _(in 1 prompts)_\n- Action Trigger Button  _(in 1 prompts)_\n- Lime progress ring  _(in 1 prompts)_\n- Segmented chart toggle  _(in 1 prompts)_\n- Product dashboard mock  _(in 1 prompts)_\n- Floating virtual-card chip  _(in 1 prompts)_\n- Frosted teal glass surface  _(in 1 prompts)_\n- Mint grain backdrop  _(in 1 prompts)_\n- Mint pill button + glow  _(in 1 prompts)_\n- Warm sunrise aurora background  _(in 1 prompts)_\n- Frosted-white glass card  _(in 1 prompts)_\n- KPI card with delta pill + sparkline  _(in 1 prompts)_\n- Inline-SVG area chart with comparison line  _(in 1 prompts)_\n- Segmented donut with legend  _(in 1 prompts)_\n\n## Example — render in a chosen style\n\n```text\nBuild a Dashboard using the \"<system-id>\" design system\n(see systems/<system-id>/DESIGN.md). Include the common sections above.\n```\n\n## Reference prompts (best-designed first)\n\n- [Volt — Electric-Lime Fitness Dashboard](../../prompts/volt-electric-lime-fitness-dashboard-a7544c/) · design 9/10 · 2,343 runs\n- [AI System Configuration Console](../../prompts/ai-system-configuration-console/) · design 9/10 · 2,306 runs\n- [Ledgerline — Deep-Teal + Mint Fintech Startup (Dashboard Hero)](../../prompts/ledgerline-deep-teal-mint-fintech-startup-dashboard-hero/) · design 9/10 · 1,915 runs\n- [Glassmorphism Dashboard: Frosted Sunrise Analytics UI](../../prompts/glassmorphism-dashboard-frosted-sunrise-analytics-ui/) · design 9/10 · 0 runs\n- [Workspace Settings · Formcraft (two-column, cobalt)](../../prompts/workspace-settings-formcraft-two-column-cobalt/) · design 6/10 · 1,929 runs\n- [Tablekit — The data table your team actually wants to live in](../../prompts/tablekit-the-data-table-your-team-actually-wants-to-live-in/) · design 5/10 · 2,256 runs\n",
+  "relatedIds": [
+    "gwd-hero-lab",
+    "gwd-features-bento",
+    "craft-anti-ai-slop"
+  ],
+  "tokens": {
+    "colors": [
+      "#090a0d",
+      "#111318",
+      "#93c5fd"
+    ]
+  }
+}

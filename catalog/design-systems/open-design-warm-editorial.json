@@ -1,0 +1,78 @@
+{
+  "id": "open-design-warm-editorial",
+  "name": "Warm Editorial Starter",
+  "description": "Warm cream-and-terracotta editorial starter adapted from Apache-2.0 OpenDesign ('warm-editorial'). Pairs Georgia/serif display typography with crisp Inter UI body copy and generous reading measure.",
+  "source": "open-design/design-systems/warm-editorial (Apache-2.0)",
+  "license": "Apache-2.0",
+  "status": "ADAPTED",
+  "previewColors": ["#fbf6ee", "#fffdf8", "#f1e3cf", "#201914", "#9b5b32"],
+  "fontStack": ["Georgia", "Instrument Serif", "Inter"],
+  "tokens": {
+    "colors": {
+      "bg": "#fbf6ee",
+      "surface": "#fffdf8",
+      "surface-warm": "#f1e3cf",
+      "fg": "#201914",
+      "fg-2": "#4c4037",
+      "muted": "#7a6d63",
+      "border": "#ded2c3",
+      "border-soft": "#eee4d7",
+      "accent": "#9b5b32",
+      "accent-on": "#ffffff",
+      "success": "#4f8a4f",
+      "warn": "#c9822f",
+      "danger": "#b33a3a"
+    },
+    "typography": {
+      "font-display": "Georgia, \"Instrument Serif\", \"Times New Roman\", serif",
+      "font-body": "Inter, system-ui, sans-serif",
+      "font-mono": "\"SF Mono\", ui-monospace, Menlo, monospace",
+      "text-xs": "12px",
+      "text-sm": "14px",
+      "text-base": "17px",
+      "text-lg": "20px",
+      "measure-max": "65ch"
+    },
+    "spacing": {
+      "unit": "4px",
+      "gutter-phone": "16px",
+      "gutter-tablet": "24px",
+      "gutter-desktop": "36px",
+      "container-max": "1180px"
+    },
+    "radii": {
+      "sm": "6px",
+      "md": "12px",
+      "lg": "24px",
+      "pill": "9999px"
+    },
+    "shadows": {
+      "elev-flat": "none",
+      "elev-ring": "0 0 0 1px #ded2c3",
+      "elev-raised": "0 20px 52px rgba(32, 25, 20, 0.12)",
+      "focus-ring": "0 0 0 4px rgba(155, 91, 50, 0.24)"
+    },
+    "borders": {
+      "default": "1px solid #ded2c3",
+      "soft": "1px solid #eee4d7"
+    },
+    "motion": {
+      "fast": "150ms",
+      "base": "240ms",
+      "ease-standard": "cubic-bezier(0.2, 0, 0, 1)"
+    },
+    "breakpoints": {
+      "phone": "375px",
+      "tablet": "768px",
+      "desktop": "1180px",
+      "wide": "1440px"
+    },
+    "accessibility": [
+      "Adapted from OpenDesign Apache-2.0 warm-editorial starter with Craft rulebooks applied",
+      "Espresso #201914 on warm paper #fbf6ee achieves 15.8:1 contrast ratio",
+      "Terracotta #9b5b32 on #fffdf8 yields 5.1:1 contrast for buttons and editorial links",
+      "17px body text with 65ch line length cap optimizes sustained long-form reading"
+    ]
+  },
+  "documentationMarkdown": "# Warm Editorial Starter\n\n> Attribution: Adapted from `sergiomonteiro-atlas/open-design` (`design-systems/warm-editorial`, Apache-2.0, Copyright 2026 Open Design contributors).\n\n## Usage\nDesigned for editorial articles, studio journals, essays, and serene hospitality/craft landing pages."
+}

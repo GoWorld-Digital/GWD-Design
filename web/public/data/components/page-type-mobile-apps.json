@@ -1,0 +1,103 @@
+{
+  "id": "page-type-mobile-apps",
+  "slug": "page-type-mobile-apps",
+  "aliases": [
+    "page-types/mobile-apps"
+  ],
+  "name": "Page Type Blueprint — Mobile Apps",
+  "shortDescription": "CC0 structural page-type blueprint aggregated from 10 design-prompts specs (12 common sections).",
+  "description": "Style-agnostic structural page-type specification for Mobile Apps, derived from pinned submodule sources/design-prompts/page-types/mobile-apps/README.md (aggregated from 10 prompts). Pair with any GWD DesignSystemEntry to synthesize consistent sections and components.",
+  "section": "blocks",
+  "sections": [
+    "blocks",
+    "ai-design"
+  ],
+  "category": "Layouts",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind",
+    "react"
+  ],
+  "source": "design-prompts/page-types/mobile-apps",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/page-types/mobile-apps",
+  "license": "CC0-1.0 / MIT",
+  "licenseStatus": "CC0-1.0 prompt structure / MIT repository docs from pinned design-prompts@6c609069",
+  "commercialUse": "cleared",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 75,
+  "visualScore": 7.5,
+  "deslopScore": 9,
+  "dependencies": [],
+  "tags": [
+    "page-type",
+    "blueprint",
+    "mobile-apps",
+    "cc0",
+    "architecture",
+    "header",
+    "album-art",
+    "track-meta",
+    "scrubber"
+  ],
+  "install": {
+    "command": "# Structural blueprint — pair sources/design-prompts/page-types/mobile-apps/README.md with a GWD Design System",
+    "imports": "// Source: sources/design-prompts/page-types/mobile-apps/README.md",
+    "configuration": "Bind tokens from catalog/design-systems/gwd-core-dark.json (or any DesignSystemEntry).",
+    "usage": "// Sections: Header, Album art, Track meta, Scrubber, Tab bar, Horizontal Scroll Selector",
+    "requirements": [
+      "Combine with a cleared DesignSystemEntry and GWD craft rules"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Build a Mobile Apps interface combining a selected GWD DesignSystemEntry with this CC0 structural blueprint. Recommended sections: Header, Album art, Track meta, Scrubber, Tab bar, Horizontal Scroll Selector, Hero Feature Card, Secondary Feed Items. Common components: Floating Center Action Button, Bento Metric Card, Selection Card, Toggle Switch, Interactive List Card, Micro-Tag (Glassmorphism), Sunset gradient album art, High-contrast transport row. Enforce WCAG 2.2 AA contrast, keyboard operability, reduced-motion fallbacks, and responsive 375/768/1440px grids.",
+  "aiContext": {
+    "id": "page-type-mobile-apps",
+    "name": "Page Type Blueprint — Mobile Apps",
+    "description": "Style-agnostic page architecture for Mobile Apps aggregated from 10 prompts.",
+    "source": "design-prompts/page-types/mobile-apps",
+    "license": "CC0-1.0 / MIT",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind",
+      "react"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Pair with any DesignSystemEntry to generate a Mobile Apps page.",
+    "limitations": [
+      "Structural blueprint only; bring component implementations and design tokens"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD craft-accessibility-baseline when implementing sections."
+    },
+    "responsiveBehaviour": "Stack columns gracefully at 375px, 2-column at 768px, full layout at 1440px.",
+    "relatedIds": [
+      "gwd-hero-lab",
+      "gwd-features-bento",
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# Page type — Mobile Apps\n\n> Structure axis. Style-agnostic: pair with any [system](../../systems/) to render.\n> Aggregated from 10 prompts in this repo.\n\n## What this page type is\n\nA reusable Mobile Apps generator. Bring a design system (colors, type, motion) and this\nskill supplies the structure — sections, layout, and the components users expect.\n\n## Common sections\n\n- Header  _(in 3 prompts)_\n- Album art  _(in 2 prompts)_\n- Track meta  _(in 2 prompts)_\n- Scrubber  _(in 2 prompts)_\n- Tab bar  _(in 2 prompts)_\n- Horizontal Scroll Selector  _(in 1 prompts)_\n- Hero Feature Card  _(in 1 prompts)_\n- Secondary Feed Items  _(in 1 prompts)_\n- Floating Navigation  _(in 1 prompts)_\n- Sticky frosted-ink top nav + mobile menu  _(in 1 prompts)_\n- Hero intro (aurora backdrop + gradient heading)  _(in 1 prompts)_\n- 3D coverflow stage + controls  _(in 1 prompts)_\n\n## Common components\n\n- Floating Center Action Button  _(in 1 prompts)_\n- Bento Metric Card  _(in 1 prompts)_\n- Selection Card  _(in 1 prompts)_\n- Toggle Switch  _(in 1 prompts)_\n- Interactive List Card  _(in 1 prompts)_\n- Micro-Tag (Glassmorphism)  _(in 1 prompts)_\n- Sunset gradient album art  _(in 1 prompts)_\n- High-contrast transport row  _(in 1 prompts)_\n- Interactive Filter Button  _(in 1 prompts)_\n- Status Badges  _(in 1 prompts)_\n- Frosted balance card  _(in 1 prompts)_\n- Center-FAB tab bar  _(in 1 prompts)_\n- Embossed metal transport button  _(in 1 prompts)_\n- Raised brass play knob  _(in 1 prompts)_\n- Debossed brass scrubber with knurled metal thumb  _(in 1 prompts)_\n\n## Example — render in a chosen style\n\n```text\nBuild a Mobile App using the \"<system-id>\" design system\n(see systems/<system-id>/DESIGN.md). Include the common sections above.\n```\n\n## Reference prompts (best-designed first)\n\n- [Coverflow — Carousels that turn heads (dark coverflow aurora)](../../prompts/coverflow-carousels-that-turn-heads-dark-coverflow-aurora/) · design 9/10 · 2,460 runs\n- [Editorial Music Player (Now Playing)](../../prompts/editorial-music-player-now-playing/) · design 8/10 · 2,420 runs\n- [Fintech Wallet — Mobile Home Screen](../../prompts/fintech-wallet-mobile-home-screen/) · design 8/10 · 2,314 runs\n- [Skeuomorphism Music Player: Tactile Leather and Brass Now Playing UI](../../prompts/skeuomorphism-music-player-tactile-leather-and-brass-now-playing-ui/) · design 8/10 · 0 runs\n- [Claymorphism Mobile App: Pastel Habit Tracker Home](../../prompts/claymorphism-mobile-app-pastel-habit-tracker-home/) · design 8/10 · 0 runs\n- [Sectioned Index Page](../../prompts/sectioned-index-page/) · design 7/10 · 2,426 runs\n- [BabyBites - Sophisticated Palette](../../prompts/babybites-sophisticated-palette/) · design 7/10 · 1,547 runs\n- [Gesture First Navigation System](../../prompts/gesture-first-navigation-system/) · design 6/10 · 2,465 runs\n- [Account Setup Flow — Goals / Interests (Card-Based)](../../prompts/account-setup-flow-goals-interests-card-based/) · design 5/10 · 2,425 runs\n- [Card Grid Browse](../../prompts/card-grid-browse/) · design 5/10 · 2,392 runs\n",
+  "relatedIds": [
+    "gwd-hero-lab",
+    "gwd-features-bento",
+    "craft-anti-ai-slop"
+  ],
+  "tokens": {
+    "colors": [
+      "#090a0d",
+      "#111318",
+      "#93c5fd"
+    ]
+  }
+}

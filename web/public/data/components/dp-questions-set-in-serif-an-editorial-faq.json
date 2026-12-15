@@ -1,0 +1,108 @@
+{
+  "id": "dp-questions-set-in-serif-an-editorial-faq",
+  "slug": "questions-set-in-serif-an-editorial-faq",
+  "aliases": [
+    "design-prompts/questions-set-in-serif-an-editorial-faq"
+  ],
+  "name": "Questions, Set in Serif — An Editorial FAQ",
+  "shortDescription": "Editorial magazine-style FAQ page on a warm cream canvas: an oversized sticky Fraunces serif 'Frequently Asked Questions' title beside a hairline-ruled column of serif Q/A rows (numbered,…",
+  "description": "Editorial magazine-style FAQ page on a warm cream canvas: an oversized sticky Fraunces serif 'Frequently Asked Questions' title beside a hairline-ruled column of serif Q/A rows (numbered, rotating plus-to-x, one pre-opened in wine), an ink context band and footer, with a 'Question not here?' contact card.",
+  "section": "blocks",
+  "sections": [
+    "blocks"
+  ],
+  "category": "Layouts",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/questions-set-in-serif-an-editorial-faq/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 28,
+  "visualScore": 7,
+  "deslopScore": 8,
+  "dependencies": [],
+  "tags": [
+    "Blog & Editorial",
+    "design-prompts",
+    "cc0",
+    "faq",
+    "help-center",
+    "accordion",
+    "editorial",
+    "serif",
+    "magazine",
+    "warm",
+    "support",
+    "landing-page"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/questions-set-in-serif-an-editorial-faq/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/questions-set-in-serif-an-editorial-faq/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "{\"summary\": \"A warm, editorial magazine-style FAQ page. A near-full-height sticky oversized serif title block ('Frequently Asked Questions') sits in a left column beside a right reading column of hairline-ruled serif question/answer rows: each row is a tabular question number, a large Fraunces question, and a plus icon that rotates to an x and tints the open question wine. One row ships pre-opened. A full-bleed ink context band sits under the sticky nav, and a full-bleed ink footer plus an inline 'Question not here?' contact card close the page.\", \"style\": {\"description\": \"Refined editorial / print aesthetic on a warm paper palette. The page background is a cream #faf6ef with slightly lighter paper #fffdf9 cards; ink #1c1815 is the near-black text and the inverted nav-band/footer fill; inksoft #5a534c is the muted body grey; a single wine #7b2d3b accent (deepening to winedeep #5e2029 on hover) carries every highlight: question numbers, the open question color, list icons, the 'Ask a human' / 'Talk to us' pills and link underlines. Hairlines are a 13-16% ink rgba rule that reads as a fine engraved rule. Type pairs Fraunces (variable optical-size serif, used display/light for the giant title and questions, italic for lead/footer lines) with Inter (300-600) for body, UI and the 0.26em-tracked uppercase 'micro' eyebrows. Generous editorial whitespace, tabular-nums numerals, smooth cubic-bezier accordion easing, and a small wine ornament dot motif.\", \"prompt\": \"Design a warm editorial / print magazine aesthetic. Background cream #faf6ef; card surfaces paper #fffdf9; text ink #1c1815 with muted body inksoft #5a534c; one wine accent #7b2d3b deepening to winedeep #5e2029 on hover. Hairline rules use rgba(28,24,21,0.13-0.16). Set body, UI and uppercase eyebrows in Inter (weights 300/400/500/600); set the display title, every question and the italic lead/footer lines in Fraunces (a variable optical-size serif: light ~300-400 weight, font-optical-sizing auto, tight tracking ~-0.02em). Eyebrows are a 'micro' style: 10.5-11px, uppercase, letter-spacing 0.26em. Use tabular-nums for all numerals. Wine is the only accent: question numbers, the open-question text color, list bullet icons, the rounded-full 'Ask a human'/'Talk to us' buttons, link underlines and a small radial-dot ornament. Keep it airy with large vertical rhythm; transitions ease on cubic-bezier(0.16,1,0.3,1). Lucide icons via Iconify. text selection swaps to wine bg / cream text.\"}, \"layout_and_structure\": {\"description\": \"A sticky cream nav, a full-bleed ink eyebrow context band, then a centered max-w-[1180px] two-column grid: a left sticky column with an oversized serif title + italic lead + a 'Still stuck?' pill, and a right max-w-[640px] reading column of hairline-ruled <details> Q/A rows ending in an inline contact card. A full-bleed ink footer closes the page.\", \"prompts\": [{\"part\": \"Sticky nav\", \"prompt\": \"A sticky top-0 z-50 header with a cream/88 translucent fill, a 2px blur backdrop and a 1px ink/10 bottom shadow. Inside, a max-w-[1180px] mx-auto px-6 md:px-10 row, 68px tall, items centered, space-between. Left: a brand lockup = a 32px ink-filled circle holding a lowercase cream serif 'a', next to a 20px Fraunces 600 'Atelier' wordmark. Center (hidden below md): nav links 'Library / Showcase / Questions / Pricing' in 14px inksoft, with the active 'Questions' link in ink. Right: a 14px 'Sign in' ghost link (hidden on small) and a solid ink rounded-full 'Start designing' pill with a lucide:arrow-up-right icon, hovering to wine.\"}, {\"part\": \"Context band (full-bleed)\", \"prompt\": \"A full-width ink #1c1815 band directly under the nav, with cream/80 text. Centered inside a max-w-[1180px] row, py-2.5: a small wine radial-dot ornament, the 'micro' uppercase eyebrow 'THE PROMPT-TO-UI DESIGN AGENT' (10.5px, cream/55, 0.26em tracking), and a second matching ornament dot.\"}, {\"part\": \"Left sticky title column\", \"prompt\": \"In a two-column grid (lg:grid-cols-[minmax(280px,360px)_1fr], gap-y-12 lg:gap-x-20) the left aside is lg:sticky lg:top-[112px]. It holds: a 'micro' wine eyebrow 'Support & Answers' preceded by a short 7-wide hairline rule; an oversized Fraunces light h1 reading 'Frequently / Asked / Questions' on three lines, leading 0.92, tracking -0.02em, font-size clamp(46px,7vw,82px); an italic Fraunces inksoft lead (~19-21px, max-w-[34ch]) 'Everything you need to know about designing UI with Atelier, from your first prompt to shipping.'; and a paper rounded-full pill (border ink/13) holding 'Still stuck?' text plus a small wine rounded-full 'Ask a human' button with a lucide:message-circle icon.\"}, {\"part\": \"Q/A row (closed)\", \"prompt\": \"In the right max-w-[640px] column, each FAQ entry is a native <details class='group'>. A thin top hairline rule precedes the summary. The summary is a flex items-start row, gap-5 md:gap-7, py-7 md:py-8, list-marker hidden: a wine Fraunces tabular question number ('01'..'06', 15-16px, fixed 7-wide column); a flex-1 Fraun\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-questions-set-in-serif-an-editorial-faq",
+    "name": "Questions, Set in Serif — An Editorial FAQ",
+    "description": "Editorial magazine-style FAQ page on a warm cream canvas: an oversized sticky Fraunces serif 'Frequently Asked Questions' title beside a hairline-ruled column of serif Q/A rows (numbered,…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Questions, Set in Serif — An Editorial FAQ\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`questions-set-in-serif-an-editorial-faq`, pinned `6c609069`)\n- **Category:** Blog & Editorial (mapped: `Layouts`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nEditorial magazine-style FAQ page on a warm cream canvas: an oversized sticky Fraunces serif 'Frequently Asked Questions' title beside a hairline-ruled column of serif Q/A rows (numbered, rotating plus-to-x, one pre-opened in wine), an ink context band and footer, with a 'Question not here?' contact card.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#faf6ef`, `#fffdf9`, `#1c1815`, `#5a534c`, `#7b2d3b`, `#5e2029`\n- **Fonts:** `Ask a human`, `Talk to us`, `Frequently Asked Questions` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Questions, Set in Serif — An Editorial FAQ\n\n> Category: Blog & Editorial  ·  Industry: General\n> Auto-scaffolded from prompt [`questions-set-in-serif-an-editorial-faq`](../../prompts/questions-set-in-serif-an-editorial-faq/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nRefined editorial / print aesthetic on a warm paper palette. The page background is a cream #faf6ef with slightly lighter paper #fffdf9 cards; ink #1c1815 is the near-black text and the inverted nav-band/footer fill; inksoft #5a534c is the muted body grey; a single wine #7b2d3b accent (deepening to winedeep #5e2029 on hover) carries every highlight: question numbers, the open question color, list icons, the 'Ask a human' / 'Talk to us' pills and link underlines. Hairlines are a 13-16% ink rgba rule that reads as a fine engraved rule. Type pairs Fraunces (variable optical-size serif, used display/light for the giant title and questions, italic for lead/footer lines) with Inter (300-600) for body, UI and the 0.26em-tracked uppercase 'micro' eyebrows. Generous editorial whitespace, tabular-nums numerals, smooth cubic-bezier accordion easing, and a small wine ornament dot motif.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#faf6ef`\n- `#fffdf9`\n- `#1c1815`\n- `#5a534c`\n- `#7b2d3b`\n- `#5e2029`\n\n## 3. Typography\n\n- `Ask a human`\n- `Talk to us`\n- `Frequently Asked Questions`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\nDesign a warm editorial / print magazine aesthetic. Background cream #faf6ef; card surfaces paper #fffdf9; text ink #1c1815 with muted body inksoft #5a534c; one wine accent #7b2d3b deepening to winedeep #5e2029 on hover. Hairline rules use rgba(28,24,21,0.13-0.16). Set body, UI and uppercase eyebrows in Inter (weights 300/400/500/600); set the display title, every question and the italic lead/footer lines in Fraunces (a variable optical-size serif: light ~300-400 weight, font-optical-sizing auto, tight tracking ~-0.02em). Eyebrows are a 'micro' style: 10.5-11px, uppercase, letter-spacing 0.26em. Use tabular-nums for al",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "tokens": {
+    "colors": [
+      "#faf6ef",
+      "#fffdf9",
+      "#1c1815",
+      "#5a534c",
+      "#7b2d3b",
+      "#5e2029"
+    ],
+    "fonts": [
+      "Ask a human",
+      "Talk to us",
+      "Frequently Asked Questions"
+    ]
+  }
+}

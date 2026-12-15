@@ -1,0 +1,75 @@
+{
+  "id": "gwd-operating-console",
+  "name": "AI Operating Console",
+  "description": "Industrial brutalist dark console system featuring 0px geometry, acid-green (#d4ff00) telemetry signals, 1px slate gridlines, and monospaced configuration controls. Synthesized from CC0 design-prompts (ai-system-configuration-console).",
+  "source": "design-prompts/ai-system-configuration-console",
+  "license": "CC0-1.0",
+  "status": "EVALUATED",
+  "previewColors": ["#0f1115", "#050608", "#151b23", "#d4ff00", "#cbd5e1"],
+  "fontStack": ["Inter", "JetBrains Mono"],
+  "tokens": {
+    "colors": {
+      "bg-canvas": "#0f1115",
+      "bg-deep-well": "#050608",
+      "bg-surface": "#151b23",
+      "bg-inspector": "#14161a",
+      "border-slate": "#2d333b",
+      "border-muted": "#30363d",
+      "text-primary": "#e6edf3",
+      "text-secondary": "#cbd5e1",
+      "text-muted": "#8b949e",
+      "accent-signal": "#d4ff00",
+      "accent-on": "#050608",
+      "semantic-info": "#38bdf8",
+      "semantic-ok": "#4ade80",
+      "semantic-danger": "#f87171"
+    },
+    "typography": {
+      "font-ui": "'Inter', system-ui, sans-serif",
+      "font-mono": "'JetBrains Mono', ui-monospace, monospace",
+      "scale-heading": "1rem–1.5rem / 1.2 / 0.08em (uppercase 600)",
+      "scale-body": "0.875rem / 1.5 / 0em",
+      "scale-telemetry": "0.6875rem / 1.4 / 0.08em (uppercase mono)"
+    },
+    "spacing": {
+      "unit": "4px",
+      "grid-cell": "40px",
+      "panel-gap": "1px (hairline split)",
+      "card-padding": "1rem (16px)",
+      "inspector-width": "420px"
+    },
+    "radii": {
+      "strict": "0px",
+      "control": "0px",
+      "node": "0px"
+    },
+    "shadows": {
+      "none": "none",
+      "active-glow": "0 0 15px rgba(212, 255, 0, 0.25)",
+      "focus-ring": "0 0 0 2px #050608, 0 0 0 4px #d4ff00"
+    },
+    "borders": {
+      "panel": "1px solid #2d333b",
+      "active-node": "1px solid #d4ff00",
+      "corner-tick": "4px L-bracket accent in #d4ff00"
+    },
+    "motion": {
+      "snap": "90ms linear",
+      "pulse-ring": "1.8s ease-out infinite (disabled under reduced-motion)",
+      "scanline": "4s linear vertical sweep (disabled under reduced-motion)"
+    },
+    "breakpoints": {
+      "mobile": "375px",
+      "tablet": "768px",
+      "split-console": "1024px",
+      "desktop": "1440px"
+    },
+    "accessibility": [
+      "WCAG AAA contrast for #d4ff00 on #0f1115 (16.4:1) and #e6edf3 on #0f1115 (15.1:1)",
+      "All toggle and slider state changes use text/icon indicators alongside color",
+      "0px sharp geometry maintains strong keyboard focus ring visibility",
+      "Scanline and pulse animations pause automatically under prefers-reduced-motion: reduce"
+    ]
+  },
+  "documentationMarkdown": "# AI Operating Console Design System\n\nSynthesized from CC0 `sources/design-prompts/systems/ai-system-configuration-console` and evaluated via pilot `AD-0002`.\n\n## Rules\n- **Strict 0px border-radius** across every card, slider thumb, toggle, and button.\n- **65/35 Split Architecture** on desktop (`>=1024px`) collapsing cleanly to stacked canvas + inspector on tablet/mobile.\n- **Corner Ticks & 40px Grid:** Subtle `#2d333b` 20% opacity gridlines in topology canvases; avoid soft shadows and decorative gradients."
+}

@@ -1,0 +1,108 @@
+{
+  "id": "factory-example-industrial",
+  "slug": "example-industrial",
+  "aliases": [
+    "factory/example-industrial",
+    "industrial-landing-demo"
+  ],
+  "name": "Industrial Concept — Solution Factory Demo",
+  "shortDescription": "Evaluated fictional industrial engineering landing page starter from GWD Solution Factory with original SVG geometry and simulated quote dialog.",
+  "description": "Original HTML/CSS/SVG landing-page starter stored in factory/example-industrial/index.html demonstrating editorial hierarchy, 3-column capability grids, original geometric vector artwork, and an accessible simulated contact dialog for internal Solution Factory validation.",
+  "section": "blocks",
+  "sections": [
+    "blocks"
+  ],
+  "category": "Landing page sections",
+  "frameworks": [
+    "html",
+    "css",
+    "svg",
+    "vanilla-js"
+  ],
+  "source": "gwd-factory",
+  "license": "Apache-2.0 WITH Commons-Clause-1.0",
+  "licenseStatus": "Original GWD pilot under Apache-2.0 WITH Commons-Clause-1.0 (free for own products & client work; formal library/ QA pending)",
+  "commercialUse": "pending-owner-decision",
+  "status": "EVALUATED",
+  "previewType": "iframe-pilot",
+  "pilotUrl": "/repo-assets/factory/example-industrial/index.html",
+  "hasLivePreview": true,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "visualScore": 8.0,
+  "deslopScore": 9,
+  "dependencies": [],
+  "tags": [
+    "factory",
+    "landing",
+    "industrial",
+    "editorial",
+    "svg",
+    "iframe-pilot"
+  ],
+  "install": {
+    "command": "python -m http.server 8000  # Open /factory/example-industrial/index.html",
+    "imports": "// Standalone factory demonstration served via /repo-assets/factory/example-industrial/index.html",
+    "configuration": "Replace fictional pt-BR demonstration copy and brand strings prior to any client adaptation.",
+    "usage": "<iframe src=\"/repo-assets/factory/example-industrial/index.html\" sandbox=\"allow-scripts\" title=\"Industrial Factory Demo\" />",
+    "requirements": [
+      "Internal demonstration only until adapted with verified client copy and QA sign-off"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Use factory/example-industrial as an editorial layout reference for B2B engineering & industrial service pages: paper-and-forest palette (#f4f2eb / #17241f / #d9f46a), crisp 1px horizontal dividers, original geometric SVG hero graphic, and native <dialog> intake flow.",
+  "aiContext": {
+    "id": "factory-example-industrial",
+    "name": "Industrial Concept — Solution Factory Demo",
+    "description": "Generic industrial landing-page starter with original inline SVG diagram and native modal dialog.",
+    "source": "gwd-factory",
+    "license": "Apache-2.0 WITH Commons-Clause-1.0",
+    "frameworks": [
+      "html",
+      "css",
+      "svg",
+      "vanilla-js"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Inspect live via sandboxed iframe preview at /repo-assets/factory/example-industrial/index.html.",
+    "limitations": [
+      "Fictional demonstration copy in Portuguese (pt-BR); submits no form data",
+      "Formal browser QA and commercial licensing decision pending"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Uses native <dialog>, semantic <header>/<main>/<footer> landmarks, and explicit :focus-visible outlines."
+    },
+    "responsiveBehaviour": "Two-column hero and 3-column capability grid collapse cleanly below 760px.",
+    "relatedIds": [
+      "AD-0001",
+      "gwd-hero-lab",
+      "gwd-features-bento"
+    ]
+  },
+  "documentationMarkdown": "# Industrial Concept — Solution Factory Demo\n\nLocated at `factory/example-industrial/index.html`.\n\n- Original HTML/CSS/SVG with zero external assets.\n- Demonstrates Solution Factory layout pacing, semantic landmarks, and simulated modal contact trigger.",
+  "relatedIds": [
+    "AD-0001",
+    "gwd-hero-lab",
+    "gwd-features-bento"
+  ],
+  "tokens": {
+    "colors": [
+      "#f4f2eb",
+      "#17241f",
+      "#d9f46a",
+      "#25382e",
+      "#c6ccc3"
+    ],
+    "fonts": [
+      "system-ui",
+      "Georgia",
+      "ui-monospace"
+    ]
+  }
+}

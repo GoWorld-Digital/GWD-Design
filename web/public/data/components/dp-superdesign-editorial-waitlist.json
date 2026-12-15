@@ -1,0 +1,102 @@
+{
+  "id": "dp-superdesign-editorial-waitlist",
+  "slug": "superdesign-editorial-waitlist",
+  "aliases": [
+    "design-prompts/superdesign-editorial-waitlist"
+  ],
+  "name": "Superdesign Editorial Waitlist",
+  "shortDescription": "Editorial waiting list landing page with a cinematic, high-fashion aesthetic. Features a deep matte #181818 background, warm beige #EBDCC4 typography, and a brutalist yet refined grid. Key…",
+  "description": "Editorial waiting list landing page with a cinematic, high-fashion aesthetic. Features a deep matte #181818 background, warm beige #EBDCC4 typography, and a brutalist yet refined grid. Key elements include oversized edge-to-edge display type, subtle noise textures, and a layered text depth effect. Ideal for luxury tech, creative agency portfolios, high-end SaaS tools, architecture firms, and invite-only exclusivity campaigns. Layout utilizes strong typographic hierarchy and generous negative space with accent tones in coral, rust, and sage.",
+  "section": "blocks",
+  "sections": [
+    "blocks"
+  ],
+  "category": "Hero sections",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/superdesign-editorial-waitlist/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 77,
+  "visualScore": 9,
+  "deslopScore": 9,
+  "dependencies": [],
+  "tags": [
+    "Waitlist & Coming Soon",
+    "design-prompts",
+    "cc0",
+    "style",
+    "waitlist",
+    "landing page"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/superdesign-editorial-waitlist/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/superdesign-editorial-waitlist/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "{\n  \"summary\": \"A minimalist, editorial-inspired landing page designed to convey 'quiet confidence' and exclusivity. It uses a dark matte palette with warm earth-toned accents, oversized uppercase typography, and a distinct lack of traditional SaaS elements like icons or soft shadows. The focus is on typographic impact and a structured grid alignment.\",\n  \"style\": {\n    \"description\": \"The style is defined by a 'Cinematic Editorial' aesthetic. It uses 'Clash Grotesk' for bold, oversized headlines and 'General Sans' for legible, high-end body copy. Colors are earthy and dark: matte charcoal (#181818), warm beige (#EBDCC4), and coral-rust accents (#DC9F85). A subtle 3% opacity fractal noise overlay provides texture. No pill shapes or gradients; strictly 4px rounded corners and 1px solid borders.\",\n    \"prompt\": \"### Visual Language & Aesthetic\\n- **Base Theme**: Dark matte editorial. Use `#181818` for the main background.\\n- **Typography**: \\n  - **Display**: Use 'Clash Grotesk' or a similar geometric sans. Headers must be Bold, Uppercase, with `tracking-tight` and `leading-[0.85]`. Desktop size: `11.5vw`. Mobile size: `16vw`.\\n  - **Body**: Use 'General Sans' or a high-end neo-grotesk. Weight: 300-400 for copy, 500-700 for labels. Text color: `#EBDCC4`.\\n- **Color Palette**:\\n  - Primary Background: `#181818` (Matte Black)\\n  - Primary Text: `#EBDCC4` (Warm Beige)\\n  - Secondary Text/Labels: `#B6A596` (Muted Sage)\\n  - Primary Accent/Button: `#DC9F85` (Coral Rust)\\n  - Borders: `#66473B` (Deep Earth)\\n  - Dark Details/Dividers: `#35211A` (Burnt Umber)\\n- **Effects**:\\n  - **Noise**: Apply a global overlay using a fractal noise SVG at 0.03 opacity.\\n  - **Borders**: 1px solid borders using `#66473B` or `#35211A`.\\n  - **Corners**: Subtle rounding only (max 4px radius). No pill shapes.\\n  - **Depth**: Use a layered text effect with a 1px stroke outline (`#66473B`) offset behind solid text.\"\n  },\n  \"layout_and_structure\": {\n    \"description\": \"A vertically structured page with a fixed minimal navigation, an oversized hero section, and a grid-based bottom container for the statement of exclusivity and the email capture form.\",\n    \"prompts\": [\n      {\n        \"part\": \"Minimal Navigation\",\n        \"prompt\": \"Create a high-positioned nav bar with absolute positioning. Left side: Small brand ID in `#B6A596`, uppercase, wide tracking (e.g., 'SD—PROTOCOL 01'). Center: A 1px horizontal line in `#35211A` acting as a spacer. Right side: A status label 'INVITE ONLY' in text size 10px-12px, color `#35211A`.\"\n      },\n      {\n        \"part\": \"Hero Headline Section\",\n        \"prompt\": \"Central hero area with edge-to-edge typography. Start with an 'Early Access' label featuring a 24px horizontal line in `#DC9F85` followed by uppercase text in `#B6A596`. The main headline 'ACME' (or generic title) should be oversized (`11.5vw`). Layer a 1px outlined version of the text (`#66473B`) behind the solid beige text, offset by 4px for a depth effect. On mobile, the headline must stack vertically.\"\n      },\n      {\n        \"part\": \"Bottom Content Grid\",\n        \"prompt\": \"Below the hero, place a horizontal divider line in `#35211A`. Below the line, create a 12-column grid. Columns 1-5: Exclusivity statement in `text-xl`, light weight, leading-relaxed. Include a status indicator below it: a 8px circle in `#DC9F85` next to label text 'Batch 003 Filling'. Columns 7-12: Email capture form.\"\n      },\n      {\n        \"part\": \"Email Capture & Footer\",\n        \"prompt\": \"The form should be a unified block. Input field: Transparent background, 1px border `#66473B`, placeholder text `#66473B`, 4px top-left/bottom-left corners. Button: Solid `#DC9F85` background, `#181818` text, bold, uppercase, 4px top-right/bottom-right corners. Add a tiny caption below: 'Zero spam. Pure utility.' in `#35211A`.\"\n      }\n    ]\n  },\n  \"special_ui_components\": [\n    {\n      \"component\": \"Rotating Waitlist Badge\",\n      \"description\": \"An animated circular badge indicating current status.\",\n      \"prompt\": \"Place a 64x64px circular component in the bottom-right corner. It consists of a 1px border `#35211A` circle. Inside, animate a text path 'WAITING LIST • WAITING LIST •' rotating infinitely (12s duration). Use font size 11px, bold, uppercase, in `#35211A`.\"\n    },\n    {\n      \"component\": \"Cinematic Text Layering\",\n      \"description\": \"A depth-effect headline style using outlines.\",\n      \"prompt\": \"Implementation: The headline is doubled. Layer 1 (Back): `-webkit-text-stroke: 1px #66473B`, color: transparent, offset by `4px 4px`. Layer 2 (Front): `color: #EBDCC4`. Both layers must share the same font-family, weight, and tracking to align perfectly.\"\n    }\n  ],\n  \"special_notes\": \"MUST DO: Ensure the background noise overlay is fixed and covers the entire viewport. MAINTAIN strictly tight line-height (0.85) for headlines. MUST NOT: Use gradients, box shadows, or rounded 'pill' buttons. Keep the color palette limited to the specified earthy tones to avoid a gene\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-superdesign-editorial-waitlist",
+    "name": "Superdesign Editorial Waitlist",
+    "description": "Editorial waiting list landing page with a cinematic, high-fashion aesthetic. Features a deep matte #181818 background, warm beige #EBDCC4 typography, and a brutalist yet refined grid. Key…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Superdesign Editorial Waitlist\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`superdesign-editorial-waitlist`, pinned `6c609069`)\n- **Category:** Waitlist & Coming Soon (mapped: `Hero sections`)\n- **Industry:** General\n- **Author:** Shirley Lou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nEditorial waiting list landing page with a cinematic, high-fashion aesthetic. Features a deep matte #181818 background, warm beige #EBDCC4 typography, and a brutalist yet refined grid. Key elements include oversized edge-to-edge display type, subtle noise textures, and a layered text depth effect. Ideal for luxury tech, creative agency portfolios, high-end SaaS tools, architecture firms, and invite-only exclusivity campaigns. Layout utilizes strong typographic hierarchy and generous negative space with accent tones in coral, rust, and sage.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#181818`, `#EBDCC4`, `#DC9F85`, `#B6A596`, `#66473B`, `#35211A`\n- **Fonts:** `Cinematic Editorial`, `Clash Grotesk`, `General Sans` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Superdesign Editorial Waitlist\n\n> Category: Waitlist & Coming Soon  ·  Industry: General\n> Auto-scaffolded from prompt [`superdesign-editorial-waitlist`](../../prompts/superdesign-editorial-waitlist/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nThe style is defined by a 'Cinematic Editorial' aesthetic. It uses 'Clash Grotesk' for bold, oversized headlines and 'General Sans' for legible, high-end body copy. Colors are earthy and dark: matte charcoal (#181818), warm beige (#EBDCC4), and coral-rust accents (#DC9F85). A subtle 3% opacity fractal noise overlay provides texture. No pill shapes or gradients; strictly 4px rounded corners and 1px solid borders.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#181818`\n- `#EBDCC4`\n- `#DC9F85`\n- `#B6A596`\n- `#66473B`\n- `#35211A`\n\n## 3. Typography\n\n- `Cinematic Editorial`\n- `Clash Grotesk`\n- `General Sans`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n### Visual Language & Aesthetic\n- **Base Theme**: Dark matte editorial. Use `#181818` for the main background.\n- **Typography**: \n  - **Display**: Use 'Clash Grotesk' or a similar geometric sans. Headers must be Bold, Uppercase, with `tracking-tight` and `leading-[0.85]`. Desktop size: `11.5vw`. Mobile size: `16vw`.\n  - **Body**: Use 'General Sans' or a high-end neo-grotesk. Weight: 300-400 for copy, 500-700 for labels. Text color: `#EBDCC4`.\n- **Color Palette**:\n  - Primary Background: `#181818` (Matte Black)\n  - Primary Text: `#EBDCC4` (Warm Beige)\n  - Secondary Text/Labels: `#B6A596` (Muted Sage)\n  - Primary Accent/Button: `#DC9F85` (Coral Rust)\n  - Borders: `#66473B` (Deep Earth)\n  - Dark Details/Dividers: `#35211A` (Burnt Umber)\n- **Effects**:\n  - **Noise**: Apply a global overlay using a fractal noise SVG at 0.03 opacity.\n  - **Borders**: 1px solid borders using `#66473B` or `#3521 …\n\n## 5. Layout\n\nA vertically structured page with a fixed minimal navigation, an oversized hero section, and a grid-based bottom container for the statement of exclusivity and the email capture form.\n\n## 6. Components\n\n- **",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Shirley Lou",
+  "tokens": {
+    "colors": [
+      "#181818",
+      "#EBDCC4",
+      "#DC9F85",
+      "#B6A596",
+      "#66473B",
+      "#35211A"
+    ],
+    "fonts": [
+      "Cinematic Editorial",
+      "Clash Grotesk",
+      "General Sans"
+    ]
+  }
+}

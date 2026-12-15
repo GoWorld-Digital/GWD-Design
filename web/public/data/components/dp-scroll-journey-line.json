@@ -1,0 +1,87 @@
+{
+  "id": "dp-scroll-journey-line",
+  "slug": "scroll-journey-line",
+  "aliases": [
+    "design-prompts/scroll-journey-line"
+  ],
+  "name": "Scroll Journey Line",
+  "shortDescription": "An SVG line connector that animates/draws itself based on the user's scroll percentage using Framer Motion.",
+  "description": "An SVG line connector that animates/draws itself based on the user's scroll percentage using Framer Motion.",
+  "section": "backgrounds",
+  "sections": [
+    "backgrounds",
+    "components"
+  ],
+  "category": "Backgrounds",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/scroll-journey-line/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 75,
+  "visualScore": 3,
+  "deslopScore": 1,
+  "dependencies": [],
+  "tags": [
+    "Animations & Backgrounds",
+    "design-prompts",
+    "cc0",
+    "animation",
+    "scroll animation"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/scroll-journey-line/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/scroll-journey-line/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Animate an SVG line (like a connector or 'journey' line) that draws itself forward based on the user's scroll percentage.",
+  "aiContext": {
+    "id": "dp-scroll-journey-line",
+    "name": "Scroll Journey Line",
+    "description": "An SVG line connector that animates/draws itself based on the user's scroll percentage using Framer Motion.",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Scroll Journey Line\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`scroll-journey-line`, pinned `6c609069`)\n- **Category:** Animations & Backgrounds (mapped: `Backgrounds`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nAn SVG line connector that animates/draws itself based on the user's scroll percentage using Framer Motion.\n\n## Upstream DESIGN.md Excerpt\n# Design System — Scroll Journey Line\n\n> Category: Animations & Backgrounds  ·  Industry: General\n> Auto-scaffolded from prompt [`scroll-journey-line`](../../prompts/scroll-journey-line/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nAn SVG line connector that animates/draws itself based on the user's scroll percentage using Framer Motion.\n\n## 2. Color Palette & Roles\n\n_No colors captured from the source prompt._\n\n## 3. Typography\n\n_REVIEW: no font families captured._\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- An SVG line connector that animates/draws itself based on the user's scroll percentage using Framer Motion\n\n## 8. Voice & Brand\n\nAn SVG line connector that animates/draws itself based on the user's scroll percentage using Framer Motion.\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou"
+}

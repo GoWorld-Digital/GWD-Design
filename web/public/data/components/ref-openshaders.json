@@ -1,0 +1,98 @@
+{
+  "id": "ref-openshaders",
+  "slug": "openshaders",
+  "aliases": [
+    "openshaders-org"
+  ],
+  "name": "OpenShaders (Pre-Launch Monitor · Link-Only)",
+  "shortDescription": "Pre-launch shader collection placeholder (0 shaders currently shipped; per-creator shader licensing TBD) indexed strictly link-only.",
+  "description": "Monitor-only pointer entry for sergiomonteiro-atlas/openshaders (fork of openshaders/openshaders). Both upstream and fork currently contain only a pre-launch placeholder (README.md, LICENSE, header PNG, 0 shaders). Platform LICENSE is MIT, while future shaders will carry per-creator licenses requiring individual audit before any GWD use.",
+  "section": "backgrounds",
+  "sections": [
+    "backgrounds"
+  ],
+  "category": "Visual Effects",
+  "frameworks": [
+    "webgl",
+    "webgpu",
+    "glsl"
+  ],
+  "source": "sergiomonteiro-atlas/openshaders",
+  "sourceUrl": "https://github.com/openshaders/openshaders",
+  "license": "MIT (platform placeholder; per-shader licenses TBD)",
+  "licenseStatus": "PRE-LAUNCH PLACEHOLDER (0 shaders): Re-audit individual creator licenses upon launch before any adoption.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 35,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [],
+  "tags": [
+    "link-only",
+    "shader",
+    "glsl",
+    "webgl",
+    "webgpu",
+    "placeholder",
+    "monitor"
+  ],
+  "install": {
+    "command": "# Pre-launch placeholder — 0 shaders available. Monitor https://openshaders.com",
+    "imports": "// No shaders exist in upstream repository yet (3 blobs total).",
+    "configuration": "Re-audit per-shader creator licenses once upstream launches.",
+    "usage": "// Use GWD Originals (gwd-gradient-motion, gwd-portal, gwd-particle-field) for active backgrounds.",
+    "requirements": [
+      "Per-shader license audit mandatory after upstream launch"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "GOVERNANCE NOTICE: OpenShaders currently contains 0 shaders (pre-launch placeholder). Future creator-submitted shaders will carry individual licenses. Build all active backgrounds using cleared GWD_ORIGINAL Canvas/WebGL primitives instead.",
+  "aiContext": {
+    "id": "ref-openshaders",
+    "name": "OpenShaders (Pre-Launch Monitor · Link-Only)",
+    "description": "Pre-launch monitor entry for openshaders/openshaders (0 shaders currently present).",
+    "source": "sergiomonteiro-atlas/openshaders",
+    "license": "MIT (platform placeholder; per-shader licenses TBD)",
+    "frameworks": [
+      "webgl",
+      "webgpu",
+      "glsl"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Monitor only; zero shaders available to install.",
+    "limitations": [
+      "0 shaders or code modules exist upstream",
+      "Future per-creator shader licenses are unknown"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Pre-launch placeholder."
+    },
+    "responsiveBehaviour": "External placeholder monitor.",
+    "relatedIds": [
+      "ref-canvas-ui",
+      "gwd-gradient-motion",
+      "gwd-portal"
+    ]
+  },
+  "documentationMarkdown": "# OpenShaders — Pre-Launch Monitor\n\n- **Upstream:** `openshaders/openshaders` (tracked via `sergiomonteiro-atlas/openshaders`)\n- **Verified Count:** `0` shaders, `0` components (`LICENSE`, `README.md`, header PNG only).\n- **License Note:** Platform repo placeholder is MIT, and `README.md` explicitly states *\"Creators will choose the licenses for their own shaders.\"*",
+  "relatedIds": [
+    "ref-canvas-ui",
+    "gwd-gradient-motion",
+    "gwd-portal"
+  ],
+  "tokens": {
+    "colors": [
+      "#090a0d",
+      "#93c5fd"
+    ]
+  }
+}

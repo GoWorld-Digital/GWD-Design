@@ -1,0 +1,106 @@
+{
+  "id": "dp-cream-paper-and-coral-mega-footer",
+  "slug": "cream-paper-and-coral-mega-footer",
+  "aliases": [
+    "design-prompts/cream-paper-and-coral-mega-footer"
+  ],
+  "name": "Cream Paper & Coral Mega Footer",
+  "shortDescription": "A warm cream-paper mega footer with a coral hairline edge, Fraunces serif CTA band, newsletter capture, a five-column link grid, and a status-pill legal bar.",
+  "description": "A warm cream-paper mega footer with a coral hairline edge, Fraunces serif CTA band, newsletter capture, a five-column link grid, and a status-pill legal bar.",
+  "section": "components",
+  "sections": [
+    "components",
+    "blocks"
+  ],
+  "category": "Forms",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cream-paper-and-coral-mega-footer/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 38,
+  "visualScore": 8,
+  "deslopScore": 8,
+  "dependencies": [],
+  "tags": [
+    "Forms & Contact",
+    "design-prompts",
+    "cc0",
+    "footer",
+    "mega-footer",
+    "newsletter",
+    "cream",
+    "coral",
+    "serif",
+    "responsive"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/cream-paper-and-coral-mega-footer/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/cream-paper-and-coral-mega-footer/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "{\"summary\": \"Build a frameless, full-width CTA band plus mega footer on a warm cream paper background with a coral accent, anchored by a serif headline, a newsletter capture, a five-column link grid, and a status-pill legal bar.\", \"style\": \"Warm paper palette: cream base #FBF4EC with a softer #F4E9DB tint, hairline borders #E7D9C7, near-black ink text #241A12, muted brown body #62513F and label brown #5C4D3C. Accent is a warm coral #F0552B with a darker hover #D6431D, a deep rust #9A2F0D for links/eyebrows, and a pale coral wash #FCE2D6 for chips and icon tiles. Fonts (Google Fonts): Fraunces for display headings (optical-size serif, weights 500-600, tight -0.02em tracking) paired with Inter for all UI and body text. Mood: editorial, tactile, hand-made warmth. The CTA band carries a subtle paper grain via a radial cream gradient (radial-gradient from #FFF7EF to #F6E9D9) and a soft inset+drop shadow on the primary pill button. Accent treatment: a 3px coral-to-peach-to-coral gradient hairline pinned to the top edge of the band, pale-coral pill chips, rust text links that underline on hover, and a coral focus ring (2px #F0552B, 2px offset).\", \"layout_and_structure\": \"Frameless and full-bleed: sections span the full viewport width with content centered in a max-w 1180px container, 24-32px side padding. Three stacked bands. (1) CTA band: a 3px coral gradient hairline across the very top, then a two-column grid on desktop, minmax(0,1fr) for the headline column and a fixed 360px supporting column, separated by a left hairline; left holds an eyebrow pill, a 40-52px Fraunces serif headline, body copy, two pill CTAs (solid coral primary + outlined cream secondary), and a reassurance line; right holds two stacked feature blurbs each with a rounded icon tile, title, copy, and a rust text link. (2) Footer top row: a two-column grid, brand+description (max 34ch) on the left and a newsletter block on the right (400px), divided by a bottom hairline. (3) Link grid: five columns of titled link lists with uppercase tracked labels. (4) Legal bar: top hairline, copyright on the left and inline legal links plus a status indicator on the right. Responsive reflow: desktop multi-column grids collapse to single column on tablet/mobile, the right CTA column drops its left border and gains a top hairline with top padding, the five-column link grid steps 5 to 3 to 2 columns, the newsletter input+button stacks vertically, and the legal bar stacks from a row into a column.\", \"special_ui_components\": \"Eyebrow pill chip (pale coral #FCE2D6, coral border, rust text, lightning icon, prompt count). Two pill CTAs: solid coral primary with arrow icon and soft inset/drop shadow, plus outlined cream secondary. Newsletter capture: a rounded-full email input (cream2 fill, hairline border, muted placeholder) next to a solid ink-to-coral hover Subscribe pill, with helper microcopy. Five titled link columns including a Connect column whose links pair muted Phosphor brand icons (X/Twitter, GitHub, Discord, YouTube) with labels. Legal bar status pill: a small emerald dot with All systems normal text. Icon tiles for the CTA feature blurbs (pale coral square, rust Phosphor icon).\", \"special_notes\": \"Frameless: render the bare sections only, no browser chrome, device mockup, or window frame. Full-bleed width with a centered max-w 1180px column; section dividers are full-width hairlines, and the coral accent is a sharp 3px gradient pinned to the band top edge. Keep text WCAG-legible (dark ink #241A12 and brown #62513F on cream, not low-contrast gray). Strictly avoid generic indigo or violet SaaS slop, default Tailwind blue, and pure-white card-on-white flatness: this is a warm paper aesthetic with one decisive coral accent.\"}",
+  "aiContext": {
+    "id": "dp-cream-paper-and-coral-mega-footer",
+    "name": "Cream Paper & Coral Mega Footer",
+    "description": "A warm cream-paper mega footer with a coral hairline edge, Fraunces serif CTA band, newsletter capture, a five-column link grid, and a status-pill legal bar.",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Cream Paper & Coral Mega Footer\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`cream-paper-and-coral-mega-footer`, pinned `6c609069`)\n- **Category:** Forms & Contact (mapped: `Forms`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA warm cream-paper mega footer with a coral hairline edge, Fraunces serif CTA band, newsletter capture, a five-column link grid, and a status-pill legal bar.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#FBF4EC`, `#F4E9DB`, `#E7D9C7`, `#241A12`, `#62513F`, `#5C4D3C`, `#F0552B`, `#D6431D`, `#9A2F0D`, `#FCE2D6`\n- **Fonts:** None extracted (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Cream Paper & Coral Mega Footer\n\n> Category: Forms & Contact  ·  Industry: General\n> Auto-scaffolded from prompt [`cream-paper-and-coral-mega-footer`](../../prompts/cream-paper-and-coral-mega-footer/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nWarm paper palette: cream base #FBF4EC with a softer #F4E9DB tint, hairline borders #E7D9C7, near-black ink text #241A12, muted brown body #62513F and label brown #5C4D3C. Accent is a warm coral #F0552B with a darker hover #D6431D, a deep rust #9A2F0D for links/eyebrows, and a pale coral wash #FCE2D6 for chips and icon tiles. Fonts (Google Fonts): Fraunces for display headings (optical-size serif, weights 500-600, tight -0.02em tracking) paired with Inter for all UI and body text. Mood: editorial, tactile, hand-made warmth. The CTA band carries a subtle paper grain via a radial cream gradient (radial-gradient from #FFF7EF to #F6E9D9) and a soft inset+drop shadow on the primary pill button. Accent treatment: a 3px coral-to-peach-to-coral gradient hairline pinned to the top edge of the band, pale-coral pill chips, rust text links that underline on hover, and a coral focus ring (2px #F0552B, 2px offset).\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#FBF4EC`\n- `#F4E9DB`\n- `#E7D9C7`\n- `#241A12`\n- `#62513F`\n- `#5C4D3C`\n- `#F0552B`\n- `#D6431D`\n- `#9A2F0D`\n- `#FCE2D6`\n- `#FFF7EF`\n- `#F6E9D9`\n\n## 3. Typography\n\n_REVIEW: no font families captured._\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- Accent is a warm coral #F0552B with a darker hover #D6431D, a deep rust #9A2F0D for links/eyebrows, and a pale coral wash #FCE2D6 for chips and icon tiles\n- Accent treatment: a 3px coral-to-peach-to-coral gradient hairline pinned to the top edge of the band, pale-coral pill chips, rust text links that underline on hover, and a coral focus ring (2px #F0552B, 2px offset)\n\n## 8. Voice & Brand\n\nA warm cream-paper mega footer with a coral hairline edge, Frau",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "tokens": {
+    "colors": [
+      "#FBF4EC",
+      "#F4E9DB",
+      "#E7D9C7",
+      "#241A12",
+      "#62513F",
+      "#5C4D3C",
+      "#F0552B",
+      "#D6431D",
+      "#9A2F0D",
+      "#FCE2D6"
+    ]
+  }
+}

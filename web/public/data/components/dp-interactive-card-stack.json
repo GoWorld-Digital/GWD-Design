@@ -1,0 +1,94 @@
+{
+  "id": "dp-interactive-card-stack",
+  "slug": "interactive-card-stack",
+  "aliases": [
+    "design-prompts/interactive-card-stack"
+  ],
+  "name": "Interactive Card Stack",
+  "shortDescription": "A premium, interactive card stack component with drag-to-back physics, random rotations, and smooth motion transitions. Features autoplay, mobile-optimized interactions, and highly…",
+  "description": "A premium, interactive card stack component with drag-to-back physics, random rotations, and smooth motion transitions. Features autoplay, mobile-optimized interactions, and highly customizable animation configurations.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/interactive-card-stack/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 64,
+  "visualScore": 3,
+  "deslopScore": 2,
+  "dependencies": [],
+  "tags": [
+    "Components",
+    "design-prompts",
+    "cc0",
+    "ui component"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/interactive-card-stack/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/interactive-card-stack/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "You are given a task to integrate an existing React component in the codebase\n\n~~~/README.md\n# InteractiveCardStack\n\nA premium, interactive card stack component for React. It features smooth drag physics, customizable animations, and automatic cycling. Perfect for showcases, galleries, or landing page features.\n\n## Features\n- 🖱️ **Drag-to-back physics**: Fluid interactions with Framer Motion.\n- 📱 **Mobile Optimized**: Custom handling for touch devices.\n- 🔄 **Autoplay**: Optional automatic card cycling with pause-on-hover.\n- 🎨 **Fully Customizable**: Control rotation, sensitivity, and spring physics.\n- 🌗 **Theme Aware**: Works seamlessly with light and dark modes.\n\n## Dependencies\n- `framer-motion`: ^11.0.0\n- `lucide-react`: ^0.454.0\n\n## Props\n\n| Prop | Type | Default | Description |\n|------|------|---------|-------------|\n| `cards` | `React.ReactNode[]` | `[]` | Array of React elements to display as cards. |\n| `randomRotation` | `boolean` | `false` | Apply slight random rotations to cards for a organic feel. |\n| `sensitivity` | `number` | `180` | Distance in pixels a card must be dragged to trigger send-to-back. |\n| `sendToBackOnClick` | `boolean` | `false` | Allow clicking a card to send it to the back. |\n| `autoplay` | `boolean` | `false` | Enable automatic cycling of cards. |\n| `autoplayDelay` | `number` | `3000` | Delay in ms between automatic transitions. |\n| `pauseOnHover` | `boolean` | `true` | Pause autoplay when user hovers over the stack. |\n| `animationConfig` | `object` | `{ stiffness: 260, damping: 20 }` | Framer Motion spring configuration. |\n| `mobileClickOnly` | `boolean` | `false` | Disable dragging on mobile; cards only cycle via click. |\n\n## Usage\n\n```tsx\nimport { InteractiveCardStack } from '@/sd-components/f7c18bb8-fe7d-4435-b722-c543df486128';\n\nfunction MyGallery() {\n  const items = [\n    <img src=\"/img1.jpg\" className=\"w-full h-full object-cover\" />,\n    <img src=\"/img2.jpg\" className=\"w-full h-full object-cover\" />,\n    <div className=\"bg-primary text-white p-8\">Custom Content</div>\n  ];\n\n  return (\n    <div className=\"w-80 h-[450px]\">\n      <InteractiveCardStack \n        cards={items} \n        randomRotation={true}\n        sendToBackOnClick={true}\n      />\n    </div>\n  );\n}\n```\n~~~\n\n~~~/src/App.tsx\nimport React, { useState } from 'react';\nimport { InteractiveCardStack } from './Component';\nimport { RefreshCcw } from 'lucide-react';\n\nconst IMAGES = [\n  \"https://images.unsplash.com/photo-1480074568708-e7b720bb3f09?q=80&w=500&auto=format\",\n  \"https://images.unsplash.com/photo-1449844908441-8829872d2607?q=80&w=500&auto=format\",\n  \"https://images.unsplash.com/photo-1452626212852-811d58933cae?q=80&w=500&auto=format\",\n  \"https://images.unsplash.com/photo-1572120360610-d971b9d7767c?q=80&w=500&auto=format\"\n];\n\nexport default function App() {\n  const [key, setKey] = useState(0);\n\n  const cardItems = IMAGES.map((src, i) => (\n    <div key={i} className=\"w-full h-full relative group\">\n      <img \n        src={src} \n        alt={`Showcase ${i + 1}`} \n        className=\"w-full h-full object-cover\"\n      />\n      <div className=\"absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300\" />\n    </div>\n  ));\n\n  return (\n    <div className=\"min-h-screen bg-[#F9F9F9] dark:bg-[#1A1A1B] flex flex-col items-center justify-center p-20\">\n      {/* Title as requested in style guide */}\n      <h2 className=\"text-xl font-medium mb-12 text-[#1A1A1B] dark:text-[#F9F9F9] tracking-tight\">\n        Interactive Card Stack\n      </h2>\n\n      <div className=\"relative group\">\n        {/* Subtle borderless container with soft shadow */}\n        <div className=\"w-[320px] h-[420px] rounded-[2rem] shadow-[0_40px_80px_rgba(0,0,0,0.08)] bg-transparent\">\n          <InteractiveCardStack \n            key={key}\n            cards={cardItems}\n            randomRotation={true}\n            sendToBackOnClick={true}\n            autoplay={false}\n            pauseOnHover={true}\n          />\n        </div>\n\n        {/* Reply/Reset button as requested */}\n        <button \n          onClick={() => setKey(prev => prev + 1)}\n          className=\"absolute -bottom-20 left-1/2 -translate-x-1/2 p-3 bg-white dark:bg-zinc-800 rounded-full shadow-lg border border-border/50 hover:scale-110 active:scale-95 transition-all duration-200 group/btn\"\n          aria-label=\"Reset Animation\"\n        >\n          <RefreshCcw className=\"w-5 h-5 text-primary group-hover/btn:rotate-180 transition-transform duration-500\" />\n        </button>\n      </div>\n\n      <p className=\"mt-32 text-sm text-muted-foreground font-normal opacity-50\">\n        Drag or click the top card to cycle\n      </p>\n    </div>\n  );\n}\n~~~\n\n~~~/package.json\n{\n  \"name\": \"@seedance/interactive-card-stack\",\n  \"description\": \"Premium interactive card stack with drag physics and autoplay\",\n  \"dependencies\": {\n    \"framer-motion\": \"^11.0.0\",\n    \"lucide-react\": \"^0.454.0\",\n    \"clsx\": \"^2.1.1\",\n    \"tailwind-merge\": \"^2.5.4\"\n  }\n}\n~\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-interactive-card-stack",
+    "name": "Interactive Card Stack",
+    "description": "A premium, interactive card stack component with drag-to-back physics, random rotations, and smooth motion transitions. Features autoplay, mobile-optimized interactions, and highly…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Interactive Card Stack\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`interactive-card-stack`, pinned `6c609069`)\n- **Category:** Components (mapped: `UI Components`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA premium, interactive card stack component with drag-to-back physics, random rotations, and smooth motion transitions. Features autoplay, mobile-optimized interactions, and highly customizable animation configurations.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#F9F9F9`, `#1A1A1B`\n- **Fonts:** `Reset Animation` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Interactive Card Stack\n\n> Category: Components  ·  Industry: General\n> Auto-scaffolded from prompt [`interactive-card-stack`](../../prompts/interactive-card-stack/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nA premium, interactive card stack component with drag-to-back physics, random rotations, and smooth motion transitions. Features autoplay, mobile-optimized interactions, and highly customizable animation configurations.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#F9F9F9`\n- `#1A1A1B`\n\n## 3. Typography\n\n- `Reset Animation`\n- `Premium interactive card stack with drag physics and autoplay`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- - 🖱️ **Drag-to-back physics**: Fluid interactions with Framer Motion\n- - 🔄 **Autoplay**: Optional automatic card cycling with pause-on-hover\n- - `framer-motion`: ^11\n- | `autoplayDelay` | `number` | `3000` | Delay in ms between automatic transitions\n- | `animationConfig` | `object` | `{ stiffness: 260, damping: 20 }` | Framer Motion spring configuration\n\n## 8. Voice & Brand\n\nA premium, interactive card stack component with drag-to-back physics, random rotations, and smooth motion transitions. Features autoplay, mobile-optimized interactions, and highly customizable animation configurations.\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "tokens": {
+    "colors": [
+      "#F9F9F9",
+      "#1A1A1B"
+    ],
+    "fonts": [
+      "Reset Animation"
+    ]
+  }
+}

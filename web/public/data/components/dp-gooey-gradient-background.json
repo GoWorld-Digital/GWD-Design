@@ -1,0 +1,94 @@
+{
+  "id": "dp-gooey-gradient-background",
+  "slug": "gooey-gradient-background",
+  "aliases": [
+    "design-prompts/gooey-gradient-background"
+  ],
+  "name": "Gooey Gradient Background",
+  "shortDescription": "A mesmerizing, interactive gooey liquid gradient background with animated blobs and mouse-following effect. Perfect for immersive landing pages.",
+  "description": "A mesmerizing, interactive gooey liquid gradient background with animated blobs and mouse-following effect. Perfect for immersive landing pages.",
+  "section": "backgrounds",
+  "sections": [
+    "backgrounds",
+    "components"
+  ],
+  "category": "Backgrounds",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/gooey-gradient-background/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 74,
+  "visualScore": 7,
+  "deslopScore": 2,
+  "dependencies": [],
+  "tags": [
+    "Animations & Backgrounds",
+    "design-prompts",
+    "cc0",
+    "animation",
+    "background"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/gooey-gradient-background/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/gooey-gradient-background/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Here is a reference implementation of a Gooey Gradient Background\n\n~~~/README.md\n# Gooey Gradient Background\n\nA mesmerizing, interactive gooey liquid gradient background with animated blobs and mouse-following effect. This component creates an immersive visual experience using SVG filters and CSS animations.\n\n## Features\n\n- 🎨 **Liquid \"Gooey\" Effect**: Uses SVG `feColorMatrix` and `feGaussianBlur` filters to create merging blob effects.\n- 🖱️ **Interactive**: Includes a mouse-following gradient blob that interacts with the background.\n- 🌈 **Vibrant Gradients**: Complex, multi-layered gradient animations.\n- 🚀 **Performance Optimized**: Uses CSS transforms and `requestAnimationFrame` for smooth rendering.\n- 📱 **Responsive**: Adapts to container size.\n\n## Usage\n\n```tsx\nimport { GooeyGradientBackground } from '@/sd-components/942b8e8e-129e-4697-b695-3b1397a42949';\n\nexport default function HeroSection() {\n  return (\n    <div className=\"h-screen w-full\">\n      <GooeyGradientBackground>\n        <div className=\"flex items-center justify-center h-full\">\n          <h1 className=\"text-white text-6xl font-bold\">Welcome</h1>\n        </div>\n      </GooeyGradientBackground>\n    </div>\n  );\n}\n```\n\n## Props\n\n| Prop | Type | Default | Description |\n|------|------|---------|-------------|\n| `children` | `ReactNode` | `undefined` | Content to render on top of the background |\n| `className` | `string` | `''` | Additional classes for the container |\n\n## Implementation Details\n\nThe component uses a combination of:\n1. **CSS Keyframes**: For independent movement of 5 distinct gradient blobs.\n2. **SVG Filters**: A hidden SVG provides the `#goo` filter reference used by the container.\n3. **React Ref & JS**: Handles the mouse interaction logic to update the `transform` of the interactive blob without triggering React re-renders.\n~~~\n\n~~~/src/App.tsx\nimport React from 'react';\nimport { GooeyGradientBackground } from './Component';\n\nexport default function App() {\n  return (\n    <div className=\"w-full h-screen\">\n      <GooeyGradientBackground>\n        <div className=\"flex flex-col items-center justify-center w-full h-full text-white/90\">\n          <h1 className=\"text-[96px] leading-none font-light select-none tracking-wide drop-shadow-sm\" style={{ fontFamily: 'Dongle, sans-serif' }}>\n            Bubbles\n          </h1>\n          <p className=\"text-2xl mt-4 font-light opacity-80 max-w-md text-center px-4\" style={{ fontFamily: 'Dongle, sans-serif' }}>\n            Move your mouse to interact with the gradient field.\n          </p>\n          \n          <div className=\"mt-12 flex gap-4\">\n             <button className=\"px-8 py-3 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-xl hover:bg-white/20 transition-all cursor-pointer\" style={{ fontFamily: 'Dongle, sans-serif' }}>\n                Get Started\n             </button>\n             <button className=\"px-8 py-3 bg-transparent border border-white/20 rounded-full text-xl hover:bg-white/5 transition-all cursor-pointer\" style={{ fontFamily: 'Dongle, sans-serif' }}>\n                Learn More\n             </button>\n          </div>\n        </div>\n      </GooeyGradientBackground>\n    </div>\n  );\n}\n~~~\n\n~~~/package.json\n{\n  \"name\": \"gooey-gradient-background\",\n  \"description\": \"A mesmerizing, interactive gooey liquid gradient background with animated blobs\",\n  \"dependencies\": {\n    \"react\": \"^18.2.0\",\n    \"react-dom\": \"^18.2.0\",\n    \"lucide-react\": \"^0.344.0\"\n  }\n}\n~~~\n\n~~~/src/Component.css\n.gooey-wrapper {\n  /* Using the specific colors from the design */\n  --color-bg1: rgb(108, 0, 162);\n  --color-bg2: rgb(0, 17, 82);\n  --color1: 18, 113, 255;\n  --color2: 221, 74, 255;\n  --color3: 100, 220, 255;\n  --color4: 200, 50, 50;\n  --color5: 180, 180, 50;\n  --color-interactive: 140, 100, 255;\n  --circle-size: 80%;\n  --blending: hard-light;\n  \n  font-family: 'Dongle', sans-serif;\n  width: 100%;\n  height: 100%;\n  position: relative;\n  overflow: hidden;\n}\n\n@keyframes moveInCircle {\n  0% { transform: rotate(0deg); }\n  50% { transform: rotate(180deg); }\n  100% { transform: rotate(360deg); }\n}\n\n@keyframes moveVertical {\n  0% { transform: translateY(-50%); }\n  50% { transform: translateY(50%); }\n  100% { transform: translateY(-50%); }\n}\n\n@keyframes moveHorizontal {\n  0% { transform: translateX(-50%) translateY(-10%); }\n  50% { transform: translateX(50%) translateY(10%); }\n  100% { transform: translateX(-50%) translateY(-10%); }\n}\n\n.gradient-bg {\n  width: 100%;\n  height: 100%;\n  position: absolute;\n  overflow: hidden;\n  background: linear-gradient(40deg, var(--color-bg1), var(--color-bg2));\n  top: 0;\n  left: 0;\n  z-index: 0;\n}\n\n.gradient-bg svg {\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 0;\n  height: 0;\n}\n\n.gradients-container {\n  filter: url(#goo) blur(40px);\n  width: 100%;\n  height: 100%;\n}\n\n.g1 {\n  position: absolute;\n  background: radial-gradient(circle at center, rgba(var(--color1), 0.8) 0, rgba(var(--color1), 0) 50%) no-repeat;\n  mix-blend-mode: var(--blending);\n  width: var(--c\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-gooey-gradient-background",
+    "name": "Gooey Gradient Background",
+    "description": "A mesmerizing, interactive gooey liquid gradient background with animated blobs and mouse-following effect. Perfect for immersive landing pages.",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Gooey Gradient Background\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`gooey-gradient-background`, pinned `6c609069`)\n- **Category:** Animations & Backgrounds (mapped: `Backgrounds`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA mesmerizing, interactive gooey liquid gradient background with animated blobs and mouse-following effect. Perfect for immersive landing pages.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** None extracted\n- **Fonts:** `Gooey`, `Dongle`, `SourceGraphic` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Gooey Gradient Background\n\n> Category: Animations & Backgrounds  ·  Industry: General\n> Auto-scaffolded from prompt [`gooey-gradient-background`](../../prompts/gooey-gradient-background/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nA mesmerizing, interactive gooey liquid gradient background with animated blobs and mouse-following effect. Perfect for immersive landing pages.\n\n## 2. Color Palette & Roles\n\n_No colors captured from the source prompt._\n\n## 3. Typography\n\n- `Gooey`\n- `Dongle`\n- `SourceGraphic`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- <button className=\"px-8 py-3 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-xl hover:bg-white/20 transition-all cursor-pointer\" style={{ fontFamily: 'Dongle, sans-serif' }}>\n- <button className=\"px-8 py-3 bg-transparent border border-white/20 rounded-full text-xl hover:bg-white/5 transition-all cursor-pointer\" style={{ fontFamily: 'Dongle, sans-serif' }}>\n- animation: moveVertical 30s ease infinite;\n- animation: moveHorizontal 40s ease infinite;\n- animation: moveInCircle 20s ease infinite;\n\n## 8. Voice & Brand\n\nA mesmerizing, interactive gooey liquid gradient background with animated blobs and mouse-following effect. Perfect for immersive landing pages.\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "tokens": {
+    "fonts": [
+      "Gooey",
+      "Dongle",
+      "SourceGraphic"
+    ]
+  }
+}

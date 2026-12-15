@@ -1,0 +1,93 @@
+{
+  "id": "dp-ghost-cursor",
+  "slug": "ghost-cursor",
+  "aliases": [
+    "design-prompts/ghost-cursor"
+  ],
+  "name": "Ghost Cursor",
+  "shortDescription": "A fluid, smoky cursor trail effect using Three.js shader materials and post-processing bloom.",
+  "description": "A fluid, smoky cursor trail effect using Three.js shader materials and post-processing bloom.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ghost-cursor/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 71,
+  "visualScore": 4,
+  "deslopScore": 2,
+  "dependencies": [],
+  "tags": [
+    "Components",
+    "design-prompts",
+    "cc0",
+    "animation",
+    "background"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/ghost-cursor/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/ghost-cursor/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "You are given a task to integrate an existing React component in the codebase\n\n~~~/README.md\n# GhostCursor\n\nA fluid, smoky cursor trail effect using Three.js shader materials and post-processing bloom. This component adds a cinematic, ghostly trail that follows the cursor with organic movement.\n\n## Usage\n\n```tsx\nimport { GhostCursor } from '@/sd-components/72b3d7f3-3ac5-4819-9e63-117cebf79200';\n\nconst MyComponent = () => {\n  return (\n    <div style={{ position: 'relative', width: '100%', height: '500px' }}>\n      {/* Content here */}\n      \n      <GhostCursor \n        color=\"#B19EEF\"\n        trailLength={20}\n      />\n    </div>\n  );\n};\n```\n\n**Note**: The parent container should have `position: relative` or similar positioning context, as the GhostCursor uses `absolute inset-0`.\n\n## Props\n\n| Prop | Type | Default | Description |\n|------|------|---------|-------------|\n| `color` | `string` | `'#B19EEF'` | Base color of the trail |\n| `brightness` | `number` | `1` | Brightness multiplier |\n| `trailLength` | `number` | `50` | Length of the motion trail (number of previous positions) |\n| `inertia` | `number` | `0.5` | Movement inertia (0-1), higher means more lag/fluidity |\n| `bloomStrength` | `number` | `0.1` | Intensity of the glow effect |\n| `bloomRadius` | `number` | `1.0` | Radius of the bloom blur |\n| `bloomThreshold` | `number` | `0.025` | Brightness threshold for bloom |\n| `grainIntensity` | `number` | `0.05` | Film grain intensity (0-1) |\n| `edgeIntensity` | `number` | `0` | Edge accentuation intensity |\n| `mixBlendMode` | `CSSProperties['mixBlendMode']` | `'screen'` | CSS blend mode for the canvas |\n| `fadeDelayMs` | `number` | `1000` (desktop) | Delay before trail fades out when idle |\n| `fadeDurationMs` | `number` | `1500` (desktop) | Duration of fade out animation |\n| `zIndex` | `number` | `10` | CSS z-index of the canvas |\n| `className` | `string` | `undefined` | Additional CSS classes |\n\n## Dependencies\n\n- `three`: Required for WebGL rendering\n~~~\n\n~~~/src/App.tsx\nimport React from 'react';\nimport { GhostCursor } from './Component';\n\nconst App = () => {\n  return (\n    <div style={{ \n      position: 'relative', \n      minHeight: '100vh', \n      backgroundColor: '#111', \n      color: '#fff',\n      display: 'flex',\n      flexDirection: 'column',\n      justifyContent: 'center',\n      alignItems: 'center',\n      overflow: 'hidden'\n    }}>\n      <div className=\"z-20 text-center pointer-events-none select-none\">\n        <h1 className=\"text-4xl md:text-6xl font-bold mb-4 tracking-tighter\">Ghost Cursor</h1>\n        <p className=\"text-gray-400 text-lg\">Move your cursor to see the effect</p>\n      </div>\n\n      <GhostCursor\n        // Visuals\n        color=\"#B19EEF\"\n        brightness={1.2}\n        edgeIntensity={0}\n        // Trail and motion\n        trailLength={20}\n        inertia={0.4}\n        // Post-processing\n        grainIntensity={0.05}\n        bloomStrength={0.5}\n        bloomRadius={0.7}\n        bloomThreshold={0}\n        // Fade-out behavior\n        fadeDelayMs={200}\n        fadeDurationMs={1000}\n      />\n      \n      {/* Background decoration */}\n      <div className=\"absolute inset-0 z-0 bg-gradient-to-tr from-purple-900/10 to-blue-900/10\" />\n    </div>\n  );\n};\n\nexport default App;\n~~~\n\n~~~/package.json\n{\n  \"name\": \"ghost-cursor\",\n  \"version\": \"1.0.0\",\n  \"description\": \"A fluid, smoky cursor trail effect using Three.js\",\n  \"main\": \"src/Component.tsx\",\n  \"dependencies\": {\n    \"react\": \"^18.0.0\",\n    \"react-dom\": \"^18.0.0\",\n    \"three\": \"^0.160.0\",\n    \"@types/three\": \"^0.160.0\"\n  }\n}\n~~~\n\n~~~/src/Component.tsx\nimport React, { useEffect, useMemo, useRef } from 'react';\nimport * as THREE from 'three';\nimport { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';\nimport { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';\nimport { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';\nimport { ShaderPass } from 'three/examples/jsm/postprocessing/ShaderPass.js';\n\ntype GhostCursorProps = {\n  className?: string;\n  style?: React.CSSProperties;\n  trailLength?: number;\n  inertia?: number;\n  grainIntensity?: number;\n  bloomStrength?: number;\n  bloomRadius?: number;\n  bloomThreshold?: number;\n  brightness?: number;\n  color?: string;\n  mixBlendMode?: React.CSSProperties['mixBlendMode'];\n  edgeIntensity?: number;\n  maxDevicePixelRatio?: number;\n  targetPixels?: number;\n  fadeDelayMs?: number;\n  fadeDurationMs?: number;\n  zIndex?: number;\n};\n\n/**\n * GhostCursor component creates a fluid, smoky cursor trail effect using Three.js.\n * It uses custom shaders for the fluid simulation and post-processing for bloom/grain.\n */\nexport const GhostCursor: React.FC<GhostCursorProps> = ({\n  className,\n  style,\n  trailLength = 50,\n  inertia = 0.5,\n  grainIntensity = 0.05,\n  bloomStrength = 0.1,\n  bloomRadius = 1.0,\n  bloomThreshold = 0.025,\n  brightness = 1,\n  color = '#B19EEF',\n  mixBlendMode = 'screen',\n  edgeIntensity = 0,\n  maxDevicePixelRatio = 0.5,\n  ta\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-ghost-cursor",
+    "name": "Ghost Cursor",
+    "description": "A fluid, smoky cursor trail effect using Three.js shader materials and post-processing bloom.",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Ghost Cursor\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`ghost-cursor`, pinned `6c609069`)\n- **Category:** Components (mapped: `UI Components`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA fluid, smoky cursor trail effect using Three.js shader materials and post-processing bloom.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#B19EEF`, `#111`, `#fff`\n- **Fonts:** None extracted (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Ghost Cursor\n\n> Category: Components  ·  Industry: General\n> Auto-scaffolded from prompt [`ghost-cursor`](../../prompts/ghost-cursor/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nA fluid, smoky cursor trail effect using Three.js shader materials and post-processing bloom.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#B19EEF`\n- `#111`\n- `#fff`\n\n## 3. Typography\n\n_REVIEW: no font families captured._\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- | `trailLength` | `number` | `50` | Length of the motion trail (number of previous positions) |\n- | `fadeDurationMs` | `number` | `1500` (desktop) | Duration of fade out animation |\n- // Trail and motion\n\n## 8. Voice & Brand\n\nA fluid, smoky cursor trail effect using Three.js shader materials and post-processing bloom.\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "tokens": {
+    "colors": [
+      "#B19EEF",
+      "#111",
+      "#fff"
+    ]
+  }
+}

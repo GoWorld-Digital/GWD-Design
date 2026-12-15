@@ -1,0 +1,103 @@
+{
+  "id": "page-type-portfolios",
+  "slug": "page-type-portfolios",
+  "aliases": [
+    "page-types/portfolios"
+  ],
+  "name": "Page Type Blueprint — Portfolios",
+  "shortDescription": "CC0 structural page-type blueprint aggregated from 5 design-prompts specs (12 common sections).",
+  "description": "Style-agnostic structural page-type specification for Portfolios, derived from pinned submodule sources/design-prompts/page-types/portfolios/README.md (aggregated from 5 prompts). Pair with any GWD DesignSystemEntry to synthesize consistent sections and components.",
+  "section": "blocks",
+  "sections": [
+    "blocks",
+    "ai-design"
+  ],
+  "category": "Product showcases",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind",
+    "react"
+  ],
+  "source": "design-prompts/page-types/portfolios",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/page-types/portfolios",
+  "license": "CC0-1.0 / MIT",
+  "licenseStatus": "CC0-1.0 prompt structure / MIT repository docs from pinned design-prompts@6c609069",
+  "commercialUse": "cleared",
+  "status": "APPROVED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 65,
+  "visualScore": 8.5,
+  "deslopScore": 9,
+  "dependencies": [],
+  "tags": [
+    "page-type",
+    "blueprint",
+    "portfolios",
+    "cc0",
+    "architecture",
+    "footer",
+    "sticky-nav",
+    "hero",
+    "navigation"
+  ],
+  "install": {
+    "command": "# Structural blueprint — pair sources/design-prompts/page-types/portfolios/README.md with a GWD Design System",
+    "imports": "// Source: sources/design-prompts/page-types/portfolios/README.md",
+    "configuration": "Bind tokens from catalog/design-systems/gwd-core-dark.json (or any DesignSystemEntry).",
+    "usage": "// Sections: Footer, Sticky nav, Hero, Navigation, Hero Section, Portfolio Grid",
+    "requirements": [
+      "Combine with a cleared DesignSystemEntry and GWD craft rules"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Build a Portfolios interface combining a selected GWD DesignSystemEntry with this CC0 structural blueprint. Recommended sections: Footer, Sticky nav, Hero, Navigation, Hero Section, Portfolio Grid, Featured Asymmetric Section, Capabilities Section. Common components: Hover Reveal Viewport, Ambient Background Orbs, Mix-Blend Navigation, Frosted-glass surface system (.glass / .glass-deep), Pastel mesh-gradient canvas (.mesh / .mesh-band), Fanned, overlapping translucent UI cards (hero), Dark accent card on glass (.btn-dark / near-black ink #15161b), Strict 12-column grid system (.grid-12). Enforce WCAG 2.2 AA contrast, keyboard operability, reduced-motion fallbacks, and responsive 375/768/1440px grids.",
+  "aiContext": {
+    "id": "page-type-portfolios",
+    "name": "Page Type Blueprint — Portfolios",
+    "description": "Style-agnostic page architecture for Portfolios aggregated from 5 prompts.",
+    "source": "design-prompts/page-types/portfolios",
+    "license": "CC0-1.0 / MIT",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind",
+      "react"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Pair with any DesignSystemEntry to generate a Portfolios page.",
+    "limitations": [
+      "Structural blueprint only; bring component implementations and design tokens"
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD craft-accessibility-baseline when implementing sections."
+    },
+    "responsiveBehaviour": "Stack columns gracefully at 375px, 2-column at 768px, full layout at 1440px.",
+    "relatedIds": [
+      "gwd-hero-lab",
+      "gwd-features-bento",
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# Page type — Portfolios\n\n> Structure axis. Style-agnostic: pair with any [system](../../systems/) to render.\n> Aggregated from 5 prompts in this repo.\n\n## What this page type is\n\nA reusable Portfolios generator. Bring a design system (colors, type, motion) and this\nskill supplies the structure — sections, layout, and the components users expect.\n\n## Common sections\n\n- Footer  _(in 3 prompts)_\n- Sticky nav  _(in 2 prompts)_\n- Hero  _(in 2 prompts)_\n- Navigation  _(in 1 prompts)_\n- Hero Section  _(in 1 prompts)_\n- Portfolio Grid  _(in 1 prompts)_\n- Featured Asymmetric Section  _(in 1 prompts)_\n- Capabilities Section  _(in 1 prompts)_\n- Testimonial Carousel  _(in 1 prompts)_\n- Floating glass sticky nav  _(in 1 prompts)_\n- Hero (centered, pastel)  _(in 1 prompts)_\n- Fanned floating glass cards  _(in 1 prompts)_\n\n## Common components\n\n- Hover Reveal Viewport  _(in 1 prompts)_\n- Ambient Background Orbs  _(in 1 prompts)_\n- Mix-Blend Navigation  _(in 1 prompts)_\n- Frosted-glass surface system (.glass / .glass-deep)  _(in 1 prompts)_\n- Pastel mesh-gradient canvas (.mesh / .mesh-band)  _(in 1 prompts)_\n- Fanned, overlapping translucent UI cards (hero)  _(in 1 prompts)_\n- Dark accent card on glass (.btn-dark / near-black ink #15161b)  _(in 1 prompts)_\n- Strict 12-column grid system (.grid-12)  _(in 1 prompts)_\n- Mono micro-label index system (.label)  _(in 1 prompts)_\n- Hairline + 2px-cobalt rule system  _(in 1 prompts)_\n- Inverted auto-scroll marquee strip  _(in 1 prompts)_\n- Indexed work list with hover-cobalt + nudging arrow  _(in 1 prompts)_\n- Inverted cobalt service card  _(in 1 prompts)_\n- Giant display headline with italic serif script accent  _(in 1 prompts)_\n- Brass-hairline grid system + brass-line divider  _(in 1 prompts)_\n\n## Example — render in a chosen style\n\n```text\nBuild a Portfolio using the \"<system-id>\" design system\n(see systems/<system-id>/DESIGN.md). Include the common sections above.\n```\n\n## Reference prompts (best-designed first)\n\n- [Loam — Warm Earthy Organic Agency Website](../../prompts/loam-warm-earthy-organic-agency-website/) · design 9/10 · 2,390 runs\n- [Verdance — Agency Website Design Studio (Dark Emerald)](../../prompts/verdance-agency-website-design-studio-dark-emerald/) · design 9/10 · 1,997 runs\n- [Prism — Frosted-Glass Pastel Agency Studio](../../prompts/prism-frosted-glass-pastel-agency-studio/) · design 8/10 · 2,478 runs\n- [Swiss Grid Agency Layout](../../prompts/swiss-grid-agency-layout/) · design 8/10 · 2,378 runs\n- [Bold Editorial Design Style](../../prompts/bold-editorial-design-style/) · design 8/10 · 1,660 runs\n",
+  "relatedIds": [
+    "gwd-hero-lab",
+    "gwd-features-bento",
+    "craft-anti-ai-slop"
+  ],
+  "tokens": {
+    "colors": [
+      "#090a0d",
+      "#111318",
+      "#93c5fd"
+    ]
+  }
+}

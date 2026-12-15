@@ -1,0 +1,103 @@
+{
+  "id": "page-type-pricing-pages",
+  "slug": "page-type-pricing-pages",
+  "aliases": [
+    "page-types/pricing-pages"
+  ],
+  "name": "Page Type Blueprint — Pricing Pages",
+  "shortDescription": "CC0 structural page-type blueprint aggregated from 12 design-prompts specs (12 common sections).",
+  "description": "Style-agnostic structural page-type specification for Pricing Pages, derived from pinned submodule sources/design-prompts/page-types/pricing-pages/README.md (aggregated from 12 prompts). Pair with any GWD DesignSystemEntry to synthesize consistent sections and components.",
+  "section": "blocks",
+  "sections": [
+    "blocks",
+    "ai-design"
+  ],
+  "category": "Pricing",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind",
+    "react"
+  ],
+  "source": "design-prompts/page-types/pricing-pages",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/page-types/pricing-pages",
+  "license": "CC0-1.0 / MIT",
+  "licenseStatus": "CC0-1.0 prompt structure / MIT repository docs from pinned design-prompts@6c609069",
+  "commercialUse": "cleared",
+  "status": "APPROVED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 79,
+  "visualScore": 8.5,
+  "deslopScore": 9,
+  "dependencies": [],
+  "tags": [
+    "page-type",
+    "blueprint",
+    "pricing-pages",
+    "cc0",
+    "architecture",
+    "footer",
+    "faq-accordion",
+    "hero-/-headline",
+    "sticky-nav"
+  ],
+  "install": {
+    "command": "# Structural blueprint — pair sources/design-prompts/page-types/pricing-pages/README.md with a GWD Design System",
+    "imports": "// Source: sources/design-prompts/page-types/pricing-pages/README.md",
+    "configuration": "Bind tokens from catalog/design-systems/gwd-core-dark.json (or any DesignSystemEntry).",
+    "usage": "// Sections: Footer, FAQ accordion, Hero / headline, Sticky nav, Sticky top nav, CTA band",
+    "requirements": [
+      "Combine with a cleared DesignSystemEntry and GWD craft rules"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Build a Pricing Pages interface combining a selected GWD DesignSystemEntry with this CC0 structural blueprint. Recommended sections: Footer, FAQ accordion, Hero / headline, Sticky nav, Sticky top nav, CTA band, FAQ, Hero headline. Common components: Highlighted 'Most popular' plan card, Feature checklist rows, Hairline 12-column grid system, Square logo mark, Embedded canvas / app mock, Hover-invert feature cells, Variant mini-artboard grid, Inverted Pro pricing card. Enforce WCAG 2.2 AA contrast, keyboard operability, reduced-motion fallbacks, and responsive 375/768/1440px grids.",
+  "aiContext": {
+    "id": "page-type-pricing-pages",
+    "name": "Page Type Blueprint — Pricing Pages",
+    "description": "Style-agnostic page architecture for Pricing Pages aggregated from 12 prompts.",
+    "source": "design-prompts/page-types/pricing-pages",
+    "license": "CC0-1.0 / MIT",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind",
+      "react"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Pair with any DesignSystemEntry to generate a Pricing Pages page.",
+    "limitations": [
+      "Structural blueprint only; bring component implementations and design tokens"
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD craft-accessibility-baseline when implementing sections."
+    },
+    "responsiveBehaviour": "Stack columns gracefully at 375px, 2-column at 768px, full layout at 1440px.",
+    "relatedIds": [
+      "gwd-hero-lab",
+      "gwd-features-bento",
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# Page type — Pricing Pages\n\n> Structure axis. Style-agnostic: pair with any [system](../../systems/) to render.\n> Aggregated from 12 prompts in this repo.\n\n## What this page type is\n\nA reusable Pricing Pages generator. Bring a design system (colors, type, motion) and this\nskill supplies the structure — sections, layout, and the components users expect.\n\n## Common sections\n\n- Footer  _(in 8 prompts)_\n- FAQ accordion  _(in 7 prompts)_\n- Hero / headline  _(in 6 prompts)_\n- Sticky nav  _(in 5 prompts)_\n- Sticky top nav  _(in 5 prompts)_\n- CTA band  _(in 3 prompts)_\n- FAQ  _(in 3 prompts)_\n- Hero headline  _(in 2 prompts)_\n- Comparison table  _(in 2 prompts)_\n- Billing toggle  _(in 2 prompts)_\n- Hero  _(in 1 prompts)_\n- Embedded canvas product mock  _(in 1 prompts)_\n\n## Common components\n\n- Highlighted 'Most popular' plan card  _(in 2 prompts)_\n- Feature checklist rows  _(in 2 prompts)_\n- Hairline 12-column grid system  _(in 1 prompts)_\n- Square logo mark  _(in 1 prompts)_\n- Embedded canvas / app mock  _(in 1 prompts)_\n- Hover-invert feature cells  _(in 1 prompts)_\n- Variant mini-artboard grid  _(in 1 prompts)_\n- Inverted Pro pricing card  _(in 1 prompts)_\n- Segmented Annual/Monthly toggle  _(in 1 prompts)_\n- Interactive ROI / savings calculator  _(in 1 prompts)_\n- Monthly / Annual billing toggle  _(in 1 prompts)_\n- Highlighted 'Most Popular' Pro card  _(in 1 prompts)_\n- Custom mint range slider  _(in 1 prompts)_\n- Feature comparison table with Pro column highlight  _(in 1 prompts)_\n- Monthly/Annual billing toggle with live price swap  _(in 1 prompts)_\n\n## Example — render in a chosen style\n\n```text\nBuild a Pricing Page using the \"<system-id>\" design system\n(see systems/<system-id>/DESIGN.md). Include the common sections above.\n```\n\n## Reference prompts (best-designed first)\n\n- [Champagne Noir Paywall](../../prompts/champagne-noir-paywall-65a2fd/) · design 9/10 · 2,397 runs\n- [Midnight Navy Fintech Pricing](../../prompts/midnight-navy-fintech-pricing-656a6d/) · design 9/10 · 2,366 runs\n- [Gridwright — Design the web, type the prompt (Swiss Grid / Signal Red)](../../prompts/gridwright-design-the-web-type-the-prompt-swiss-grid-signal-red/) · design 8/10 · 2,498 runs\n- [Slate ROI-Calculator Pricing](../../prompts/slate-roi-calculator-pricing/) · design 8/10 · 2,481 runs\n- [Electric-Lime Single-Plan SaaS Pricing](../../prompts/electric-lime-single-plan-saas-pricing/) · design 8/10 · 2,462 runs\n- [Electric-Blue Studio Pricing](../../prompts/electric-blue-studio-pricing-188a8f/) · design 8/10 · 2,458 runs\n- [Electric Dark Usage-Based Pricing Calculator](../../prompts/electric-dark-usage-based-pricing-calculator-20e556/) · design 8/10 · 2,451 runs\n- [Editorial Cream + Ink Two-Path SaaS Pricing](../../prompts/editorial-cream-ink-two-path-saas-pricing-3dee65/) · design 7/10 · 2,466 runs\n- [Cream & Sky Playful SaaS Pricing](../../prompts/cream-and-sky-playful-saas-pricing/) · design 7/10 · 2,415 runs\n- [Emerald 4-Tier SaaS Pricing Table](../../prompts/emerald-4-tier-saas-pricing-table/) · design 6/10 · 2,447 runs\n- [Editorial Crimson Dev-Tool Pricing](../../prompts/editorial-crimson-dev-tool-pricing/) · design 6/10 · 2,413 runs\n- [Editorial Violet SaaS Pricing Matrix](../../prompts/editorial-violet-saas-pricing-matrix/) · design 5/10 · 2,385 runs\n",
+  "relatedIds": [
+    "gwd-hero-lab",
+    "gwd-features-bento",
+    "craft-anti-ai-slop"
+  ],
+  "tokens": {
+    "colors": [
+      "#090a0d",
+      "#111318",
+      "#93c5fd"
+    ]
+  }
+}

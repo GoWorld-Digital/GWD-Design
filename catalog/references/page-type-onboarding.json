@@ -1,0 +1,103 @@
+{
+  "id": "page-type-onboarding",
+  "slug": "page-type-onboarding",
+  "aliases": [
+    "page-types/onboarding"
+  ],
+  "name": "Page Type Blueprint — Onboarding",
+  "shortDescription": "CC0 structural page-type blueprint aggregated from 8 design-prompts specs (12 common sections).",
+  "description": "Style-agnostic structural page-type specification for Onboarding, derived from pinned submodule sources/design-prompts/page-types/onboarding/README.md (aggregated from 8 prompts). Pair with any GWD DesignSystemEntry to synthesize consistent sections and components.",
+  "section": "blocks",
+  "sections": [
+    "blocks",
+    "ai-design"
+  ],
+  "category": "Landing page sections",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind",
+    "react"
+  ],
+  "source": "design-prompts/page-types/onboarding",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/page-types/onboarding",
+  "license": "CC0-1.0 / MIT",
+  "licenseStatus": "CC0-1.0 prompt structure / MIT repository docs from pinned design-prompts@6c609069",
+  "commercialUse": "cleared",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 71,
+  "visualScore": 7.5,
+  "deslopScore": 9,
+  "dependencies": [],
+  "tags": [
+    "page-type",
+    "blueprint",
+    "onboarding",
+    "cc0",
+    "architecture",
+    "header",
+    "product-shell",
+    "onboarding-hero",
+    "selection-grid"
+  ],
+  "install": {
+    "command": "# Structural blueprint — pair sources/design-prompts/page-types/onboarding/README.md with a GWD Design System",
+    "imports": "// Source: sources/design-prompts/page-types/onboarding/README.md",
+    "configuration": "Bind tokens from catalog/design-systems/gwd-core-dark.json (or any DesignSystemEntry).",
+    "usage": "// Sections: Header, Product Shell, Onboarding Hero, Selection Grid, Editorial Explanation, Interface Preview",
+    "requirements": [
+      "Combine with a cleared DesignSystemEntry and GWD craft rules"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Build a Onboarding interface combining a selected GWD DesignSystemEntry with this CC0 structural blueprint. Recommended sections: Header, Product Shell, Onboarding Hero, Selection Grid, Editorial Explanation, Interface Preview, Personalization & CTA, Sticky frosted-glass nav. Common components: Interactive Mode Card, Density Toggle, Custom Decision Radio, Technical Architecture Details, Inline State Stream, Intervention Threshold Slider, DNA Segmented Controls, Signal CTA Button. Enforce WCAG 2.2 AA contrast, keyboard operability, reduced-motion fallbacks, and responsive 375/768/1440px grids.",
+  "aiContext": {
+    "id": "page-type-onboarding",
+    "name": "Page Type Blueprint — Onboarding",
+    "description": "Style-agnostic page architecture for Onboarding aggregated from 8 prompts.",
+    "source": "design-prompts/page-types/onboarding",
+    "license": "CC0-1.0 / MIT",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind",
+      "react"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Pair with any DesignSystemEntry to generate a Onboarding page.",
+    "limitations": [
+      "Structural blueprint only; bring component implementations and design tokens"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD craft-accessibility-baseline when implementing sections."
+    },
+    "responsiveBehaviour": "Stack columns gracefully at 375px, 2-column at 768px, full layout at 1440px.",
+    "relatedIds": [
+      "gwd-hero-lab",
+      "gwd-features-bento",
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# Page type — Onboarding\n\n> Structure axis. Style-agnostic: pair with any [system](../../systems/) to render.\n> Aggregated from 8 prompts in this repo.\n\n## What this page type is\n\nA reusable Onboarding generator. Bring a design system (colors, type, motion) and this\nskill supplies the structure — sections, layout, and the components users expect.\n\n## Common sections\n\n- Header  _(in 2 prompts)_\n- Product Shell  _(in 1 prompts)_\n- Onboarding Hero  _(in 1 prompts)_\n- Selection Grid  _(in 1 prompts)_\n- Editorial Explanation  _(in 1 prompts)_\n- Interface Preview  _(in 1 prompts)_\n- Personalization & CTA  _(in 1 prompts)_\n- Sticky frosted-glass nav  _(in 1 prompts)_\n- Hero / showcase band (the confetti field + dialog)  _(in 1 prompts)_\n- The success dialog card (the centerpiece)  _(in 1 prompts)_\n- Pattern library card grid  _(in 1 prompts)_\n- Starter-kit split band + stacked mini dialog  _(in 1 prompts)_\n\n## Common components\n\n- Interactive Mode Card  _(in 1 prompts)_\n- Density Toggle  _(in 1 prompts)_\n- Custom Decision Radio  _(in 1 prompts)_\n- Technical Architecture Details  _(in 1 prompts)_\n- Inline State Stream  _(in 1 prompts)_\n- Intervention Threshold Slider  _(in 1 prompts)_\n- DNA Segmented Controls  _(in 1 prompts)_\n- Signal CTA Button  _(in 1 prompts)_\n- Capabilities Matrix Card  _(in 1 prompts)_\n- Orbital Intelligence Dial  _(in 1 prompts)_\n- Live Echo Panel  _(in 1 prompts)_\n\n## Example — render in a chosen style\n\n```text\nBuild a Onboarding using the \"<system-id>\" design system\n(see systems/<system-id>/DESIGN.md). Include the common sections above.\n```\n\n## Reference prompts (best-designed first)\n\n- [Modal Design · success-celebration (pastel) — legibility fixed](../../prompts/modal-design-success-celebration-pastel-legibility-fixed-9fbd65/) · design 8/10 · 2,362 runs\n- [Modal Design · success-celebration (pastel) — legibility fixed](../../prompts/modal-design-success-celebration-pastel-legibility-fixed/) · design 8/10 · 2,221 runs\n- [High energy onboarding](../../prompts/high-energy-onboarding/) · design 8/10 · 2,085 runs\n- [System Initialization - Trust & Transparency](../../prompts/system-initialization-trust-and-transparency/) · design 7/10 · 2,327 runs\n- [Technical System Onboarding](../../prompts/technical-system-onboarding/) · design 7/10 · 2,147 runs\n- [Editorial SaaS Onboarding](../../prompts/editorial-saas-onboarding/) · design 6/10 · 2,349 runs\n- [Superdesign Setup - Inline Preview](../../prompts/superdesign-setup-inline-preview/) · design 5/10 · 2,171 runs\n- [Multi-step Form Flow](../../prompts/multi-step-form-flow/) · design 5/10 · 1,906 runs\n",
+  "relatedIds": [
+    "gwd-hero-lab",
+    "gwd-features-bento",
+    "craft-anti-ai-slop"
+  ],
+  "tokens": {
+    "colors": [
+      "#090a0d",
+      "#111318",
+      "#93c5fd"
+    ]
+  }
+}

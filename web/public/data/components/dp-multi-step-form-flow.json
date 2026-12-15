@@ -1,0 +1,110 @@
+{
+  "id": "dp-multi-step-form-flow",
+  "slug": "multi-step-form-flow",
+  "aliases": [
+    "design-prompts/multi-step-form-flow"
+  ],
+  "name": "Multi-step Form Flow",
+  "shortDescription": "A modular, step-based mobile flow designed for creating or editing content with clarity and momentum, where each screen presents a single logical input group, guided by a top progress…",
+  "description": "A modular, step-based mobile flow designed for creating or editing content with clarity and momentum, where each screen presents a single logical input group, guided by a top progress indicator and a bottom-anchored primary action. Users can move forward or backward without data loss, with progress automatically saved between steps, while the reusable layout system supports optional and conditional steps across different flows. Presented in a minimal wireframe style, visual progression is communicated through spacing and hierarchy rather than visual decoration, making this approach best for onboarding, multi-step setup, preference configuration, and any mobile experience where reducing cognitive load and maximizing completion rate are critical.",
+  "section": "blocks",
+  "sections": [
+    "blocks"
+  ],
+  "category": "Landing page sections",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/multi-step-form-flow/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 24,
+  "visualScore": 5,
+  "deslopScore": 4,
+  "dependencies": [],
+  "tags": [
+    "Onboarding",
+    "design-prompts",
+    "cc0",
+    "mobile app",
+    "layout",
+    "page",
+    "multistep workflow"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/multi-step-form-flow/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/multi-step-form-flow/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Here is a reference implementation:\n\n~~~html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Mobile Multi-step Flow</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <script src=\"https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js\"></script>\n    <link href=\"https://api.fontshare.com/v2/css?f[]=general-sans@700,600,500,400&display=swap\" rel=\"stylesheet\">\n    <script>\n        tailwind.config = {\n            theme: {\n                extend: {\n                    fontFamily: {\n                        sans: ['General Sans', 'sans-serif'],\n                    },\n                    colors: {\n                        gray: {\n                            50: '#f9fafb',\n                            100: '#f3f4f6',\n                            200: '#e5e7eb',\n                            300: '#d1d5db',\n                            400: '#9ca3af',\n                            500: '#6b7280',\n                            600: '#4b5563',\n                            700: '#374151',\n                            800: '#1f2937',\n                            900: '#111827',\n                        }\n                    },\n                    animation: {\n                        'fade-in': 'fadeIn 0.3s ease-out forwards',\n                        'slide-up': 'slideUp 0.4s cubic-bezier(0, 0, 0.2, 1) forwards',\n                    },\n                    keyframes: {\n                        fadeIn: {\n                            '0%': { opacity: '0' },\n                            '100%': { opacity: '1' },\n                        },\n                        slideUp: {\n                            '0%': { opacity: '0', transform: 'translateY(10px)' },\n                            '100%': { opacity: '1', transform: 'translateY(0)' },\n                        }\n                    }\n                }\n            }\n        }\n    </script>\n    <style>\n        ::-webkit-scrollbar { width: 0px; background: transparent; }\n        input:-webkit-autofill {\n            -webkit-box-shadow: 0 0 0 30px #fff inset !important;\n            -webkit-text-fill-color: #111827 !important;\n        }\n        .step-transition {\n            transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;\n        }\n    </style>\n</head>\n<body>\n    <div id=\"app-root\" class=\"w-full h-screen flex flex-col bg-white font-sans text-gray-900 overflow-hidden\">\n        \n        <!-- Header Section -->\n        <header class=\"shrink-0 pt-14 pb-2 px-6 bg-white/95 backdrop-blur-sm z-20 border-b border-gray-100/50\">\n            <div class=\"flex items-center justify-between mb-6\">\n                <button id=\"nav-back-btn\" class=\"p-2 -ml-2 text-gray-400 hover:text-gray-900 transition-colors rounded-full hover:bg-gray-50\">\n                    <iconify-icon icon=\"lucide:chevron-left\" width=\"24\"></iconify-icon>\n                </button>\n                <div class=\"flex flex-col items-center\">\n                    <span class=\"text-[10px] font-bold uppercase tracking-widest text-gray-400\">Onboarding</span>\n                </div>\n                <button id=\"nav-save-btn\" class=\"p-2 -mr-2 text-sm font-semibold text-gray-500 hover:text-gray-900 transition-colors\">\n                    Save\n                </button>\n            </div>\n\n            <!-- Progress Visualizer -->\n            <div id=\"progress-bar-container\" class=\"flex items-center justify-between gap-2\">\n                <div class=\"h-1 flex-1 bg-gray-200 rounded-full overflow-hidden\"><div class=\"h-full w-0 bg-gray-900 transition-all duration-500\"></div></div>\n                <div class=\"h-1 flex-1 bg-gray-200 rounded-full overflow-hidden\"><div class=\"h-full w-0 bg-gray-900 transition-all duration-500\"></div></div>\n                <div class=\"h-1 flex-1 bg-gray-200 rounded-full overflow-hidden\"><div class=\"h-full w-0 bg-gray-900 transition-all duration-500\"></div></div>\n                <div class=\"h-1 flex-1 bg-gray-200 rounded-full overflow-hidden\"><div class=\"h-full w-0 bg-gray-900 transition-all duration-500\"></div></div>\n            </div>\n            <div class=\"flex justify-between mt-2\">\n                <span id=\"header-step-title\" class=\"text-xs font-medium text-gray-900\">Step 1: Security Setup</span>\n                <span id=\"header-progress-text\" class=\"text-xs text-gray-400\">0% Completed</span>\n            </div>\n        </header>\n\n        <!-- Main Content -->\n        <main id=\"step-content-container\" class=\"flex-1 overflow-y-auto bg-white\">\n            <!-- Dynamic Content Injected Here -->\n        </main>\n\n        <!-- Footer Section -->\n        <footer class=\"shrink-0 bg-white border-t border-gray-100 px-6 pt-4 pb-[34px] shadow-[0_-4px_20px_rgba(0,0,0,0.02)] z-30\">\n            <div class=\"flex items-center gap-3\">\n                <button id=\"btn-prev\" class=\"flex-1 py-3.5 px-4 rounded-xl border border-gray-200 bg-white text-gray-700 text-sm font-semibold hover:bg-gray-50 active:bg-gr\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-multi-step-form-flow",
+    "name": "Multi-step Form Flow",
+    "description": "A modular, step-based mobile flow designed for creating or editing content with clarity and momentum, where each screen presents a single logical input group, guided by a top progress…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Multi-step Form Flow\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`multi-step-form-flow`, pinned `6c609069`)\n- **Category:** Onboarding (mapped: `Landing page sections`)\n- **Industry:** General\n- **Author:** Shirley Lou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA modular, step-based mobile flow designed for creating or editing content with clarity and momentum, where each screen presents a single logical input group, guided by a top progress indicator and a bottom-anchored primary action. Users can move forward or backward without data loss, with progress automatically saved between steps, while the reusable layout system supports optional and conditional steps across different flows. Presented in a minimal wireframe style, visual progression is communicated through spacing and hierarchy rather than visual decoration, making this approach best for onboarding, multi-step setup, preference configuration, and any mobile experience where reducing cognitive load and maximizing completion rate are critical.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#f9fafb`, `#f3f4f6`, `#e5e7eb`, `#d1d5db`, `#9ca3af`, `#6b7280`, `#4b5563`, `#374151`, `#1f2937`, `#111827`\n- **Fonts:** `General Sans`, `Security Setup`, `Minimum 8 characters`, `Identity Verification`, `Jordan Mitchell`, `Professional Profile` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Multi-step Form Flow\n\n> Category: Onboarding  ·  Industry: General\n> Auto-scaffolded from prompt [`multi-step-form-flow`](../../prompts/multi-step-form-flow/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nA modular, step-based mobile flow designed for creating or editing content with clarity and momentum, where each screen presents a single logical input group, guided by a top progress indicator and a bottom-anchored primary action. Users can move forward or backward without data loss, with progress automatically saved between steps, while the reusable layout system supports optional and conditional steps across different flows. Presented in a minimal wireframe style, visual progression is communicated through spacing and hierarchy rather than visual decoration, making this approach best for onboarding, multi-step setup, preference configuration, and any mobile experience where reducing cognitive load and maximizing completion rate are critical.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#f9fafb`\n- `#f3f4f6`\n- `#e5e7eb`\n- `#d1d5db`\n- `#9ca3af`\n- `#6b7280`\n- `#4b5563`\n- `#374151`\n- `#1f2937`\n- `#111827`\n- `#fff`\n\n## 3. Typography\n\n- `General Sans`\n- `Security Setup`\n- `Minimum 8 characters`\n- `Identity Verification`\n- `Jordan Mitchell`\n- `Professional Profile`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- 3s ease-out forwards',\n- step-transition {\n- transition: opacity 0\n- 3s ease-in-out, transform 0\n- 3s ease-in-out;\n\n## 8. Voice & Brand\n\nA modular, step-based mobile flow designed for creating or editing content with clarity and momentum, where each screen presents a single logical input group, guided by a top progress indicator and a bottom-anchored primary action. Users can move forward or backward without data loss, with progress automatically saved between steps, while the reusable layout system supports optional and conditional steps across different flows. Presented ",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Shirley Lou",
+  "tokens": {
+    "colors": [
+      "#f9fafb",
+      "#f3f4f6",
+      "#e5e7eb",
+      "#d1d5db",
+      "#9ca3af",
+      "#6b7280",
+      "#4b5563",
+      "#374151",
+      "#1f2937",
+      "#111827"
+    ],
+    "fonts": [
+      "General Sans",
+      "Security Setup",
+      "Minimum 8 characters",
+      "Identity Verification",
+      "Jordan Mitchell",
+      "Professional Profile"
+    ]
+  }
+}

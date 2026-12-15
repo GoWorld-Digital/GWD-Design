@@ -11,7 +11,7 @@
       "entry": "pilots/high-contrast-landing-page/index.html",
       "stack": "HTML/CSS/JS",
       "sourceLicense": "CC0 prompt content only",
-      "codeLicense": "pending owner decision",
+      "codeLicense": "Apache-2.0 WITH Commons-Clause-1.0",
       "commercialClearance": false,
       "review": {
         "visual": null,
@@ -32,7 +32,7 @@
       "entry": "pilots/ai-system-configuration-console/index.html",
       "stack": "HTML/CSS/JS",
       "sourceLicense": "CC0 prompt content only",
-      "codeLicense": "pending owner decision",
+      "codeLicense": "Apache-2.0 WITH Commons-Clause-1.0",
       "commercialClearance": false,
       "review": {
         "visual": null,

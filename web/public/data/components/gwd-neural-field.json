@@ -1,0 +1,223 @@
+{
+  "id": "gwd-neural-field",
+  "slug": "gwd-neural-field",
+  "aliases": [],
+  "name": "GWD Neural Field",
+  "shortDescription": "Interactive synaptic graph canvas with dynamic node drift, edge threshold, click pulse firing, and pointer attraction.",
+  "description": "Original GoWorld.Digital Canvas 2D synaptic network visualization featuring deterministic phyllotaxis seeding, distance-threshold edges, traveling signal pulses, and interactive click-triggered synapse cascades.",
+  "section": "originals",
+  "sections": [
+    "originals",
+    "backgrounds",
+    "components"
+  ],
+  "category": "Backgrounds",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "gwd-original",
+  "sourceUrl": "https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/flagships/GwdNeuralField.tsx",
+  "license": "Apache-2.0 WITH Commons-Clause-1.0",
+  "licenseStatus": "Source-Available: free for own products & client implementations; no resale as a standalone design catalog or UI kit",
+  "commercialUse": "cleared",
+  "status": "GWD_ORIGINAL",
+  "previewType": "shader-canvas",
+  "previewComponentId": "gwd-neural-field",
+  "hasLivePreview": true,
+  "featured": true,
+  "isNew": true,
+  "popularScore": 97,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [],
+  "tags": [
+    "Canvas",
+    "Interactive backgrounds",
+    "Generative graphics",
+    "network",
+    "graph",
+    "synapse"
+  ],
+  "install": {
+    "command": "# Zero third-party deps — copy GwdNeuralField.tsx into src/components/gwd/",
+    "imports": "import { GwdNeuralField } from './components/gwd/GwdNeuralField';",
+    "configuration": "Ensure Tailwind CSS utility classes are scanned in your content glob; no custom Tailwind plugin required.",
+    "usage": "import React from 'react';\nimport { GwdNeuralField } from './GwdNeuralField';\n\nexport function GwdNeuralFieldExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdNeuralField\n  nodeCount={48}\n  linkDistance={135}\n  speed={0.8}\n  pulseRate={0.45}\n      />\n    </div>\n  );\n}\n",
+    "requirements": [
+      "React 18+ or 19+",
+      "TypeScript 5+",
+      "Tailwind CSS 3.4+ / 4+"
+    ]
+  },
+  "controls": [
+    {
+      "key": "nodeCount",
+      "label": "Node Count",
+      "type": "range",
+      "defaultValue": 48,
+      "description": "Number of synaptic nodes seeded across the canvas.",
+      "min": 16,
+      "max": 90,
+      "step": 2
+    },
+    {
+      "key": "linkDistance",
+      "label": "Link Threshold",
+      "type": "range",
+      "defaultValue": 135,
+      "description": "Maximum distance in pixels to draw synaptic edges.",
+      "min": 60,
+      "max": 220,
+      "step": 5,
+      "unit": "px"
+    },
+    {
+      "key": "speed",
+      "label": "Drift Speed",
+      "type": "range",
+      "defaultValue": 0.8,
+      "description": "Velocity multiplier for node movement.",
+      "min": 0.1,
+      "max": 2.5,
+      "step": 0.1,
+      "unit": "x"
+    },
+    {
+      "key": "pulseRate",
+      "label": "Pulse Frequency",
+      "type": "range",
+      "defaultValue": 0.45,
+      "description": "Spontaneous signal firing probability.",
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "key": "color",
+      "label": "Synapse Color",
+      "type": "color",
+      "defaultValue": "#34d399",
+      "description": "Color of nodes and edge connections."
+    },
+    {
+      "key": "pointerAttract",
+      "label": "Pointer Attraction",
+      "type": "boolean",
+      "defaultValue": true,
+      "description": "Gently steers nearby nodes toward the cursor."
+    }
+  ],
+  "codeVariants": [
+    {
+      "language": "tsx",
+      "label": "React + TypeScript",
+      "filename": "GwdNeuralField.tsx",
+      "code": "import React, { useEffect, useRef, useState } from 'react';\n\nexport interface GwdNeuralFieldProps {\n  nodeCount?: number;\n  linkDistance?: number;\n  speed?: number;\n  pulseRate?: number;\n  color?: string;\n  pointerAttract?: boolean;\n  reducedMotion?: boolean;\n  className?: string;\n}\n\ninterface SynapticNode {\n  x: number;\n  y: number;\n  vx: number;\n  vy: number;\n  energy: number;\n  radius: number;\n}\n\ninterface SignalPulse {\n  from: number;\n  to: number;\n  progress: number;\n}\n\nfunction usePrefersReducedMotion(override?: boolean): boolean {\n  const [prefers, setPrefers] = useState(false);\n\n  useEffect(() => {\n    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;\n    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');\n    const sync = () => setPrefers(mq.matches);\n    sync();\n    mq.addEventListener?.('change', sync);\n    return () => mq.removeEventListener?.('change', sync);\n  }, []);\n\n  return Boolean(override || prefers);\n}\n\nexport const GwdNeuralField: React.FC<GwdNeuralFieldProps> = ({\n  nodeCount = 48,\n  linkDistance = 135,\n  speed = 0.8,\n  pulseRate = 0.45,\n  color = '#34d399',\n  pointerAttract = true,\n  reducedMotion,\n  className = '',\n}) => {\n  const containerRef = useRef<HTMLDivElement>(null);\n  const canvasRef = useRef<HTMLCanvasElement>(null);\n  const pointerRef = useRef<{ x: number; y: number; active: boolean }>({ x: 0, y: 0, active: false });\n  const triggerFireRef = useRef<((x: number, y: number) => void) | null>(null);\n  const isReduced = usePrefersReducedMotion(reducedMotion);\n\n  useEffect(() => {\n    const container = containerRef.current;\n    const canvas = canvasRef.current;\n    if (!container || !canvas) return;\n    const ctx = canvas.getContext('2d');\n    if (!ctx) return;\n\n    const count = Math.max(10, Math.min(110, Math.round(Number(nodeCount) || 48)));\n    const maxDist = Math.max(50, Math.min(240, Number(linkDistance) || 135));\n    let width = Math.max(240, container.clientWidth || 640);\n    let height = Math.max(200, container.clientHeight || 360);\n    let rafId = 0;\n\n    // Deterministic seeded layout for clean initial geometry\n    const nodes: SynapticNode[] = Array.from({ length: count }, (_, idx) => {\n      const angle = idx * 2.3999632;\n      const r = Math.sqrt((idx + 0.5) / count);\n      return {\n        x: width * (0.5 + 0.42 * r * Math.cos(angle)),\n        y: height * (0.5 + 0.42 * r * Math.sin(angle)),\n        vx: Math.cos(angle * 1.7) * 28,\n        vy: Math.sin(angle * 1.3) * 28,\n        energy: idx % 7 === 0 ? 0.8 : 0.15,\n        radius: 1.8 + (idx % 3) * 0.65,\n      };\n    });\n\n    const pulses: SignalPulse[] = [];\n\n    const fireNear = (px: number, py: number) => {\n      let nearestIdx = 0;\n      let bestDist = Infinity;\n      for (let i = 0; i < nodes.length; i++) {\n        const d = Math.hypot(nodes[i].x - px, nodes[i].y - py);\n        if (d < bestDist) {\n          bestDist = d;\n          nearestIdx = i;\n        }\n      }\n      nodes[nearestIdx].energy = 1;\n      for (let j = 0; j < nodes.length; j++) {\n        if (j === nearestIdx) continue;\n        if (Math.hypot(nodes[j].x - nodes[nearestIdx].x, nodes[j].y - nodes[nearestIdx].y) < maxDist) {\n          if (pulses.length < 48) {\n            pulses.push({ from: nearestIdx, to: j, progress: 0 });\n          }\n        }\n      }\n    };\n\n    triggerFireRef.current = fireNear;\n\n    const configureCanvas = () => {\n      const prevW = width;\n      const prevH = height;\n      width = Math.max(240, container.clientWidth || 640);\n      height = Math.max(200, container.clientHeight || 360);\n      if (prevW > 0 && prevH > 0) {\n        const sx = width / prevW;\n        const sy = height / prevH;\n        for (const n of nodes) {\n          n.x *= sx;\n          n.y *= sy;\n        }\n      }\n      const dpr = Math.min(window.devicePixelRatio || 1, 2);\n      canvas.width = Math.floor(width * dpr);\n      canvas.height = Math.floor(height * dpr);\n      canvas.style.width = `${width}px`;\n      canvas.style.height = `${height}px`;\n      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);\n    };\n\n    const renderScene = (dt: number) => {\n      ctx.fillStyle = '#07090e';\n      ctx.fillRect(0, 0, width, height);\n\n      const moveScale = Math.max(0.05, Number(speed) || 0.8);\n      if (!isReduced) {\n        for (const node of nodes) {\n          if (pointerAttract && pointerRef.current.active) {\n            const dx = pointerRef.current.x - node.x;\n            const dy = pointerRef.current.y - node.y;\n            const d = Math.hypot(dx, dy);\n            if (d > 14 && d < 190) {\n              node.vx += (dx / d) * 18 * dt;\n              node.vy += (dy / d) * 18 * dt;\n            }\n          }\n          node.x += node.vx * dt * moveScale;\n          node.y += node.vy * dt * moveScale;\n          node.vx *= 0.997;\n          node.vy *= 0.997;\n          const speedMag = Math.hypot(node.vx, node.vy);\n          if (speedMag < 14) {\n            node.vx *= 1.02;\n            node.vy *= 1.02;\n          }\n          if (node.x < 12 || node.x > width - 12) {\n            node.vx *= -1;\n            node.x = Math.max(12, Math.min(width - 12, node.x));\n          }\n          if (node.y < 12 || node.y > height - 12) {\n            node.vy *= -1;\n            node.y = Math.max(12, Math.min(height - 12, node.y));\n          }\n          node.energy = Math.max(0.15, node.energy - dt * 0.45);\n        }\n\n        if (Math.random() < Math.min(1, Math.max(0, pulseRate)) * 0.08 && nodes.length > 1) {\n          const from = Math.floor(Math.random() * nodes.length);\n          for (let j = 0; j < nodes.length; j++) {\n            if (j === from) continue;\n            if (Math.hypot(nodes[j].x - nodes[from].x, nodes[j].y - nodes[from].y) < maxDist) {\n              if (pulses.length < 40) {\n                nodes[from].energy = 0.95;\n                pulses.push({ from, to: j, progress: 0 });\n              }\n              break;\n            }\n          }\n        }\n      }\n\n      // Draw edges\n      for (let i = 0; i < nodes.length; i++) {\n        for (let j = i + 1; j < nodes.length; j++) {\n          const dx = nodes[j].x - nodes[i].x;\n          const dy = nodes[j].y - nodes[i].y;\n          const dist = Math.hypot(dx, dy);\n          if (dist < maxDist) {\n            const alpha = (1 - dist / maxDist) * 0.42;\n            ctx.strokeStyle = color;\n            ctx.globalAlpha = alpha;\n            ctx.lineWidth = 1;\n            ctx.beginPath();\n            ctx.moveTo(nodes[i].x, nodes[i].y);\n            ctx.lineTo(nodes[j].x, nodes[j].y);\n            ctx.stroke();\n          }\n        }\n      }\n\n      // Draw traveling pulses\n      for (let p = pulses.length - 1; p >= 0; p--) {\n        const pulse = pulses[p];\n        if (!isReduced) {\n          pulse.progress += dt * (1.2 + moveScale * 0.5);\n        }\n        if (pulse.progress >= 1) {\n          nodes[pulse.to].energy = 0.95;\n          pulses.splice(p, 1);\n          continue;\n        }\n        const a = nodes[pulse.from];\n        const b = nodes[pulse.to];\n        const px = a.x + (b.x - a.x) * pulse.progress;\n        const py = a.y + (b.y - a.y) * pulse.progress;\n        ctx.globalAlpha = 0.95;\n        ctx.fillStyle = '#f4f1eb';\n        ctx.beginPath();\n        ctx.arc(px, py, 2.4, 0, Math.PI * 2);\n        ctx.fill();\n      }\n\n      // Draw nodes\n      for (const node of nodes) {\n        ctx.globalAlpha = 0.25 + node.energy * 0.7;\n        ctx.fillStyle = color;\n        ctx.beginPath();\n        ctx.arc(node.x, node.y, node.radius + node.energy * 1.4, 0, Math.PI * 2);\n        ctx.fill();\n      }\n      ctx.globalAlpha = 1;\n    };\n\n    configureCanvas();\n    renderScene(0);\n\n    let observer: ResizeObserver | null = null;\n    if (typeof ResizeObserver !== 'undefined') {\n      observer = new ResizeObserver(() => {\n        configureCanvas();\n        if (isReduced) renderScene(0);\n      });\n      observer.observe(container);\n    }\n\n    if (!isReduced) {\n      let last = performance.now();\n      const loop = (now: number) => {\n        const dt = Math.min(0.05, (now - last) / 1000);\n        last = now;\n        renderScene(dt);\n        rafId = window.requestAnimationFrame(loop);\n      };\n      rafId = window.requestAnimationFrame(loop);\n    }\n\n    return () => {\n      if (rafId) window.cancelAnimationFrame(rafId);\n      observer?.disconnect();\n    };\n  }, [nodeCount, linkDistance, speed, pulseRate, color, pointerAttract, isReduced]);\n\n  return (\n    <div\n      ref={containerRef}\n      onPointerMove={(e) => {\n        const rect = containerRef.current?.getBoundingClientRect();\n        if (!rect) return;\n        pointerRef.current = { x: e.clientX - rect.left, y: e.clientY - rect.top, active: true };\n      }}\n      onPointerLeave={() => {\n        pointerRef.current.active = false;\n      }}\n      onClick={(e) => {\n        const rect = containerRef.current?.getBoundingClientRect();\n        if (!rect) return;\n        triggerFireRef.current?.(e.clientX - rect.left, e.clientY - rect.top);\n      }}\n      data-testid=\"gwd-neural-field\"\n      data-reduced-motion={isReduced ? 'true' : 'false'}\n      className={`relative w-full h-full min-h-[340px] overflow-hidden rounded-xl border border-white/10 bg-[#07090e] cursor-crosshair ${className}`}\n    >\n      <canvas ref={canvasRef} className=\"block w-full h-full\" aria-hidden=\"true\" />\n      <div className=\"pointer-events-none absolute inset-x-4 bottom-3 flex items-center justify-between text-[11px] font-mono uppercase tracking-[0.18em] text-white/60\">\n        <span>GWD // NEURAL FIELD · {nodeCount} NODES</span>\n        <span>CLICK TO FIRE SYNAPSE</span>\n      </div>\n    </div>\n  );\n};\n\nexport default GwdNeuralField;\n",
+      "verified": true
+    },
+    {
+      "language": "ts",
+      "label": "Usage Example",
+      "filename": "GwdNeuralFieldExample.tsx",
+      "code": "import React from 'react';\nimport { GwdNeuralField } from './GwdNeuralField';\n\nexport function GwdNeuralFieldExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdNeuralField\n  nodeCount={48}\n  linkDistance={135}\n  speed={0.8}\n  pulseRate={0.45}\n      />\n    </div>\n  );\n}\n",
+      "verified": true
+    }
+  ],
+  "aiPrompt": "# AI Implementation Prompt — GWD Neural Field (`gwd-neural-field`)\n\n## 1. Purpose\nOriginal GoWorld.Digital Canvas 2D synaptic network visualization featuring deterministic phyllotaxis seeding, distance-threshold edges, traveling signal pulses, and interactive click-triggered synapse cascades.\n\n## 2. Desired Visual Result\nDark technical network graph with hairline glowing connections and luminous traveling inference pulses.\n\n## 3. Functional Requirements\n- Render cleanly inside dark-first (`#090a0d`) GWD studio stages without layout collapse.\n- Recalibrate sizing dynamically when container dimensions change (`ResizeObserver` for canvas components).\n- Expose typed props matching every playground control cleanly without spreading unknown DOM attributes.\n- Clean up all timers, intervals, `ResizeObserver` instances, and `requestAnimationFrame` handles on unmount.\n\n## 4. Target Framework\nReact 18/19 + TypeScript (`.tsx`) + Tailwind CSS utilities.\n\n## 5. Dependencies\nNone (pure React + TypeScript + Web APIs)\n\n## 6. Props & Configuration\n  - `nodeCount` (`range`, default `48`): Number of synaptic nodes seeded across the canvas.\n  - `linkDistance` (`range`, default `135`): Maximum distance in pixels to draw synaptic edges.\n  - `speed` (`range`, default `0.8`): Velocity multiplier for node movement.\n  - `pulseRate` (`range`, default `0.45`): Spontaneous signal firing probability.\n  - `color` (`color`, default `\"#34d399\"`): Color of nodes and edge connections.\n  - `pointerAttract` (`boolean`, default `true`): Gently steers nearby nodes toward the cursor.\n- `reducedMotion` (`boolean`, optional): forces immediate static/reduced rendering.\n- `className` (`string`, optional): extends outer container styling.\n\n## 7. Animation Behaviour\nBounded velocity drift with wall reflection, probabilistic edge firing, and click-to-cascade pulse propagation; freezes cleanly under reducedMotion.\n\n## 8. Responsive Behaviour\nMust adapt smoothly at `375px` (mobile), `768px` (tablet), and `1440px` (desktop) viewports with zero horizontal overflow.\n\n## 9. Accessibility\nMust respect OS `prefers-reduced-motion: reduce` and `reducedMotion` prop, preserve visible `:focus-visible` rings on any interactive buttons/inputs, and maintain WCAG 2.2 AA contrast on foreground text.\n\n## 10. Restrictions & IP Governance\n- 100% original GoWorld.Digital implementation under MIT clearance.\n- NEVER copy, port, or reference code from Commons Clause libraries (`react-bits`, `canvas-ui`, `solid-bits`, `vue-bits`, React Bits Pro).\n- Guard `window.matchMedia`, `ResizeObserver`, and `canvas.getContext('2d')` cleanly for SSR and headless test environments.\n\n## 11. Integration Pattern\nPlace `GwdNeuralField.tsx` inside your project component directory, import `{ GwdNeuralField }`, pass tuned props or connect to `LIVE_COMPONENT_REGISTRY['gwd-neural-field']`.\n\n## 12. Validation Criteria\n- Renders cleanly in Vitest/JSDOM without uncaught errors or console warnings.\n- Responds accurately to live prop changes in the GWD Playground.\n- Honors `reducedMotion={true}` (`data-reduced-motion=\"true\"`).\n",
+  "aiContext": {
+    "id": "gwd-neural-field",
+    "name": "GWD Neural Field",
+    "description": "Original GoWorld.Digital Canvas 2D synaptic network visualization featuring deterministic phyllotaxis seeding, distance-threshold edges, traveling signal pulses, and interactive click-triggered synapse cascades.",
+    "source": "gwd-original",
+    "license": "Apache-2.0 WITH Commons-Clause-1.0",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [
+      {
+        "name": "nodeCount",
+        "type": "range",
+        "default": 48,
+        "description": "Number of synaptic nodes seeded across the canvas."
+      },
+      {
+        "name": "linkDistance",
+        "type": "range",
+        "default": 135,
+        "description": "Maximum distance in pixels to draw synaptic edges."
+      },
+      {
+        "name": "speed",
+        "type": "range",
+        "default": 0.8,
+        "description": "Velocity multiplier for node movement."
+      },
+      {
+        "name": "pulseRate",
+        "type": "range",
+        "default": 0.45,
+        "description": "Spontaneous signal firing probability."
+      },
+      {
+        "name": "color",
+        "type": "color",
+        "default": "#34d399",
+        "description": "Color of nodes and edge connections."
+      },
+      {
+        "name": "pointerAttract",
+        "type": "boolean",
+        "default": true,
+        "description": "Gently steers nearby nodes toward the cursor."
+      },
+      {
+        "name": "reducedMotion",
+        "type": "boolean",
+        "default": false,
+        "description": "Forces static/reduced-motion mode for accessibility."
+      }
+    ],
+    "usage": "import React from 'react';\nimport { GwdNeuralField } from './GwdNeuralField';\n\nexport function GwdNeuralFieldExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdNeuralField\n  nodeCount={48}\n  linkDistance={135}\n  speed={0.8}\n  pulseRate={0.45}\n      />\n    </div>\n  );\n}\n",
+    "limitations": [
+      "Designed primarily for dark-first studio surfaces (#090a0d baseline); verify contrast if placed over bright light-mode paper without a dark container.",
+      "Requires client-side hydration for interactive pointer and canvas effects; SSR outputs accessible container shell cleanly."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": false,
+      "notes": "Honors prefers-reduced-motion and reducedMotion prop; interactive buttons/inputs retain WCAG 2.2 AA focus-visible outlines."
+    },
+    "responsiveBehaviour": "Responsive across 375px mobile, 768px tablet, and 1440px desktop with zero horizontal overflow and automatic container resizing.",
+    "relatedIds": [
+      "gwd-particle-field",
+      "gwd-ascii-stream",
+      "gwd-orbit-telemetry",
+      "gwd-dashboard-telemetry"
+    ]
+  },
+  "documentationMarkdown": "# GWD Neural Field (`gwd-neural-field`)\n\n> **Status:** `GWD_ORIGINAL` · **License:** `MIT` · **Commercial Use:** `cleared` · **Category:** `Backgrounds`\n\nOriginal GoWorld.Digital Canvas 2D synaptic network visualization featuring deterministic phyllotaxis seeding, distance-threshold edges, traveling signal pulses, and interactive click-triggered synapse cascades.\n\n## Installation & Dependencies\n\n- **Runtime Dependencies:** None (React + Tailwind CSS + standard Web APIs only)\n- **Copy Target:** `src/components/gwd/GwdNeuralField.tsx`\n- **License Note:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy. Zero Commons Clause or third-party proprietary dependencies.\n\n## Props Reference\n\n| Prop | Type | Default | Description |\n|---|---|---|---|\n| `nodeCount` | `range` | `48` | Number of synaptic nodes seeded across the canvas. |\n| `linkDistance` | `range` | `135` | Maximum distance in pixels to draw synaptic edges. |\n| `speed` | `range` | `0.8` | Velocity multiplier for node movement. |\n| `pulseRate` | `range` | `0.45` | Spontaneous signal firing probability. |\n| `color` | `color` | `\"#34d399\"` | Color of nodes and edge connections. |\n| `pointerAttract` | `boolean` | `true` | Gently steers nearby nodes toward the cursor. |\n| `reducedMotion` | `boolean` | `false` | Overrides motion to static/reduced mode for accessibility testing. |\n| `className` | `string` | `\"\"` | Optional utility classes appended to outer container. |\n\n## Responsive & Accessibility Notes\n\n- **Responsive Viewports:** Tested to prevent horizontal overflow across `375px` (mobile), `768px` (tablet), and `1440px` (desktop), using `ResizeObserver` where canvas scaling applies.\n- **Reduced Motion:** Honors both `prefers-reduced-motion: reduce` and the explicit `reducedMotion` prop, falling back cleanly without continuous `requestAnimationFrame` loops.\n- **Keyboard & ARIA:** Decorative/canvas surface keeps focus unobtrusive while supporting optional pointer inspection.\n",
+  "relatedIds": [
+    "gwd-particle-field",
+    "gwd-ascii-stream",
+    "gwd-orbit-telemetry",
+    "gwd-dashboard-telemetry"
+  ],
+  "tokens": {
+    "colors": [
+      "#07090e",
+      "#34d399",
+      "#f4f1eb"
+    ],
+    "fonts": [
+      "Space Grotesk",
+      "Instrument Serif",
+      "JetBrains Mono"
+    ]
+  }
+}

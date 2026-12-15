@@ -1,0 +1,109 @@
+{
+  "id": "dp-electric-lime-single-plan-saas-pricing",
+  "slug": "electric-lime-single-plan-saas-pricing",
+  "aliases": [
+    "design-prompts/electric-lime-single-plan-saas-pricing"
+  ],
+  "name": "Electric-Lime Single-Plan SaaS Pricing",
+  "shortDescription": "A bold editorial single-plan pricing page with a giant toggling price card, a tilted sky-blue feature card, and one electric-lime accent on warm paper inside a charcoal frame.",
+  "description": "A bold editorial single-plan pricing page with a giant toggling price card, a tilted sky-blue feature card, and one electric-lime accent on warm paper inside a charcoal frame.",
+  "section": "blocks",
+  "sections": [
+    "blocks"
+  ],
+  "category": "Pricing",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/electric-lime-single-plan-saas-pricing/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 56,
+  "visualScore": 8,
+  "deslopScore": 9,
+  "dependencies": [],
+  "tags": [
+    "Pricing Pages",
+    "design-prompts",
+    "cc0",
+    "pricing page",
+    "saas",
+    "single-plan",
+    "editorial",
+    "lime",
+    "high-contrast",
+    "billing-toggle",
+    "rounded",
+    "framed",
+    "dev-tool",
+    "responsive"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/electric-lime-single-plan-saas-pricing/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/electric-lime-single-plan-saas-pricing/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "{\"summary\": \"A single-plan SaaS pricing page in an editorial 'electric-lime on warm-paper' style: one giant centered price card with a quarterly/annual toggle, paired with a tilted sky-blue 'what's inside' card, all framed inside a rounded charcoal browser-like shell with a sticky pill nav. The transferable value is the bold display-type hierarchy, the warm-paper-over-ink frame, the lime accent system, and the offset two-card pricing composition.\", \"style\": {\"description\": \"High-contrast editorial dark-frame aesthetic: a near-black charcoal page background wraps a warm off-white 'paper' panel (subtle dot-grain texture), with one electric lime accent and a soft sky-blue secondary. Big tight-tracked Space Grotesk display type does the heavy lifting; mono labels in caps with wide letter-spacing add a technical/zine feel. Generous whitespace, fully rounded corners (pills + 28px cards), soft long-throw shadows, and a lime blur glow behind the price card.\", \"prompt\": \"Use a charcoal near-black page background (#0a0a0b, the 'ink' color) that frames an inner warm off-white 'paper' panel (#f4f3ef) with rounded-[28px] corners and a faint radial dot-grain texture overlay. Accent everything with one electric lime (#c8f04a) for CTAs, badges, the logo mark glyph, and a soft blurred glow; use a pale sky-blue (#bfe0ff) as the secondary surface for the features card. Text is the ink color at varying opacities (full ink for headings, ink/60 for body, ink/45 for mono meta). Cards and surfaces are pure white (#ffffff) sitting on the paper. Typography: 'Space Grotesk' (700 weight, tracking-[-0.04em], leading-[0.92]) for huge display headlines and the price numeral; 'Instrument Sans' for body copy; 'JetBrains Mono' for small UPPERCASE labels with wide letter-spacing (tracking 0.12em-0.18em). Pills and badges are fully rounded; cards use rounded-[28px] with soft long-throw shadows (e.g. 0 40px 80px -30px rgba(10,10,11,0.35)). Keep it airy, confident, slightly zine-like; no gradients except the lime blur glow.\"}, \"layout_and_structure\": {\"description\": \"A frameless, responsive single-page pricing layout living inside a rounded charcoal 'browser shell'. Top to bottom: a sticky floating pill nav, a centered hero headline, the pricing centerpiece (a two-card offset composition: a tall white price card with billing toggle + a tilted sky-blue feature card overlapping behind it), a 3-item FAQ accordion, and a slim footer. It is fully responsive: the two pricing cards sit side-by-side on desktop and reflow/stack to a single column on mobile (the tilt straightens out), and the nav stays sticky.\", \"prompts\": [{\"part\": \"Page frame / shell\", \"prompt\": \"Wrap the entire page in a min-h-screen charcoal (#0a0a0b) background with small padding (p-2 to p-3), and place all content inside a single rounded-[28px] warm-paper (#f4f3ef) panel with overflow-hidden and a subtle dot-grain texture. This creates a 'framed canvas' look, like the site sits inside a soft charcoal browser chrome.\"}, {\"part\": \"Sticky pill nav\", \"prompt\": \"A sticky top nav (top-0, z-50) that floats as a white fully-rounded pill (max-w-6xl, centered) with a soft shadow and a hairline ink/5 ring. Left: brand lockup = a small rounded ink square with a lime sparkle glyph + 'Promptbook' in Space Grotesk 700. Center (hidden on mobile): mono uppercase nav links with wide tracking ('LIBRARY' with a tiny superscript count, 'PRICING', 'FAQ', 'SHOWCASE'). Right: a circular ghost search icon button + a lime pill CTA 'JOIN' with an up-right arrow icon.\"}, {\"part\": \"Hero headline\", \"prompt\": \"A centered hero (max-w-4xl): a small white pill eyebrow badge with a pulsing lime dot reading 'NEW PROMPTS EVERY WEEK' in mono caps, then a huge two-line Space Grotesk 700 headline using clamp() sizing (clamp(2.8rem,9vw,6.5rem)), very tight tracking and leading. First line full-ink ('Unlock the full'), second line faded to ink/30 ('prompt library') for a two-tone effect. Below, a max-w-xl supporting paragraph in ink/60 describing the membership.\"}, {\"part\": \"Pricing centerpiece (offset two-card composition)\", \"prompt\": \"The hero of the page is a single-plan pricing block in a max-w-4xl container with a lime blur glow behind it (a blurred lime/25 ellipse, blur-[110px]). Lay out two cards in a desktop grid (md:grid-cols-[1.05fr_0.95fr]) that overlap, stacking to one column on mobile. CARD A (primary, z-20, white, rounded-[28px], heavy shadow): a small lime ribbon badge pinned to the top edge ('ONE PLAN · EVERYTHING IN IT'); a centered Quarterly/Annual toggle (pill switch with an ink knob that slides, plus a lime '-25%' tag on Annual); a giant centered price (Space Grotesk 700, clamp(4rem,14vw,7rem), tabular-nums) showing '25' with a smaller '€' superscript; a mono caps terms line ('PER MONTH · BILLED QUARTERLY'); a full-width lime CTA button 'Get full access' with arrow; and a small centered guarantee line with a shield-check icon ('7-day money-back guarantee. Cancel anytime.'). CARD B (secondary, z-10, sky-\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-electric-lime-single-plan-saas-pricing",
+    "name": "Electric-Lime Single-Plan SaaS Pricing",
+    "description": "A bold editorial single-plan pricing page with a giant toggling price card, a tilted sky-blue feature card, and one electric-lime accent on warm paper inside a charcoal frame.",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Electric-Lime Single-Plan SaaS Pricing\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`electric-lime-single-plan-saas-pricing`, pinned `6c609069`)\n- **Category:** Pricing Pages (mapped: `Pricing`)\n- **Industry:** Dev Tools\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA bold editorial single-plan pricing page with a giant toggling price card, a tilted sky-blue feature card, and one electric-lime accent on warm paper inside a charcoal frame.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#0a0a0b`, `#f4f3ef`, `#c8f04a`, `#bfe0ff`, `#ffffff`\n- **Fonts:** `Space Grotesk`, `Instrument Sans`, `JetBrains Mono` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Electric-Lime Single-Plan SaaS Pricing\n\n> Category: Pricing Pages  ·  Industry: Dev Tools\n> Auto-scaffolded from prompt [`electric-lime-single-plan-saas-pricing`](../../prompts/electric-lime-single-plan-saas-pricing/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nHigh-contrast editorial dark-frame aesthetic: a near-black charcoal page background wraps a warm off-white 'paper' panel (subtle dot-grain texture), with one electric lime accent and a soft sky-blue secondary. Big tight-tracked Space Grotesk display type does the heavy lifting; mono labels in caps with wide letter-spacing add a technical/zine feel. Generous whitespace, fully rounded corners (pills + 28px cards), soft long-throw shadows, and a lime blur glow behind the price card.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#0a0a0b`\n- `#f4f3ef`\n- `#c8f04a`\n- `#bfe0ff`\n- `#ffffff`\n\n## 3. Typography\n\n- `Space Grotesk`\n- `Instrument Sans`\n- `JetBrains Mono`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\nUse a charcoal near-black page background (#0a0a0b, the 'ink' color) that frames an inner warm off-white 'paper' panel (#f4f3ef) with rounded-[28px] corners and a faint radial dot-grain texture overlay. Accent everything with one electric lime (#c8f04a) for CTAs, badges, the logo mark glyph, and a soft blurred glow; use a pale sky-blue (#bfe0ff) as the secondary surface for the features card. Text is the ink color at varying opacities (full ink for headings, ink/60 for body, ink/45 for mono meta). Cards and surfaces are pure white (#ffffff) sitting on the paper. Typography: 'Space Grotesk' (700 weight, tracking-[-0.04em], leading-[0.92]) for huge display headlines and the price numeral; 'Instrument Sans' for body copy; 'JetBrains Mono' for small UPPERCASE labels with wide letter-spacing (tracking 0.12em-0.18em). Pills and badges are fully rounded; cards use rounded-[28px] with soft long- …\n\n## 5. Layout\n\nA frameless, responsive single-page pricing layout living inside a rounded charcoal 'browser shell'. Top to bottom: a sticky floating p",
+  "relatedIds": [],
+  "industry": "Dev Tools",
+  "author": "Jason Zhou",
+  "tokens": {
+    "colors": [
+      "#0a0a0b",
+      "#f4f3ef",
+      "#c8f04a",
+      "#bfe0ff",
+      "#ffffff"
+    ],
+    "fonts": [
+      "Space Grotesk",
+      "Instrument Sans",
+      "JetBrains Mono"
+    ]
+  }
+}

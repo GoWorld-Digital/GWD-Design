@@ -1,0 +1,103 @@
+{
+  "id": "page-type-calendar",
+  "slug": "page-type-calendar",
+  "aliases": [
+    "page-types/calendar"
+  ],
+  "name": "Page Type Blueprint — Calendar",
+  "shortDescription": "CC0 structural page-type blueprint aggregated from 1 design-prompts specs (6 common sections).",
+  "description": "Style-agnostic structural page-type specification for Calendar, derived from pinned submodule sources/design-prompts/page-types/calendar/README.md (aggregated from 1 prompts). Pair with any GWD DesignSystemEntry to synthesize consistent sections and components.",
+  "section": "blocks",
+  "sections": [
+    "blocks",
+    "ai-design"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind",
+    "react"
+  ],
+  "source": "design-prompts/page-types/calendar",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/page-types/calendar",
+  "license": "CC0-1.0 / MIT",
+  "licenseStatus": "CC0-1.0 prompt structure / MIT repository docs from pinned design-prompts@6c609069",
+  "commercialUse": "cleared",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 57,
+  "visualScore": 7.5,
+  "deslopScore": 9,
+  "dependencies": [],
+  "tags": [
+    "page-type",
+    "blueprint",
+    "calendar",
+    "cc0",
+    "architecture",
+    "top-bar",
+    "left-sidebar",
+    "day-header-+-all-day-rows",
+    "week-time-grid"
+  ],
+  "install": {
+    "command": "# Structural blueprint — pair sources/design-prompts/page-types/calendar/README.md with a GWD Design System",
+    "imports": "// Source: sources/design-prompts/page-types/calendar/README.md",
+    "configuration": "Bind tokens from catalog/design-systems/gwd-core-dark.json (or any DesignSystemEntry).",
+    "usage": "// Sections: Top bar, Left sidebar, Day-header + all-day rows, Week time grid, Event blocks + conflicts, Current-time indicator",
+    "requirements": [
+      "Combine with a cleared DesignSystemEntry and GWD craft rules"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Build a Calendar interface combining a selected GWD DesignSystemEntry with this CC0 structural blueprint. Recommended sections: Top bar, Left sidebar, Day-header + all-day rows, Week time grid, Event blocks + conflicts, Current-time indicator. Common components: Week time-grid with hour gutter, Duration-scaled event block, Side-by-side conflict split, Terracotta current-time line, Mini-month picker, Calendar-list checklist, All-day spanning row. Enforce WCAG 2.2 AA contrast, keyboard operability, reduced-motion fallbacks, and responsive 375/768/1440px grids.",
+  "aiContext": {
+    "id": "page-type-calendar",
+    "name": "Page Type Blueprint — Calendar",
+    "description": "Style-agnostic page architecture for Calendar aggregated from 1 prompts.",
+    "source": "design-prompts/page-types/calendar",
+    "license": "CC0-1.0 / MIT",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind",
+      "react"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Pair with any DesignSystemEntry to generate a Calendar page.",
+    "limitations": [
+      "Structural blueprint only; bring component implementations and design tokens"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD craft-accessibility-baseline when implementing sections."
+    },
+    "responsiveBehaviour": "Stack columns gracefully at 375px, 2-column at 768px, full layout at 1440px.",
+    "relatedIds": [
+      "gwd-hero-lab",
+      "gwd-features-bento",
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# Page type — Calendar\n\n> Structure axis. Style-agnostic: pair with any [system](../../systems/) to render.\n> Aggregated from 1 prompts in this repo.\n\n## What this page type is\n\nA reusable Calendar generator. Bring a design system (colors, type, motion) and this\nskill supplies the structure — sections, layout, and the components users expect.\n\n## Common sections\n\n- Top bar  _(in 1 prompts)_\n- Left sidebar  _(in 1 prompts)_\n- Day-header + all-day rows  _(in 1 prompts)_\n- Week time grid  _(in 1 prompts)_\n- Event blocks + conflicts  _(in 1 prompts)_\n- Current-time indicator  _(in 1 prompts)_\n\n## Common components\n\n- Week time-grid with hour gutter  _(in 1 prompts)_\n- Duration-scaled event block  _(in 1 prompts)_\n- Side-by-side conflict split  _(in 1 prompts)_\n- Terracotta current-time line  _(in 1 prompts)_\n- Mini-month picker  _(in 1 prompts)_\n- Calendar-list checklist  _(in 1 prompts)_\n- All-day spanning row  _(in 1 prompts)_\n\n## Example — render in a chosen style\n\n```text\nBuild a Calendar using the \"<system-id>\" design system\n(see systems/<system-id>/DESIGN.md). Include the common sections above.\n```\n\n## Reference prompts (best-designed first)\n\n- [Calendar UI: Warm Editorial Week Planner](../../prompts/calendar-ui-warm-editorial-week-planner/) · design 9/10 · 0 runs\n",
+  "relatedIds": [
+    "gwd-hero-lab",
+    "gwd-features-bento",
+    "craft-anti-ai-slop"
+  ],
+  "tokens": {
+    "colors": [
+      "#090a0d",
+      "#111318",
+      "#93c5fd"
+    ]
+  }
+}

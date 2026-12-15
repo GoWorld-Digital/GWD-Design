@@ -1,0 +1,93 @@
+{
+  "id": "ref-solid-bits",
+  "slug": "solid-bits",
+  "aliases": [
+    "davidhdev-solid-bits"
+  ],
+  "name": "Solid Bits (External Reference · Link-Only)",
+  "shortDescription": "External SolidJS 2.0 animated UI port (217 components) indexed strictly link-only under MIT + Commons Clause v1.0.",
+  "description": "Pointer-only reference entry for sergiomonteiro-atlas/solid-bits (fork of DavidHDev/solid-bits). Indexes 217 SolidJS 2.0 components across Text Animations, Animations, Components, Micro, and Backgrounds. Strictly NO source code redistributed due to MIT + Commons Clause v1.0 explicit template/bundle/port prohibitions.",
+  "section": "components",
+  "sections": [
+    "components",
+    "backgrounds"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "solid",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "sergiomonteiro-atlas/solid-bits",
+  "sourceUrl": "https://github.com/DavidHDev/solid-bits",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "LINK-ONLY FIREWALL: Explicitly prohibits selling, sublicensing, or redistributing components alone, in a bundle, template, or port.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 52,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [],
+  "tags": [
+    "link-only",
+    "commons-clause",
+    "solid",
+    "external-reference"
+  ],
+  "install": {
+    "command": "# Do NOT redistribute inside GWD libraries. Direct upstream reference: https://solid-bits.dev",
+    "imports": "// Not distributed by GWD-Design due to MIT + Commons Clause v1.0 component & template ban.",
+    "configuration": "Consult docs/audits/SOURCE_AND_LICENSE_AUDIT.md §2.4 before referencing.",
+    "usage": "// Use GWD's Clean-Room SolidJS Signal Guide (catalog/ai-prompts/framework-guide-solidjs) to author original SolidJS code.",
+    "requirements": [
+      "Zero solid-bits code may be copied, bundled, or templated into GWD-Design"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "GOVERNANCE NOTICE: Solid Bits is indexed link-only under MIT + Commons Clause v1.0. NEVER copy or port solid-bits source files. Author original SolidJS components using fine-grained signals and onCleanup per GWD's framework-guide-solidjs recipe.",
+  "aiContext": {
+    "id": "ref-solid-bits",
+    "name": "Solid Bits (External Reference · Link-Only)",
+    "description": "Link-only governance reference documenting upstream Solid Bits (217 SolidJS 2.0 components) and Commons Clause boundary.",
+    "source": "sergiomonteiro-atlas/solid-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "solid",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Reference pointer only. Code distribution is blocked by GWD license firewall.",
+    "limitations": [
+      "Zero codeVariants redistributed (MIT + Commons Clause v1.0 explicit template/bundle prohibition)"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "External upstream reference."
+    },
+    "responsiveBehaviour": "External upstream reference.",
+    "relatedIds": [
+      "ref-react-bits",
+      "ref-vue-bits"
+    ]
+  },
+  "documentationMarkdown": "# Solid Bits — Link-Only Governance Reference\n\n- **Upstream:** `DavidHDev/solid-bits` (tracked via `sergiomonteiro-atlas/solid-bits`)\n- **Verified Counts:** 217 SolidJS 2.0 components (`33` TextAnimations, `38` Animations, `48` Components, `34` Micro, `64` Backgrounds).\n- **License Block:** **MIT + Commons Clause v1.0 (David Haz)** with explicit prohibition on redistribution in templates or ports.\n- **GWD Policy:** `link-only` reference only.",
+  "relatedIds": [
+    "ref-react-bits",
+    "ref-vue-bits"
+  ],
+  "tokens": {
+    "colors": [
+      "#111318",
+      "#f43f5e"
+    ]
+  }
+}

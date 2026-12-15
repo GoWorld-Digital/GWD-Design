@@ -1,0 +1,104 @@
+{
+  "id": "dp-deep-red-style-5b01cb",
+  "slug": "deep-red-style-5b01cb",
+  "aliases": [
+    "design-prompts/deep-red-style-5b01cb"
+  ],
+  "name": "Deep Red Style",
+  "shortDescription": "A deep red/orange atmospheric gradients, elegant serif typography, and complex scroll-triggered animations, with floating parallax cards and a dot-grid background.",
+  "description": "A deep red/orange atmospheric gradients, elegant serif typography, and complex scroll-triggered animations, with floating parallax cards and a dot-grid background.",
+  "section": "design-systems",
+  "sections": [
+    "design-systems",
+    "components"
+  ],
+  "category": "Layouts",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/deep-red-style-5b01cb/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 91,
+  "visualScore": 9,
+  "deslopScore": 6,
+  "dependencies": [],
+  "tags": [
+    "Design Systems & Styles",
+    "design-prompts",
+    "cc0",
+    "style",
+    "page"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/deep-red-style-5b01cb/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/deep-red-style-5b01cb/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "You are given a task to integrate the below html page into the current page.\n\n~~~html\n\n<!DOCTYPE html>\n<html lang=\"en\" class=\"scroll-smooth\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Acme | The Design Agent</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <script src=\"https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js\"></script>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n    <link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap\" rel=\"stylesheet\">\n    <style>\n        :root {\n            --bg: #050505;\n            --accent: #FF4500;\n            --card: #111111;\n        }\n\n        body {\n            font-family: 'Inter', sans-serif;\n            background-color: var(--bg);\n            color: white;\n            margin: 0;\n            overflow-x: hidden;\n        }\n\n        .font-serif {\n            font-family: 'Playfair Display', serif;\n        }\n\n        /* Reveal Animation Styles */\n        .reveal {\n            opacity: 0;\n            transform: translateY(30px);\n            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);\n        }\n\n        .reveal.active {\n            opacity: 1;\n            transform: translateY(0);\n        }\n\n        /* Custom Floating Animations */\n        @keyframes float-hand-left {\n            0%, 100% { transform: translateY(0) rotate(0); }\n            50% { transform: translateY(-20px) rotate(2deg); }\n        }\n\n        @keyframes float-hand-right {\n            0%, 100% { transform: translateY(0) rotate(0); }\n            50% { transform: translateY(20px) rotate(-2deg); }\n        }\n\n        .animate-float-left {\n            animation: float-hand-left 12s ease-in-out infinite;\n        }\n\n        .animate-float-right {\n            animation: float-hand-right 14s ease-in-out infinite;\n        }\n\n        /* Noise Texture Overlay */\n        .noise-overlay {\n            position: fixed;\n            inset: 0;\n            z-index: 50;\n            pointer-events: none;\n            opacity: 0.05;\n            mix-blend-mode: overlay;\n            background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E\");\n        }\n\n        /* Parallax Container Effect */\n        .parallax-card-up {\n            transform: translateY(var(--scroll-offset-up, 0px));\n        }\n\n        .parallax-card-down {\n            transform: translateY(var(--scroll-offset-down, 0px));\n        }\n    </style>\n</head>\n<body>\n    <div class=\"min-h-screen bg-[#050505] selection:bg-[#FF4500] selection:text-white\">\n        <!-- Global Noise Overlay -->\n        <div class=\"noise-overlay\"></div>\n\n        <!-- Navigation -->\n        <nav id=\"main-nav\" class=\"fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-8\">\n            <div class=\"container mx-auto px-6 flex items-center justify-between\">\n                <a href=\"#\" id=\"nav-logo-link\" class=\"text-2xl font-bold tracking-tighter font-serif\">\n                    Acme.\n                </a>\n                \n                <div class=\"hidden md:flex items-center space-x-8\">\n                    <a href=\"#expertise\" id=\"nav-expertise-link\" class=\"text-sm text-gray-400 hover:text-white transition-colors duration-300\">Expertise</a>\n                    <a href=\"#works\" id=\"nav-works-link\" class=\"text-sm text-gray-400 hover:text-white transition-colors duration-300\">Selected Works</a>\n                    <a href=\"#perspectives\" id=\"nav-perspectives-link\" class=\"text-sm text-gray-400 hover:text-white transition-colors duration-300\">Perspectives</a>\n                </div>\n\n                <a href=\"#contact\" id=\"nav-cta-link\" class=\"inline-flex items-center justify-center px-6 py-3 rounded-full text-sm font-medium bg-white text-black hover:scale-105 hover:bg-gray-100 transition-all duration-300\">\n                    Start Project\n                </a>\n            </div>\n        </nav>\n\n        <!-- Hero Section -->\n        <section class=\"relative min-h-screen flex items-center justify-center overflow-hidden pt-32 pb-20 bg-[#050505]\">\n            <!-- Background Atmosphere -->\n            <div class=\"absolute inset-0 z-0 pointer-events-none select-none\">\n                <div class=\"absolute top-0 left-0 w-full h-full opacity-60 mix-blend-screen\">\n                    <img src=\"https://placehold.co/1536x1024\" alt=\"Atmosphere\" class=\"w-full h-full object-cover object-center opacity-80\">\n                </div>\n                <div class=\"absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#050505] z-10\"></div>\n            </div>\n\n            <!-- Floating S\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-deep-red-style-5b01cb",
+    "name": "Deep Red Style",
+    "description": "A deep red/orange atmospheric gradients, elegant serif typography, and complex scroll-triggered animations, with floating parallax cards and a dot-grid background.",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Deep Red Style\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`deep-red-style-5b01cb`, pinned `6c609069`)\n- **Category:** Design Systems & Styles (mapped: `Layouts`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA deep red/orange atmospheric gradients, elegant serif typography, and complex scroll-triggered animations, with floating parallax cards and a dot-grid background.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#050505`, `#FF4500`, `#111111`, `#ffe0e0`, `#111`, `#333`\n- **Fonts:** `Inter`, `Playfair Display`, `Atmosphere`, `Hand Reaching`, `Hand Receiving` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Deep Red Style\n\n> Category: Design Systems & Styles  ·  Industry: General\n> Auto-scaffolded from prompt [`deep-red-style-5b01cb`](../../prompts/deep-red-style-5b01cb/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nA deep red/orange atmospheric gradients, elegant serif typography, and complex scroll-triggered animations, with floating parallax cards and a dot-grid background.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#050505`\n- `#FF4500`\n- `#111111`\n- `#ffe0e0`\n- `#111`\n- `#333`\n\n## 3. Typography\n\n- `Inter`\n- `Playfair Display`\n- `Atmosphere`\n- `Hand Reaching`\n- `Hand Receiving`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- transition: all 0\n- animation: float-hand-left 12s ease-in-out infinite;\n- animation: float-hand-right 14s ease-in-out infinite;\n- <nav id=\"main-nav\" class=\"fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-8\">\n- <a href=\"#expertise\" id=\"nav-expertise-link\" class=\"text-sm text-gray-400 hover:text-white transition-colors duration-300\">Expertise</a>\n\n## 8. Voice & Brand\n\nA deep red/orange atmospheric gradients, elegant serif typography, and complex scroll-triggered animations, with floating parallax cards and a dot-grid background.\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "tokens": {
+    "colors": [
+      "#050505",
+      "#FF4500",
+      "#111111",
+      "#ffe0e0",
+      "#111",
+      "#333"
+    ],
+    "fonts": [
+      "Inter",
+      "Playfair Display",
+      "Atmosphere",
+      "Hand Reaching",
+      "Hand Receiving"
+    ]
+  }
+}

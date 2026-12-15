@@ -1,0 +1,11 @@
+{
+  "id": "gwd-design-system-synthesis",
+  "title": "Design System Token Synthesis Template",
+  "category": "Design System Template",
+  "summary": "Generate CSS custom properties, Tailwind CSS theme extensions, and component token contracts from any GWD-Design DesignSystemEntry JSON.",
+  "frameworks": ["css", "tailwind", "typescript", "react"],
+  "tags": ["design-tokens", "css-variables", "tailwind", "theming"],
+  "license": "MIT",
+  "source": "gwd-original",
+  "prompt": "Given a DesignSystemEntry JSON retrieved via `get_design_system(id)` or `/data/catalog.json`:\n\n1. EMIT CSS CUSTOM PROPERTIES: Map every token in `tokens.colors`, `tokens.spacing`, `tokens.radii`, `tokens.shadows`, `tokens.borders`, and `tokens.motion` into `:root` CSS variables prefixed semantically (never raw hue names like --blue-500).\n2. MAP FONT STACK & FALLBACKS: Configure `tokens.typography` font families with open-licensed webfont fallbacks; if the source mentions commercial fonts (e.g. Satoshi, Clash Display), substitute verified OFL fonts (Plus Jakarta Sans, Space Grotesk, Inter, Instrument Serif) unless cleared client font licenses exist.\n3. BIND TAILWIND EXTEND: Output a `tailwind.config` `theme.extend` block referencing the CSS variables so dark/light themes switch cleanly without hardcoding hex values inside JSX.\n4. ENFORCE ACCESSIBILITY INVARIANTS: Implement every bullet in `tokens.accessibility`, including `:focus-visible` ring tokens and `@media (prefers-reduced-motion: reduce)` overrides."
+}

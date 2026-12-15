@@ -1,0 +1,11 @@
+{
+  "id": "framework-guide-solidjs",
+  "title": "Clean-Room SolidJS Signal Implementation Guide",
+  "category": "Framework Guide",
+  "summary": "How to implement GWD-Design interactive UI and Canvas specs natively in SolidJS using fine-grained signals and onCleanup without re-mounting canvases.",
+  "frameworks": ["solid", "typescript", "tailwind"],
+  "tags": ["solidjs", "signals", "clean-room", "performance"],
+  "license": "MIT",
+  "source": "gwd-original",
+  "prompt": "Implement GWD-Design specifications natively in SolidJS:\n\n1. PROPS MERGING: Use `mergeProps` and `splitProps` so reactive prop reads inside animation loops stay live without recreating the Canvas context on slider drags.\n2. LIFECYCLE: Set up `ResizeObserver`, `requestAnimationFrame`, and `prefers-reduced-motion` media queries inside `onMount`, and register teardown strictly with `onCleanup`.\n3. REACTIVE PARAMETER UPDATES: Read `props.speed`, `props.color`, and `props.density` inside the rAF tick or a lightweight `createEffect` that updates simulation config in place.\n4. LICENSE HYGIENE: Write clean SolidJS code directly from GWD's MIT `aiPrompt` and token contracts; never copy or port Commons Clause `solid-bits` source files."
+}

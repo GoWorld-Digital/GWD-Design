@@ -1,0 +1,66 @@
+{
+  "id": "craft-accessibility-baseline",
+  "slug": "craft-accessibility-baseline",
+  "aliases": ["a11y-baseline-craft"],
+  "name": "Accessibility Baseline Craft Rules",
+  "shortDescription": "WCAG 2.2 AA floor, contrast thresholds, 24x24px AA / 44x44px AAA target sizing, focus visibility, and semantic landmark rules.",
+  "description": "Universal accessibility engineering baseline adapted from Apache-2.0 OpenDesign craft/accessibility-baseline.md. Establishes WCAG 2.2 AA as the practical working target alongside EU EAA (EN 301 549), ADA Title II, and ARIA Authoring Practices Guide decision order.",
+  "section": "ai-design",
+  "sections": ["ai-design", "components"],
+  "category": "UI Components",
+  "frameworks": ["html", "css", "react", "vue", "solid"],
+  "source": "open-design/craft/accessibility-baseline.md",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/blob/main/craft/accessibility-baseline.md",
+  "license": "Apache-2.0",
+  "licenseStatus": "Apache-2.0 OpenDesign craft rulebook. Attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "ADAPTED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 82,
+  "visualScore": 9,
+  "deslopScore": 10,
+  "dependencies": [],
+  "tags": ["craft", "accessibility", "wcag-2.2", "aria", "keyboard", "open-design"],
+  "install": {
+    "command": "# Reference craft guide — enforce across all interactive GWD components",
+    "imports": "// Guidance rulebook adapted with OpenDesign Apache-2.0 attribution.",
+    "configuration": "Pair with docs/QUALITY.md WCAG 2.2 AA hard gates.",
+    "usage": "// Native HTML semantics first (<button>, <a href>, <header>, <main>, <nav>); ARIA APG only when native elements cannot fit.",
+    "requirements": [
+      "Preserve OpenDesign (Apache-2.0) attribution"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Apply OpenDesign Accessibility Baseline (Apache-2.0): target WCAG 2.2 AA (>=4.5:1 normal text, >=3:1 large text >=18pt/24px or 14pt bold, >=3:1 UI borders/focus rings). Enforce >=24x24 CSS px minimum touch targets (44x44px recommended), :focus-visible rings (never outline:none without replacement), semantic landmarks, native <button>/<a href> controls before ARIA, and aria-describedby form errors.",
+  "aiContext": {
+    "id": "craft-accessibility-baseline",
+    "name": "Accessibility Baseline Craft Rules",
+    "description": "WCAG 2.2 AA engineering baseline adapted from open-design/craft/accessibility-baseline.md.",
+    "source": "open-design/craft/accessibility-baseline.md",
+    "license": "Apache-2.0",
+    "frameworks": ["html", "css", "react", "vue", "solid"],
+    "dependencies": [],
+    "props": [],
+    "usage": "Compliance floor for GWD components, forms, and page blocks.",
+    "limitations": [
+      "Craft specification only; validate rendered DOM with Axe + keyboard manual checks"
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Canonical accessibility reference."
+    },
+    "responsiveBehaviour": "Covers touch target and focus parity across desktop and mobile.",
+    "relatedIds": ["craft-animation-discipline", "craft-state-coverage", "craft-anti-ai-slop"]
+  },
+  "documentationMarkdown": "# Accessibility Baseline Craft Rules\n\n> **Attribution:** Adapted from `sergiomonteiro-atlas/open-design` (`craft/accessibility-baseline.md`, Apache-2.0, Copyright 2026 Open Design contributors).\n\n## Core Gates\n- **Contrast:** `4.5:1` body text, `3:1` large text (`>=18pt`/24px regular or `14pt`/18.5px bold), `3:1` UI components and `:focus-visible` outlines.\n- **Target Size:** `24x24 CSS px` AA minimum (WCAG 2.5.8), `44x44 CSS px` AAA craft goal.\n- **Keyboard & ARIA:** Native HTML elements first (`<button>`, `<a href>`), meaningful tab order without `tabindex > 0`, and `<label>` + `aria-describedby` + `role=\"alert\"` for form validation.",
+  "relatedIds": ["craft-animation-discipline", "craft-state-coverage", "craft-anti-ai-slop"],
+  "tokens": {
+    "colors": ["#090a0d", "#34d399", "#93c5fd"]
+  }
+}

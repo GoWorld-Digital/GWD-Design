@@ -1,0 +1,105 @@
+{
+  "id": "dp-minimalist-beta-capture",
+  "slug": "minimalist-beta-capture",
+  "aliases": [
+    "design-prompts/minimalist-beta-capture"
+  ],
+  "name": "Minimalist Beta Capture",
+  "shortDescription": "A high-end 'Editorial Brutalist' style guide optimized for SaaS waitlists, fintech, or premium developer tools. It features a dark-mode palette (#080808), high-contrast monochromatic…",
+  "description": "A high-end 'Editorial Brutalist' style guide optimized for SaaS waitlists, fintech, or premium developer tools. It features a dark-mode palette (#080808), high-contrast monochromatic typography (DM Serif Display + Geist Mono), and sophisticated glassmorphism. The layout utilizes a bento-grid structure and fluid width (92vw) with oversized hero typography. Key features include scroll-triggered slide-up animations, a silver-metallic gradient system, and a persistent floating mobile navigation bar.",
+  "section": "blocks",
+  "sections": [
+    "blocks"
+  ],
+  "category": "Hero sections",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/minimalist-beta-capture/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 79,
+  "visualScore": 8,
+  "deslopScore": 8,
+  "dependencies": [],
+  "tags": [
+    "Waitlist & Coming Soon",
+    "design-prompts",
+    "cc0",
+    "high conversion page",
+    "landing page",
+    "product launch",
+    "waitlist",
+    "style"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/minimalist-beta-capture/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/minimalist-beta-capture/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "{\n  \"summary\": \"A minimalist, dark-themed design system characterized by editorial typography, technical monospace labels, and frosted-glass UI elements for a premium 'elite' digital experience.\",\n  \"style\": {\n    \"description\": \"The style essence is 'Modern Obsidian'. It pairs high-impact serif italics with technical monospace and functional sans-serif. The palette is strictly monochromatic (#080808 to #FFFFFF) with silver gradients. Layouts use extreme spacing (fluid 92vw) and a noise-textured background to create depth without color. Animation is purposeful, using cubic-bezier curves for slide-up entry and smooth transitions.\",\n    \"prompt\": \"### Core Style Specs\\n- **Palette**: Obsidian Background (#080808), Pure White (#FFFFFF), Silver Text (#E2E8F0), Silver Gradient (linear-gradient 135deg, #F8FAFC 0%, #94A3B8 100%).\\n- **Typography**:\\n  - **Serif (Headlines)**: 'DM Serif Display', italicized, tracking-tighter, leading-0.85. Hero size: clamp(42px, 10vw, 140px).\\n  - **Mono (System/UI)**: 'Geist Mono', weight 100-900. Used for labels, buttons, and metadata at 10px-14px. Tracking: 0.2em to 0.5em uppercase.\\n  - **Sans (Body)**: 'Inter', weight 300-600. Used for readability at 14px-18px.\\n- **Borders & Corners**: Border color `rgba(255, 255, 255, 0.08)`. Hero radius: 4rem (desktop), 2rem (mobile). Card radius: 1rem (16px).\\n- **Effects**:\\n  - **Noise**: SVG fractal noise overlay at 0.05 opacity.\\n  - **Glass**: `background: rgba(255, 255, 255, 0.02)`, `backdrop-filter: blur(24px)`.\\n  - **Buttons**: Silver gradient background, black text, 1px lift on hover with `box-shadow: 0 0 20px rgba(255,255,255,0.15)`.\\n- **Transitions**: `cubic-bezier(0.16, 1, 0.3, 1)` for all entry animations (0.8s duration).\"\n  },\n  \"layout_and_structure\": {\n    \"description\": \"The page follows a vertical narrative flow: Navigation -> Explosive Hero -> Data Metadata -> Capture Form -> Urgency/Social Proof -> Feature Bento -> Value Proposition -> Testimonials -> Final CTA -> Footer.\",\n    \"prompts\": [\n      {\n        \"part\": \"Header / Navigation\",\n        \"prompt\": \"Full width (92vw), padding 8 (32px). Left side: Monospace brand logo with uppercase tracking. Right side (Desktop): Flex container with border-separated links (`bg-white/5`, `border-white/10`) and a solid white 'Join' button. Mobile: Single hamburger icon or minimalist label.\"\n      },\n      {\n        \"part\": \"Hero Section\",\n        \"prompt\": \"Container: 92vw. Centered layout. Background: Faint frosted glass container (`opacity-30`) with large 4rem radius. Content: Massive serif headline with italicized silver-gradient span. Below headline: A fluid three-column 'Metadata Bar' in monospace (Est. Date, Description, Location/Limit). Spacing: `py-12` to `py-32` depending on viewport.\"\n      },\n      {\n        \"part\": \"Beta Capture Form\",\n        \"prompt\": \"Width: max-w-2xl. Structure: Horizontal flex (sm:row) inside a `frosted-glass` 2xl-rounded container. Input: Transparent background, `font-mono` text, no-border, 100% width. Button: `silver-btn`, high-contrast black text, `font-mono` bold, uppercase tracking, `rounded-xl`.\"\n      },\n      {\n        \"part\": \"Bento Feature Grid\",\n        \"prompt\": \"Grid: 1 col (mobile), 2 col (md), 4 col (lg). Borders: `border-y` and `border-r` using `white/10` to create a technical grid look. Cards: `bento-card` with hover effects (background `white/0.03` and border `white/0.2`). Content: Top-left index (e.g., 01 / EFFICIENCY) in 10px mono, followed by 4xl serif headline and mono-case body text.\"\n      },\n      {\n        \"part\": \"Testimonials\",\n        \"prompt\": \"Full width background `white/[0.01]`. Headline: Massive centered serif italics. Content: Two-column grid with deep `pl-16` border-left accent. Typography: 5xl serif for the quote, monospace for the attribution/title. Avatars: Grayscale with contrast-125 filter.\"\n      }\n    ]\n  },\n  \"special_ui_components\": [\n    {\n      \"component\": \"Countdown Timer\",\n      \"description\": \"Editorial style countdown with serif numerals and slash separators.\",\n      \"prompt\": \"Font: 'DM Serif Display', Size: 5xl to 120px. Color: White/90. Separators: `/` at opacity-10. Layout: Flex-row with individual containers for HH / MM / SS. Sub-labels (if any) in 10px monospace above digits.\"\n    },\n    {\n      \"component\": \"Floating Mobile Bottom Nav\",\n      \"description\": \"A pill-shaped navigation bar that appears only after the hero section is passed.\",\n      \"prompt\": \"Position: Fixed, bottom-6, centered. Style: `mobile-nav-blur` (blur 24px, obsidian 85% opacity). Shape: Fully rounded (pill). Content: 5-item flex layout. Middle item is a primary action button (white bg, black text). Other items: Icon + 8px monospace label. Transition: `translate-y-32` and `opacity-0` when hidden.\"\n    },\n    {\n      \"component\": \"Member Registry Card\",\n      \"description\": \"A bento card showing small user badges with hover interactions.\",\n      \"prompt\": \"Grid: 2x2 layout inside a bento card. Items: 10px grayscale avat\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-minimalist-beta-capture",
+    "name": "Minimalist Beta Capture",
+    "description": "A high-end 'Editorial Brutalist' style guide optimized for SaaS waitlists, fintech, or premium developer tools. It features a dark-mode palette (#080808), high-contrast monochromatic…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Minimalist Beta Capture\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`minimalist-beta-capture`, pinned `6c609069`)\n- **Category:** Waitlist & Coming Soon (mapped: `Hero sections`)\n- **Industry:** General\n- **Author:** Shirley Lou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA high-end 'Editorial Brutalist' style guide optimized for SaaS waitlists, fintech, or premium developer tools. It features a dark-mode palette (#080808), high-contrast monochromatic typography (DM Serif Display + Geist Mono), and sophisticated glassmorphism. The layout utilizes a bento-grid structure and fluid width (92vw) with oversized hero typography. Key features include scroll-triggered slide-up animations, a silver-metallic gradient system, and a persistent floating mobile navigation bar.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#080808`, `#FFFFFF`, `#E2E8F0`, `#F8FAFC`, `#94A3B8`\n- **Fonts:** `Modern Obsidian`, `DM Serif Display`, `Geist Mono`, `Inter`, `Editorial Brutalist` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Minimalist Beta Capture\n\n> Category: Waitlist & Coming Soon  ·  Industry: General\n> Auto-scaffolded from prompt [`minimalist-beta-capture`](../../prompts/minimalist-beta-capture/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nThe style essence is 'Modern Obsidian'. It pairs high-impact serif italics with technical monospace and functional sans-serif. The palette is strictly monochromatic (#080808 to #FFFFFF) with silver gradients. Layouts use extreme spacing (fluid 92vw) and a noise-textured background to create depth without color. Animation is purposeful, using cubic-bezier curves for slide-up entry and smooth transitions.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#080808`\n- `#FFFFFF`\n- `#E2E8F0`\n- `#F8FAFC`\n- `#94A3B8`\n\n## 3. Typography\n\n- `Modern Obsidian`\n- `DM Serif Display`\n- `Geist Mono`\n- `Inter`\n- `Editorial Brutalist`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n### Core Style Specs\n- **Palette**: Obsidian Background (#080808), Pure White (#FFFFFF), Silver Text (#E2E8F0), Silver Gradient (linear-gradient 135deg, #F8FAFC 0%, #94A3B8 100%).\n- **Typography**:\n  - **Serif (Headlines)**: 'DM Serif Display', italicized, tracking-tighter, leading-0.85. Hero size: clamp(42px, 10vw, 140px).\n  - **Mono (System/UI)**: 'Geist Mono', weight 100-900. Used for labels, buttons, and metadata at 10px-14px. Tracking: 0.2em to 0.5em uppercase.\n  - **Sans (Body)**: 'Inter', weight 300-600. Used for readability at 14px-18px.\n- **Borders & Corners**: Border color `rgba(255, 255, 255, 0.08)`. Hero radius: 4rem (desktop), 2rem (mobile). Card radius: 1rem (16px).\n- **Effects**:\n  - **Noise**: SVG fractal noise overlay at 0.05 opacity.\n  - **Glass**: `background: rgba(255, 255, 255, 0.02)`, `backdrop-filter: blur(24px)`.\n  - **Buttons**: Silver gradient background, black  …\n\n## 5. Layout\n\nThe page follows a vertical narrative flow: Navigation -> Explosive Hero -> Data Metadata -> Capture Form -> Urgency/Social Proof -> Feature Bento -> Value Proposition -> Testimonials -> Final CTA -> Footer.\n\n## 6. Com",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Shirley Lou",
+  "tokens": {
+    "colors": [
+      "#080808",
+      "#FFFFFF",
+      "#E2E8F0",
+      "#F8FAFC",
+      "#94A3B8"
+    ],
+    "fonts": [
+      "Modern Obsidian",
+      "DM Serif Display",
+      "Geist Mono",
+      "Inter",
+      "Editorial Brutalist"
+    ]
+  }
+}

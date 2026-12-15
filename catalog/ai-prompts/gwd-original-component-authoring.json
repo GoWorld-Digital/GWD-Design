@@ -1,0 +1,11 @@
+{
+  "id": "gwd-original-component-authoring",
+  "title": "GWD Original Clean-Room Component Authoring Workflow",
+  "category": "Agent Workflow",
+  "summary": "12-point clean-room engineering prompt for authoring original GoWorld.Digital interactive React + Canvas/SVG components that clear WCAG 2.2 AA and licensing audits.",
+  "frameworks": ["react", "typescript", "tailwind", "canvas-2d"],
+  "tags": ["gwd-original", "clean-room", "canvas", "accessibility", "workflow"],
+  "license": "MIT",
+  "source": "gwd-original",
+  "prompt": "You are implementing an original GoWorld.Digital (GWD) interactive UI/Canvas component.\n\n1. LICENSE FIREWALL: Write 100% original TypeScript + React code using only standard Web APIs (Canvas 2D, SVG, CSS, WebGL) and existing MIT dependencies (react, lucide-react). NEVER copy, port, or inspect code from Commons Clause repositories (react-bits, canvas-ui, solid-bits, vue-bits).\n2. DESIGN SYSTEM ALIGNMENT: Bind defaults to GWD Core Dark (#090a0d canvas, #111318 surface, #f4f1eb ink, #93c5fd accent) while exposing full color/speed/density props.\n3. RESPONSIVE CANVAS: Observe container bounds via ResizeObserver; scale backing store by Math.min(window.devicePixelRatio || 1, 2) without layout thrash.\n4. REDUCED MOTION: Accept a `reducedMotion?: boolean` prop AND subscribe to `window.matchMedia('(prefers-reduced-motion: reduce)')`. Render a high-craft static frame with zero requestAnimationFrame loops when reduced motion is active.\n5. LIFECYCLE SAFETY: Cancel every requestAnimationFrame, observer, and event listener in useEffect cleanup.\n6. ACCESSIBILITY: Provide role/aria-label on non-decorative canvases or aria-hidden='true' on decorative backgrounds, plus keyboard access and >=3:1 non-text contrast for interactive controls.\n7. PLAYGROUND CONTRACT: Define typed props with safe defaults and matching PlaygroundControl descriptors (range/select/color/boolean/text) so live controls stay deterministic.\n8. TESTS: Verify render, prop changes, reducedMotion={true}, and unmount cleanup in Vitest + @testing-library/react."
+}

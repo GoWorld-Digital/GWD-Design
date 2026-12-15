@@ -1,0 +1,98 @@
+{
+  "id": "craft-typography",
+  "slug": "craft-typography",
+  "aliases": [
+    "typography-craft-rules"
+  ],
+  "name": "Typography Scale & Tracking Craft Rules",
+  "shortDescription": "Multiplicative type scales, ALL CAPS >=0.06em tracking, display negative tracking, 65ch line measure, and CJK leading overrides.",
+  "description": "Universal typography craft rulebook adapted from Apache-2.0 OpenDesign craft/typography.md (adapted from MIT refero_skill). Codifies letter-spacing by size/case, three-weight discipline, system fallback chains, and Latin vs CJK leading rules.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design",
+    "components"
+  ],
+  "category": "Text Animations",
+  "frameworks": [
+    "css",
+    "tailwind",
+    "html",
+    "react"
+  ],
+  "source": "open-design/craft/typography.md",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/blob/main/craft/typography.md",
+  "license": "Apache-2.0 (adapted from MIT refero_skill)",
+  "licenseStatus": "Apache-2.0 OpenDesign craft rulebook; originally adapted from MIT referodesign/refero_skill (© Refero Design). Attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "ADAPTED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 76,
+  "visualScore": 9,
+  "deslopScore": 10,
+  "dependencies": [],
+  "tags": [
+    "craft",
+    "typography",
+    "tracking",
+    "scale",
+    "open-design"
+  ],
+  "install": {
+    "command": "# Reference typography rulebook",
+    "imports": "// Guidance rulebook adapted with Apache-2.0 & MIT Refero Design attribution.",
+    "configuration": "Apply on top of active DesignSystemEntry font stacks.",
+    "usage": "// Enforce ALL CAPS >=0.06em tracking, negative tracking on >=32px Latin display, and max 65ch prose width.",
+    "requirements": [
+      "Preserve OpenDesign (Apache-2.0) and refero_skill (MIT © Refero Design) attribution"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Apply OpenDesign Typography Craft Rules (Apache-2.0 / MIT Refero Design): max 2 typefaces, 3 weights (Read 400, Emphasize 500-550, Announce 600), multiplicative 1.2/1.25 scale, 65ch body line-length limit, ALL CAPS tracking 0.06em-0.1em, Latin display (>=32px) negative tracking -0.01em to -0.03em with 1.0-1.2 leading (1.3-1.4 leading and 0 tracking for CJK).",
+  "aiContext": {
+    "id": "craft-typography",
+    "name": "Typography Scale & Tracking Craft Rules",
+    "description": "Type scale, tracking, leading, and font pairing rules adapted from open-design/craft/typography.md.",
+    "source": "open-design/craft/typography.md",
+    "license": "Apache-2.0 (adapted from MIT refero_skill)",
+    "frameworks": [
+      "css",
+      "tailwind",
+      "html",
+      "react"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Universal typographic constraints across all GWD views.",
+    "limitations": [
+      "Craft specification only"
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Enforces readable line length (50-75ch) and avoids justified body text rivers."
+    },
+    "responsiveBehaviour": "Fluid clamp() scaling between mobile 375px and desktop 1440px.",
+    "relatedIds": [
+      "craft-color",
+      "craft-anti-ai-slop",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Typography Craft Rules\n\n> **Attribution:** Adapted from `sergiomonteiro-atlas/open-design` (`craft/typography.md`, Apache-2.0), originally distilled from MIT [`referodesign/refero_skill`](https://github.com/referodesign/refero_skill) (© Refero Design).\n\n## Essential Rules\n- **ALL CAPS:** Mandatory `letter-spacing: 0.06em` to `0.1em`.\n- **Display (>=32px Latin):** Negative tracking (`-0.01em` to `-0.03em`), leading `1.0–1.2`.\n- **Body:** `15–18px`, leading `1.5–1.6`, `max-width: 65ch`, never `text-align: justify`.",
+  "relatedIds": [
+    "craft-color",
+    "craft-anti-ai-slop",
+    "gwd-split-text"
+  ],
+  "tokens": {
+    "colors": [
+      "#090a0d",
+      "#f4f1eb"
+    ]
+  }
+}

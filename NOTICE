@@ -1,0 +1,17 @@
+GWD-Design — Visual Design Platform & AI Design Engine
+Copyright 2026 GoWorld.Digital (https://goworld.digital)
+
+This product includes software developed by GoWorld.Digital
+("GWD-Design" / "GWD Studio", https://studio.goworld.digital).
+
+Licensed under the Apache License, Version 2.0 with the Commons Clause
+License Condition v1.0 (see `LICENSE` in the root of this repository).
+
+Attribution & Trademark Notice:
+- You must retain this NOTICE file and the accompanying LICENSE file in any
+  redistributions of GWD-Design Source or Derivative Works.
+- "GoWorld.Digital", "GWD-Design", "GWD Studio", and associated marks are
+  trademarks of GoWorld.Digital and are NOT granted for promotional use
+  or endorsement outside customary origin attribution (Apache-2.0 Section 6).
+- Third-party specifications, craft rulebooks, and reference boundaries are
+  documented separately in `THIRD_PARTY_NOTICES.md`.

@@ -1,0 +1,103 @@
+{
+  "id": "page-type-email-newsletter",
+  "slug": "page-type-email-newsletter",
+  "aliases": [
+    "page-types/email-newsletter"
+  ],
+  "name": "Page Type Blueprint — Email & Newsletter",
+  "shortDescription": "CC0 structural page-type blueprint aggregated from 7 design-prompts specs (12 common sections).",
+  "description": "Style-agnostic structural page-type specification for Email & Newsletter, derived from pinned submodule sources/design-prompts/page-types/email-newsletter/README.md (aggregated from 7 prompts). Pair with any GWD DesignSystemEntry to synthesize consistent sections and components.",
+  "section": "blocks",
+  "sections": [
+    "blocks",
+    "ai-design"
+  ],
+  "category": "Forms",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind",
+    "react"
+  ],
+  "source": "design-prompts/page-types/email-newsletter",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/page-types/email-newsletter",
+  "license": "CC0-1.0 / MIT",
+  "licenseStatus": "CC0-1.0 prompt structure / MIT repository docs from pinned design-prompts@6c609069",
+  "commercialUse": "cleared",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 69,
+  "visualScore": 7.5,
+  "deslopScore": 9,
+  "dependencies": [],
+  "tags": [
+    "page-type",
+    "blueprint",
+    "email-newsletter",
+    "cc0",
+    "architecture",
+    "footer",
+    "header",
+    "masthead",
+    "headline-block"
+  ],
+  "install": {
+    "command": "# Structural blueprint — pair sources/design-prompts/page-types/email-newsletter/README.md with a GWD Design System",
+    "imports": "// Source: sources/design-prompts/page-types/email-newsletter/README.md",
+    "configuration": "Bind tokens from catalog/design-systems/gwd-core-dark.json (or any DesignSystemEntry).",
+    "usage": "// Sections: Footer, Header, Masthead, Headline block, Gradient hero card, Feature blocks (x3)",
+    "requirements": [
+      "Combine with a cleared DesignSystemEntry and GWD craft rules"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Build a Email & Newsletter interface combining a selected GWD DesignSystemEntry with this CC0 structural blueprint. Recommended sections: Footer, Header, Masthead, Headline block, Gradient hero card, Feature blocks (x3), Closing CTA band, Thank-you block. Enforce WCAG 2.2 AA contrast, keyboard operability, reduced-motion fallbacks, and responsive 375/768/1440px grids.",
+  "aiContext": {
+    "id": "page-type-email-newsletter",
+    "name": "Page Type Blueprint — Email & Newsletter",
+    "description": "Style-agnostic page architecture for Email & Newsletter aggregated from 7 prompts.",
+    "source": "design-prompts/page-types/email-newsletter",
+    "license": "CC0-1.0 / MIT",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind",
+      "react"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Pair with any DesignSystemEntry to generate a Email & Newsletter page.",
+    "limitations": [
+      "Structural blueprint only; bring component implementations and design tokens"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD craft-accessibility-baseline when implementing sections."
+    },
+    "responsiveBehaviour": "Stack columns gracefully at 375px, 2-column at 768px, full layout at 1440px.",
+    "relatedIds": [
+      "gwd-hero-lab",
+      "gwd-features-bento",
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# Page type — Email & Newsletter\n\n> Structure axis. Style-agnostic: pair with any [system](../../systems/) to render.\n> Aggregated from 7 prompts in this repo.\n\n## What this page type is\n\nA reusable Email & Newsletter generator. Bring a design system (colors, type, motion) and this\nskill supplies the structure — sections, layout, and the components users expect.\n\n## Common sections\n\n- Footer  _(in 4 prompts)_\n- Header  _(in 3 prompts)_\n- Masthead  _(in 3 prompts)_\n- Headline block  _(in 1 prompts)_\n- Gradient hero card  _(in 1 prompts)_\n- Feature blocks (x3)  _(in 1 prompts)_\n- Closing CTA band  _(in 1 prompts)_\n- Thank-you block  _(in 1 prompts)_\n- Order summary + line items  _(in 1 prompts)_\n- Totals  _(in 1 prompts)_\n- Customer information  _(in 1 prompts)_\n- Help + footer  _(in 1 prompts)_\n\n## Common components\n\n_REVIEW_\n\n## Example — render in a chosen style\n\n```text\nBuild a Email & Newsletter using the \"<system-id>\" design system\n(see systems/<system-id>/DESIGN.md). Include the common sections above.\n```\n\n## Reference prompts (best-designed first)\n\n- [Cinematic Editorial Newsletter Email](../../prompts/cinematic-editorial-newsletter-email/) · design 9/10 · 0 runs\n- [Cinematic Grayscale Newsletter Email](../../prompts/cinematic-grayscale-newsletter-email/) · design 9/10 · 0 runs\n- [Red-on-Cream Editorial Announcement Email](../../prompts/red-on-cream-editorial-announcement-email/) · design 9/10 · 0 runs\n- [Movie-Poster Film Premiere Invite Email](../../prompts/movie-poster-film-premiere-invite-email/) · design 9/10 · 0 runs\n- [Folded-Paper Club Invite Email](../../prompts/folded-paper-club-invite-email/) · design 9/10 · 0 runs\n- [Coral Gradient Product-Launch Email](../../prompts/coral-gradient-product-launch-email/) · design 8/10 · 0 runs\n- [Editorial Serif Receipt Email](../../prompts/editorial-serif-receipt-email/) · design 8/10 · 0 runs\n",
+  "relatedIds": [
+    "gwd-hero-lab",
+    "gwd-features-bento",
+    "craft-anti-ai-slop"
+  ],
+  "tokens": {
+    "colors": [
+      "#090a0d",
+      "#111318",
+      "#93c5fd"
+    ]
+  }
+}

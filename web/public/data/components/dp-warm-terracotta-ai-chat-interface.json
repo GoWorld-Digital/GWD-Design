@@ -1,0 +1,132 @@
+{
+  "id": "dp-warm-terracotta-ai-chat-interface",
+  "slug": "warm-terracotta-ai-chat-interface",
+  "aliases": [
+    "design-prompts/warm-terracotta-ai-chat-interface"
+  ],
+  "name": "Warm Terracotta AI Chat Interface",
+  "shortDescription": "A warm, editorial AI chat interface (chatbot UI) that ditches the default dark-purple AI look for a cream-paper canvas, near-black ink, and a single terracotta accent. A collapsible left…",
+  "description": "A warm, editorial AI chat interface (chatbot UI) that ditches the default dark-purple AI look for a cream-paper canvas, near-black ink, and a single terracotta accent. A collapsible left sidebar holds a terracotta \"New conversation\" button, a search field, and date-grouped chat history (Today / Yesterday) with an active-item pill and a user account row. The main column is a single scroll container: a sticky glass top bar with the conversation title in an editorial serif, a centered max-width message thread, and a sticky bottom composer. User turns are right-aligned soft-terracotta cards; assistant turns are left-aligned, frameless, with a serif-italic \"Terra\" name, editorial paragraphs, a serif-numeral ordered list, a dark warm code block with a filename + Copy header, a check-icon bullet list, and a hover action row. The composer is a rounded card with an auto-grow textarea, an attach button, a model chip (\"Terra 1.5 · Editorial\"), a \"return to send\" hint, and a round terracotta send button. Fraunces serif display + Inter body + JetBrains Mono code, warm cream + ink + terracotta only, frameless and responsive (the sidebar collapses to a hamburger on mobile). Reusable for any AI assistant, chatbot, LLM playground, or conversational product.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/warm-terracotta-ai-chat-interface/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 18,
+  "visualScore": 5,
+  "deslopScore": 5,
+  "dependencies": [],
+  "tags": [
+    "AI Chat",
+    "design-prompts",
+    "cc0",
+    "ai-chat",
+    "chatbot-ui",
+    "chat-interface",
+    "chat-ui",
+    "conversational-ui",
+    "ai-assistant",
+    "chat-app",
+    "messaging-ui",
+    "llm-chat",
+    "chatgpt-alternative",
+    "claude-style",
+    "chat-sidebar",
+    "message-thread",
+    "composer",
+    "model-picker",
+    "code-block",
+    "conversation-history",
+    "terracotta",
+    "warm",
+    "cream",
+    "paper",
+    "editorial",
+    "fraunces",
+    "serif-display",
+    "jetbrains-mono",
+    "inter",
+    "light-mode",
+    "frameless",
+    "responsive",
+    "desktop"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/warm-terracotta-ai-chat-interface/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/warm-terracotta-ai-chat-interface/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "{\n  \"summary\": \"A warm, editorial AI chat interface for an AI assistant / chatbot named 'Terra'. Two columns. LEFT: a 264px sidebar on a paper background (hidden below md, collapses to a hamburger toggle) with a terracotta feather brand mark + serif 'Terra' wordmark, a full-width terracotta 'New conversation' button (with a ⌘N hint), a search field, a scrollable chat history grouped by date (Today / Yesterday) where the active conversation is a soft-terracotta pill with a terracotta chat icon, and a bottom account row (ink initial avatar + name + plan + a gear). RIGHT: a single scroll container holding (1) a sticky top bar (glass) with the current conversation title in an editorial serif on the left and history / share / more icons on the right over a hairline, (2) a centered max-width (~760px) message thread that opens with a small 'TODAY · 2:14 PM' date separator, and (3) a sticky bottom composer (glass). A user turn is a right-aligned soft-terracotta card (rounded, with a small tail, max ~85% width). An assistant turn is left-aligned and frameless (no bubble): a small terracotta mark + serif-italic 'Terra' name above editorial paragraphs, a serif-terracotta-numeral ordered list, a dark warm code block (filename + Copy in its header, syntax-toned tokens), a check-icon bullet list, and a subtle hover action row (copy / thumbs / regenerate). A three-dot terracotta typing indicator covers the loading state. The composer is a rounded bordered card on cream with an auto-grow 'Reply to Terra…' textarea and a bottom row: an attach (paperclip) button, a model chip (terracotta dot · 'Terra 1.5 · Editorial' · caret), a '⏎ to send' hint, and a round terracotta send button; a centered 'Terra can make mistakes. Double-check important info.' disclaimer sits below.\",\n  \"style\": {\n    \"description\": \"Warm terracotta editorial, the deliberate opposite of the default dark-indigo/violet AI-chat cliché. A cream/paper canvas (#FAF6F0) with near-black ink (#1A1A1A) and ONE warm accent, terracotta (#C4552F, deep #A8421F on hover / inline code), used sparingly for the brand mark, active states, links, list numerals, and the send button. Three typefaces with clear jobs: Fraunces (serif display, some italic) for the brand wordmark, conversation title, assistant name, and list numerals; Inter for all body and UI; JetBrains Mono for code. Hairline dividers (#E7DCCC), soft paper surfaces (#F4ECE1) for the sidebar and inline code, and soft-terracotta (#F0E3D5, border #EAD6C4) for the user bubble and active history pill. The code block is a warm charcoal (#262019, header #1F1A15) with muted syntax tones (keyword #E39B6E, string #C9B78E, comment #8A7E6C, function #EAD9BE), not neon. Generous whitespace and an editorial, restrained rhythm rather than a dense dashboard. Light mode; frameless (a real full-viewport app screen, no browser or device chrome).\",\n    \"prompt\": \"Design a warm, editorial AI chat interface. Canvas is cream #FAF6F0, text near-black #1A1A1A, with ONE accent, terracotta #C4552F (deep #A8421F for hover and inline code), used sparingly. Use Fraunces (serif, some italic) for the brand wordmark, conversation title, assistant name, and ordered-list numerals; Inter for all body and UI; JetBrains Mono for code. Sidebar and inline-code surfaces are paper #F4ECE1; the user bubble and active history item are soft-terracotta #F0E3D5 with a #EAD6C4 border; dividers are hairline #E7DCCC. The code block is warm charcoal #262019 with muted syntax tones, never neon. Keep it light-mode, frameless (the app screen fills the viewport, no browser/device frame), with generous whitespace and an editorial rhythm. Do NOT use any purple / indigo / violet, do NOT use a dark background for the whole app, and do NOT center everything.\"\n  },\n  \"layout_and_structure\": {\n    \"description\": \"A classic two-pane chat app: a fixed 264px left conversation sidebar and a flex main column. The main column is a single scroll container with a sticky top bar, a centered ~760px message thread, and a sticky bottom composer, so content scrolls between two pinned chrome bars. On mobile the sidebar collapses behind a hamburger and the thread + composer go full-width.\",\n    \"prompts\": [\n      {\n        \"part\": \"Sidebar\",\n        \"prompt\": \"A 264px left column on paper (#F4ECE1) with a right hairline; hidden below md and toggled by a hamburger. Top: a terracotta feather/brand mark + serif 'Terra' wordmark, then a full-width terracotta 'New conversation' button with a right-aligned ⌘N hint, then a search field ('Search chats'). Middle: a scrollable history grouped by tracked-caps date headers ('TODAY', 'YESTERDAY'); each row is a chat icon + truncated title; the active row is a soft-terracotta (#F0E3D5) pill with a terracotta icon. Bottom: an account row pinned to the base, an ink initial avatar ('TL') + name + plan label + a gear icon.\"\n      },\n      {\n        \"part\": \"Top bar\",\n        \"prompt\": \"A sticky (top-0) glass bar over the thread: the current conversation\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-warm-terracotta-ai-chat-interface",
+    "name": "Warm Terracotta AI Chat Interface",
+    "description": "A warm, editorial AI chat interface (chatbot UI) that ditches the default dark-purple AI look for a cream-paper canvas, near-black ink, and a single terracotta accent. A collapsible left…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Warm Terracotta AI Chat Interface\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`warm-terracotta-ai-chat-interface`, pinned `6c609069`)\n- **Category:** AI Chat (mapped: `UI Components`)\n- **Industry:** AI & Tech\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA warm, editorial AI chat interface (chatbot UI) that ditches the default dark-purple AI look for a cream-paper canvas, near-black ink, and a single terracotta accent. A collapsible left sidebar holds a terracotta \"New conversation\" button, a search field, and date-grouped chat history (Today / Yesterday) with an active-item pill and a user account row. The main column is a single scroll container: a sticky glass top bar with the conversation title in an editorial serif, a centered max-width message thread, and a sticky bottom composer. User turns are right-aligned soft-terracotta cards; assistant turns are left-aligned, frameless, with a serif-italic \"Terra\" name, editorial paragraphs, a serif-numeral ordered list, a dark warm code block with a filename + Copy header, a check-icon bullet list, and a hover action row. The composer is a rounded card with an auto-grow textarea, an attach button, a model chip (\"Terra 1.5 · Editorial\"), a \"return to send\" hint, and a round terracotta send button. Fraunces serif display + Inter body + JetBrains Mono code, warm cream + ink + terracotta only, frameless and responsive (the sidebar collapses to a hamburger on mobile). Reusable for any AI assistant, chatbot, LLM playground, or conversational product.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#FAF6F0`, `#1A1A1A`, `#C4552F`, `#A8421F`, `#E7DCCC`, `#F4ECE1`, `#F0E3D5`, `#EAD6C4`, `#262019`, `#1F1A15`\n- **Fonts:** `New conversation`, `Terra` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Warm Terracotta AI Chat Interface\n\n> Category: AI Chat  ·  Industry: AI & Tech\n> Auto-scaffolded from prompt [`warm-terracotta-ai-chat-interface`](../../prompts/warm-terracotta-ai-chat-interface/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nWarm terracotta editorial, the deliberate opposite of the default dark-indigo/violet AI-chat cliché. A cream/paper canvas (#FAF6F0) with near-black ink (#1A1A1A) and ONE warm accent, terracotta (#C4552F, deep #A8421F on hover / inline code), used sparingly for the brand mark, active states, links, list numerals, and the send button. Three typefaces with clear jobs: Fraunces (serif display, some italic) for the brand wordmark, conversation title, assistant name, and list numerals; Inter for all body and UI; JetBrains Mono for code. Hairline dividers (#E7DCCC), soft paper surfaces (#F4ECE1) for the sidebar and inline code, and soft-terracotta (#F0E3D5, border #EAD6C4) for the user bubble and active history pill. The code block is a warm charcoal (#262019, header #1F1A15) with muted syntax tones (keyword #E39B6E, string #C9B78E, comment #8A7E6C, function #EAD9BE), not neon. Generous whitespace and an editorial, restrained rhythm rather than a dense dashboard. Light mode; frameless (a real full-viewport app screen, no browser or device chrome).\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#FAF6F0`\n- `#1A1A1A`\n- `#C4552F`\n- `#A8421F`\n- `#E7DCCC`\n- `#F4ECE1`\n- `#F0E3D5`\n- `#EAD6C4`\n- `#262019`\n- `#1F1A15`\n- `#E39B6E`\n- `#C9B78E`\n- `#8A7E6C`\n- `#EAD9BE`\n\n## 3. Typography\n\n- `New conversation`\n- `Terra`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\nDesign a warm, editorial AI chat interface. Canvas is cream #FAF6F0, text near-black #1A1A1A, with ONE accent, terracotta #C4552F (deep #A8421F for hover and inline code), used sparingly. Use Fraunces (serif, some italic) for the brand wordmark, conversation title, assistant name, and ordered-list numerals; Inter for all body and UI; JetBrains Mono for code. Sidebar and inline-code surfaces are paper #F4ECE1; the use",
+  "relatedIds": [],
+  "industry": "AI & Tech",
+  "author": "Jason Zhou",
+  "tokens": {
+    "colors": [
+      "#FAF6F0",
+      "#1A1A1A",
+      "#C4552F",
+      "#A8421F",
+      "#E7DCCC",
+      "#F4ECE1",
+      "#F0E3D5",
+      "#EAD6C4",
+      "#262019",
+      "#1F1A15"
+    ],
+    "fonts": [
+      "New conversation",
+      "Terra"
+    ]
+  }
+}

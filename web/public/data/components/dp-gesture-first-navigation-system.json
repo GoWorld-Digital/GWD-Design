@@ -1,0 +1,95 @@
+{
+  "id": "dp-gesture-first-navigation-system",
+  "slug": "gesture-first-navigation-system",
+  "aliases": [
+    "design-prompts/gesture-first-navigation-system"
+  ],
+  "name": "Gesture First Navigation System",
+  "shortDescription": "A content-first navigation system that minimizes visible chrome and relies primarily on swipe gestures to move between major sections, creating an immersive and fluid experience.",
+  "description": "A content-first navigation system that minimizes visible chrome and relies primarily on swipe gestures to move between major sections, creating an immersive and fluid experience.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Layouts",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/gesture-first-navigation-system/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 57,
+  "visualScore": 6,
+  "deslopScore": 4,
+  "dependencies": [],
+  "tags": [
+    "Mobile Apps",
+    "design-prompts",
+    "cc0",
+    "mobile app",
+    "navigation",
+    "layout"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/gesture-first-navigation-system/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/gesture-first-navigation-system/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Here is a reference implementation:\n\n~~~html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no\">\n    <title>Gesture Navigation System</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <script src=\"https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js\"></script>\n    <link href=\"https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap\" rel=\"stylesheet\">\n    <style>\n        body {\n            font-family: 'Manrope', sans-serif;\n            overscroll-behavior: none;\n            background-color: #f3f4f6;\n        }\n        /* Hide scrollbars for clean look */\n        .no-scrollbar::-webkit-scrollbar { display: none; }\n        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }\n        \n        /* Physics-based transitions */\n        .snap-transition {\n            transition: transform 0.5s cubic-bezier(0.19, 1, 0.22, 1);\n        }\n\n        /* Animation for gesture hints */\n        @keyframes hint-bounce-x {\n            0%, 100% { transform: translateX(0); opacity: 0; }\n            20% { opacity: 0.6; }\n            50% { transform: translateX(-12px); opacity: 0; }\n        }\n        @keyframes hint-bounce-y {\n            0%, 100% { transform: translateY(0); opacity: 0; }\n            20% { opacity: 0.6; }\n            50% { transform: translateY(12px); opacity: 0; }\n        }\n        .hint-x { animation: hint-bounce-x 2.5s ease-in-out infinite; }\n        .hint-y { animation: hint-bounce-y 2.5s ease-in-out infinite 1s; }\n\n        /* Glass morphism */\n        .glass {\n            background: rgba(255, 255, 255, 0.8);\n            backdrop-filter: blur(12px);\n            -webkit-backdrop-filter: blur(12px);\n        }\n    </style>\n</head>\n<body>\n    <!-- Main App Container -->\n    <!-- touch-action: pan-y allows vertical scroll on children but we capture horizontal -->\n    <div id=\"app\" class=\"w-full h-screen bg-white overflow-hidden relative text-gray-900 shadow-2xl mx-auto\" style=\"touch-action: none; max-width: 100%;\">\n        \n        <!-- TOP ACTION LAYER (Hidden initially) -->\n        <div id=\"action-layer\" class=\"absolute inset-0 bg-gray-900 z-50 transform -translate-y-full text-white pt-14 pb-[34px] px-6 flex flex-col justify-between shadow-2xl\" style=\"will-change: transform;\">\n            <div class=\"opacity-0 transition-opacity duration-500 delay-100\" id=\"action-content\">\n                <div class=\"flex items-center justify-between mb-12\">\n                    <h2 class=\"text-3xl font-light tracking-tight\">Quick Actions</h2>\n                    <button id=\"close-actions\" class=\"w-12 h-12 flex items-center justify-center bg-white/10 rounded-full hover:bg-white/20 active:scale-95 transition-all\">\n                        <iconify-icon icon=\"lucide:x\" class=\"text-2xl\"></iconify-icon>\n                    </button>\n                </div>\n                \n                <div class=\"grid grid-cols-2 gap-4\">\n                    <button class=\"h-32 bg-white/5 rounded-2xl flex flex-col items-center justify-center gap-3 hover:bg-white/10 active:scale-95 transition-all group\">\n                        <iconify-icon icon=\"lucide:filter\" class=\"text-3xl text-gray-400 group-hover:text-white transition-colors\"></iconify-icon>\n                        <span class=\"font-medium text-sm text-gray-300\">Filter Feed</span>\n                    </button>\n                    <button class=\"h-32 bg-white/5 rounded-2xl flex flex-col items-center justify-center gap-3 hover:bg-white/10 active:scale-95 transition-all group\">\n                        <iconify-icon icon=\"lucide:search\" class=\"text-3xl text-gray-400 group-hover:text-white transition-colors\"></iconify-icon>\n                        <span class=\"font-medium text-sm text-gray-300\">Search</span>\n                    </button>\n                    <button class=\"h-32 bg-white/5 rounded-2xl flex flex-col items-center justify-center gap-3 hover:bg-white/10 active:scale-95 transition-all group\">\n                        <iconify-icon icon=\"lucide:bell\" class=\"text-3xl text-gray-400 group-hover:text-white transition-colors\"></iconify-icon>\n                        <span class=\"font-medium text-sm text-gray-300\">Notifications</span>\n                    </button>\n                    <button class=\"h-32 bg-white/5 rounded-2xl flex flex-col items-center justify-center gap-3 hover:bg-white/10 active:scale-95 transition-all group\">\n                        <iconify-icon icon=\"lucide:settings-2\" class=\"text-3xl text-gray-400 group-hover:text-white transition-colors\"></iconify-icon>\n                        <span class=\"font-medium text-sm text-gray-300\">Preferences</span>\n                    </button>\n                </div>\n            </div>\n            \n            <div class=\"flex flex-col items-center gap-2 pb-8 opacity-50\">\n                <iconify-icon icon=\"lucide:chevron-up\" class=\"text-2\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-gesture-first-navigation-system",
+    "name": "Gesture First Navigation System",
+    "description": "A content-first navigation system that minimizes visible chrome and relies primarily on swipe gestures to move between major sections, creating an immersive and fluid experience.",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Gesture First Navigation System\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`gesture-first-navigation-system`, pinned `6c609069`)\n- **Category:** Mobile Apps (mapped: `Layouts`)\n- **Industry:** General\n- **Author:** Shirley Lou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA content-first navigation system that minimizes visible chrome and relies primarily on swipe gestures to move between major sections, creating an immersive and fluid experience.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#f3f4f6`\n- **Fonts:** `Manrope` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Gesture First Navigation System\n\n> Category: Mobile Apps  ·  Industry: General\n> Auto-scaffolded from prompt [`gesture-first-navigation-system`](../../prompts/gesture-first-navigation-system/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nA content-first navigation system that minimizes visible chrome and relies primarily on swipe gestures to move between major sections, creating an immersive and fluid experience.\n\nBest Suitable For\nMedia apps, reading apps, gallery-style products, experimental consumer experiences.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#f3f4f6`\n\n## 3. Typography\n\n- `Manrope`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }\n- snap-transition {\n- transition: transform 0\n- 5s ease-in-out infinite; }\n- 5s ease-in-out infinite 1s; }\n\n## 8. Voice & Brand\n\nA content-first navigation system that minimizes visible chrome and relies primarily on swipe gestures to move between major sections, creating an immersive and fluid experience.\n\nBest Suitable For\nMedia apps, reading apps, gallery-style products, experimental consumer experiences.\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Shirley Lou",
+  "tokens": {
+    "colors": [
+      "#f3f4f6"
+    ],
+    "fonts": [
+      "Manrope"
+    ]
+  }
+}

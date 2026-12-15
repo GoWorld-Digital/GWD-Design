@@ -1,0 +1,124 @@
+{
+  "id": "dp-claymorphism-mobile-app-pastel-habit-tracker-home",
+  "slug": "claymorphism-mobile-app-pastel-habit-tracker-home",
+  "aliases": [
+    "design-prompts/claymorphism-mobile-app-pastel-habit-tracker-home"
+  ],
+  "name": "Claymorphism Mobile App: Pastel Habit Tracker Home",
+  "shortDescription": "A light claymorphism mobile app home screen for a friendly habit and wellness tracker. Soft, inflated pastel \"clay\" cards (sage, peach, butter-yellow, sky-blue) on a cool cream-grey ground,…",
+  "description": "A light claymorphism mobile app home screen for a friendly habit and wellness tracker. Soft, inflated pastel \"clay\" cards (sage, peach, butter-yellow, sky-blue) on a cool cream-grey ground, with the signature dual soft shadow plus inset highlight that makes every surface look puffy. A rounded Nunito type scale, a tracked-caps date over a single bold greeting, a sage progress hero card with a rounded-cap progress bar and a streak chip, two puffy stat tiles, a scannable habit list with clear done-versus-pending toggle states, and an in-flow floating tab bar with a raised peach round add button. Light mode, real phone proportions, no dark neumorphism and no purple gradient. Reusable for any friendly consumer app home (habit, wellness, mood, budgeting, language learning).",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Layouts",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/claymorphism-mobile-app-pastel-habit-tracker-home/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 17,
+  "visualScore": 8,
+  "deslopScore": 8,
+  "dependencies": [],
+  "tags": [
+    "Mobile Apps",
+    "design-prompts",
+    "cc0",
+    "claymorphism",
+    "claymorphism-ui",
+    "claymorphism-app",
+    "mobile-app-design",
+    "mobile-app",
+    "app-ui",
+    "habit-tracker",
+    "wellness-app",
+    "home-screen",
+    "soft-ui",
+    "pastel",
+    "puffy",
+    "dual-shadow",
+    "inflated-cards",
+    "nunito",
+    "sage-green",
+    "peach",
+    "sky-blue",
+    "butter-yellow",
+    "light-mode",
+    "ios",
+    "bottom-tab-bar",
+    "progress-card",
+    "streak",
+    "mobile",
+    "responsive"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/claymorphism-mobile-app-pastel-habit-tracker-home/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/claymorphism-mobile-app-pastel-habit-tracker-home/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "{\n  \"summary\": \"A polished LIGHT CLAYMORPHISM mobile app home screen for a friendly habit and wellness tracker ('Sprout'). Real ~390px phone proportions on a cool cream-grey clay ground, built entirely from soft, inflated pastel 'clay' surfaces. Top: an iOS status bar, then a small tracked-caps date eyebrow over a single bold greeting ('Good morning, Mara') with a puffy circular avatar tile (small peach notification dot). A sage-green progress hero card shows 'TODAY'S PROGRESS / 4 of 6 habits', a rounded-cap progress bar, an encouraging streak line, and a small clay streak chip (flame + 12). Below, two puffy stat tiles (a sky-blue brain icon '18 min Mindfulness', a butter-yellow drop '5 / 8 cups Water Intake'). Then a 'Today's habits' list of clay rows, each = a pastel rounded icon tile + title + meta + a right-side toggle (a raised sage check for done, a clearly-ringed inset well for pending). It closes on an in-flow floating pill tab bar (Home / Habits / Stats / Profile) with a raised peach round '+' quick-add button lifted above the bar. Everything uses the claymorphism dual-soft-shadow + inset recipe to look inflated and tactile. Light mode; deliberately NOT dark neumorphism and NO purple gradient.\",\n  \"style\": {\n    \"description\": \"Light claymorphism / soft inflated pastel UI. A cool cream-grey clay ground, harmonized low-saturation pastels (sage, peach, butter, sky), very large corner radii, a rounded geometric sans, and the signature clay shadow (outer soft drop + outer white highlight + inset pair) so every card and icon reads as puffy and inflated. Charcoal text, never pure black. Left-aligned, calm, friendly.\",\n    \"prompt\": \"Design a LIGHT claymorphism mobile screen. Ground: cool cream-grey #eef0f5; card surface #f6f7fb (slightly lighter than the ground so the puffiness reads). Palette is harmonized low-saturation pastels, NO purple/indigo anywhere: sage #bfe3c6 (text #3f6b48), peach #ffd9c2 (text #a4593a), butter #ffe9b0 (text #8a6d1f), sky #c9e4f6 (text #3a6a8a); ink text #3a3f4a, muted #8a90a0. Tinted cards/icons pair the pastel fill with its darker shade for legible text (contrast >= 4.5:1). Font: Nunito (800 for greetings/metric numbers, 700 for card titles, 600 tracked labels/meta, 400-500 body). Very large radii: hero card 34px, standard cards 26px, icon tiles 20px, pills 18px, avatars/circles 50%. THE CORE is the clay shadow on every raised surface = an outer soft drop bottom-right (e.g. 10px 12px 24px rgba(163,170,190,.45)) + an outer white highlight top-left (-8px -8px 20px rgba(255,255,255,.9)) + an inset pair (inset -3px -3px 8px rgba(163,170,190,.28), inset 4px 4px 8px rgba(255,255,255,.75)) so it looks inflated. Tinted cards swap the grey drop for a same-hue tinted drop. Pressed/progress states use pure inset (sunken) clay. Keep it light, tactile, calm; NEVER dark neumorphism, NEVER a purple gradient.\",\n    \"prompts\": []\n  },\n  \"layout_and_structure\": {\n    \"description\": \"A single vertical mobile home screen in natural document flow (no fixed overlay clipping content): status bar, header (date eyebrow + single greeting + avatar), sage progress hero card, a two-up stat-tile row, a 'Today's habits' list of clay rows, and an in-flow floating tab bar with a raised '+' FAB. Real ~390-430px phone width, 20px side padding, 16px gaps.\",\n    \"prompts\": [\n      {\n        \"part\": \"Status bar\",\n        \"prompt\": \"A light iOS-style status bar: time left (9:41), signal / wifi / battery glyphs right, in muted charcoal.\"\n      },\n      {\n        \"part\": \"Header\",\n        \"prompt\": \"Left: a small tracked all-caps date eyebrow ('TUESDAY · JULY 9') in muted grey above a single bold Nunito-800 greeting ('Good morning, Mara'). ONE greeting only, never doubled. Right: a puffy circular avatar tile (clay-raised) with a tiny peach notification dot.\"\n      },\n      {\n        \"part\": \"Progress hero card\",\n        \"prompt\": \"A large sage-green (#bfe3c6) clay card with a same-hue tinted drop shadow. Inside: a tracked-caps eyebrow 'TODAY'S PROGRESS', a big Nunito-800 '4 of 6 habits', a rounded-cap progress bar (~67% filled in a deeper sage on a pale track), an encouraging line ('You're on a 12-day streak, keep it up.'), and a small clay pill chip bottom-right with a flame glyph + '12'.\"\n      },\n      {\n        \"part\": \"Stat tiles\",\n        \"prompt\": \"A two-column row of puffy white clay tiles. Each = a pastel rounded icon tile top-left (tile 1: sky-blue brain), a big Nunito-800 metric ('18 min'), and a muted label ('Mindfulness'). Tile 2: butter-yellow water-drop icon, '5 / 8 cups', 'Water Intake'.\"\n      },\n      {\n        \"part\": \"Today's habits list\",\n        \"prompt\": \"A section label 'Today's habits' (Nunito-700), then a vertical list of clay rows. Each row = a pastel rounded icon tile (peach stretch, sky book, butter drop, sage walk), a bold habit title, a muted meta line ('8:00 AM · Done', 'Daily Goal', '5 / 8 glasses completed', '6:30 PM · 30 mins'), and a right-side toggle. Toggle states must be obvio\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-claymorphism-mobile-app-pastel-habit-tracker-home",
+    "name": "Claymorphism Mobile App: Pastel Habit Tracker Home",
+    "description": "A light claymorphism mobile app home screen for a friendly habit and wellness tracker. Soft, inflated pastel \"clay\" cards (sage, peach, butter-yellow, sky-blue) on a cool cream-grey ground,…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Claymorphism Mobile App: Pastel Habit Tracker Home\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`claymorphism-mobile-app-pastel-habit-tracker-home`, pinned `6c609069`)\n- **Category:** Mobile Apps (mapped: `Layouts`)\n- **Industry:** Health & Wellness\n- **Author:** Zhou Jason\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA light claymorphism mobile app home screen for a friendly habit and wellness tracker. Soft, inflated pastel \"clay\" cards (sage, peach, butter-yellow, sky-blue) on a cool cream-grey ground, with the signature dual soft shadow plus inset highlight that makes every surface look puffy. A rounded Nunito type scale, a tracked-caps date over a single bold greeting, a sage progress hero card with a rounded-cap progress bar and a streak chip, two puffy stat tiles, a scannable habit list with clear done-versus-pending toggle states, and an in-flow floating tab bar with a raised peach round add button. Light mode, real phone proportions, no dark neumorphism and no purple gradient. Reusable for any friendly consumer app home (habit, wellness, mood, budgeting, language learning).\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#eef0f5`, `#f6f7fb`, `#bfe3c6`, `#3f6b48`, `#ffd9c2`, `#a4593a`, `#ffe9b0`, `#8a6d1f`, `#c9e4f6`, `#3a6a8a`\n- **Fonts:** None extracted (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Claymorphism Mobile App: Pastel Habit Tracker Home\n\n> Category: Mobile Apps  ·  Industry: Health & Wellness\n> Auto-scaffolded from prompt [`claymorphism-mobile-app-pastel-habit-tracker-home`](../../prompts/claymorphism-mobile-app-pastel-habit-tracker-home/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nLight claymorphism / soft inflated pastel UI. A cool cream-grey clay ground, harmonized low-saturation pastels (sage, peach, butter, sky), very large corner radii, a rounded geometric sans, and the signature clay shadow (outer soft drop + outer white highlight + inset pair) so every card and icon reads as puffy and inflated. Charcoal text, never pure black. Left-aligned, calm, friendly.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#eef0f5`\n- `#f6f7fb`\n- `#bfe3c6`\n- `#3f6b48`\n- `#ffd9c2`\n- `#a4593a`\n- `#ffe9b0`\n- `#8a6d1f`\n- `#c9e4f6`\n- `#3a6a8a`\n- `#3a3f4a`\n- `#8a90a0`\n\n## 3. Typography\n\n_REVIEW: no font families captured._\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\nDesign a LIGHT claymorphism mobile screen. Ground: cool cream-grey #eef0f5; card surface #f6f7fb (slightly lighter than the ground so the puffiness reads). Palette is harmonized low-saturation pastels, NO purple/indigo anywhere: sage #bfe3c6 (text #3f6b48), peach #ffd9c2 (text #a4593a), butter #ffe9b0 (text #8a6d1f), sky #c9e4f6 (text #3a6a8a); ink text #3a3f4a, muted #8a90a0. Tinted cards/icons pair the pastel fill with its darker shade for legible text (contrast >= 4.5:1). Font: Nunito (800 for greetings/metric numbers, 700 for card titles, 600 tracked labels/meta, 400-500 body). Very large radii: hero card 34px, standard cards 26px, icon tiles 20px, pills 18px, avatars/circles 50%. THE CORE is the clay shadow on every raised surface = an outer soft drop bottom-right (e.g. 10px 12px 24px rgba(163,170,190,.45)) + an outer white highlight top-left (-8px -8px 20px rgba(255,255,255,.9)) +  …\n\n## 5. Layout\n\nA single vertical mobile home screen in natural document flow (no fixed overlay clipping content): status bar, header (date ey",
+  "relatedIds": [],
+  "industry": "Health & Wellness",
+  "author": "Zhou Jason",
+  "tokens": {
+    "colors": [
+      "#eef0f5",
+      "#f6f7fb",
+      "#bfe3c6",
+      "#3f6b48",
+      "#ffd9c2",
+      "#a4593a",
+      "#ffe9b0",
+      "#8a6d1f",
+      "#c9e4f6",
+      "#3a6a8a"
+    ]
+  }
+}

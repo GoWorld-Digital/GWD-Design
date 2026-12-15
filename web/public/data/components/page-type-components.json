@@ -1,0 +1,99 @@
+{
+  "id": "page-type-components",
+  "slug": "page-type-components",
+  "aliases": [
+    "page-types/components"
+  ],
+  "name": "Page Type Blueprint — Components",
+  "shortDescription": "CC0 structural page-type blueprint aggregated from 12 design-prompts specs (0 common sections).",
+  "description": "Style-agnostic structural page-type specification for Components, derived from pinned submodule sources/design-prompts/page-types/components/README.md (aggregated from 12 prompts). Pair with any GWD DesignSystemEntry to synthesize consistent sections and components.",
+  "section": "components",
+  "sections": [
+    "components",
+    "ai-design"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind",
+    "react"
+  ],
+  "source": "design-prompts/page-types/components",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/page-types/components",
+  "license": "CC0-1.0 / MIT",
+  "licenseStatus": "CC0-1.0 prompt structure / MIT repository docs from pinned design-prompts@6c609069",
+  "commercialUse": "cleared",
+  "status": "APPROVED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 79,
+  "visualScore": 8.5,
+  "deslopScore": 9,
+  "dependencies": [],
+  "tags": [
+    "page-type",
+    "blueprint",
+    "components",
+    "cc0",
+    "architecture"
+  ],
+  "install": {
+    "command": "# Structural blueprint — pair sources/design-prompts/page-types/components/README.md with a GWD Design System",
+    "imports": "// Source: sources/design-prompts/page-types/components/README.md",
+    "configuration": "Bind tokens from catalog/design-systems/gwd-core-dark.json (or any DesignSystemEntry).",
+    "usage": "// Sections: Hero, Main, Footer",
+    "requirements": [
+      "Combine with a cleared DesignSystemEntry and GWD craft rules"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Build a Components interface combining a selected GWD DesignSystemEntry with this CC0 structural blueprint. Enforce WCAG 2.2 AA contrast, keyboard operability, reduced-motion fallbacks, and responsive 375/768/1440px grids.",
+  "aiContext": {
+    "id": "page-type-components",
+    "name": "Page Type Blueprint — Components",
+    "description": "Style-agnostic page architecture for Components aggregated from 12 prompts.",
+    "source": "design-prompts/page-types/components",
+    "license": "CC0-1.0 / MIT",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind",
+      "react"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Pair with any DesignSystemEntry to generate a Components page.",
+    "limitations": [
+      "Structural blueprint only; bring component implementations and design tokens"
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD craft-accessibility-baseline when implementing sections."
+    },
+    "responsiveBehaviour": "Stack columns gracefully at 375px, 2-column at 768px, full layout at 1440px.",
+    "relatedIds": [
+      "gwd-hero-lab",
+      "gwd-features-bento",
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# Page type — Components\n\n> Structure axis. Style-agnostic: pair with any [system](../../systems/) to render.\n> Aggregated from 12 prompts in this repo.\n\n## What this page type is\n\nA reusable Components generator. Bring a design system (colors, type, motion) and this\nskill supplies the structure — sections, layout, and the components users expect.\n\n## Common sections\n\n_REVIEW_\n\n## Common components\n\n_REVIEW_\n\n## Example — render in a chosen style\n\n```text\nBuild a Component using the \"<system-id>\" design system\n(see systems/<system-id>/DESIGN.md). Include the common sections above.\n```\n\n## Reference prompts (best-designed first)\n\n- [Card Swap](../../prompts/card-swap/) · design 5/10 · 1,693 runs\n- [Interactive Folder](../../prompts/interactive-folder/) · design 4/10 · 2,439 runs\n- [Rolodex Text](../../prompts/rolodex-text/) · design 4/10 · 2,386 runs\n- [Glow Cursor Button](../../prompts/glow-cursor-button/) · design 4/10 · 2,342 runs\n- [Ghost Cursor](../../prompts/ghost-cursor/) · design 4/10 · 2,217 runs\n- [Pill Nav](../../prompts/pill-nav/) · design 4/10 · 2,207 runs\n- [Light Beam Button](../../prompts/light-beam-button/) · design 4/10 · 2,119 runs\n- [Shiny Text](../../prompts/shiny-text/) · design 3/10 · 2,480 runs\n- [Interactive Card Stack](../../prompts/interactive-card-stack/) · design 3/10 · 2,469 runs\n- [Counter](../../prompts/counter/) · design 3/10 · 2,445 runs\n- [Hyper-Speed Loading State](../../prompts/hyper-speed-loading-state/) · design 3/10 · 2,182 runs\n- [Typing animation](../../prompts/typing-animation/) · design 3/10 · 2,120 runs\n",
+  "relatedIds": [
+    "gwd-hero-lab",
+    "gwd-features-bento",
+    "craft-anti-ai-slop"
+  ],
+  "tokens": {
+    "colors": [
+      "#090a0d",
+      "#111318",
+      "#93c5fd"
+    ]
+  }
+}

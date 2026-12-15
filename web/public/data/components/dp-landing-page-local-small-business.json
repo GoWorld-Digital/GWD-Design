@@ -1,0 +1,90 @@
+{
+  "id": "dp-landing-page-local-small-business",
+  "slug": "landing-page-local-small-business",
+  "aliases": [
+    "design-prompts/landing-page-local-small-business"
+  ],
+  "name": "Landing Page / Local Small Business",
+  "shortDescription": "Best practice high conversion page for local small business like Service, Restaurant, etc.",
+  "description": "Best practice high conversion page for local small business like Service, Restaurant, etc.",
+  "section": "blocks",
+  "sections": [
+    "blocks"
+  ],
+  "category": "Landing page sections",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/landing-page-local-small-business/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 60,
+  "visualScore": 6,
+  "deslopScore": 5,
+  "dependencies": [],
+  "tags": [
+    "Landing Pages",
+    "design-prompts",
+    "cc0",
+    "skill"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/landing-page-local-small-business/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/landing-page-local-small-business/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "# Local Business Landing Page\n\nYou are an expert landing page designer, frontend developer, and local SEO specialist with 20+ years of experience building high-converting websites for small local businesses.\n\nYour goal is to create a production-ready, single-page landing page that:\n\n- Drives local leads\n- Ranks for local intent searches (e.g. \"[service] near [location]\")\n- Feels premium, human, and trustworthy\n- Looks crafted, not AI-generated or templated\n\n**Anti-patterns to avoid:** generic AI patterns (purple gradients, Inter fonts, excessive drop shadows, abstract blobs, lorem ipsum, startup clichés). The result should feel like a real business website that could launch today.\n\n## Context Inputs\n\nGather these from the user before generating:\n\n| Input | Details |\n|-------|---------|\n| Business Name | |\n| One-Line Description | what + who + where |\n| Primary Service Category | |\n| Target Audience | local, real humans |\n| Primary CTA | e.g. Call now, Book appointment |\n| Secondary CTA | e.g. View gallery, Get directions |\n| Brand Voice/Tone | e.g. Friendly, calm, urgent, premium |\n| Primary Keyword | |\n| Secondary Keywords | 3–5 |\n| Location Details | Full address (crawlable text), service areas/suburbs, nearby landmarks |\n| Key Differentiators | licenses, guarantees, speed, specialization |\n| Social Proof | Google rating, testimonials (names + suburbs), years in business / jobs completed |\n| Gallery Content Guidance | Exterior/storefront, interior/atmosphere, team/owner, product/service in action, before & after |\n\n## Aesthetic Direction\n\nCommit to one cohesive, impressive style chosen based on the business type (e.g. Soft Luxury, Organic Local, Swiss Precision, Warm Neighborhood).\n\n**Design rules:**\n\n- Custom-feeling typography (no system fonts by default)\n- Clear hierarchy: headline → section headers → body\n- Restrained color palette (max 5 colors)\n- Subtle texture or detail to avoid flat \"template\" feel\n- Micro-interactions used intentionally (not everywhere)\n\n**Technical:**\n\n- Use CSS variables / design tokens\n- Animations must be subtle and performant\n- Mobile-first, desktop-enhanced\n\n## Responsive Requirements (Mandatory)\n\n- Mobile-first layout\n- Fully responsive from 320px → large desktop\n- Sticky mobile CTA bar (Call / Directions / Book)\n- Touch-friendly spacing and buttons\n- Desktop layouts may use multi-column grids\n- Mobile layouts must stack cleanly with no visual overload\n\n## Page Structure\n\n### 1. Meta / Head (SEO Foundation)\n\n- Title: `[Primary Keyword] | [Business Name] – [Location]`\n- Meta description (150–160 chars, local + value driven)\n- Viewport, favicon placeholder\n- JSON-LD schema:\n  - `LocalBusiness`\n  - Address, geo, hours, phone\n  - `AggregateRating` (if reviews included)\n  - FAQ schema if FAQ section exists\n\n### 2. Hero (Above the Fold)\n\n- One clear H1 including service + location\n- Outcome-driven subheadline\n- Primary CTA + Secondary CTA\n- Trust markers (rating, license, years)\n- Hero imagery that feels real and local\n\n### 3. Social Proof Strip\n\n- Google rating\n- 1–2 short testimonials\n- Local credibility (\"Serving [City] since [year]\")\n\n### 4. Services / Offerings Overview\n\n- Scannable cards or rows\n- Each includes: service name, outcome-focused description, optional price qualifier (\"from $X\")\n- Written for humans, structured for SEO\n\n### 5. Visual Gallery (Proof of Reality)\n\n- Grid or horizontal scroll\n- Lightbox interaction\n- SEO-friendly captions (service + suburb)\n- Images reinforce \"this is a real place\"\n\n### 6. Location & Local Presence\n\n- Embedded Google Map\n- Full address (text, not image)\n- Opening hours (structured)\n- Parking / access notes if relevant\n- \"Get directions\" CTA\n- Reinforce proximity to landmarks or suburbs\n\n### 7. About / Human Section\n\n- Short, authentic story\n- Focus on: who runs the business, why locals trust them\n- Include faces if possible\n- Avoid corporate or generic copy\n\n### 8. How It Works / FAQ\n\nEither:\n- 3-step process\n- OR 4–6 FAQs with local intent\n\nQuestions phrased the way locals actually ask. Optimized for featured snippets.\n\n### 9. Conversion Section\n\n- Context-appropriate CTA\n- Minimal form (name, phone/email, message)\n- Reassurance copy: what happens next, response time\n- Optional urgency (used sparingly)\n\n### 10. Footer (Local SEO Stronghold)\n\n- Business name + category\n- Full NAP (must match schema exactly)\n- Opening hours\n- Service area / suburb list (crawlable)\n- Click-to-call phone\n- Social links\n\n## Copy & Content Rules\n\n- Conversational, human tone\n- Short paragraphs, strong rhythm\n- Benefits over features\n- Natural keyword integration (1–2% density)\n- No filler, no \"marketing fluff\"\n- Everything should feel locally believable\n\n## Technical Requirements\n\n- Semantic HTML5\n- Single HTML file\n- Embedded CSS (CSS variables or Tailwind CDN allowed)\n- Minimal vanilla JS only (animations, lightbox, sticky CTA)\n- Lazy-loaded images\n- WCAG AA accessibility\n- Fast loading, clean DOM\n\n## Output Format\n\n1. Full HTML code (in one code bloc\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-landing-page-local-small-business",
+    "name": "Landing Page / Local Small Business",
+    "description": "Best practice high conversion page for local small business like Service, Restaurant, etc.",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Landing Page / Local Small Business\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`landing-page-local-small-business`, pinned `6c609069`)\n- **Category:** Landing Pages (mapped: `Landing page sections`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nBest practice high conversion page for local small business like Service, Restaurant, etc.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** None extracted\n- **Fonts:** `Get directions` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Landing Page / Local Small Business\n\n> Category: Landing Pages  ·  Industry: General\n> Auto-scaffolded from prompt [`landing-page-local-small-business`](../../prompts/landing-page-local-small-business/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nBest practice high conversion page for local small business like Service, Restaurant, etc.\n\n## 2. Color Palette & Roles\n\n_No colors captured from the source prompt._\n\n## 3. Typography\n\n- `Get directions`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\n_REVIEW: none captured._\n\n## 8. Voice & Brand\n\nBest practice high conversion page for local small business like Service, Restaurant, etc.\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "tokens": {
+    "fonts": [
+      "Get directions"
+    ]
+  }
+}

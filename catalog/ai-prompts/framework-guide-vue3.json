@@ -1,0 +1,11 @@
+{
+  "id": "framework-guide-vue3",
+  "title": "Clean-Room Vue 3 Composition Implementation Guide",
+  "category": "Framework Guide",
+  "summary": "How to implement GWD-Design patterns natively in Vue 3 (<script setup lang='ts'>) from GWD Original specs without porting any Commons Clause third-party code.",
+  "frameworks": ["vue", "typescript", "tailwind"],
+  "tags": ["vue", "composition-api", "clean-room", "canvas"],
+  "license": "MIT",
+  "source": "gwd-original",
+  "prompt": "Implement GWD-Design specifications natively in Vue 3 (`<script setup lang=\"ts\">`):\n\n1. PROPS & DEFAULTS: Use `withDefaults(defineProps<...>(), { ... })` mirroring the target GWD component's `aiContext.props` contract.\n2. REACTIVE CANVAS LIFECYCLE: Bind `<canvas ref=\"canvasRef\" />`, initialize `ResizeObserver` and `matchMedia('(prefers-reduced-motion: reduce)')` in `onMounted`, watch prop refs cleanly without leaking prior `requestAnimationFrame` IDs, and dispose all listeners/loops in `onBeforeUnmount`.\n3. ACCESSIBILITY: Forward `aria-label` or `aria-hidden` explicitly and bind `:focus-visible` outlines using CSS variables from `DesignSystemEntry`.\n4. LICENSE HYGIENE: Write fresh Composition API code from GWD's MIT `aiPrompt` and `aiContext`; never copy or translate Commons Clause `vue-bits` source files."
+}
