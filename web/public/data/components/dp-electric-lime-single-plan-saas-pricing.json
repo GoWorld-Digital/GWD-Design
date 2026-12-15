@@ -92,8 +92,6 @@
   "relatedIds": [],
   "industry": "Dev Tools",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/electric-lime-single-plan-saas-pricing/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/electric-lime-single-plan-saas-pricing/preview.png",
   "tokens": {
     "colors": [
       "#0a0a0b",

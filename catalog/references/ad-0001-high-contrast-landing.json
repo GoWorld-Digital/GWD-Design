@@ -1,18 +1,28 @@
 {
   "id": "AD-0001",
   "slug": "pilot-high-contrast-landing-page",
-  "aliases": ["ad-0001", "high-contrast-landing-pilot"],
+  "aliases": [
+    "ad-0001",
+    "high-contrast-landing-pilot"
+  ],
   "name": "AD-0001 — High Contrast Landing Page Pilot",
   "shortDescription": "Evaluated standalone HTML/CSS/JS pilot prototype inspired by Swiss high-contrast editorial minimalism (sandboxed iframe preview).",
   "description": "Independent GWD pilot implementation (AD-0001) inspired by the CC0 high-contrast-landing-page specification. Uses system typography, CSS typographic echo stacking, asymmetrical editorial geometry, and synthetic studio content with zero external dependencies. Commercial code license remains pending owner decision per registry/assets.json.",
   "section": "blocks",
-  "sections": ["blocks", "components"],
+  "sections": [
+    "blocks",
+    "components"
+  ],
   "category": "Landing page sections",
-  "frameworks": ["html", "css", "vanilla-js"],
+  "frameworks": [
+    "html",
+    "css",
+    "vanilla-js"
+  ],
   "source": "gwd-pilot",
   "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/high-contrast-landing-page",
-  "license": "Pending owner decision (CC0 prompt spec)",
-  "licenseStatus": "Independent GWD prototype; codeLicense pending owner decision in registry/assets.json; prompt spec CC0-1.0",
+  "license": "Apache-2.0 WITH Commons-Clause-1.0",
+  "licenseStatus": "Original GWD pilot under Apache-2.0 WITH Commons-Clause-1.0 (free for own products & client work; formal library/ QA pending)",
   "commercialUse": "pending-owner-decision",
   "status": "EVALUATED",
   "previewType": "iframe-pilot",
@@ -24,7 +34,14 @@
   "visualScore": 8.5,
   "deslopScore": 9,
   "dependencies": [],
-  "tags": ["pilot", "landing", "swiss-editorial", "high-contrast", "iframe-pilot", "html"],
+  "tags": [
+    "pilot",
+    "landing",
+    "swiss-editorial",
+    "high-contrast",
+    "iframe-pilot",
+    "html"
+  ],
   "install": {
     "command": "python -m http.server 8000  # Open /pilots/high-contrast-landing-page/index.html",
     "imports": "// Standalone zero-dependency HTML/CSS/JS pilot served via /repo-assets/pilots/high-contrast-landing-page/index.html",
@@ -43,8 +60,12 @@
     "name": "AD-0001 — High Contrast Landing Page Pilot",
     "description": "Standalone HTML/CSS/JS pilot prototype stored in pilots/high-contrast-landing-page/index.html and registered in registry/assets.json.",
     "source": "gwd-pilot",
-    "license": "Pending owner decision (CC0 prompt spec)",
-    "frameworks": ["html", "css", "vanilla-js"],
+    "license": "Apache-2.0 WITH Commons-Clause-1.0",
+    "frameworks": [
+      "html",
+      "css",
+      "vanilla-js"
+    ],
     "dependencies": [],
     "props": [],
     "usage": "Inspect live via sandboxed iframe preview at /repo-assets/pilots/high-contrast-landing-page/index.html.",
@@ -59,12 +80,28 @@
       "notes": "Requires formal Lighthouse/Axe verification before promotion to APPROVED or library/ certification."
     },
     "responsiveBehaviour": "Responsive CSS grid collapsing cleanly across desktop, tablet, and mobile viewports.",
-    "relatedIds": ["dp-high-contrast-landing-page", "AD-0002", "factory-example-industrial"]
+    "relatedIds": [
+      "dp-high-contrast-landing-page",
+      "AD-0002",
+      "factory-example-industrial"
+    ]
   },
   "documentationMarkdown": "# AD-0001 — High Contrast Landing Page Pilot\n\nVersion `0.1.0` prototype located at `pilots/high-contrast-landing-page/index.html` (spec: `references/high-contrast-landing-page.md`).\n\n## Provenance & Governance\n- **Source Spec:** CC0-1.0 `design-prompts/prompts/high-contrast-landing-page`\n- **Code Status:** Independently authored by GWD; `codeLicense` is `pending owner decision` in `registry/assets.json` (`commercialClearance: false`).\n- **Live Sandbox:** Rendered inside sandboxed `<iframe sandbox=\"allow-scripts\">` via `/repo-assets/pilots/high-contrast-landing-page/index.html`.",
-  "relatedIds": ["dp-high-contrast-landing-page", "AD-0002", "factory-example-industrial"],
+  "relatedIds": [
+    "dp-high-contrast-landing-page",
+    "AD-0002",
+    "factory-example-industrial"
+  ],
   "tokens": {
-    "colors": ["#f2f2f2", "#111111", "#bfbfbf", "#d9d9d9"],
-    "fonts": ["system-ui", "Georgia"]
+    "colors": [
+      "#f2f2f2",
+      "#111111",
+      "#bfbfbf",
+      "#d9d9d9"
+    ],
+    "fonts": [
+      "system-ui",
+      "Georgia"
+    ]
   }
 }

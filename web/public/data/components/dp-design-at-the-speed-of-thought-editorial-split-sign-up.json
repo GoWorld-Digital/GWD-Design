@@ -114,8 +114,6 @@
   "relatedIds": [],
   "industry": "SaaS",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/design-at-the-speed-of-thought-editorial-split-sign-up/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/design-at-the-speed-of-thought-editorial-split-sign-up/preview.png",
   "tokens": {
     "colors": [
       "#faf6ef",

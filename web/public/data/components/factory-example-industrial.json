@@ -20,8 +20,8 @@
     "vanilla-js"
   ],
   "source": "gwd-factory",
-  "license": "Pending owner decision",
-  "licenseStatus": "Original internal GWD factory demo; fictional copy; browser QA and commercial license pending",
+  "license": "Apache-2.0 WITH Commons-Clause-1.0",
+  "licenseStatus": "Original GWD pilot under Apache-2.0 WITH Commons-Clause-1.0 (free for own products & client work; formal library/ QA pending)",
   "commercialUse": "pending-owner-decision",
   "status": "EVALUATED",
   "previewType": "iframe-pilot",
@@ -58,7 +58,7 @@
     "name": "Industrial Concept — Solution Factory Demo",
     "description": "Generic industrial landing-page starter with original inline SVG diagram and native modal dialog.",
     "source": "gwd-factory",
-    "license": "Pending owner decision",
+    "license": "Apache-2.0 WITH Commons-Clause-1.0",
     "frameworks": [
       "html",
       "css",

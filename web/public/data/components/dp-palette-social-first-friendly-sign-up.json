@@ -100,8 +100,6 @@
   "relatedIds": [],
   "industry": "SaaS",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/palette-social-first-friendly-sign-up/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/palette-social-first-friendly-sign-up/preview.png",
   "tokens": {
     "colors": [
       "#fdf9f3",

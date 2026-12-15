@@ -102,8 +102,6 @@
   "relatedIds": [],
   "industry": "Finance & Crypto",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/ledgerline-deep-teal-mint-fintech-startup-dashboard-hero/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ledgerline-deep-teal-mint-fintech-startup-dashboard-hero/preview.png",
   "tokens": {
     "colors": [
       "#0f3d3e",

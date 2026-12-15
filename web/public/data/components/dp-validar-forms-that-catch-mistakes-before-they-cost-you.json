@@ -91,8 +91,6 @@
   "relatedIds": [],
   "industry": "SaaS",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/validar-forms-that-catch-mistakes-before-they-cost-you/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/validar-forms-that-catch-mistakes-before-they-cost-you/preview.png",
   "tokens": {
     "colors": [
       "#f8fafc",

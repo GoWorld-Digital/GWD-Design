@@ -84,8 +84,6 @@
   "relatedIds": [],
   "industry": "General",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/deep-red-style-5b01cb/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/deep-red-style-5b01cb/preview.png",
   "tokens": {
     "colors": [
       "#050505",

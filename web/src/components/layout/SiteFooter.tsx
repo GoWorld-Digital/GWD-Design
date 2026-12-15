@@ -29,9 +29,11 @@ export function SiteFooter() {
               <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
               <span>
                 <strong className="text-[#f4f1eb]">IP &amp; License Firewall:</strong> GWD Originals
-                are 100% original GoWorld.Digital code. Upstream{' '}
+                are 100% original GoWorld.Digital code under{' '}
+                <code className="font-mono text-emerald-300">Apache-2.0 + Commons Clause v1.0</code>{' '}
+                (free for own products &amp; client builds; no standalone catalog resale). Upstream{' '}
                 <code className="font-mono text-[#dce6fe]">design-prompts</code> specs are CC0-1.0
-                with reference-only preview media. External Commons Clause repositories are strictly{' '}
+                with reference-only media. External Commons Clause repositories are strictly{' '}
                 <strong className="text-rose-200">REFERENCE · Link-Only</strong>.
               </span>
             </div>

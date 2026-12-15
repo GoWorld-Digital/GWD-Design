@@ -91,8 +91,6 @@
   "relatedIds": [],
   "industry": "Agency & Studio",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/loam-warm-earthy-organic-agency-website/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/loam-warm-earthy-organic-agency-website/preview.png",
   "tokens": {
     "colors": [
       "#efe7d8",

@@ -1,6 +1,6 @@
 # GWD-Design — Complete AI Reference & Verified Cleared Registry
 
-Schema Version: 1 | Generated: 2026-12-15T03:56:23Z
+Schema Version: 1 | Generated: 2026-12-15T05:01:53Z
 
 ## 1. GoWorld.Digital Design & Engineering Standards
 - **Dark-First Technical Studio Aesthetic:** Default canvas `#090a0d`, surface `#111318`, hairline borders `#262a34`, warm ink `#f4f1eb`, muted `#9ca3b3`, soft accent `#dce6fe`, strong focus/action `#93c5fd`.
@@ -16,7 +16,7 @@ Schema Version: 1 | Generated: 2026-12-15T03:56:23Z
 
 ## 3. Design Systems & Token Specifications
 ### GWD Core Dark (`gwd-core-dark`)
-- Status: `APPROVED` | License: `MIT` | Source: `gwd-original`
+- Status: `APPROVED` | License: `Apache-2.0 WITH Commons-Clause-1.0` | Source: `gwd-original`
 - Description: GoWorld.Digital's dark-first technical studio design system. Built for precision engineering interfaces, component laboratories, AI consoles, and high-contrast editorial narratives with hairline elevation and strict WCAG 2.2 AA compliance.
 - Fonts: Space Grotesk, Instrument Serif, JetBrains Mono
 ```json
@@ -833,7 +833,7 @@ Audit the target UI artifact against GWD Quality Gates and OpenDesign Craft Rule
 ## 5. Cleared GWD Originals & Interactive Component Registry (Verified Code)
 ### GWD ASCII Stream (`gwd-ascii-stream`)
 - Slug: `gwd-ascii-stream` | Status: `GWD_ORIGINAL` | Category: `Backgrounds` | Section: `originals`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital Canvas 2D ASCII glyph field driven by layered harmonic waves, adjustable character presets, pointer ripple turbulence, and ResizeObserver DPR calibration.
 - Install: `# Zero third-party deps — copy GwdAsciiStream.tsx into src/components/gwd/`
 - Imports: `import { GwdAsciiStream } from './components/gwd/GwdAsciiStream';`
@@ -1122,7 +1122,7 @@ export function GwdAsciiStreamExample() {
 
 ### GWD Portal (`gwd-portal`)
 - Slug: `gwd-portal` | Status: `GWD_ORIGINAL` | Category: `Visual Effects` | Section: `originals`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital geometric tunnel stage projecting concentric circular, hexagonal, or octagonal depth rings with interactive pointer parallax and an accessible Enter/Exit Portal Dive trigger.
 - Install: `# Zero third-party deps — copy GwdPortal.tsx into src/components/gwd/`
 - Imports: `import { GwdPortal } from './components/gwd/GwdPortal';`
@@ -1441,7 +1441,7 @@ export function GwdPortalExample() {
 
 ### GWD Neural Field (`gwd-neural-field`)
 - Slug: `gwd-neural-field` | Status: `GWD_ORIGINAL` | Category: `Backgrounds` | Section: `originals`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital Canvas 2D synaptic network visualization featuring deterministic phyllotaxis seeding, distance-threshold edges, traveling signal pulses, and interactive click-triggered synapse cascades.
 - Install: `# Zero third-party deps — copy GwdNeuralField.tsx into src/components/gwd/`
 - Imports: `import { GwdNeuralField } from './components/gwd/GwdNeuralField';`
@@ -1828,7 +1828,7 @@ export function GwdNeuralFieldExample() {
 
 ### GWD Interactive Grid (`gwd-interactive-grid`)
 - Slug: `gwd-interactive-grid` | Status: `GWD_ORIGINAL` | Category: `Backgrounds` | Section: `originals`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital precision coordinate grid canvas featuring pointer radial illumination, propagating click shockwaves, and live coordinate cell readout.
 - Install: `# Zero third-party deps — copy GwdInteractiveGrid.tsx into src/components/gwd/`
 - Imports: `import { GwdInteractiveGrid } from './components/gwd/GwdInteractiveGrid';`
@@ -2136,7 +2136,7 @@ export function GwdInteractiveGridExample() {
 
 ### GWD Particle Field (`gwd-particle-field`)
 - Slug: `gwd-particle-field` | Status: `GWD_ORIGINAL` | Category: `Backgrounds` | Section: `originals`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital Canvas 2D particle swarm combining smooth trigonometric curl-style steering with constellation linking and configurable cursor physics.
 - Install: `# Zero third-party deps — copy GwdParticleField.tsx into src/components/gwd/`
 - Imports: `import { GwdParticleField } from './components/gwd/GwdParticleField';`
@@ -2453,7 +2453,7 @@ export function GwdParticleFieldExample() {
 
 ### GWD Gradient Motion (`gwd-gradient-motion`)
 - Slug: `gwd-gradient-motion` | Status: `GWD_ORIGINAL` | Category: `Backgrounds` | Section: `originals`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital atmospheric dark-first backdrop rendering soft composited light fields on Canvas 2D with optional film grain and pointer light drift.
 - Install: `# Zero third-party deps — copy GwdGradientMotion.tsx into src/components/gwd/`
 - Imports: `import { GwdGradientMotion } from './components/gwd/GwdGradientMotion';`
@@ -2761,7 +2761,7 @@ export function GwdGradientMotionExample() {
 
 ### GWD Hero Lab (`gwd-hero-lab`)
 - Slug: `gwd-hero-lab` | Status: `PRODUCTION_READY` | Category: `Hero sections` | Section: `blocks`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Production-ready GoWorld.Digital hero section pairing Instrument Serif headline hierarchy with an inline CLI copy action and verified runtime telemetry summary.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdHeroLab } from './components/gwd/GwdHeroLab';`
@@ -2957,7 +2957,7 @@ export function GwdHeroLabExample() {
 
 ### GWD Split Text (`gwd-split-text`)
 - Slug: `gwd-split-text` | Status: `PRODUCTION_READY` | Category: `Text Animations` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital segmented typography animator splitting text into characters, words, or lines with smooth cubic-bezier entrance transitions and instant reduced-motion accessibility.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdSplitText } from './components/gwd/GwdSplitText';`
@@ -3179,7 +3179,7 @@ export function GwdSplitTextExample() {
 
 ### GWD Magnetic Button (`gwd-magnetic-button`)
 - Slug: `gwd-magnetic-button` | Status: `PRODUCTION_READY` | Category: `Buttons` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital magnetic call-to-action button that translates smoothly toward cursor offset within bounds and resets cleanly on pointer leave or blur.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdMagneticButton } from './components/gwd/GwdMagneticButton';`
@@ -3378,7 +3378,7 @@ export function GwdMagneticButtonExample() {
 
 ### GWD Orbit Telemetry (`gwd-orbit-telemetry`)
 - Slug: `gwd-orbit-telemetry` | Status: `PRODUCTION_READY` | Category: `3D and Canvas` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital lightweight 3D orbital projection engine rendered directly onto Canvas 2D with pointer drag yaw/pitch controls and orbiting telemetry nodes — zero Three.js dependency.
 - Install: `# Zero third-party deps — copy GwdOrbitTelemetry.tsx into src/components/gwd/`
 - Imports: `import { GwdOrbitTelemetry } from './components/gwd/GwdOrbitTelemetry';`
@@ -3690,7 +3690,7 @@ export function GwdOrbitTelemetryExample() {
 
 ### GWD Command Palette (`gwd-command-palette`)
 - Slug: `gwd-command-palette` | Status: `PRODUCTION_READY` | Category: `UI Components` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital search and command palette component supporting ArrowUp/ArrowDown navigation, Enter execution, and live keyword filtering.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdCommandPalette } from './components/gwd/GwdCommandPalette';`
@@ -3925,7 +3925,7 @@ export function GwdCommandPaletteExample() {
 
 ### GWD Beam Border (`gwd-beam-border`)
 - Slug: `gwd-beam-border` | Status: `PRODUCTION_READY` | Category: `Visual Effects` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital architectural border frame projecting a continuous conic light highlight around dark surface cards using requestAnimationFrame.
 - Install: `# Zero third-party deps — copy GwdBeamBorder.tsx into src/components/gwd/`
 - Imports: `import { GwdBeamBorder } from './components/gwd/GwdBeamBorder';`
@@ -4108,7 +4108,7 @@ export function GwdBeamBorderExample() {
 
 ### GWD Dashboard Telemetry (`gwd-dashboard-telemetry`)
 - Slug: `gwd-dashboard-telemetry` | Status: `PRODUCTION_READY` | Category: `Dashboards` | Section: `blocks`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Responsive GoWorld.Digital console dashboard block comparing production vs staging metrics with vector throughput curves and pipeline event logs.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdDashboardTelemetry } from './components/gwd/GwdDashboardTelemetry';`
@@ -4301,7 +4301,7 @@ export function GwdDashboardTelemetryExample() {
 
 ### GWD Spotlight Card (`gwd-spotlight-card`)
 - Slug: `gwd-spotlight-card` | Status: `PRODUCTION_READY` | Category: `Cards` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital surface card tracking pointer coordinates to cast a restrained radial spotlight gradient across dark borders and content.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdSpotlightCard } from './components/gwd/GwdSpotlightCard';`
@@ -4471,7 +4471,7 @@ export function GwdSpotlightCardExample() {
 
 ### GWD Scroll Reveal (`gwd-scroll-reveal`)
 - Slug: `gwd-scroll-reveal` | Status: `PRODUCTION_READY` | Category: `Animations` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital viewport-aware reveal container orchestrating staggered architectural cards via IntersectionObserver with instant visibility under reducedMotion.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdScrollReveal } from './components/gwd/GwdScrollReveal';`
@@ -4684,7 +4684,7 @@ export function GwdScrollRevealExample() {
 
 ### GWD Features Bento (`gwd-features-bento`)
 - Slug: `gwd-features-bento` | Status: `PRODUCTION_READY` | Category: `Features` | Section: `blocks`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Responsive GoWorld.Digital features block combining asymmetric spans with selectable interactive feature tiles.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdFeaturesBento } from './components/gwd/GwdFeaturesBento';`
@@ -4869,7 +4869,7 @@ export function GwdFeaturesBentoExample() {
 
 ### GWD Floating Dock (`gwd-floating-dock`)
 - Slug: `gwd-floating-dock` | Status: `PRODUCTION_READY` | Category: `Navigation` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital compact navigation dock providing smooth focus and hover scale amplification across studio destinations while collapsing scale transforms under reducedMotion.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdFloatingDock } from './components/gwd/GwdFloatingDock';`
@@ -5063,7 +5063,7 @@ export function GwdFloatingDockExample() {
 
 ### GWD Navbar Glass (`gwd-navbar-glass`)
 - Slug: `gwd-navbar-glass` | Status: `PRODUCTION_READY` | Category: `Navigation` | Section: `blocks`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Responsive GoWorld.Digital navigation header adapting cleanly between desktop horizontal links and mobile expandable drawer.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdNavbarGlass } from './components/gwd/GwdNavbarGlass';`
@@ -5253,7 +5253,7 @@ export function GwdNavbarGlassExample() {
 
 ### GWD Scramble Text (`gwd-scramble-text`)
 - Slug: `gwd-scramble-text` | Status: `PRODUCTION_READY` | Category: `Text Animations` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital monospace glyph scramble decoder resolving randomized character pools left-to-right into crisp target copy with timer cleanup and reduced-motion bypass.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdScrambleText } from './components/gwd/GwdScrambleText';`
@@ -5472,7 +5472,7 @@ export function GwdScrambleTextExample() {
 
 ### GWD Bento Frame (`gwd-bento-frame`)
 - Slug: `gwd-bento-frame` | Status: `PRODUCTION_READY` | Category: `Layouts` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital modular bento layout frame adapting seamlessly from single-column mobile up to 2- or 3-column desktop spans with active cell selection.
 - Install: `# Zero third-party deps — copy GwdBentoFrame.tsx into src/components/gwd/`
 - Imports: `import { GwdBentoFrame } from './components/gwd/GwdBentoFrame';`
@@ -5621,7 +5621,7 @@ export function GwdBentoFrameExample() {
 
 ### GWD Copy Chip (`gwd-copy-chip`)
 - Slug: `gwd-copy-chip` | Status: `PRODUCTION_READY` | Category: `Micro Interactions` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital developer micro-interaction pill copying install commands or design tokens to the clipboard with timed visual confirmation.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdCopyChip } from './components/gwd/GwdCopyChip';`
@@ -5797,7 +5797,7 @@ export function GwdCopyChipExample() {
 
 ### GWD Pricing Matrix (`gwd-pricing-matrix`)
 - Slug: `gwd-pricing-matrix` | Status: `PRODUCTION_READY` | Category: `Pricing` | Section: `blocks`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Responsive GoWorld.Digital pricing comparison grid computing annual discount tiers in real time with accessible plan selection controls.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdPricingMatrix } from './components/gwd/GwdPricingMatrix';`
@@ -6035,7 +6035,7 @@ export function GwdPricingMatrixExample() {
 
 ### GWD Segmented Tabs (`gwd-segmented-tabs`)
 - Slug: `gwd-segmented-tabs` | Status: `PRODUCTION_READY` | Category: `Navigation` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital segmented tab bar supporting pill and underline modes, ArrowLeft/ArrowRight keyboard switching, and dynamic ResizeObserver measurement.
 - Install: `# Zero third-party deps — copy GwdSegmentedTabs.tsx into src/components/gwd/`
 - Imports: `import { GwdSegmentedTabs } from './components/gwd/GwdSegmentedTabs';`
@@ -6271,7 +6271,7 @@ export function GwdSegmentedTabsExample() {
 
 ### GWD Metric Tile (`gwd-metric-tile`)
 - Slug: `gwd-metric-tile` | Status: `PRODUCTION_READY` | Category: `Cards` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital analytical metric card rendering smooth eased value count-up, window selectors (24h/7d/30d), and crisp inline SVG sparklines.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdMetricTile } from './components/gwd/GwdMetricTile';`
@@ -6491,7 +6491,7 @@ export function GwdMetricTileExample() {
 
 ### GWD Showcase Split (`gwd-showcase-split`)
 - Slug: `gwd-showcase-split` | Status: `PRODUCTION_READY` | Category: `Product showcases` | Section: `blocks`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Responsive GoWorld.Digital two-column showcase pairing interactive workflow steps with a synchronized code/specification preview panel.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdShowcaseSplit } from './components/gwd/GwdShowcaseSplit';`
@@ -6660,7 +6660,7 @@ export function GwdShowcaseSplitExample() {
 
 ### GWD Typewriter Stream (`gwd-typewriter-stream`)
 - Slug: `gwd-typewriter-stream` | Status: `PRODUCTION_READY` | Category: `Text Animations` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital terminal-inspired multi-phrase streaming text component supporting pipe-delimited phrases, customizable cursor shapes, and instant full-text rendering under reducedMotion.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdTypewriterStream } from './components/gwd/GwdTypewriterStream';`
@@ -6877,7 +6877,7 @@ export function GwdTypewriterStreamExample() {
 
 ### GWD Noise Overlay (`gwd-noise-overlay`)
 - Slug: `gwd-noise-overlay` | Status: `PRODUCTION_READY` | Category: `Visual Effects` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital deterministic LCG Canvas 2D noise texture layer with configurable grain pixel resolution, opacity, and refresh cadence.
 - Install: `# Zero third-party deps — copy GwdNoiseOverlay.tsx into src/components/gwd/`
 - Imports: `import { GwdNoiseOverlay } from './components/gwd/GwdNoiseOverlay';`
@@ -7100,7 +7100,7 @@ export function GwdNoiseOverlayExample() {
 
 ### GWD Token Input (`gwd-token-input`)
 - Slug: `gwd-token-input` | Status: `PRODUCTION_READY` | Category: `Forms` | Section: `components`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Original GoWorld.Digital form tag editor supporting sanitized slug tokens, duplicate protection, capacity limits, keyboard removal, and one-click capability suggestions.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdTokenInput } from './components/gwd/GwdTokenInput';`
@@ -7300,7 +7300,7 @@ export function GwdTokenInputExample() {
 
 ### GWD Testimonial Rail (`gwd-testimonial-rail`)
 - Slug: `gwd-testimonial-rail` | Status: `PRODUCTION_READY` | Category: `Testimonials` | Section: `blocks`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Responsive GoWorld.Digital testimonial spotlight block stepping cleanly through engineering quotes with keyboard-accessible navigation buttons.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdTestimonialRail } from './components/gwd/GwdTestimonialRail';`
@@ -7481,7 +7481,7 @@ export function GwdTestimonialRailExample() {
 
 ### GWD Footer Studio (`gwd-footer-studio`)
 - Slug: `gwd-footer-studio` | Status: `PRODUCTION_READY` | Category: `Footers` | Section: `blocks`
-- License: `MIT` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
+- License: `Apache-2.0 WITH Commons-Clause-1.0` | Commercial Use: `cleared` | Frameworks: react, typescript, tailwind
 - Description: Responsive GoWorld.Digital site footer combining brand summary, catalog links, system status pill, and validated email dispatch form.
 - Install: `npm install lucide-react`
 - Imports: `import { GwdFooterStudio } from './components/gwd/GwdFooterStudio';`
@@ -7674,17 +7674,17 @@ export function GwdFooterStudioExample() {
 
 ## 6. Evaluated Pilots, Craft Rulebooks & Link-Only External Boundaries
 ### AD-0002 — AI System Configuration Console Pilot (`AD-0002`)
-- Status: `EVALUATED` | Commercial Use: `pending-owner-decision` | License: `Pending owner decision (CC0 prompt spec)`
+- Status: `EVALUATED` | Commercial Use: `pending-owner-decision` | License: `Apache-2.0 WITH Commons-Clause-1.0`
 - Source: `gwd-pilot` (https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ai-system-configuration-console)
 - Summary: Evaluated dark-slate & acid-green operating console pilot with interactive node topology and inspector controls (sandboxed iframe preview).
 
 ### AD-0001 — High Contrast Landing Page Pilot (`AD-0001`)
-- Status: `EVALUATED` | Commercial Use: `pending-owner-decision` | License: `Pending owner decision (CC0 prompt spec)`
+- Status: `EVALUATED` | Commercial Use: `pending-owner-decision` | License: `Apache-2.0 WITH Commons-Clause-1.0`
 - Source: `gwd-pilot` (https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/high-contrast-landing-page)
 - Summary: Evaluated standalone HTML/CSS/JS pilot prototype inspired by Swiss high-contrast editorial minimalism (sandboxed iframe preview).
 
 ### Industrial Concept — Solution Factory Demo (`factory-example-industrial`)
-- Status: `EVALUATED` | Commercial Use: `pending-owner-decision` | License: `Pending owner decision`
+- Status: `EVALUATED` | Commercial Use: `pending-owner-decision` | License: `Apache-2.0 WITH Commons-Clause-1.0`
 - Source: `gwd-factory`
 - Summary: Evaluated fictional industrial engineering landing page starter from GWD Solution Factory with original SVG geometry and simulated quote dialog.
 

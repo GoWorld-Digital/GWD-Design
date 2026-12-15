@@ -89,8 +89,6 @@
   "relatedIds": [],
   "industry": "General",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/cream-paper-and-coral-mega-footer/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/cream-paper-and-coral-mega-footer/preview.png",
   "tokens": {
     "colors": [
       "#FBF4EC",

@@ -107,8 +107,6 @@
   "relatedIds": [],
   "industry": "Health & Wellness",
   "author": "Zhou Jason",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/claymorphism-mobile-app-pastel-habit-tracker-home/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/claymorphism-mobile-app-pastel-habit-tracker-home/preview.png",
   "tokens": {
     "colors": [
       "#eef0f5",

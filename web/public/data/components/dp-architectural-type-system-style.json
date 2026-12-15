@@ -86,8 +86,6 @@
   "relatedIds": [],
   "industry": "General",
   "author": "Shirley Lou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/architectural-type-system-style/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/architectural-type-system-style/preview.png",
   "tokens": {
     "colors": [
       "#000000",

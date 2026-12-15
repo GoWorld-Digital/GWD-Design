@@ -91,8 +91,6 @@
   "relatedIds": [],
   "industry": "Health & Wellness",
   "author": "Shirley Lou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/softly-digital-wellness-app/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/softly-digital-wellness-app/preview.png",
   "tokens": {
     "colors": [
       "#292524",

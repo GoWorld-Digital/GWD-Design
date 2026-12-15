@@ -87,8 +87,6 @@
   "relatedIds": [],
   "industry": "Finance & Crypto",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/fintech-wallet-mobile-home-screen/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/fintech-wallet-mobile-home-screen/preview.png",
   "tokens": {
     "colors": [
       "#14b896",

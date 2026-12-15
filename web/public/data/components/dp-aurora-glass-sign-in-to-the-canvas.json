@@ -92,8 +92,6 @@
   "relatedIds": [],
   "industry": "SaaS",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/aurora-glass-sign-in-to-the-canvas/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/aurora-glass-sign-in-to-the-canvas/preview.png",
   "tokens": {
     "colors": [
       "#0b0f14",

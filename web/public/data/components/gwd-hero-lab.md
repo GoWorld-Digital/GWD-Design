@@ -9,11 +9,11 @@
 - **Section:** `blocks` (blocks, originals)
 - **Category:** Hero sections
 - **Source:** `gwd-original` (https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/blocks/GwdHeroLab.tsx)
-- **License:** MIT
+- **License:** Apache-2.0 WITH Commons-Clause-1.0
 - **Commercial Use:** `cleared`
 - **Frameworks:** react, typescript, tailwind
 - **Live Preview:** Yes (`live-react`)
-- **License Notes:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy
+- **License Notes:** Source-Available: free for own products & client implementations; no resale as a standalone design catalog or UI kit
 
 ## Description
 Production-ready GoWorld.Digital hero section pairing Instrument Serif headline hierarchy with an inline CLI copy action and verified runtime telemetry summary.

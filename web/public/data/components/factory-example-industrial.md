@@ -9,11 +9,11 @@
 - **Section:** `blocks` (blocks)
 - **Category:** Landing page sections
 - **Source:** `gwd-factory`
-- **License:** Pending owner decision
+- **License:** Apache-2.0 WITH Commons-Clause-1.0
 - **Commercial Use:** `pending-owner-decision`
 - **Frameworks:** html, css, svg, vanilla-js
 - **Live Preview:** Yes (`iframe-pilot`)
-- **License Notes:** Original internal GWD factory demo; fictional copy; browser QA and commercial license pending
+- **License Notes:** Original GWD pilot under Apache-2.0 WITH Commons-Clause-1.0 (free for own products & client work; formal library/ QA pending)
 
 ## Description
 Original HTML/CSS/SVG landing-page starter stored in factory/example-industrial/index.html demonstrating editorial hierarchy, 3-column capability grids, original geometric vector artwork, and an accessible simulated contact dialog for internal Solution Factory validation.

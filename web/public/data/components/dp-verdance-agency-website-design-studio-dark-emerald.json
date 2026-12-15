@@ -101,8 +101,6 @@
   "relatedIds": [],
   "industry": "Agency & Studio",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/verdance-agency-website-design-studio-dark-emerald/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/verdance-agency-website-design-studio-dark-emerald/preview.png",
   "tokens": {
     "colors": [
       "#0d1f17",

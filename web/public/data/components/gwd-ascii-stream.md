@@ -9,11 +9,11 @@
 - **Section:** `originals` (originals, backgrounds, components)
 - **Category:** Backgrounds
 - **Source:** `gwd-original` (https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/flagships/GwdAsciiStream.tsx)
-- **License:** MIT
+- **License:** Apache-2.0 WITH Commons-Clause-1.0
 - **Commercial Use:** `cleared`
 - **Frameworks:** react, typescript, tailwind
 - **Live Preview:** Yes (`shader-canvas`)
-- **License Notes:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy
+- **License Notes:** Source-Available: free for own products & client implementations; no resale as a standalone design catalog or UI kit
 
 ## Description
 Original GoWorld.Digital Canvas 2D ASCII glyph field driven by layered harmonic waves, adjustable character presets, pointer ripple turbulence, and ResizeObserver DPR calibration.

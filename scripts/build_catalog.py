@@ -18,8 +18,11 @@ Generates deterministically:
 
 from __future__ import annotations
 
+import argparse
 import json
+import os
 import re
+import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -211,6 +214,7 @@ def normalize_prompt_text(raw_prompt: str, max_chars: int = 8000) -> str:
 def load_design_prompt_references(
     input_paths: list[Path],
     pilot_by_slug: dict[str, str],
+    public_mode: bool = False,
 ) -> list[dict[str, Any]]:
     reg_refs_path = REGISTRY_DIR / "references.json"
     input_paths.append(reg_refs_path)
@@ -256,8 +260,12 @@ def load_design_prompt_references(
                     pass
 
         preview = select_preview(entry.get("previews", []))
-        preview_local = f"/repo-assets/sources/design-prompts/{preview['path']}" if preview else None
-        preview_fallback = preview.get("url") if preview else None
+        preview_local = (
+            None
+            if public_mode
+            else (f"/repo-assets/sources/design-prompts/{preview['path']}" if preview else None)
+        )
+        preview_fallback = None if public_mode else (preview.get("url") if preview else None)
 
         title = entry.get("title") or prompt_meta.get("title") or slug.replace("-", " ").title()
         desc = (
@@ -623,14 +631,14 @@ def render_llms_txt(
         "",
         "## Platform Summary",
         f"- Total Catalog Resources: {counts['totalResources']}",
-        f"- GWD Originals & Authored Components (Cleared MIT): {counts['authoredComponents']}",
+        f"- GWD Originals & Authored Components (Apache-2.0 WITH Commons-Clause-1.0): {counts['authoredComponents']}",
         f"- Live Interactive Previews: {counts['livePreviews']}",
         f"- Curated Design Systems: {counts['designSystems']}",
         f"- Structured AI Design Recipes: {counts['aiRecipes']}",
         f"- Link-Only Restricted External References: {counts['restrictedReferences']}",
         "",
         "## License & Governance Firewall (MANDATORY)",
-        "- `commercialUse: cleared` (`GWD_ORIGINAL`, `PRODUCTION_READY`, `APPROVED` CC0 blueprints): Safe for commercial GWD delivery and verified code retrieval.",
+        "- `commercialUse: cleared` (`GWD_ORIGINAL`, `PRODUCTION_READY` under `Apache-2.0 WITH Commons-Clause-1.0`, plus `APPROVED` CC0 blueprints): Free to use, modify, and integrate in your own products and client builds; no standalone resale/redistribution as a competing design catalog or UI kit.",
         "- `commercialUse: attribution-required` (`ADAPTED` OpenDesign Apache-2.0 craft rules, CC0 `design-prompts` specs with reference-only media): Preserve notices; never redistribute upstream `preview.*` media in commercial packs.",
         "- `commercialUse: pending-owner-decision` (`EVALUATED` HTML pilots `AD-0001`, `AD-0002`, `factory/example-industrial`): Internal evaluation only until owner codeLicense clearance.",
         "- `commercialUse: restricted-no-redistribution` (`react-bits`, `canvas-ui`, `solid-bits`, `vue-bits`, `openshaders`): STRICT LINK-ONLY. Zero code redistributed; never copy, bundle, template, or port Commons Clause code.",
@@ -796,7 +804,35 @@ def render_llms_full_txt(
     return "\n".join(lines)
 
 
+def sync_public_pilot_assets() -> int:
+    """Copy GWD-authored standalone HTML pilots into web/public/repo-assets/ for static hosting."""
+    pilot_files = [
+        ("pilots/high-contrast-landing-page/index.html", "pilots/high-contrast-landing-page/index.html"),
+        ("pilots/ai-system-configuration-console/index.html", "pilots/ai-system-configuration-console/index.html"),
+        ("factory/example-industrial/index.html", "factory/example-industrial/index.html"),
+    ]
+    copied = 0
+    dest_root = WEB_PUBLIC / "repo-assets"
+    for src_rel, dst_rel in pilot_files:
+        src_path = ROOT / src_rel
+        if src_path.is_file():
+            dst_path = dest_root / dst_rel
+            dst_path.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(src_path, dst_path)
+            copied += 1
+    return copied
+
+
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Build unified GWD-Design catalog and AI index.")
+    parser.add_argument(
+        "--public",
+        action="store_true",
+        help="Omit third-party reference-only previewMediaUrl fields from design-prompts entries for public studio hosting.",
+    )
+    args = parser.parse_args()
+    public_mode = bool(args.public or os.environ.get("GWD_PUBLIC_BUILD") == "1")
+
     input_paths: list[Path] = []
     assets_path = REGISTRY_DIR / "assets.json"
     input_paths.append(assets_path)
@@ -811,7 +847,7 @@ def main() -> None:
     design_systems = load_design_systems(input_paths)
     ai_recipes = load_ai_recipes(input_paths)
     curated_refs = load_curated_references(input_paths)
-    dp_refs = load_design_prompt_references(input_paths, pilot_by_slug)
+    dp_refs = load_design_prompt_references(input_paths, pilot_by_slug, public_mode=public_mode)
 
     resources = [*authored_components, *curated_refs, *dp_refs]
 
@@ -902,12 +938,14 @@ def main() -> None:
         WEB_PUBLIC / "llms-full.txt",
         render_llms_full_txt(payload, authored_components, curated_refs, dp_refs),
     )
+    copied_pilots = sync_public_pilot_assets()
 
+    mode_label = "public" if public_mode else "local-full"
     print(
-        f"Built GWD catalog: {counts['totalResources']} resources "
+        f"Built GWD catalog ({mode_label}): {counts['totalResources']} resources "
         f"({counts['authoredComponents']} authored components, {counts['curatedReferences']} curated refs, "
         f"{counts['designPrompts']} design-prompts), {counts['designSystems']} design systems, "
-        f"{counts['aiRecipes']} AI recipes, {counts['collections']} collections."
+        f"{counts['aiRecipes']} AI recipes, {counts['collections']} collections, {copied_pilots} static pilots."
     )
 
 

@@ -3,10 +3,20 @@
   "name": "GWD Core Dark",
   "description": "GoWorld.Digital's dark-first technical studio design system. Built for precision engineering interfaces, component laboratories, AI consoles, and high-contrast editorial narratives with hairline elevation and strict WCAG 2.2 AA compliance.",
   "source": "gwd-original",
-  "license": "MIT",
+  "license": "Apache-2.0 WITH Commons-Clause-1.0",
   "status": "APPROVED",
-  "previewColors": ["#090a0d", "#111318", "#f4f1eb", "#dce6fe", "#93c5fd"],
-  "fontStack": ["Space Grotesk", "Instrument Serif", "JetBrains Mono"],
+  "previewColors": [
+    "#090a0d",
+    "#111318",
+    "#f4f1eb",
+    "#dce6fe",
+    "#93c5fd"
+  ],
+  "fontStack": [
+    "Space Grotesk",
+    "Instrument Serif",
+    "JetBrains Mono"
+  ],
   "tokens": {
     "colors": {
       "bg-canvas": "#090a0d",

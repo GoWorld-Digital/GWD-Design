@@ -1,18 +1,28 @@
 {
   "id": "AD-0002",
   "slug": "pilot-ai-system-configuration-console",
-  "aliases": ["ad-0002", "ai-system-console-pilot"],
+  "aliases": [
+    "ad-0002",
+    "ai-system-console-pilot"
+  ],
   "name": "AD-0002 — AI System Configuration Console Pilot",
   "shortDescription": "Evaluated dark-slate & acid-green operating console pilot with interactive node topology and inspector controls (sandboxed iframe preview).",
   "description": "Independent GWD pilot implementation (AD-0002) inspired by the CC0 ai-system-configuration-console specification. Demonstrates a 65/35 split AI operating console with local synthetic state, sharp 0px geometry, and zero external runtime dependencies.",
   "section": "blocks",
-  "sections": ["blocks", "components"],
+  "sections": [
+    "blocks",
+    "components"
+  ],
   "category": "Dashboards",
-  "frameworks": ["html", "css", "vanilla-js"],
+  "frameworks": [
+    "html",
+    "css",
+    "vanilla-js"
+  ],
   "source": "gwd-pilot",
   "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/tree/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/ai-system-configuration-console",
-  "license": "Pending owner decision (CC0 prompt spec)",
-  "licenseStatus": "Independent GWD prototype; codeLicense pending owner decision in registry/assets.json; synthetic state only",
+  "license": "Apache-2.0 WITH Commons-Clause-1.0",
+  "licenseStatus": "Original GWD pilot under Apache-2.0 WITH Commons-Clause-1.0 (free for own products & client work; formal library/ QA pending)",
   "commercialUse": "pending-owner-decision",
   "status": "EVALUATED",
   "previewType": "iframe-pilot",
@@ -24,7 +34,14 @@
   "visualScore": 8.8,
   "deslopScore": 9,
   "dependencies": [],
-  "tags": ["pilot", "dashboard", "console", "telemetry", "dark-mode", "iframe-pilot"],
+  "tags": [
+    "pilot",
+    "dashboard",
+    "console",
+    "telemetry",
+    "dark-mode",
+    "iframe-pilot"
+  ],
   "install": {
     "command": "python -m http.server 8000  # Open /pilots/ai-system-configuration-console/index.html",
     "imports": "// Standalone zero-dependency HTML/CSS/JS pilot served via /repo-assets/pilots/ai-system-configuration-console/index.html",
@@ -43,8 +60,12 @@
     "name": "AD-0002 — AI System Configuration Console Pilot",
     "description": "Standalone HTML/CSS/JS operating console prototype stored in pilots/ai-system-configuration-console/index.html.",
     "source": "gwd-pilot",
-    "license": "Pending owner decision (CC0 prompt spec)",
-    "frameworks": ["html", "css", "vanilla-js"],
+    "license": "Apache-2.0 WITH Commons-Clause-1.0",
+    "frameworks": [
+      "html",
+      "css",
+      "vanilla-js"
+    ],
     "dependencies": [],
     "props": [],
     "usage": "Inspect live via sandboxed iframe preview at /repo-assets/pilots/ai-system-configuration-console/index.html.",
@@ -59,12 +80,29 @@
       "notes": "High-contrast dark slate and acid green palette; formal WCAG 2.2 AA audit pending."
     },
     "responsiveBehaviour": "Desktop split canvas + inspector layout adapting to stacked view on narrow viewports.",
-    "relatedIds": ["dp-ai-system-configuration-console", "AD-0001", "gwd-dashboard-telemetry"]
+    "relatedIds": [
+      "dp-ai-system-configuration-console",
+      "AD-0001",
+      "gwd-dashboard-telemetry"
+    ]
   },
   "documentationMarkdown": "# AD-0002 — AI System Configuration Console Pilot\n\nVersion `0.1.0` prototype located at `pilots/ai-system-configuration-console/index.html` (spec: `references/ai-system-configuration-console.md`).\n\n## Notes\n- Controls modify synthetic client-side state only.\n- Visual/a11y/performance certification and owner license decision remain pending in `registry/assets.json`.",
-  "relatedIds": ["dp-ai-system-configuration-console", "AD-0001", "gwd-dashboard-telemetry"],
+  "relatedIds": [
+    "dp-ai-system-configuration-console",
+    "AD-0001",
+    "gwd-dashboard-telemetry"
+  ],
   "tokens": {
-    "colors": ["#0f1115", "#050608", "#d4ff00", "#151b23", "#cbd5e1"],
-    "fonts": ["system-ui", "ui-monospace"]
+    "colors": [
+      "#0f1115",
+      "#050608",
+      "#d4ff00",
+      "#151b23",
+      "#cbd5e1"
+    ],
+    "fonts": [
+      "system-ui",
+      "ui-monospace"
+    ]
   }
 }

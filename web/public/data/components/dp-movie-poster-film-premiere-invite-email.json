@@ -100,8 +100,6 @@
   "relatedIds": [],
   "industry": "General",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/movie-poster-film-premiere-invite-email/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/movie-poster-film-premiere-invite-email/preview.png",
   "tokens": {
     "colors": [
       "#c8102e",

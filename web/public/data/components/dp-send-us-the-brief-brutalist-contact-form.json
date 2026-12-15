@@ -92,8 +92,6 @@
   "relatedIds": [],
   "industry": "General",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/send-us-the-brief-brutalist-contact-form/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/send-us-the-brief-brutalist-contact-form/preview.png",
   "tokens": {
     "colors": [
       "#f4f1ea",

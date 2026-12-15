@@ -111,8 +111,6 @@
   "relatedIds": [],
   "industry": "AI & Tech",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/warm-terracotta-ai-chat-interface/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/warm-terracotta-ai-chat-interface/preview.png",
   "tokens": {
     "colors": [
       "#FAF6F0",

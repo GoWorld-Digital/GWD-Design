@@ -85,8 +85,6 @@
   "relatedIds": [],
   "industry": "General",
   "author": "Jason Zhou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/exploded-view-assembly/preview.gif",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/exploded-view-assembly/preview.gif",
   "tokens": {
     "fonts": [
       "Exploded View"

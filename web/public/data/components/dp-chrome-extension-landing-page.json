@@ -95,8 +95,6 @@
   "relatedIds": [],
   "industry": "Dev Tools",
   "author": "Shirley Lou",
-  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/chrome-extension-landing-page/preview.png",
-  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/chrome-extension-landing-page/preview.png",
   "tokens": {
     "colors": [
       "#f3f4f6",
