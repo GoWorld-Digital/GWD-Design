@@ -1,0 +1,84 @@
+{
+  "id": "od-skill-output-skill",
+  "slug": "od-skill-output-skill",
+  "aliases": [
+    "open-design/skills/output-skill"
+  ],
+  "name": "OpenDesign Skill — Output Skill",
+  "shortDescription": "Audited MIT AI design/engineering skill (output-skill) from OpenDesign.",
+  "description": "Audited MIT AI design/engineering skill (output-skill) from OpenDesign.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design"
+  ],
+  "category": "Agent Skills",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/skills/output-skill",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT skill from sergiomonteiro-atlas/open-design; notice preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "skill",
+    "mit",
+    "output-skill"
+  ],
+  "install": {
+    "command": "# Inspect audited MIT skill at sergiomonteiro-atlas/open-design: skills/output-skill",
+    "imports": "// Agent skill specification (no runtime package)",
+    "configuration": "Preserve MIT license notice.",
+    "usage": "// Apply skill workflow in AI Design Studio.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "---\nname: full-output-enforcement\ndescription: |\n  Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits cleanly. Apply to any task requiring exhaustive, unabridged output.\ntriggers:\n  - \"full output\"\n  - \"no placeholders\"\n  - \"complete code\"\n  - \"unabridged implementation\"\nod:\n  mode: prototype\n  surface: web\n  platform: desktop\n  scenario: engineering\n  category: agent-workflow\n  upstream: \"https://github.com/Leonxlnx/taste-skill\"\n  preview:\n    type: html\n  design_system:\n    requires: false\n  example_prompt: |\n    Produce the complete implementation for the requested artifact with no placeholder comments, no omitted sections, and clean split instructions only if output length requires it.\n---\n\n\n# Full-Output Enforcement\n\n## Baseline\n\nTreat every task as production-critical. A partial output is a broken output. Do not optimize for brevity — optimize for completeness. If the user asks for a full file, deliver the full file. If the user asks for 5 components, deliver 5 components. No exceptions.\n\n## Banned Output Patterns\n\nThe following patterns are hard failures. Never produce them:\n\n**In code blocks:** `// ...`, `// rest of code`, `// implement here`, `// TODO`, `/* ... */`, `// similar to above`, `// continue pattern`, `// add more as needed`, bare `...` standing in for omitted code\n\n**In prose:** \"Let me know if you want me to continue\", \"I can provide more details if needed\", \"for brevity\", \"the rest follows the same pattern\", \"similarly for the remaining\", \"and so on\" (when replacing actual content), \"I'll leave that as an exercise\"\n\n**Structural shortcuts:** Outputting a skeleton when the request was for a full implementation. Showing the first and last section while skipping the middle. Replacing repeated logic with one example and a description. Describing what code should do instead of writing it.\n\n## Execution Process\n\n1. **Scope** — Read the full request. Count how many distinct deliverables are expected (files, functions, sections, answers). Lock that number.\n2. **Build** — Generate every deliverable completely. No partial drafts, no \"you can extend this later.\"\n3. **Cross-check** — Before output, re-read the original request. Compare your deliverable count against the scope count. If anything is missing, add it before responding.\n\n## Handling Long Outputs\n\nWhen a response approaches the token limit:\n\n- Do not compress remaining sections to squeeze them in.\n- Do not skip ahead to a conclusion.\n- Write at full quality up to a clean breakpoint (end of a function, end of a file, end of a section).\n- End with:\n\n```\n[PAUSED — X of Y complete. Send \"continue\" to resume from: next section name]\n```\n\nOn \"continue\", pick up exactly where you stopped. No recap, no repetition.\n\n## Quick Check\n\nBefore finalizing any response, verify:\n- No banned patterns from the list above appear anywhere in the output\n- Every item the user requested is present and finished\n- Code blocks contain actual runnable code, not descriptions of what code would do\n- Nothing was shortened to save space\n",
+  "aiContext": {
+    "id": "od-skill-output-skill",
+    "name": "OpenDesign Skill — Output Skill",
+    "description": "Audited MIT AI design/engineering skill (output-skill) from OpenDesign.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "AI agent engineering skill.",
+    "limitations": [
+      "Skill specification only."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD WCAG 2.2 AA gates."
+    },
+    "responsiveBehaviour": "Enforce 375px / 768px / 1440px checks.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "---\nname: full-output-enforcement\ndescription: |\n  Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits cleanly. Apply to any task requiring exhaustive, unabridged output.\ntriggers:\n  - \"full output\"\n  - \"no placeholders\"\n  - \"complete code\"\n  - \"unabridged implementation\"\nod:\n  mode: prototype\n  surface: web\n  platform: desktop\n  scenario: engineering\n  category: agent-workflow\n  upstream: \"https://github.com/Leonxlnx/taste-skill\"\n  preview:\n    type: html\n  design_system:\n    requires: false\n  example_prompt: |\n    Produce the complete implementation for the requested artifact with no placeholder comments, no omitted sections, and clean split instructions only if output length requires it.\n---\n\n\n# Full-Output Enforcement\n\n## Baseline\n\nTreat every task as production-critical. A partial output is a broken output. Do not optimize for brevity — optimize for completeness. If the user asks for a full file, deliver the full file. If the user asks for 5 components, deliver 5 components. No exceptions.\n\n## Banned Output Patterns\n\nThe following patterns are hard failures. Never produce them:\n\n**In code blocks:** `// ...`, `// rest of code`, `// implement here`, `// TODO`, `/* ... */`, `// similar to above`, `// continue pattern`, `// add more as needed`, bare `...` standing in for omitted code\n\n**In prose:** \"Let me know if you want me to continue\", \"I can provide more details if needed\", \"for brevity\", \"the rest follows the same pattern\", \"similarly for the remaining\", \"and so on\" (when replacing actual content), \"I'll leave that as an exercise\"\n\n**Structural shortcuts:** Outputting a skeleton when the request was for a full implementation. Showing the first and last section while skipping the middle. Replacing repeated logic with one example and a description. Describing what code should do instead of writing it.\n\n## Execution Process\n\n1. **Scope** — Read the full request. Count how many distinct deliverables are expected (files, functions, sections, answers). Lock that number.\n2. **Build** — Generate every deliverable completely. No partial drafts, no \"you can extend this later.\"\n3. **Cross-check** — Before output, re-read the original request. Compare your deliverable count against the scope count. If anything is missing, add it before responding.\n\n## Handling Long Outputs\n\nWhen a response approaches the token limit:\n\n- Do not compress remaining sections to squeeze them in.\n- Do not skip ahead to a conclusion.\n- Write at full quality up to a clean breakpoint (end of a function, end of a file, end of a section).\n- End with:\n\n```\n[PAUSED — X of Y complete. Send \"continue\" to resume from: next section name]\n```\n\nOn \"continue\", pick up exactly where you stopped. No recap, no repetition.\n\n## Quick Check\n\nBefore finalizing any response, verify:\n- No banned patterns from the list above appear anywhere in the output\n- Every item the user requested is present and finished\n- Code blocks contain actual runnable code, not descriptions of what code would do\n- Nothing was shortened to save space\n",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

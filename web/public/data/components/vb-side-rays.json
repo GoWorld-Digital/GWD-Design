@@ -1,0 +1,85 @@
+{
+  "id": "vb-side-rays",
+  "slug": "vb-side-rays",
+  "aliases": [],
+  "name": "Side Rays (Vue Bits)",
+  "shortDescription": "Shafts of light that fan in from a corner or side, shimmer slowly and lean toward the cursor.",
+  "description": "Shafts of light that fan in from a corner or side, shimmer slowly and lean toward the cursor.",
+  "section": "backgrounds",
+  "sections": [
+    "backgrounds",
+    "components"
+  ],
+  "category": "Backgrounds",
+  "frameworks": [
+    "vue",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "vue-bits",
+  "sourceUrl": "https://vue-bits.dev/backgrounds/side-rays",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to vue-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "vue-bits",
+    "vue",
+    "link-only",
+    "commons-clause",
+    "backgrounds"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add https://vue-bits.dev/r/SideRays.json",
+    "imports": "// Install directly from upstream vue-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://vue-bits.dev/backgrounds/side-rays",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (vue-bits): Side Rays (Vue Bits) — Shafts of light that fan in from a corner or side, shimmer slowly and lean toward the cursor.\nInstall directly via `npx shadcn@latest add https://vue-bits.dev/r/SideRays.json` or inspect https://vue-bits.dev/backgrounds/side-rays for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "vb-side-rays",
+    "name": "Side Rays (Vue Bits)",
+    "description": "Shafts of light that fan in from a corner or side, shimmer slowly and lean toward the cursor.",
+    "source": "vue-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "vue",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add https://vue-bits.dev/r/SideRays.json`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Side Rays (Vue Bits)\n\n- **Upstream Source:** `vue-bits` (https://vue-bits.dev/backgrounds/side-rays)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add https://vue-bits.dev/r/SideRays.json`\n\nShafts of light that fan in from a corner or side, shimmer slowly and lean toward the cursor.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

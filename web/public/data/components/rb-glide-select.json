@@ -1,0 +1,89 @@
+{
+  "id": "rb-glide-select",
+  "slug": "rb-glide-select",
+  "aliases": [],
+  "name": "Glide Select (React Bits)",
+  "shortDescription": "Select chip whose menu pops from its corner and whose highlight glides between rows.",
+  "description": "Select chip whose menu pops from its corner and whose highlight glides between rows.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Micro Interactions",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "react-bits",
+  "sourceUrl": "https://reactbits.dev/micro/glide-select",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to react-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 78,
+  "dependencies": [
+    "@hugeicons/react",
+    "@hugeicons/core-free-icons"
+  ],
+  "tags": [
+    "react-bits",
+    "link-only",
+    "commons-clause",
+    "micro"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add @react-bits/GlideSelect-TS-TW",
+    "imports": "// Install directly from upstream react-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://reactbits.dev/micro/glide-select",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (react-bits): Glide Select (React Bits) — Select chip whose menu pops from its corner and whose highlight glides between rows.\nInstall directly via `npx shadcn@latest add @react-bits/GlideSelect-TS-TW` or inspect https://reactbits.dev/micro/glide-select for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "rb-glide-select",
+    "name": "Glide Select (React Bits)",
+    "description": "Select chip whose menu pops from its corner and whose highlight glides between rows.",
+    "source": "react-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "@hugeicons/react",
+      "@hugeicons/core-free-icons"
+    ],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add @react-bits/GlideSelect-TS-TW`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Glide Select (React Bits)\n\n- **Upstream Source:** `react-bits` (https://reactbits.dev/micro/glide-select)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add @react-bits/GlideSelect-TS-TW`\n\nSelect chip whose menu pops from its corner and whose highlight glides between rows.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

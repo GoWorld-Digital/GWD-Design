@@ -1,0 +1,84 @@
+{
+  "id": "vb-pixel-transition",
+  "slug": "vb-pixel-transition",
+  "aliases": [],
+  "name": "Pixel Transition (Vue Bits)",
+  "shortDescription": "Retro pixel dissolve that covers a card in solid pixels, swaps the content underneath and clears again.",
+  "description": "Retro pixel dissolve that covers a card in solid pixels, swaps the content underneath and clears again.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Animations",
+  "frameworks": [
+    "vue",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "vue-bits",
+  "sourceUrl": "https://vue-bits.dev/animations/pixel-transition",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to vue-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "vue-bits",
+    "vue",
+    "link-only",
+    "commons-clause",
+    "animations"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add https://vue-bits.dev/r/PixelTransition.json",
+    "imports": "// Install directly from upstream vue-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://vue-bits.dev/animations/pixel-transition",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (vue-bits): Pixel Transition (Vue Bits) — Retro pixel dissolve that covers a card in solid pixels, swaps the content underneath and clears again.\nInstall directly via `npx shadcn@latest add https://vue-bits.dev/r/PixelTransition.json` or inspect https://vue-bits.dev/animations/pixel-transition for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "vb-pixel-transition",
+    "name": "Pixel Transition (Vue Bits)",
+    "description": "Retro pixel dissolve that covers a card in solid pixels, swaps the content underneath and clears again.",
+    "source": "vue-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "vue",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add https://vue-bits.dev/r/PixelTransition.json`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Pixel Transition (Vue Bits)\n\n- **Upstream Source:** `vue-bits` (https://vue-bits.dev/animations/pixel-transition)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add https://vue-bits.dev/r/PixelTransition.json`\n\nRetro pixel dissolve that covers a card in solid pixels, swaps the content underneath and clears again.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

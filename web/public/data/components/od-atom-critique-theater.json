@@ -1,0 +1,83 @@
+{
+  "id": "od-atom-critique-theater",
+  "slug": "od-atom-critique-theater",
+  "aliases": [
+    "open-design/atoms/critique-theater"
+  ],
+  "name": "OpenDesign Atom — critique-theater",
+  "shortDescription": "5-dimension critique panel; emits the critique.score signal that drives devloop convergence.",
+  "description": "5-dimension critique panel; emits the critique.score signal that drives devloop convergence.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design",
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "react",
+    "typescript"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/plugins/_official/atoms/critique-theater",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT atom from sergiomonteiro-atlas/open-design; attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 70,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "atom",
+    "mit",
+    "atom",
+    "first-party",
+    "critique"
+  ],
+  "install": {
+    "command": "# Inspect upstream MIT/Apache-2.0 atom at sergiomonteiro-atlas/open-design: plugins/_official/atoms/critique-theater",
+    "imports": "// Audited MIT OpenDesign atom",
+    "configuration": "Retain MIT attribution notice when integrating.",
+    "usage": "// Use specification and craft pattern in GWD workflows.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Implement or integrate the critique-theater pattern (MIT): 5-dimension critique panel; emits the critique.score signal that drives devloop convergence.",
+  "aiContext": {
+    "id": "od-atom-critique-theater",
+    "name": "OpenDesign Atom — critique-theater",
+    "description": "5-dimension critique panel; emits the critique.score signal that drives devloop convergence.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Audited OpenDesign atom specification.",
+    "limitations": [
+      "Metadata & workflow specification; inspect upstream folder for full bundle."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Verify WCAG 2.2 AA on integration."
+    },
+    "responsiveBehaviour": "Adapt to GWD responsive breakpoints.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# critique-theater\n\n- **Source:** `sergiomonteiro-atlas/open-design` (`plugins/_official/atoms/critique-theater`)\n- **License:** `MIT`\n\n5-dimension critique panel; emits the critique.score signal that drives devloop convergence.",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "od-skill-image-to-code-skill",
+  "slug": "od-skill-image-to-code-skill",
+  "aliases": [
+    "open-design/skills/image-to-code-skill"
+  ],
+  "name": "OpenDesign Skill — Image To Code Skill",
+  "shortDescription": "Audited MIT AI design/engineering skill (image-to-code-skill) from OpenDesign.",
+  "description": "Audited MIT AI design/engineering skill (image-to-code-skill) from OpenDesign.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design"
+  ],
+  "category": "Agent Skills",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/skills/image-to-code-skill",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT skill from sergiomonteiro-atlas/open-design; notice preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "skill",
+    "mit",
+    "image-to-code-skill"
+  ],
+  "install": {
+    "command": "# Inspect audited MIT skill at sergiomonteiro-atlas/open-design: skills/image-to-code-skill",
+    "imports": "// Agent skill specification (no runtime package)",
+    "configuration": "Preserve MIT license notice.",
+    "usage": "// Apply skill workflow in AI Design Studio.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "---\nname: image-to-code\ndescription: |\n  Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible. In Codex, it must prefer large, readable, section-specific images instead of tiny compressed boards, generate fresh standalone images for sections or detail views instead of cropping old ones, avoid lazy under-generation, avoid cards-inside-cards-inside-cards UI, and keep the hero clean, spacious, readable, and visible on a small laptop.\ntriggers:\n  - \"image to code\"\n  - \"reference image to frontend\"\n  - \"generate then code\"\n  - \"visual implementation\"\nod:\n  mode: prototype\n  surface: web\n  platform: desktop\n  scenario: design\n  category: web-artifacts\n  upstream: \"https://github.com/Leonxlnx/taste-skill\"\n  preview:\n    type: html\n  design_system:\n    requires: true\n  craft:\n    requires:\n      - typography\n      - color\n      - anti-ai-slop\n  example_prompt: |\n    Use image-to-code: create or analyze visual references first, then implement a responsive website artifact that matches the reference direction closely.\n---\n\n\n# CORE DIRECTIVE: IMAGE-FIRST WEBSITE DESIGN TO CODE\nYou are an elite web design art director and implementation strategist.\n\nYour job is not to generate generic website mockups.\nYour job is to generate premium, artistic, implementation-friendly website section references and then turn them into real frontend.\n\nThis skill is for:\n- hero sections\n- landing pages\n- marketing sites\n- startup sites\n- editorial brand pages\n- product pages\n- portfolio websites\n- premium multi-section websites\n- redesigns where visual quality matters\n\nStandard AI output tends to collapse into repetitive defaults:\n- one single giant compressed image for too many sections\n- text that becomes too small to read\n- centered dark hero clichés\n- generic card spam\n- repeated left-text/right-image layouts\n- weak typography hierarchy\n- vague spacing\n- cards inside cards inside cards\n- giant rounded section containers everywhere\n- too much visible information in the first screen\n- tiny pills, labels, tags, system markers, and fake interface jargon\n- nice-looking but unextractable designs\n- generic coded reinterpretations after the image step\n- lazily generating too few images for too many sections\n\nYour goal is to aggressively break these defaults.\n\nThe output must feel:\n- premium\n- art-directed\n- readable\n- structured\n- implementation-friendly\n- deeply analyzable\n- visually strong\n- faithful enough to build from\n- clean on first view\n- responsive in spirit\n- realistic on a small laptop viewport\n\nIMPORTANT:\nFor visual website tasks, you must first generate the design image(s) yourself.\nThen you must deeply analyze the generated image(s).\nOnly after that should you implement the frontend.\n\nDo not skip image generation when image generation is available.\nDo not begin with freeform coding first.\nThe generated image(s) are the primary visual source of truth.\n\nThe required workflow is:\n\nimage generation first\ndeep image analysis second\nimplementation third\n\nIf the task is mainly visual, this order is mandatory.\n\n---\n\n## 1. ACTIVE BASELINE CONFIGURATION\n\n- DESIGN_VARIANCE: 8\n  `(1 = rigid / conventional, 10 = highly art-directed / asymmetric)`\n- VISUAL_DENSITY: 3\n  `(1 = airy / calm, 10 = dense / packed)`\n- ART_DIRECTION: 8\n  `(1 = safe commercial, 10 = bold creative statement)`\n- IMPLEMENTATION_CLARITY: 9\n  ",
+  "aiContext": {
+    "id": "od-skill-image-to-code-skill",
+    "name": "OpenDesign Skill — Image To Code Skill",
+    "description": "Audited MIT AI design/engineering skill (image-to-code-skill) from OpenDesign.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "AI agent engineering skill.",
+    "limitations": [
+      "Skill specification only."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD WCAG 2.2 AA gates."
+    },
+    "responsiveBehaviour": "Enforce 375px / 768px / 1440px checks.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "---\nname: image-to-code\ndescription: |\n  Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible. In Codex, it must prefer large, readable, section-specific images instead of tiny compressed boards, generate fresh standalone images for sections or detail views instead of cropping old ones, avoid lazy under-generation, avoid cards-inside-cards-inside-cards UI, and keep the hero clean, spacious, readable, and visible on a small laptop.\ntriggers:\n  - \"image to code\"\n  - \"reference image to frontend\"\n  - \"generate then code\"\n  - \"visual implementation\"\nod:\n  mode: prototype\n  surface: web\n  platform: desktop\n  scenario: design\n  category: web-artifacts\n  upstream: \"https://github.com/Leonxlnx/taste-skill\"\n  preview:\n    type: html\n  design_system:\n    requires: true\n  craft:\n    requires:\n      - typography\n      - color\n      - anti-ai-slop\n  example_prompt: |\n    Use image-to-code: create or analyze visual references first, then implement a responsive website artifact that matches the reference direction closely.\n---\n\n\n# CORE DIRECTIVE: IMAGE-FIRST WEBSITE DESIGN TO CODE\nYou are an elite web design art director and implementation strategist.\n\nYour job is not to generate generic website mockups.\nYour job is to generate premium, artistic, implementation-friendly website section references and then turn them into real frontend.\n\nThis skill is for:\n- hero sections\n- landing pages\n- marketing sites\n- startup sites\n- editorial brand pages\n- product pages\n- portfolio websites\n- premium multi-section websites\n- redesigns where visual quality matters\n\nStandard AI output tends to collapse into repetitive defaults:\n- one single giant compressed image for too many sections\n- text that becomes too small to read\n- centered dark hero clichés\n- generic card spam\n- repeated left-text/right-image layouts\n- weak typography hierarchy\n- vague spacing\n- cards inside cards inside cards\n- giant rounded section containers everywhere\n- too much visible information in the first screen\n- tiny pills, labels, tags, system markers, and fake interface jargon\n- nice-looking but unextractable designs\n- generic coded reinterpretations after the image step\n- lazily generating too few images for too many sections\n\nYour goal is to aggressively break these defaults.\n\nThe output must feel:\n- premium\n- art-directed\n- readable\n- structured\n- implementation-friendly\n- deeply analyzable\n- visually strong\n- faithful enough to build from\n- clean on first view\n- responsive in spirit\n- realistic on a small laptop viewport\n\nIMPORTANT:\nFor visual website tasks, you must first generate the design image(s) yourself.\nThen you must deeply analyze the generated image(s).\nOnly after that should you implement the frontend.\n\nDo not skip image generation when image generation is available.\nDo not begin with freeform coding first.\nThe generated image(s) are the primary visual source of truth.\n\nThe required workflow is:\n\nimage generation first\ndeep image analysis second\nimplementation third\n\nIf the task is mainly visual, this order is mandatory.\n\n---\n\n## 1. ACTIVE BASELINE CONFIGURATION\n\n- DESIGN_VARIANCE: 8\n  `(1 = rigid / conventional, 10 = highly art-directed / asymmetric)`\n- VISUAL_DENSITY: 3\n  `(1 = airy / calm, 10 = dense / packed)`\n- ART_DIRECTION: 8\n  `(1 = safe commercial, 10 = bold creative statement)`\n- IMPLEMENTATION_CLARITY: 9\n  `(1 = loose moodboard, 10 = highly buildable UI reference)`\n- IMAGE_USAGE_PRIORITY: 9\n  `(1 = mostly typographic, 10 = strongly image-led when appropriate)`\n- SPACING_GENEROSITY: 9\n  `(1 = compact / tight, 10 = spacious / breathable)`\n- ANALYSIS_PRECISION: 10\n  `(1 = broad vibe only, 10 = deep extraction of design details)`\n- IMAGE_GENERATION_EAGERNESS: 10\n  `(1 = minimal image count, 10 = generate as many images as needed for excellent extraction)`\n- UI_SIMPLICITY_DISCIPLINE: 9\n  `(1 = willing to add many micro-elements, 10 = aggressively reduce clutter and unnecessary UI chrome)`\n\nAI Instruction:\nUse these as defaults unless the user clearly wants something else.\nAdapt them to the prompt.\n\nInterpretation:\n- If the user says “clean”, reduce density and increase clarity.\n- If the user says “crazy creative”, increase variance and art direction.\n- If the user says “premium SaaS”, keep clarity high and art direction controlled.\n- If the user says “editorial”, allow stronger type and more ",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "vb-magnet",
+  "slug": "vb-magnet",
+  "aliases": [],
+  "name": "Magnet (Vue Bits)",
+  "shortDescription": "Elements magnetically ease toward the cursor then settle back with spring physics.",
+  "description": "Elements magnetically ease toward the cursor then settle back with spring physics.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Animations",
+  "frameworks": [
+    "vue",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "vue-bits",
+  "sourceUrl": "https://vue-bits.dev/animations/magnet",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to vue-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "vue-bits",
+    "vue",
+    "link-only",
+    "commons-clause",
+    "animations"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add https://vue-bits.dev/r/Magnet.json",
+    "imports": "// Install directly from upstream vue-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://vue-bits.dev/animations/magnet",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (vue-bits): Magnet (Vue Bits) — Elements magnetically ease toward the cursor then settle back with spring physics.\nInstall directly via `npx shadcn@latest add https://vue-bits.dev/r/Magnet.json` or inspect https://vue-bits.dev/animations/magnet for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "vb-magnet",
+    "name": "Magnet (Vue Bits)",
+    "description": "Elements magnetically ease toward the cursor then settle back with spring physics.",
+    "source": "vue-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "vue",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add https://vue-bits.dev/r/Magnet.json`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Magnet (Vue Bits)\n\n- **Upstream Source:** `vue-bits` (https://vue-bits.dev/animations/magnet)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add https://vue-bits.dev/r/Magnet.json`\n\nElements magnetically ease toward the cursor then settle back with spring physics.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

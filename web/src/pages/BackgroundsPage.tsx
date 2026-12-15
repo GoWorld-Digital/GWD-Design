@@ -50,6 +50,7 @@ export function BackgroundsPage() {
   const [query, setQuery] = useState('');
   const [subcategory, setSubcategory] = useState('all');
   const [framework, setFramework] = useState('all');
+  const [source, setSource] = useState('all');
   const [status, setStatus] = useState<ResourceStatus | 'all'>('all');
   const [commercialUse, setCommercialUse] = useState<CommercialUse | 'all'>('all');
   const [liveOnly, setLiveOnly] = useState(false);
@@ -81,10 +82,19 @@ export function BackgroundsPage() {
     return Array.from(set).sort((a, b) => a.localeCompare(b));
   }, [backgroundPool]);
 
+  const availableSources = useMemo(() => {
+    const set = new Set<string>();
+    for (const r of backgroundPool) {
+      if (r.source) set.add(r.source);
+    }
+    return Array.from(set).sort((a, b) => a.localeCompare(b));
+  }, [backgroundPool]);
+
   const filtered = useMemo(() => {
     const base = filterResources(backgroundPool, {
       query,
       framework,
+      source,
       status,
       commercialUse,
       liveOnly,
@@ -112,6 +122,7 @@ export function BackgroundsPage() {
     setQuery('');
     setSubcategory('all');
     setFramework('all');
+    setSource('all');
     setStatus('all');
     setCommercialUse('all');
     setLiveOnly(false);
@@ -162,6 +173,9 @@ export function BackgroundsPage() {
         frameworks={availableFrameworks}
         selectedFramework={framework}
         onFrameworkChange={setFramework}
+        sources={availableSources}
+        selectedSource={source}
+        onSourceChange={setSource}
         selectedStatus={status}
         onStatusChange={setStatus}
         selectedCommercialUse={commercialUse}

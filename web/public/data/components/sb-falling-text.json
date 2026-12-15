@@ -1,0 +1,88 @@
+{
+  "id": "sb-falling-text",
+  "slug": "sb-falling-text",
+  "aliases": [],
+  "name": "Falling Text (Solid Bits)",
+  "shortDescription": "Text that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place.",
+  "description": "Text that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Text Animations",
+  "frameworks": [
+    "solid",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "solid-bits",
+  "sourceUrl": "https://solid-bits.dev/text-animations/falling-text",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to solid-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [
+    "matter-js"
+  ],
+  "tags": [
+    "solid-bits",
+    "solid",
+    "link-only",
+    "commons-clause",
+    "text-animations"
+  ],
+  "install": {
+    "command": "npx jsrepo add https://solid-bits.dev/r/FallingText.json",
+    "imports": "// Install directly from upstream solid-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://solid-bits.dev/text-animations/falling-text",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (solid-bits): Falling Text (Solid Bits) — Text that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place.\nInstall directly via `npx jsrepo add https://solid-bits.dev/r/FallingText.json` or inspect https://solid-bits.dev/text-animations/falling-text for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "sb-falling-text",
+    "name": "Falling Text (Solid Bits)",
+    "description": "Text that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place.",
+    "source": "solid-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "solid",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "matter-js"
+    ],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx jsrepo add https://solid-bits.dev/r/FallingText.json`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Falling Text (Solid Bits)\n\n- **Upstream Source:** `solid-bits` (https://solid-bits.dev/text-animations/falling-text)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx jsrepo add https://solid-bits.dev/r/FallingText.json`\n\nText that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

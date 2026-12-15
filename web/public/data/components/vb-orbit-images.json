@@ -1,0 +1,84 @@
+{
+  "id": "vb-orbit-images",
+  "slug": "vb-orbit-images",
+  "aliases": [],
+  "name": "Orbit Images (Vue Bits)",
+  "shortDescription": "SVG Path customizable orbiting images effect",
+  "description": "SVG Path customizable orbiting images effect",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Animations",
+  "frameworks": [
+    "vue",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "vue-bits",
+  "sourceUrl": "https://vue-bits.dev/animations/orbit-images",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to vue-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "vue-bits",
+    "vue",
+    "link-only",
+    "commons-clause",
+    "animations"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add https://vue-bits.dev/r/OrbitImages.json",
+    "imports": "// Install directly from upstream vue-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://vue-bits.dev/animations/orbit-images",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (vue-bits): Orbit Images (Vue Bits) — SVG Path customizable orbiting images effect\nInstall directly via `npx shadcn@latest add https://vue-bits.dev/r/OrbitImages.json` or inspect https://vue-bits.dev/animations/orbit-images for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "vb-orbit-images",
+    "name": "Orbit Images (Vue Bits)",
+    "description": "SVG Path customizable orbiting images effect",
+    "source": "vue-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "vue",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add https://vue-bits.dev/r/OrbitImages.json`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Orbit Images (Vue Bits)\n\n- **Upstream Source:** `vue-bits` (https://vue-bits.dev/animations/orbit-images)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add https://vue-bits.dev/r/OrbitImages.json`\n\nSVG Path customizable orbiting images effect",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "od-atom-token-map",
+  "slug": "od-atom-token-map",
+  "aliases": [
+    "open-design/atoms/token-map"
+  ],
+  "name": "OpenDesign Atom — token-map",
+  "shortDescription": "Map an extracted source-token bag onto the active OD design system, producing a deterministic crosswalk.",
+  "description": "Map an extracted source-token bag onto the active OD design system, producing a deterministic crosswalk.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design",
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "react",
+    "typescript"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/plugins/_official/atoms/token-map",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT atom from sergiomonteiro-atlas/open-design; attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 70,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "atom",
+    "mit",
+    "atom",
+    "first-party",
+    "figma-migration",
+    "code-migration",
+    "phase-6"
+  ],
+  "install": {
+    "command": "# Inspect upstream MIT/Apache-2.0 atom at sergiomonteiro-atlas/open-design: plugins/_official/atoms/token-map",
+    "imports": "// Audited MIT OpenDesign atom",
+    "configuration": "Retain MIT attribution notice when integrating.",
+    "usage": "// Use specification and craft pattern in GWD workflows.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Implement or integrate the token-map pattern (MIT): Map an extracted source-token bag onto the active OD design system, producing a deterministic crosswalk.",
+  "aiContext": {
+    "id": "od-atom-token-map",
+    "name": "OpenDesign Atom — token-map",
+    "description": "Map an extracted source-token bag onto the active OD design system, producing a deterministic crosswalk.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Audited OpenDesign atom specification.",
+    "limitations": [
+      "Metadata & workflow specification; inspect upstream folder for full bundle."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Verify WCAG 2.2 AA on integration."
+    },
+    "responsiveBehaviour": "Adapt to GWD responsive breakpoints.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# token-map\n\n- **Source:** `sergiomonteiro-atlas/open-design` (`plugins/_official/atoms/token-map`)\n- **License:** `MIT`\n\nMap an extracted source-token bag onto the active OD design system, producing a deterministic crosswalk.",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

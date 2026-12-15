@@ -1,0 +1,84 @@
+{
+  "id": "od-skill-hatch-pet",
+  "slug": "od-skill-hatch-pet",
+  "aliases": [
+    "open-design/skills/hatch-pet"
+  ],
+  "name": "OpenDesign Skill — Hatch Pet",
+  "shortDescription": "Audited Apache-2.0 AI design/engineering skill (hatch-pet) from OpenDesign.",
+  "description": "Audited Apache-2.0 AI design/engineering skill (hatch-pet) from OpenDesign.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design"
+  ],
+  "category": "Agent Skills",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/skills/hatch-pet",
+  "license": "Apache-2.0",
+  "licenseStatus": "Individually audited Apache-2.0 skill from sergiomonteiro-atlas/open-design; notice preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "skill",
+    "apache-2.0",
+    "hatch-pet"
+  ],
+  "install": {
+    "command": "# Inspect audited Apache-2.0 skill at sergiomonteiro-atlas/open-design: skills/hatch-pet",
+    "imports": "// Agent skill specification (no runtime package)",
+    "configuration": "Preserve Apache-2.0 license notice.",
+    "usage": "// Apply skill workflow in AI Design Studio.",
+    "requirements": [
+      "Retain Apache-2.0 notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "---\nname: hatch-pet\ndescription: Create, repair, validate, preview, and package Codex-compatible animated pet spritesheets from character art, screenshots, generated images, or visual references. Use when a user wants to hatch a Codex pet, create a custom animated pet, or build a built-in pet asset with an 8x9 atlas, transparent unused cells, row-by-row animation prompts, QA contact sheets, preview videos, and pet.json packaging. This skill composes the installed $imagegen system skill for visual generation and uses bundled scripts for deterministic spritesheet assembly.\ntriggers:\n  - \"hatch a pet\"\n  - \"hatch pet\"\n  - \"codex pet\"\n  - \"spritesheet pet\"\n  - \"animated pet\"\n  - \"孵化宠物\"\n  - \"电子宠物\"\nod:\n  mode: image\n  surface: image\n  scenario: personal\n  preview:\n    type: image\n    entry: final/spritesheet.png\n  design_system:\n    requires: false\n  outputs:\n    primary: final/spritesheet.png\n    secondary:\n      - final/spritesheet.webp\n      - pet.json\n      - qa/contact-sheet.png\n  example_prompt: \"Hatch me a tiny pixel-art shiba pet — friendly, sitting upright, with a small pomegranate prop. Use the hatch-pet skill end-to-end.\"\n  upstream: \"https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet\"\n---\n\n# Hatch Pet\n\n> **OpenDesign integration.** This is the unmodified Codex `hatch-pet` skill,\n> vendored under `skills/hatch-pet/` so any OpenDesign agent can run it. After\n> the skill finishes packaging, the resulting `spritesheet.webp` (under\n> `${CODEX_HOME:-$HOME/.codex}/pets/<pet-name>/`) can be imported into the\n> floating pet companion via **Settings → General → Pets → Import Codex sprite**. The\n> import flow auto-detects the 8×9 / `192×208` atlas and lets the user pick\n> which animation row to play (idle, running-right, waving, …).\n\n\n## Overview\n\nCreate a Codex-compatible animated pet from a concept, one or more reference images, or both. This skill owns pet-specific prompt planning, animation rows, frame extraction, atlas geometry, QA, previews, and packaging. It delegates visual generation to `$imagegen`.\n\nUser-facing inputs are optional. If the user omits a pet name, infer one from the concept or reference filenames; if that is not possible, choose a short appropriate name. If the user omits a description, infer one from the concept or references. If the user omits reference images, generate the base pet from text first, then use that base as the canonical reference for every animation row.\n\n## Generation Delegation\n\nUse `$imagegen` for all normal visual generation.\n\nBefore generating base art, row strips, or repair rows, load and follow the installed image generation skill:\n\n```text\n${CODEX_HOME:-$HOME/.codex}/skills/.system/imagegen/SKILL.md\n```\n\nDo not call the Image API directly for the normal path. Let `$imagegen` choose its own built-in-first path and its own CLI fallback rules. If `$imagegen` says a fallback requires confirmation, ask the user before continuing.\n\nWhen invoking `$imagegen` from this skill, pass the generated pet prompt as the authoritative visual spec. Do not wrap it in the generic `$imagegen` shared prompt schema and do not add extra polish, hero-art, photo, product, or illustration-style augmentation. Pet prompts should stay terse, sprite-specific, and digital-pet oriented; only add role labels for input images and any essential user constraint.\n\nUse this skill's scripts for deterministic work only: preparing prompts and manifests, ingesting selected `$imagegen` outputs, extracting frames, valida",
+  "aiContext": {
+    "id": "od-skill-hatch-pet",
+    "name": "OpenDesign Skill — Hatch Pet",
+    "description": "Audited Apache-2.0 AI design/engineering skill (hatch-pet) from OpenDesign.",
+    "source": "open-design",
+    "license": "Apache-2.0",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "AI agent engineering skill.",
+    "limitations": [
+      "Skill specification only."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD WCAG 2.2 AA gates."
+    },
+    "responsiveBehaviour": "Enforce 375px / 768px / 1440px checks.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "---\nname: hatch-pet\ndescription: Create, repair, validate, preview, and package Codex-compatible animated pet spritesheets from character art, screenshots, generated images, or visual references. Use when a user wants to hatch a Codex pet, create a custom animated pet, or build a built-in pet asset with an 8x9 atlas, transparent unused cells, row-by-row animation prompts, QA contact sheets, preview videos, and pet.json packaging. This skill composes the installed $imagegen system skill for visual generation and uses bundled scripts for deterministic spritesheet assembly.\ntriggers:\n  - \"hatch a pet\"\n  - \"hatch pet\"\n  - \"codex pet\"\n  - \"spritesheet pet\"\n  - \"animated pet\"\n  - \"孵化宠物\"\n  - \"电子宠物\"\nod:\n  mode: image\n  surface: image\n  scenario: personal\n  preview:\n    type: image\n    entry: final/spritesheet.png\n  design_system:\n    requires: false\n  outputs:\n    primary: final/spritesheet.png\n    secondary:\n      - final/spritesheet.webp\n      - pet.json\n      - qa/contact-sheet.png\n  example_prompt: \"Hatch me a tiny pixel-art shiba pet — friendly, sitting upright, with a small pomegranate prop. Use the hatch-pet skill end-to-end.\"\n  upstream: \"https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet\"\n---\n\n# Hatch Pet\n\n> **OpenDesign integration.** This is the unmodified Codex `hatch-pet` skill,\n> vendored under `skills/hatch-pet/` so any OpenDesign agent can run it. After\n> the skill finishes packaging, the resulting `spritesheet.webp` (under\n> `${CODEX_HOME:-$HOME/.codex}/pets/<pet-name>/`) can be imported into the\n> floating pet companion via **Settings → General → Pets → Import Codex sprite**. The\n> import flow auto-detects the 8×9 / `192×208` atlas and lets the user pick\n> which animation row to play (idle, running-right, waving, …).\n\n\n## Overview\n\nCreate a Codex-compatible animated pet from a concept, one or more reference images, or both. This skill owns pet-specific prompt planning, animation rows, frame extraction, atlas geometry, QA, previews, and packaging. It delegates visual generation to `$imagegen`.\n\nUser-facing inputs are optional. If the user omits a pet name, infer one from the concept or reference filenames; if that is not possible, choose a short appropriate name. If the user omits a description, infer one from the concept or references. If the user omits reference images, generate the base pet from text first, then use that base as the canonical reference for every animation row.\n\n## Generation Delegation\n\nUse `$imagegen` for all normal visual generation.\n\nBefore generating base art, row strips, or repair rows, load and follow the installed image generation skill:\n\n```text\n${CODEX_HOME:-$HOME/.codex}/skills/.system/imagegen/SKILL.md\n```\n\nDo not call the Image API directly for the normal path. Let `$imagegen` choose its own built-in-first path and its own CLI fallback rules. If `$imagegen` says a fallback requires confirmation, ask the user before continuing.\n\nWhen invoking `$imagegen` from this skill, pass the generated pet prompt as the authoritative visual spec. Do not wrap it in the generic `$imagegen` shared prompt schema and do not add extra polish, hero-art, photo, product, or illustration-style augmentation. Pet prompts should stay terse, sprite-specific, and digital-pet oriented; only add role labels for input images and any essential user constraint.\n\nUse this skill's scripts for deterministic work only: preparing prompts and manifests, ingesting selected `$imagegen` outputs, extracting frames, validating rows, composing the final atlas, creating QA media, and packaging.\n\nHard boundary: do not create, draw, tile, warp, mirror, or synthesize pet visuals with local Python/Pillow scripts, SVG, canvas, HTML/CSS, or other code-native art as a substitute for `$imagegen`. For a normal pet run, expect up to 10 visual generation jobs: 1 base pet plus 9 row-strip jobs. The only exception is `running-left`, which may be derived by mirroring `running-right` only after `running-right` has been generated, visually inspected, and explicitly approved as safe to mirror. If mirroring is not appropriate, generate `running-left` as a normal grounded `$imagegen` row. If those calls are too expensive, blocked, or unavailable, stop and explain the blocker instead of fabricating row strips locally.\n\nDo not mark visual jobs complete by editing `imagegen-jobs.json`, copying files into `decoded/`, or writing helper scripts that populate row outputs. Use `record_imagegen_result.py` for selected built-in `$ima",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "od-skill-brutalist-skill",
+  "slug": "od-skill-brutalist-skill",
+  "aliases": [
+    "open-design/skills/brutalist-skill"
+  ],
+  "name": "OpenDesign Skill — Brutalist Skill",
+  "shortDescription": "Audited MIT AI design/engineering skill (brutalist-skill) from OpenDesign.",
+  "description": "Audited MIT AI design/engineering skill (brutalist-skill) from OpenDesign.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design"
+  ],
+  "category": "Agent Skills",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/skills/brutalist-skill",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT skill from sergiomonteiro-atlas/open-design; notice preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "skill",
+    "mit",
+    "brutalist-skill"
+  ],
+  "install": {
+    "command": "# Inspect audited MIT skill at sergiomonteiro-atlas/open-design: skills/brutalist-skill",
+    "imports": "// Agent skill specification (no runtime package)",
+    "configuration": "Preserve MIT license notice.",
+    "usage": "// Apply skill workflow in AI Design Studio.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "---\nname: industrial-brutalist-ui\ndescription: |\n  Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast, utilitarian color, analog degradation effects. For data-heavy dashboards, portfolios, or editorial sites that need to feel like declassified blueprints.\ntriggers:\n  - \"industrial brutalist UI\"\n  - \"tactical telemetry\"\n  - \"swiss industrial\"\n  - \"brutalist interface\"\nod:\n  mode: prototype\n  surface: web\n  platform: desktop\n  scenario: design\n  category: creative-direction\n  upstream: \"https://github.com/Leonxlnx/taste-skill\"\n  preview:\n    type: html\n  design_system:\n    requires: true\n  craft:\n    requires:\n      - typography\n      - color\n  example_prompt: |\n    Create an industrial-brutalist interface with rigid grids, tactical telemetry motifs, strong typography, and mechanical precision.\n---\n\n\n# SKILL: Industrial Brutalism & Tactical Telemetry UI\n\n## 1. Skill Meta\n**Name:** Industrial Brutalism & Tactical Telemetry Interface Engineering\n**Description:** Advanced proficiency in architecting web interfaces that synthesize mid-century Swiss Typographic design, industrial manufacturing manuals, and retro-futuristic aerospace/military terminal interfaces. This discipline requires absolute mastery over rigid modular grids, extreme typographic scale contrast, purely utilitarian color palettes, and the programmatic simulation of analog degradation (halftones, CRT scanlines, bitmap dithering). The objective is to construct digital environments that project raw functionality, mechanical precision, and high data density, deliberately discarding conventional consumer UI patterns.\n\n## 2. Visual Archetypes\nThe design system operates by merging two distinct but highly compatible visual paradigms. **Pick ONE per project and commit to it. Do not alternate or mix both modes within the same interface.**\n\n### 2.1 Swiss Industrial Print\nDerived from 1960s corporate identity systems and heavy machinery blueprints.\n*   **Characteristics:** High-contrast light modes (newsprint/off-white substrates). Reliance on monolithic, heavy sans-serif typography. Unforgiving structural grids outlined by visible dividing lines. Aggressive, asymmetric use of negative space punctuated by oversized, viewport-bleeding numerals or letterforms. Heavy use of primary red as an alert/accent color.\n\n### 2.2 Tactical Telemetry & CRT Terminal\nDerived from classified military databases, legacy mainframes, and aerospace Heads-Up Displays (HUDs).\n*   **Characteristics:** Dark mode exclusivity. High-density tabular data presentation. Absolute dominance of monospaced typography. Integration of technical framing devices (ASCII brackets, crosshairs). Application of simulated hardware limitations (phosphor glow, scanlines, low bit-depth rendering).\n\n## 3. Typographic Architecture\nTypography is the primary structural and decorative infrastructure. Imagery is secondary. The system demands extreme variance in scale, weight, and spacing.\n\n### 3.1 Macro-Typography (Structural Headers)\n*   **Classification:** Neo-Grotesque / Heavy Sans-Serif.\n*   **Optimal Web Fonts:** Neue Haas Grotesk (Black), Inter (Extra Bold/Black), Archivo Black, Roboto Flex (Heavy), Monument Extended.\n*   **Implementation Parameters:**\n    *   **Scale:** Deployed at massive scales using fluid typography (e.g., `clamp(4rem, 10vw, 15rem)`).\n    *   **Tracking (Letter-spacing):** Extremely tight, often negative (`-0.03em` to `-0.06em`), forci",
+  "aiContext": {
+    "id": "od-skill-brutalist-skill",
+    "name": "OpenDesign Skill — Brutalist Skill",
+    "description": "Audited MIT AI design/engineering skill (brutalist-skill) from OpenDesign.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "AI agent engineering skill.",
+    "limitations": [
+      "Skill specification only."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD WCAG 2.2 AA gates."
+    },
+    "responsiveBehaviour": "Enforce 375px / 768px / 1440px checks.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "---\nname: industrial-brutalist-ui\ndescription: |\n  Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast, utilitarian color, analog degradation effects. For data-heavy dashboards, portfolios, or editorial sites that need to feel like declassified blueprints.\ntriggers:\n  - \"industrial brutalist UI\"\n  - \"tactical telemetry\"\n  - \"swiss industrial\"\n  - \"brutalist interface\"\nod:\n  mode: prototype\n  surface: web\n  platform: desktop\n  scenario: design\n  category: creative-direction\n  upstream: \"https://github.com/Leonxlnx/taste-skill\"\n  preview:\n    type: html\n  design_system:\n    requires: true\n  craft:\n    requires:\n      - typography\n      - color\n  example_prompt: |\n    Create an industrial-brutalist interface with rigid grids, tactical telemetry motifs, strong typography, and mechanical precision.\n---\n\n\n# SKILL: Industrial Brutalism & Tactical Telemetry UI\n\n## 1. Skill Meta\n**Name:** Industrial Brutalism & Tactical Telemetry Interface Engineering\n**Description:** Advanced proficiency in architecting web interfaces that synthesize mid-century Swiss Typographic design, industrial manufacturing manuals, and retro-futuristic aerospace/military terminal interfaces. This discipline requires absolute mastery over rigid modular grids, extreme typographic scale contrast, purely utilitarian color palettes, and the programmatic simulation of analog degradation (halftones, CRT scanlines, bitmap dithering). The objective is to construct digital environments that project raw functionality, mechanical precision, and high data density, deliberately discarding conventional consumer UI patterns.\n\n## 2. Visual Archetypes\nThe design system operates by merging two distinct but highly compatible visual paradigms. **Pick ONE per project and commit to it. Do not alternate or mix both modes within the same interface.**\n\n### 2.1 Swiss Industrial Print\nDerived from 1960s corporate identity systems and heavy machinery blueprints.\n*   **Characteristics:** High-contrast light modes (newsprint/off-white substrates). Reliance on monolithic, heavy sans-serif typography. Unforgiving structural grids outlined by visible dividing lines. Aggressive, asymmetric use of negative space punctuated by oversized, viewport-bleeding numerals or letterforms. Heavy use of primary red as an alert/accent color.\n\n### 2.2 Tactical Telemetry & CRT Terminal\nDerived from classified military databases, legacy mainframes, and aerospace Heads-Up Displays (HUDs).\n*   **Characteristics:** Dark mode exclusivity. High-density tabular data presentation. Absolute dominance of monospaced typography. Integration of technical framing devices (ASCII brackets, crosshairs). Application of simulated hardware limitations (phosphor glow, scanlines, low bit-depth rendering).\n\n## 3. Typographic Architecture\nTypography is the primary structural and decorative infrastructure. Imagery is secondary. The system demands extreme variance in scale, weight, and spacing.\n\n### 3.1 Macro-Typography (Structural Headers)\n*   **Classification:** Neo-Grotesque / Heavy Sans-Serif.\n*   **Optimal Web Fonts:** Neue Haas Grotesk (Black), Inter (Extra Bold/Black), Archivo Black, Roboto Flex (Heavy), Monument Extended.\n*   **Implementation Parameters:**\n    *   **Scale:** Deployed at massive scales using fluid typography (e.g., `clamp(4rem, 10vw, 15rem)`).\n    *   **Tracking (Letter-spacing):** Extremely tight, often negative (`-0.03em` to `-0.06em`), forcing glyphs to form solid architectural blocks.\n    *   **Leading (Line-height):** Highly compressed (`0.85` to `0.95`).\n    *   **Casing:** Exclusively uppercase for structural impact.\n\n### 3.2 Micro-Typography (Data & Telemetry)\n*   **Classification:** Monospace / Technical Sans.\n*   **Optimal Web Fonts:** JetBrains Mono, IBM Plex Mono, Space Mono, VT323, Courier Prime.\n*   **Implementation Parameters:**\n    *   **Scale:** Fixed and small (`10px` to `14px` / `0.7rem` to `0.875rem`).\n    *   **Tracking:** Generous (`0.05em` to `0.1em`) to simulate mechanical typewriter spacing or terminal matrices.\n    *   **Leading:** Standard to tight (`1.2` to `1.4`).\n    *   **Casing:** Exclusively uppercase. Used for all metadata, navigation, unit IDs, and coordinates.\n\n### 3.3 Textural Contrast (Artistic Disruption)\n*   **Classification:** High-Contrast Serif.\n*   **Optimal Web Fonts:** Playfair Display, EB Garamond, Times New Roman.\n*   **Implementation Parameters:** Used exceedingly sparingly. M",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

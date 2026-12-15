@@ -1,0 +1,89 @@
+{
+  "id": "rb-call-chip",
+  "slug": "rb-call-chip",
+  "aliases": [],
+  "name": "Call Chip (React Bits)",
+  "shortDescription": "Tool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red.",
+  "description": "Tool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Micro Interactions",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "react-bits",
+  "sourceUrl": "https://reactbits.dev/micro/call-chip",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to react-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 78,
+  "dependencies": [
+    "@hugeicons/react",
+    "@hugeicons/core-free-icons"
+  ],
+  "tags": [
+    "react-bits",
+    "link-only",
+    "commons-clause",
+    "micro"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add @react-bits/CallChip-TS-TW",
+    "imports": "// Install directly from upstream react-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://reactbits.dev/micro/call-chip",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (react-bits): Call Chip (React Bits) — Tool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red.\nInstall directly via `npx shadcn@latest add @react-bits/CallChip-TS-TW` or inspect https://reactbits.dev/micro/call-chip for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "rb-call-chip",
+    "name": "Call Chip (React Bits)",
+    "description": "Tool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red.",
+    "source": "react-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "@hugeicons/react",
+      "@hugeicons/core-free-icons"
+    ],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add @react-bits/CallChip-TS-TW`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Call Chip (React Bits)\n\n- **Upstream Source:** `react-bits` (https://reactbits.dev/micro/call-chip)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add @react-bits/CallChip-TS-TW`\n\nTool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

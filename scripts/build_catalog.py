@@ -151,14 +151,108 @@ def load_authored_components(input_paths: list[Path]) -> list[dict[str, Any]]:
 
 def load_design_systems(input_paths: list[Path]) -> list[dict[str, Any]]:
     ds_root = CATALOG_DIR / "design-systems"
-    if not ds_root.is_dir():
-        return []
     systems: list[dict[str, Any]] = []
-    for path in sorted(ds_root.glob("*.json"), key=lambda p: p.name):
-        input_paths.append(path)
-        systems.append(read_json(path))
-    systems.sort(key=lambda s: (0 if s["id"] == "gwd-core-dark" else 1, s["id"]))
+    if ds_root.is_dir():
+        for path in sorted(ds_root.glob("*.json"), key=lambda p: p.name):
+            input_paths.append(path)
+            systems.append(read_json(path))
+
+    # Also synthesize CC0 DesignSystemEntry records from all 140 pinned design-prompts systems
+    dp_systems_root = DP_SRC / "systems"
+    if dp_systems_root.is_dir():
+        for sys_dir in sorted(dp_systems_root.iterdir(), key=lambda p: p.name):
+            if not sys_dir.is_dir():
+                continue
+            manifest_path = sys_dir / "manifest.json"
+            design_md_path = sys_dir / "DESIGN.md"
+            if not manifest_path.is_file():
+                continue
+            try:
+                manifest = read_json(manifest_path)
+            except Exception:
+                continue
+            slug = sys_dir.name
+            extracted = manifest.get("extracted", {})
+            raw_colors = [str(c) for c in (extracted.get("colors") or []) if isinstance(c, str)][:8]
+            raw_fonts = [
+                str(f)
+                for f in (extracted.get("fonts") or [])
+                if isinstance(f, str) and len(f) <= 36
+            ][:5]
+            colors_map = {f"palette-{idx + 1}": col for idx, col in enumerate(raw_colors)} or {
+                "bg-canvas": "#090a0d",
+                "text-primary": "#f4f1eb",
+            }
+            doc_md = (
+                design_md_path.read_text(encoding="utf-8").strip()[:3500]
+                if design_md_path.is_file()
+                else f"# {slug.replace('-', ' ').title()}\n\nCC0 design system extracted from `sources/design-prompts/systems/{slug}`."
+            )
+            title = str(manifest.get("title") or slug.replace("-", " ").title())
+            systems.append(
+                {
+                    "id": f"dp-sys-{slug}",
+                    "name": title,
+                    "description": f"CC0 factored design system tokens from design-prompts ({slug}). Verify third-party font licensing before production.",
+                    "source": "design-prompts",
+                    "license": "CC0-1.0",
+                    "status": "REFERENCE",
+                    "previewColors": raw_colors or ["#090a0d", "#111318", "#f4f1eb"],
+                    "fontStack": raw_fonts or ["system-ui", "sans-serif"],
+                    "tokens": {
+                        "colors": colors_map,
+                        "typography": {
+                            "font-primary": raw_fonts[0] if raw_fonts else "system-ui, sans-serif",
+                            "font-secondary": raw_fonts[1] if len(raw_fonts) > 1 else "ui-monospace, monospace",
+                        },
+                        "spacing": {"base": "4px", "container": "1280px"},
+                        "radii": {"sm": "6px", "md": "12px"},
+                        "shadows": {"surface": "0 1px 2px rgba(0,0,0,0.25)"},
+                        "borders": {"hairline": "1px solid rgba(255,255,255,0.12)"},
+                        "motion": {"fast": "150ms cubic-bezier(0.2, 0, 0, 1)"},
+                        "breakpoints": {"mobile": "375px", "tablet": "768px", "desktop": "1440px"},
+                        "accessibility": [
+                            "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+                        ],
+                    },
+                    "documentationMarkdown": doc_md,
+                }
+            )
+
+    systems.sort(key=lambda s: (0 if s["id"] == "gwd-core-dark" else (1 if s.get("source") != "design-prompts" else 2), s["id"]))
     return systems
+
+
+def load_external_index(input_paths: list[Path], existing_ids: set[str], existing_slugs: set[str]) -> list[dict[str, Any]]:
+    ext_root = CATALOG_DIR / "external-index"
+    if not ext_root.is_dir():
+        return []
+    entries: list[dict[str, Any]] = []
+    for path in sorted(ext_root.glob("*.json"), key=lambda p: p.name):
+        input_paths.append(path)
+        raw_list = read_json(path)
+        if not isinstance(raw_list, list):
+            continue
+        for item in raw_list:
+            if not isinstance(item, dict) or not item.get("id"):
+                continue
+            rid = item["id"]
+            rslug = item.get("slug") or rid
+            if rid in existing_ids or rslug in existing_slugs:
+                continue
+            if item.get("commercialUse") == "restricted-no-redistribution":
+                item["codeVariants"] = []
+            item.setdefault("aliases", [])
+            item.setdefault("dependencies", [])
+            item.setdefault("tags", [])
+            item.setdefault("controls", [])
+            item.setdefault("codeVariants", [])
+            item.setdefault("relatedIds", [])
+            item.setdefault("documentationMarkdown", "")
+            existing_ids.add(rid)
+            existing_slugs.add(rslug)
+            entries.append(item)
+    return entries
 
 
 def load_ai_recipes(input_paths: list[Path]) -> list[dict[str, Any]]:
@@ -805,12 +899,18 @@ def render_llms_full_txt(
 
 
 def sync_public_pilot_assets() -> int:
-    """Copy GWD-authored standalone HTML pilots into web/public/repo-assets/ for static hosting."""
+    """Copy GWD-authored HTML pilots and Apache-2.0 OpenDesign frames into web/public/repo-assets/."""
     pilot_files = [
         ("pilots/high-contrast-landing-page/index.html", "pilots/high-contrast-landing-page/index.html"),
         ("pilots/ai-system-configuration-console/index.html", "pilots/ai-system-configuration-console/index.html"),
         ("factory/example-industrial/index.html", "factory/example-industrial/index.html"),
     ]
+    frames_dir = ROOT / "adapted" / "open-design" / "frames"
+    if frames_dir.is_dir():
+        for frame_path in sorted(frames_dir.glob("*.html")):
+            rel = f"adapted/open-design/frames/{frame_path.name}"
+            dst_rel = f"open-design/frames/{frame_path.name}"
+            pilot_files.append((rel, dst_rel))
     copied = 0
     dest_root = WEB_PUBLIC / "repo-assets"
     for src_rel, dst_rel in pilot_files:
@@ -849,7 +949,11 @@ def main() -> None:
     curated_refs = load_curated_references(input_paths)
     dp_refs = load_design_prompt_references(input_paths, pilot_by_slug, public_mode=public_mode)
 
-    resources = [*authored_components, *curated_refs, *dp_refs]
+    existing_ids = {r["id"] for r in [*authored_components, *curated_refs, *dp_refs]}
+    existing_slugs = {r["slug"] for r in [*authored_components, *curated_refs, *dp_refs]}
+    external_entries = load_external_index(input_paths, existing_ids, existing_slugs)
+
+    resources = [*authored_components, *curated_refs, *external_entries, *dp_refs]
 
     # Verify strict uniqueness of id and slug
     seen_ids: set[str] = set()

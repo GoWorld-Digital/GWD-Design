@@ -1,0 +1,85 @@
+{
+  "id": "od-atom-patch-edit",
+  "slug": "od-atom-patch-edit",
+  "aliases": [
+    "open-design/atoms/patch-edit"
+  ],
+  "name": "OpenDesign Atom — patch-edit",
+  "shortDescription": "Apply one rewrite-plan step at a time as small reviewable file edits.",
+  "description": "Apply one rewrite-plan step at a time as small reviewable file edits.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design",
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "react",
+    "typescript"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/plugins/_official/atoms/patch-edit",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT atom from sergiomonteiro-atlas/open-design; attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 70,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "atom",
+    "mit",
+    "atom",
+    "first-party",
+    "code-migration",
+    "tune-collab",
+    "phase-7"
+  ],
+  "install": {
+    "command": "# Inspect upstream MIT/Apache-2.0 atom at sergiomonteiro-atlas/open-design: plugins/_official/atoms/patch-edit",
+    "imports": "// Audited MIT OpenDesign atom",
+    "configuration": "Retain MIT attribution notice when integrating.",
+    "usage": "// Use specification and craft pattern in GWD workflows.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Implement or integrate the patch-edit pattern (MIT): Apply one rewrite-plan step at a time as small reviewable file edits.",
+  "aiContext": {
+    "id": "od-atom-patch-edit",
+    "name": "OpenDesign Atom — patch-edit",
+    "description": "Apply one rewrite-plan step at a time as small reviewable file edits.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Audited OpenDesign atom specification.",
+    "limitations": [
+      "Metadata & workflow specification; inspect upstream folder for full bundle."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Verify WCAG 2.2 AA on integration."
+    },
+    "responsiveBehaviour": "Adapt to GWD responsive breakpoints.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# patch-edit\n\n- **Source:** `sergiomonteiro-atlas/open-design` (`plugins/_official/atoms/patch-edit`)\n- **License:** `MIT`\n\nApply one rewrite-plan step at a time as small reviewable file edits.",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

@@ -24,6 +24,7 @@ export function ComponentsPage() {
   const [query, setQuery] = useState(() => searchParams.get('q') ?? '');
   const [category, setCategory] = useState(() => searchParams.get('category') ?? 'all');
   const [framework, setFramework] = useState(() => searchParams.get('framework') ?? 'all');
+  const [source, setSource] = useState(() => searchParams.get('source') ?? 'all');
   const [status, setStatus] = useState<ResourceStatus | 'all'>(
     () => (searchParams.get('status') as ResourceStatus | 'all') ?? 'all',
   );
@@ -36,9 +37,11 @@ export function ComponentsPage() {
     const paramCat = searchParams.get('category');
     const paramQuery = searchParams.get('q');
     const paramStatus = searchParams.get('status');
+    const paramSource = searchParams.get('source');
     if (paramCat !== null) setCategory(paramCat);
     if (paramQuery !== null) setQuery(paramQuery);
     if (paramStatus !== null) setStatus(paramStatus as ResourceStatus);
+    if (paramSource !== null) setSource(paramSource);
   }, [searchParams]);
 
   const availableFrameworks = useMemo(() => {
@@ -46,6 +49,15 @@ export function ComponentsPage() {
     const set = new Set<string>();
     for (const r of catalog.resources) {
       for (const fw of r.frameworks) set.add(fw);
+    }
+    return Array.from(set).sort((a, b) => a.localeCompare(b));
+  }, [catalog]);
+
+  const availableSources = useMemo(() => {
+    if (!catalog) return [];
+    const set = new Set<string>();
+    for (const r of catalog.resources) {
+      if (r.source) set.add(r.source);
     }
     return Array.from(set).sort((a, b) => a.localeCompare(b));
   }, [catalog]);
@@ -68,21 +80,23 @@ export function ComponentsPage() {
       query,
       category,
       framework,
+      source,
       status,
       commercialUse,
       liveOnly,
       sort,
     });
-  }, [catalog, query, category, framework, status, commercialUse, liveOnly, sort]);
+  }, [catalog, query, category, framework, source, status, commercialUse, liveOnly, sort]);
 
   useEffect(() => {
     setVisibleLimit(PAGE_BATCH_SIZE);
-  }, [query, category, framework, status, commercialUse, liveOnly, sort]);
+  }, [query, category, framework, source, status, commercialUse, liveOnly, sort]);
 
   const handleReset = () => {
     setQuery('');
     setCategory('all');
     setFramework('all');
+    setSource('all');
     setStatus('all');
     setCommercialUse('all');
     setLiveOnly(false);
@@ -131,6 +145,9 @@ export function ComponentsPage() {
         frameworks={availableFrameworks}
         selectedFramework={framework}
         onFrameworkChange={setFramework}
+        sources={availableSources}
+        selectedSource={source}
+        onSourceChange={setSource}
         selectedStatus={status}
         onStatusChange={setStatus}
         selectedCommercialUse={commercialUse}

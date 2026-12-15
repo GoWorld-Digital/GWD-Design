@@ -1,0 +1,87 @@
+{
+  "id": "rb-wake-slider",
+  "slug": "rb-wake-slider",
+  "aliases": [],
+  "name": "Wake Slider (React Bits)",
+  "shortDescription": "Thumbless range slider of thin bars where drag speed raises a wake behind the handle.",
+  "description": "Thumbless range slider of thin bars where drag speed raises a wake behind the handle.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Micro Interactions",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "react-bits",
+  "sourceUrl": "https://reactbits.dev/micro/wake-slider",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to react-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 78,
+  "dependencies": [
+    "motion"
+  ],
+  "tags": [
+    "react-bits",
+    "link-only",
+    "commons-clause",
+    "micro"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add @react-bits/WakeSlider-TS-TW",
+    "imports": "// Install directly from upstream react-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://reactbits.dev/micro/wake-slider",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (react-bits): Wake Slider (React Bits) — Thumbless range slider of thin bars where drag speed raises a wake behind the handle.\nInstall directly via `npx shadcn@latest add @react-bits/WakeSlider-TS-TW` or inspect https://reactbits.dev/micro/wake-slider for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "rb-wake-slider",
+    "name": "Wake Slider (React Bits)",
+    "description": "Thumbless range slider of thin bars where drag speed raises a wake behind the handle.",
+    "source": "react-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "motion"
+    ],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add @react-bits/WakeSlider-TS-TW`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Wake Slider (React Bits)\n\n- **Upstream Source:** `react-bits` (https://reactbits.dev/micro/wake-slider)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add @react-bits/WakeSlider-TS-TW`\n\nThumbless range slider of thin bars where drag speed raises a wake behind the handle.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

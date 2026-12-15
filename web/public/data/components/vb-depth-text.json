@@ -1,0 +1,84 @@
+{
+  "id": "vb-depth-text",
+  "slug": "vb-depth-text",
+  "aliases": [],
+  "name": "Depth Text (Vue Bits)",
+  "shortDescription": "Layered extruded type with parallax that shifts against the pointer.",
+  "description": "Layered extruded type with parallax that shifts against the pointer.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Text Animations",
+  "frameworks": [
+    "vue",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "vue-bits",
+  "sourceUrl": "https://vue-bits.dev/text-animations/depth-text",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to vue-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "vue-bits",
+    "vue",
+    "link-only",
+    "commons-clause",
+    "text-animations"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add https://vue-bits.dev/r/DepthText.json",
+    "imports": "// Install directly from upstream vue-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://vue-bits.dev/text-animations/depth-text",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (vue-bits): Depth Text (Vue Bits) — Layered extruded type with parallax that shifts against the pointer.\nInstall directly via `npx shadcn@latest add https://vue-bits.dev/r/DepthText.json` or inspect https://vue-bits.dev/text-animations/depth-text for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "vb-depth-text",
+    "name": "Depth Text (Vue Bits)",
+    "description": "Layered extruded type with parallax that shifts against the pointer.",
+    "source": "vue-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "vue",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add https://vue-bits.dev/r/DepthText.json`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Depth Text (Vue Bits)\n\n- **Upstream Source:** `vue-bits` (https://vue-bits.dev/text-animations/depth-text)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add https://vue-bits.dev/r/DepthText.json`\n\nLayered extruded type with parallax that shifts against the pointer.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

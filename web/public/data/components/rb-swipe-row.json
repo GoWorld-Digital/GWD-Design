@@ -1,0 +1,91 @@
+{
+  "id": "rb-swipe-row",
+  "slug": "rb-swipe-row",
+  "aliases": [],
+  "name": "Swipe Row (React Bits)",
+  "shortDescription": "List row that swipes open to reveal actions and deletes on a full swipe.",
+  "description": "List row that swipes open to reveal actions and deletes on a full swipe.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Micro Interactions",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "react-bits",
+  "sourceUrl": "https://reactbits.dev/micro/swipe-row",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to react-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 78,
+  "dependencies": [
+    "motion",
+    "@hugeicons/react",
+    "@hugeicons/core-free-icons"
+  ],
+  "tags": [
+    "react-bits",
+    "link-only",
+    "commons-clause",
+    "micro"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add @react-bits/SwipeRow-TS-TW",
+    "imports": "// Install directly from upstream react-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://reactbits.dev/micro/swipe-row",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (react-bits): Swipe Row (React Bits) — List row that swipes open to reveal actions and deletes on a full swipe.\nInstall directly via `npx shadcn@latest add @react-bits/SwipeRow-TS-TW` or inspect https://reactbits.dev/micro/swipe-row for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "rb-swipe-row",
+    "name": "Swipe Row (React Bits)",
+    "description": "List row that swipes open to reveal actions and deletes on a full swipe.",
+    "source": "react-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "motion",
+      "@hugeicons/react",
+      "@hugeicons/core-free-icons"
+    ],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add @react-bits/SwipeRow-TS-TW`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Swipe Row (React Bits)\n\n- **Upstream Source:** `react-bits` (https://reactbits.dev/micro/swipe-row)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add @react-bits/SwipeRow-TS-TW`\n\nList row that swipes open to reveal actions and deletes on a full swipe.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

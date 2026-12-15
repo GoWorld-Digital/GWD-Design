@@ -1,0 +1,84 @@
+{
+  "id": "od-skill-web-design-guidelines",
+  "slug": "od-skill-web-design-guidelines",
+  "aliases": [
+    "open-design/skills/web-design-guidelines"
+  ],
+  "name": "OpenDesign Skill — Web Design Guidelines",
+  "shortDescription": "Audited MIT AI design/engineering skill (web-design-guidelines) from OpenDesign.",
+  "description": "Audited MIT AI design/engineering skill (web-design-guidelines) from OpenDesign.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design"
+  ],
+  "category": "Agent Skills",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/skills/web-design-guidelines",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT skill from sergiomonteiro-atlas/open-design; notice preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "skill",
+    "mit",
+    "web-design-guidelines"
+  ],
+  "install": {
+    "command": "# Inspect audited MIT skill at sergiomonteiro-atlas/open-design: skills/web-design-guidelines",
+    "imports": "// Agent skill specification (no runtime package)",
+    "configuration": "Preserve MIT license notice.",
+    "usage": "// Apply skill workflow in AI Design Studio.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "---\nname: web-design-guidelines\ndescription: |\n  Review UI code for Web Interface Guidelines compliance by the Vercel engineering team. Covers layout, typography, color, motion, and accessibility for product UI.\ntriggers:\n  - \"web design guidelines\"\n  - \"vercel design\"\n  - \"product ui standards\"\n  - \"design checklist\"\n  - \"review my UI\"\n  - \"check accessibility\"\n  - \"audit design\"\n  - \"review UX\"\n  - \"设计审查\"\nmetadata:\n  author: vercel\n  version: \"1.0.0\"\n  argument-hint: <file-or-pattern>\nod:\n  mode: design-system\n  surface: web\n  platform: desktop\n  category: design-systems\n  upstream: \"https://github.com/vercel-labs/web-interface-guidelines\"\n  source-commit: 4e799d45c17aec1498c269287a83b9dba22b966b\n  preview:\n    type: markdown\n  example_prompt: |\n    Review my UI code against the Vercel Web Interface Guidelines — check layout, typography, color, motion, and accessibility compliance.\n---\n\n# Web Interface Guidelines\n\nReview files for compliance with Web Interface Guidelines.\n\n## How It Works\n\n1. Load the pinned guidelines from [`references/guidelines.md`](references/guidelines.md) — this is the default, reproducible execution path\n2. Optionally, fetch the latest guidelines from the upstream URL below and diff against the pinned snapshot to see if anything has changed\n3. Read the specified files (or prompt user for files/pattern)\n4. Check against all rules in the guidelines\n5. Output findings in the terse `file:line` format\n\n## Guidelines Source\n\n**Default (pinned):** The vendored copy at [`references/guidelines.md`](references/guidelines.md) is the default execution path. It is a pinned snapshot of the upstream guidelines and guarantees the skill produces reproducible results in any runtime environment.\n\n**Upstream (live):** For users who want the very latest rules, the live source is available at:\n\n```\nhttps://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md\n```\n\nFetching the live version is optional — the pinned snapshot is always the baseline.\n\n## Usage\n\nWhen a user provides a file or pattern argument:\n1. Load [`references/guidelines.md`](references/guidelines.md) as the default source\n2. Optionally fetch the upstream URL to check for updates\n3. Read the specified files\n4. Apply all rules from the guidelines\n5. Output findings using the format specified in the guidelines\n\nIf no files specified, ask the user which files to review.\n",
+  "aiContext": {
+    "id": "od-skill-web-design-guidelines",
+    "name": "OpenDesign Skill — Web Design Guidelines",
+    "description": "Audited MIT AI design/engineering skill (web-design-guidelines) from OpenDesign.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "AI agent engineering skill.",
+    "limitations": [
+      "Skill specification only."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD WCAG 2.2 AA gates."
+    },
+    "responsiveBehaviour": "Enforce 375px / 768px / 1440px checks.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "---\nname: web-design-guidelines\ndescription: |\n  Review UI code for Web Interface Guidelines compliance by the Vercel engineering team. Covers layout, typography, color, motion, and accessibility for product UI.\ntriggers:\n  - \"web design guidelines\"\n  - \"vercel design\"\n  - \"product ui standards\"\n  - \"design checklist\"\n  - \"review my UI\"\n  - \"check accessibility\"\n  - \"audit design\"\n  - \"review UX\"\n  - \"设计审查\"\nmetadata:\n  author: vercel\n  version: \"1.0.0\"\n  argument-hint: <file-or-pattern>\nod:\n  mode: design-system\n  surface: web\n  platform: desktop\n  category: design-systems\n  upstream: \"https://github.com/vercel-labs/web-interface-guidelines\"\n  source-commit: 4e799d45c17aec1498c269287a83b9dba22b966b\n  preview:\n    type: markdown\n  example_prompt: |\n    Review my UI code against the Vercel Web Interface Guidelines — check layout, typography, color, motion, and accessibility compliance.\n---\n\n# Web Interface Guidelines\n\nReview files for compliance with Web Interface Guidelines.\n\n## How It Works\n\n1. Load the pinned guidelines from [`references/guidelines.md`](references/guidelines.md) — this is the default, reproducible execution path\n2. Optionally, fetch the latest guidelines from the upstream URL below and diff against the pinned snapshot to see if anything has changed\n3. Read the specified files (or prompt user for files/pattern)\n4. Check against all rules in the guidelines\n5. Output findings in the terse `file:line` format\n\n## Guidelines Source\n\n**Default (pinned):** The vendored copy at [`references/guidelines.md`](references/guidelines.md) is the default execution path. It is a pinned snapshot of the upstream guidelines and guarantees the skill produces reproducible results in any runtime environment.\n\n**Upstream (live):** For users who want the very latest rules, the live source is available at:\n\n```\nhttps://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md\n```\n\nFetching the live version is optional — the pinned snapshot is always the baseline.\n\n## Usage\n\nWhen a user provides a file or pattern argument:\n1. Load [`references/guidelines.md`](references/guidelines.md) as the default source\n2. Optionally fetch the upstream URL to check for updates\n3. Read the specified files\n4. Apply all rules from the guidelines\n5. Output findings using the format specified in the guidelines\n\nIf no files specified, ask the user which files to review.\n",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

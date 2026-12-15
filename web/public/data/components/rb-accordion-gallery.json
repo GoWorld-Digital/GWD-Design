@@ -1,0 +1,87 @@
+{
+  "id": "rb-accordion-gallery",
+  "slug": "rb-accordion-gallery",
+  "aliases": [],
+  "name": "Accordion Gallery (React Bits)",
+  "shortDescription": "Panels expand on hover or focus, revealing parallax imagery and captions.",
+  "description": "Panels expand on hover or focus, revealing parallax imagery and captions.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "react-bits",
+  "sourceUrl": "https://reactbits.dev/components/accordion-gallery",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to react-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 78,
+  "dependencies": [
+    "gsap"
+  ],
+  "tags": [
+    "react-bits",
+    "link-only",
+    "commons-clause",
+    "components"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add @react-bits/AccordionGallery-TS-TW",
+    "imports": "// Install directly from upstream react-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://reactbits.dev/components/accordion-gallery",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (react-bits): Accordion Gallery (React Bits) — Panels expand on hover or focus, revealing parallax imagery and captions.\nInstall directly via `npx shadcn@latest add @react-bits/AccordionGallery-TS-TW` or inspect https://reactbits.dev/components/accordion-gallery for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "rb-accordion-gallery",
+    "name": "Accordion Gallery (React Bits)",
+    "description": "Panels expand on hover or focus, revealing parallax imagery and captions.",
+    "source": "react-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "gsap"
+    ],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add @react-bits/AccordionGallery-TS-TW`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Accordion Gallery (React Bits)\n\n- **Upstream Source:** `react-bits` (https://reactbits.dev/components/accordion-gallery)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add @react-bits/AccordionGallery-TS-TW`\n\nPanels expand on hover or focus, revealing parallax imagery and captions.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

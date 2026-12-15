@@ -1,0 +1,83 @@
+{
+  "id": "rb-cubes",
+  "slug": "rb-cubes",
+  "aliases": [],
+  "name": "Cubes (React Bits)",
+  "shortDescription": "A grid of outlined 3D cubes that turn to face the cursor, spin when swept and ripple on click.",
+  "description": "A grid of outlined 3D cubes that turn to face the cursor, spin when swept and ripple on click.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Animations",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "react-bits",
+  "sourceUrl": "https://reactbits.dev/animations/cubes",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to react-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 78,
+  "dependencies": [],
+  "tags": [
+    "react-bits",
+    "link-only",
+    "commons-clause",
+    "animations"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add @react-bits/Cubes-TS-TW",
+    "imports": "// Install directly from upstream react-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://reactbits.dev/animations/cubes",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (react-bits): Cubes (React Bits) — A grid of outlined 3D cubes that turn to face the cursor, spin when swept and ripple on click.\nInstall directly via `npx shadcn@latest add @react-bits/Cubes-TS-TW` or inspect https://reactbits.dev/animations/cubes for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "rb-cubes",
+    "name": "Cubes (React Bits)",
+    "description": "A grid of outlined 3D cubes that turn to face the cursor, spin when swept and ripple on click.",
+    "source": "react-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add @react-bits/Cubes-TS-TW`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Cubes (React Bits)\n\n- **Upstream Source:** `react-bits` (https://reactbits.dev/animations/cubes)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add @react-bits/Cubes-TS-TW`\n\nA grid of outlined 3D cubes that turn to face the cursor, spin when swept and ripple on click.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

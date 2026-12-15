@@ -1,0 +1,90 @@
+{
+  "id": "cui-blaze",
+  "slug": "cui-blaze",
+  "aliases": [],
+  "name": "Blaze (Canvas UI)",
+  "shortDescription": "Firelight, lit smoke and drifting embers rise from below the page, and the heat haze bends live HTML above them. [WebGL2 + WebGPU · both]",
+  "description": "Firelight, lit smoke and drifting embers rise from below the page, and the heat haze bends live HTML above them. [WebGL2 + WebGPU · both]",
+  "section": "backgrounds",
+  "sections": [
+    "backgrounds",
+    "components"
+  ],
+  "category": "Visual Effects",
+  "frameworks": [
+    "react",
+    "vue",
+    "solid",
+    "svelte",
+    "typescript"
+  ],
+  "source": "canvas-ui",
+  "sourceUrl": "https://canvasui.dev/docs/components/blaze",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to canvas-ui. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 79,
+  "dependencies": [],
+  "tags": [
+    "canvas-ui",
+    "webgl2",
+    "webgpu",
+    "link-only",
+    "commons-clause",
+    "both"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add @canvas-ui/blaze-react",
+    "imports": "// Install directly from upstream canvas-ui into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://canvasui.dev/docs/components/blaze",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (canvas-ui): Blaze (Canvas UI) — Firelight, lit smoke and drifting embers rise from below the page, and the heat haze bends live HTML above them. [WebGL2 + WebGPU · both]\nInstall directly via `npx shadcn@latest add @canvas-ui/blaze-react` or inspect https://canvasui.dev/docs/components/blaze for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "cui-blaze",
+    "name": "Blaze (Canvas UI)",
+    "description": "Firelight, lit smoke and drifting embers rise from below the page, and the heat haze bends live HTML above them. [WebGL2 + WebGPU · both]",
+    "source": "canvas-ui",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "react",
+      "vue",
+      "solid",
+      "svelte",
+      "typescript"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add @canvas-ui/blaze-react`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Blaze (Canvas UI)\n\n- **Upstream Source:** `canvas-ui` (https://canvasui.dev/docs/components/blaze)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add @canvas-ui/blaze-react`\n\nFirelight, lit smoke and drifting embers rise from below the page, and the heat haze bends live HTML above them. [WebGL2 + WebGPU · both]",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

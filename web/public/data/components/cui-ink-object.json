@@ -1,0 +1,94 @@
+{
+  "id": "cui-ink-object",
+  "slug": "cui-ink-object",
+  "aliases": [],
+  "name": "Ink Object (Canvas UI)",
+  "shortDescription": "A 3D model, SVG, or image printed in rough ink strokes that wrap its form. Drag to orbit it. [WebGL2 + WebGPU · everywhere]",
+  "description": "A 3D model, SVG, or image printed in rough ink strokes that wrap its form. Drag to orbit it. [WebGL2 + WebGPU · everywhere]",
+  "section": "backgrounds",
+  "sections": [
+    "backgrounds",
+    "components"
+  ],
+  "category": "3D and Canvas",
+  "frameworks": [
+    "react",
+    "vue",
+    "solid",
+    "svelte",
+    "typescript"
+  ],
+  "source": "canvas-ui",
+  "sourceUrl": "https://canvasui.dev/docs/components/ink-object",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to canvas-ui. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 79,
+  "dependencies": [
+    "three"
+  ],
+  "tags": [
+    "canvas-ui",
+    "webgl2",
+    "webgpu",
+    "link-only",
+    "commons-clause",
+    "everywhere"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add @canvas-ui/ink-object-react",
+    "imports": "// Install directly from upstream canvas-ui into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://canvasui.dev/docs/components/ink-object",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (canvas-ui): Ink Object (Canvas UI) — A 3D model, SVG, or image printed in rough ink strokes that wrap its form. Drag to orbit it. [WebGL2 + WebGPU · everywhere]\nInstall directly via `npx shadcn@latest add @canvas-ui/ink-object-react` or inspect https://canvasui.dev/docs/components/ink-object for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "cui-ink-object",
+    "name": "Ink Object (Canvas UI)",
+    "description": "A 3D model, SVG, or image printed in rough ink strokes that wrap its form. Drag to orbit it. [WebGL2 + WebGPU · everywhere]",
+    "source": "canvas-ui",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "react",
+      "vue",
+      "solid",
+      "svelte",
+      "typescript"
+    ],
+    "dependencies": [
+      "three"
+    ],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add @canvas-ui/ink-object-react`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Ink Object (Canvas UI)\n\n- **Upstream Source:** `canvas-ui` (https://canvasui.dev/docs/components/ink-object)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add @canvas-ui/ink-object-react`\n\nA 3D model, SVG, or image printed in rough ink strokes that wrap its form. Drag to orbit it. [WebGL2 + WebGPU · everywhere]",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

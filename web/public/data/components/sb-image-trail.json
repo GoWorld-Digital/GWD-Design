@@ -1,0 +1,88 @@
+{
+  "id": "sb-image-trail",
+  "slug": "sb-image-trail",
+  "aliases": [],
+  "name": "Image Trail (Solid Bits)",
+  "shortDescription": "Cursor-based image trail with several built-in variants.",
+  "description": "Cursor-based image trail with several built-in variants.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Animations",
+  "frameworks": [
+    "solid",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "solid-bits",
+  "sourceUrl": "https://solid-bits.dev/animations/image-trail",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to solid-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [
+    "gsap"
+  ],
+  "tags": [
+    "solid-bits",
+    "solid",
+    "link-only",
+    "commons-clause",
+    "animations"
+  ],
+  "install": {
+    "command": "npx jsrepo add https://solid-bits.dev/r/ImageTrail.json",
+    "imports": "// Install directly from upstream solid-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://solid-bits.dev/animations/image-trail",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (solid-bits): Image Trail (Solid Bits) — Cursor-based image trail with several built-in variants.\nInstall directly via `npx jsrepo add https://solid-bits.dev/r/ImageTrail.json` or inspect https://solid-bits.dev/animations/image-trail for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "sb-image-trail",
+    "name": "Image Trail (Solid Bits)",
+    "description": "Cursor-based image trail with several built-in variants.",
+    "source": "solid-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "solid",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "gsap"
+    ],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx jsrepo add https://solid-bits.dev/r/ImageTrail.json`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Image Trail (Solid Bits)\n\n- **Upstream Source:** `solid-bits` (https://solid-bits.dev/animations/image-trail)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx jsrepo add https://solid-bits.dev/r/ImageTrail.json`\n\nCursor-based image trail with several built-in variants.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

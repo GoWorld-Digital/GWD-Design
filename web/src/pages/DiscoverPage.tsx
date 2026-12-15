@@ -35,6 +35,15 @@ export function DiscoverPage() {
       originalsCount,
       systemsCount: catalog.designSystems.length,
       recipesCount: catalog.aiRecipes.length,
+      sourceCounts: {
+        'gwd-original': resources.filter((r) => r.source === 'gwd-original').length,
+        'react-bits': resources.filter((r) => r.source === 'react-bits').length,
+        'canvas-ui': resources.filter((r) => r.source === 'canvas-ui').length,
+        'solid-bits': resources.filter((r) => r.source === 'solid-bits').length,
+        'vue-bits': resources.filter((r) => r.source === 'vue-bits').length,
+        'open-design': resources.filter((r) => r.source === 'open-design').length,
+        'design-prompts': resources.filter((r) => r.source === 'design-prompts').length,
+      },
     };
   }, [catalog]);
 
@@ -205,6 +214,42 @@ export function DiscoverPage() {
               </dd>
             </div>
           </dl>
+        </div>
+      </section>
+
+      <section aria-label="Indexed source ecosystems" className="space-y-3">
+        <div className="flex items-center justify-between">
+          <h2 className="font-mono text-xs uppercase tracking-[0.14em] text-[#9ca3b3]">
+            Indexed Source Ecosystems
+          </h2>
+          <Link to="/components" className="font-mono text-xs text-[#93c5fd] hover:underline">
+            Filter by source →
+          </Link>
+        </div>
+        <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            { id: 'gwd-original', label: 'GWD Originals', badge: 'Apache-2.0 + CC · Live', count: metrics.sourceCounts['gwd-original'] },
+            { id: 'design-prompts', label: 'Design Prompts', badge: 'CC0-1.0 · Specs & Systems', count: metrics.sourceCounts['design-prompts'] },
+            { id: 'open-design', label: 'OpenDesign', badge: 'Apache-2.0 / MIT · Frames & Craft', count: metrics.sourceCounts['open-design'] },
+            { id: 'react-bits', label: 'React Bits', badge: 'Link-Only · Commons Clause', count: metrics.sourceCounts['react-bits'] },
+            { id: 'canvas-ui', label: 'Canvas UI', badge: 'Link-Only · WebGL2/WebGPU', count: metrics.sourceCounts['canvas-ui'] },
+            { id: 'solid-bits', label: 'Solid Bits', badge: 'Link-Only · SolidJS', count: metrics.sourceCounts['solid-bits'] },
+            { id: 'vue-bits', label: 'Vue Bits', badge: 'Link-Only · Vue 3', count: metrics.sourceCounts['vue-bits'] },
+          ].map((eco) => (
+            <Link
+              key={eco.id}
+              to={`/components?source=${encodeURIComponent(eco.id)}`}
+              className="flex items-center justify-between rounded-xl border border-[#262a34] bg-[#111318] px-4 py-3 transition hover:border-[#93c5fd]/50 hover:bg-[#171a21]"
+            >
+              <div>
+                <div className="text-sm font-medium text-[#f4f1eb]">{eco.label}</div>
+                <div className="font-mono text-[10px] text-[#9ca3b3]">{eco.badge}</div>
+              </div>
+              <span className="rounded border border-[#262a34] bg-[#090a0d] px-2 py-0.5 font-mono text-xs text-[#dce6fe]">
+                {eco.count}
+              </span>
+            </Link>
+          ))}
         </div>
       </section>
 

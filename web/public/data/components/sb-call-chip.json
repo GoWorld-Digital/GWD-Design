@@ -1,0 +1,88 @@
+{
+  "id": "sb-call-chip",
+  "slug": "sb-call-chip",
+  "aliases": [],
+  "name": "Call Chip (Solid Bits)",
+  "shortDescription": "Tool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red.",
+  "description": "Tool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Micro Interactions",
+  "frameworks": [
+    "solid",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "solid-bits",
+  "sourceUrl": "https://solid-bits.dev/micro/call-chip",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to solid-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [
+    "@hugeicons/core-free-icons"
+  ],
+  "tags": [
+    "solid-bits",
+    "solid",
+    "link-only",
+    "commons-clause",
+    "micro"
+  ],
+  "install": {
+    "command": "npx jsrepo add https://solid-bits.dev/r/CallChip.json",
+    "imports": "// Install directly from upstream solid-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://solid-bits.dev/micro/call-chip",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (solid-bits): Call Chip (Solid Bits) — Tool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red.\nInstall directly via `npx jsrepo add https://solid-bits.dev/r/CallChip.json` or inspect https://solid-bits.dev/micro/call-chip for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "sb-call-chip",
+    "name": "Call Chip (Solid Bits)",
+    "description": "Tool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red.",
+    "source": "solid-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "solid",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "@hugeicons/core-free-icons"
+    ],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx jsrepo add https://solid-bits.dev/r/CallChip.json`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Call Chip (Solid Bits)\n\n- **Upstream Source:** `solid-bits` (https://solid-bits.dev/micro/call-chip)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx jsrepo add https://solid-bits.dev/r/CallChip.json`\n\nTool-call chip whose fill wipes across as a live timer ticks, ending green or shaking red.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

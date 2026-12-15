@@ -1,0 +1,85 @@
+{
+  "id": "od-atom-design-extract",
+  "slug": "od-atom-design-extract",
+  "aliases": [
+    "open-design/atoms/design-extract"
+  ],
+  "name": "OpenDesign Atom — design-extract",
+  "shortDescription": "Extract design tokens from source code / Figma / screenshots into the canonical token bag.",
+  "description": "Extract design tokens from source code / Figma / screenshots into the canonical token bag.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design",
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "react",
+    "typescript"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/plugins/_official/atoms/design-extract",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT atom from sergiomonteiro-atlas/open-design; attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 70,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "atom",
+    "mit",
+    "atom",
+    "first-party",
+    "code-migration",
+    "figma-migration",
+    "phase-7"
+  ],
+  "install": {
+    "command": "# Inspect upstream MIT/Apache-2.0 atom at sergiomonteiro-atlas/open-design: plugins/_official/atoms/design-extract",
+    "imports": "// Audited MIT OpenDesign atom",
+    "configuration": "Retain MIT attribution notice when integrating.",
+    "usage": "// Use specification and craft pattern in GWD workflows.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Implement or integrate the design-extract pattern (MIT): Extract design tokens from source code / Figma / screenshots into the canonical token bag.",
+  "aiContext": {
+    "id": "od-atom-design-extract",
+    "name": "OpenDesign Atom — design-extract",
+    "description": "Extract design tokens from source code / Figma / screenshots into the canonical token bag.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Audited OpenDesign atom specification.",
+    "limitations": [
+      "Metadata & workflow specification; inspect upstream folder for full bundle."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Verify WCAG 2.2 AA on integration."
+    },
+    "responsiveBehaviour": "Adapt to GWD responsive breakpoints.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# design-extract\n\n- **Source:** `sergiomonteiro-atlas/open-design` (`plugins/_official/atoms/design-extract`)\n- **License:** `MIT`\n\nExtract design tokens from source code / Figma / screenshots into the canonical token bag.",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

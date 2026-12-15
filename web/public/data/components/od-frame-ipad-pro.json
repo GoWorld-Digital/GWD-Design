@@ -1,0 +1,84 @@
+{
+  "id": "od-frame-ipad-pro",
+  "slug": "od-frame-ipad-pro",
+  "aliases": [
+    "open-design/frames/ipad-pro"
+  ],
+  "name": "OpenDesign Frame — Ipad Pro",
+  "shortDescription": "Self-contained Apache-2.0 HTML/CSS device frame mockup (ipad-pro.html) adapted from OpenDesign.",
+  "description": "Clean Apache-2.0 HTML/CSS device chrome (ipad-pro.html) adapted from sergiomonteiro-atlas/open-design for responsive presentation previews with zero external assets.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Layouts",
+  "frameworks": [
+    "html",
+    "css"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/blob/main/assets/frames/ipad-pro.html",
+  "license": "Apache-2.0",
+  "licenseStatus": "Adapted under Apache-2.0 from sergiomonteiro-atlas/open-design; upstream attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "ADAPTED",
+  "previewType": "iframe-pilot",
+  "pilotUrl": "/repo-assets/open-design/frames/ipad-pro.html",
+  "hasLivePreview": true,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 74,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "apache-2.0",
+    "device-frame",
+    "mockup",
+    "html"
+  ],
+  "install": {
+    "command": "# Adapted locally at adapted/open-design/frames/ipad-pro.html",
+    "imports": "<!-- Embed /repo-assets/open-design/frames/ipad-pro.html or copy HTML frame -->",
+    "configuration": "Retain Apache-2.0 attribution notice in NOTICE / THIRD_PARTY_NOTICES.md.",
+    "usage": "<iframe src=\"/repo-assets/open-design/frames/ipad-pro.html\" sandbox=\"allow-scripts\" title=\"ipad-pro frame\" />",
+    "requirements": [
+      "Apache-2.0 attribution notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Use the Apache-2.0 ipad-pro.html HTML/CSS device frame structure to wrap responsive product previews cleanly without raster mockup bloat.",
+  "aiContext": {
+    "id": "od-frame-ipad-pro",
+    "name": "OpenDesign Frame — Ipad Pro",
+    "description": "Apache-2.0 HTML/CSS device frame (ipad-pro.html).",
+    "source": "open-design",
+    "license": "Apache-2.0",
+    "frameworks": [
+      "html",
+      "css"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Render inside sandboxed iframe at /repo-assets/open-design/frames/ipad-pro.html.",
+    "limitations": [
+      "Retain Apache-2.0 notice on redistribution."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Static HTML/CSS device frame wrapper."
+    },
+    "responsiveBehaviour": "Centered CSS device frame scaling cleanly across viewports.",
+    "relatedIds": [
+      "gwd-bento-frame",
+      "craft-state-coverage"
+    ]
+  },
+  "documentationMarkdown": "# OpenDesign Frame — Ipad Pro\n\nAdapted under **Apache-2.0** from `sergiomonteiro-atlas/open-design` (`assets/frames/ipad-pro.html`).",
+  "relatedIds": [
+    "gwd-bento-frame",
+    "craft-state-coverage"
+  ]
+}

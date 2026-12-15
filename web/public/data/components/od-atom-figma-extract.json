@@ -1,0 +1,84 @@
+{
+  "id": "od-atom-figma-extract",
+  "slug": "od-atom-figma-extract",
+  "aliases": [
+    "open-design/atoms/figma-extract"
+  ],
+  "name": "OpenDesign Atom — figma-extract",
+  "shortDescription": "Pull a Figma file's node tree, design tokens, and embedded assets into the project cwd as a structured snapshot.",
+  "description": "Pull a Figma file's node tree, design tokens, and embedded assets into the project cwd as a structured snapshot.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design",
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "react",
+    "typescript"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/plugins/_official/atoms/figma-extract",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT atom from sergiomonteiro-atlas/open-design; attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 70,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "atom",
+    "mit",
+    "atom",
+    "first-party",
+    "figma-migration",
+    "phase-6"
+  ],
+  "install": {
+    "command": "# Inspect upstream MIT/Apache-2.0 atom at sergiomonteiro-atlas/open-design: plugins/_official/atoms/figma-extract",
+    "imports": "// Audited MIT OpenDesign atom",
+    "configuration": "Retain MIT attribution notice when integrating.",
+    "usage": "// Use specification and craft pattern in GWD workflows.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Implement or integrate the figma-extract pattern (MIT): Pull a Figma file's node tree, design tokens, and embedded assets into the project cwd as a structured snapshot.",
+  "aiContext": {
+    "id": "od-atom-figma-extract",
+    "name": "OpenDesign Atom — figma-extract",
+    "description": "Pull a Figma file's node tree, design tokens, and embedded assets into the project cwd as a structured snapshot.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Audited OpenDesign atom specification.",
+    "limitations": [
+      "Metadata & workflow specification; inspect upstream folder for full bundle."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Verify WCAG 2.2 AA on integration."
+    },
+    "responsiveBehaviour": "Adapt to GWD responsive breakpoints.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# figma-extract\n\n- **Source:** `sergiomonteiro-atlas/open-design` (`plugins/_official/atoms/figma-extract`)\n- **License:** `MIT`\n\nPull a Figma file's node tree, design tokens, and embedded assets into the project cwd as a structured snapshot.",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

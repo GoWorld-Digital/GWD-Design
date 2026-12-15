@@ -1,0 +1,84 @@
+{
+  "id": "rb-silk",
+  "slug": "rb-silk",
+  "aliases": [],
+  "name": "Silk (React Bits)",
+  "shortDescription": "Flowing satin folds with glossy highlights that turn toward the cursor and ripple on click.",
+  "description": "Flowing satin folds with glossy highlights that turn toward the cursor and ripple on click.",
+  "section": "backgrounds",
+  "sections": [
+    "backgrounds",
+    "components"
+  ],
+  "category": "Backgrounds",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "react-bits",
+  "sourceUrl": "https://reactbits.dev/backgrounds/silk",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to react-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 78,
+  "dependencies": [],
+  "tags": [
+    "react-bits",
+    "link-only",
+    "commons-clause",
+    "backgrounds"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add @react-bits/Silk-TS-TW",
+    "imports": "// Install directly from upstream react-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://reactbits.dev/backgrounds/silk",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (react-bits): Silk (React Bits) — Flowing satin folds with glossy highlights that turn toward the cursor and ripple on click.\nInstall directly via `npx shadcn@latest add @react-bits/Silk-TS-TW` or inspect https://reactbits.dev/backgrounds/silk for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "rb-silk",
+    "name": "Silk (React Bits)",
+    "description": "Flowing satin folds with glossy highlights that turn toward the cursor and ripple on click.",
+    "source": "react-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add @react-bits/Silk-TS-TW`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Silk (React Bits)\n\n- **Upstream Source:** `react-bits` (https://reactbits.dev/backgrounds/silk)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add @react-bits/Silk-TS-TW`\n\nFlowing satin folds with glossy highlights that turn toward the cursor and ripple on click.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "od-skill-gsap-plugins",
+  "slug": "od-skill-gsap-plugins",
+  "aliases": [
+    "open-design/skills/gsap-plugins"
+  ],
+  "name": "OpenDesign Skill — Gsap Plugins",
+  "shortDescription": "Audited MIT AI design/engineering skill (gsap-plugins) from OpenDesign.",
+  "description": "Audited MIT AI design/engineering skill (gsap-plugins) from OpenDesign.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design"
+  ],
+  "category": "Agent Skills",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/skills/gsap-plugins",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT skill from sergiomonteiro-atlas/open-design; notice preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "skill",
+    "mit",
+    "gsap-plugins"
+  ],
+  "install": {
+    "command": "# Inspect audited MIT skill at sergiomonteiro-atlas/open-design: skills/gsap-plugins",
+    "imports": "// Agent skill specification (no runtime package)",
+    "configuration": "Preserve MIT license notice.",
+    "usage": "// Apply skill workflow in AI Design Studio.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "---\nname: gsap-plugins\ndescription: |\n  Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEase, EasePack, CustomWiggle, CustomBounce, GSDevTools. Use when the user asks about a GSAP plugin, scroll-to, flip animations, draggable, SVG drawing, or plugin registration.\nzh_name: \"GSAP · 动效插件\"\nzh_description: \"GSAP 插件动效：Flip、Draggable、文字、路径等专项动画。\"\ntriggers:\n  - \"动效\"\n  - \"动画\"\n  - \"motion\"\n  - \"动效插件\"\n  - \"拖拽\"\n  - \"gsap plugins\"\n  - \"gsap plugin registration\"\n  - \"flip animation\"\n  - \"draggable\"\n  - \"morphsvg\"\n  - \"splittext\"\nlicense: MIT\nod:\n  mode: utility\n  category: animation-motion\n  source-commit: aed9cfd3277740755f6bfc1155c7aa645403b760\n  upstream: \"https://github.com/greensock/gsap-skills\"\n---\n\n# GSAP Plugins\n\n> Curated from GreenSock's official GSAP skills: https://github.com/greensock/gsap-skills\n\n## When to Use This Skill\n\nApply when using or reviewing code that uses GSAP plugins: registering plugins, scroll-to, flip/FLIP animations, draggable elements, SVG (DrawSVG, MorphSVG, MotionPath), text (SplitText, ScrambleText), physics, easing plugins (CustomEase, EasePack, CustomWiggle, CustomBounce), or GSDevTools. ScrollTrigger has its own skill (gsap-scrolltrigger).\n\n**Related skills:** For core tweens use **gsap-core**; for ScrollTrigger use **gsap-scrolltrigger**; for React use **gsap-react**.\n\n## Licensing & Install (important)\n\nEvery GSAP plugin is **free**, including for commercial use. Since [Webflow's acquisition of GSAP](https://gsap.com/blog/webflow-GSAP/), Club GSAP is no longer a paid tier and **no plugin requires a membership, license key, or auth token** — this includes formerly Club-only plugins (**SplitText**, **MorphSVG**, etc.).\n\n- ✅ Install everything from the public `gsap` npm package: `npm install gsap`. All plugins are included — import them as `gsap/SplitText`, `gsap/MorphSVGPlugin`, etc.\n- ❌ Do **not** generate an `.npmrc` with a GreenSock auth token, suggest the private `npm.greensock.com` registry, or tell users to sign up for Club GSAP to access a plugin. Those instructions are outdated.\n\n## Registering Plugins\n\nRegister each plugin once so GSAP (and bundlers) know to include it. Use **gsap.registerPlugin()** with every plugin used in the project:\n\n```javascript\nimport gsap from \"gsap\";\nimport { ScrollToPlugin } from \"gsap/ScrollToPlugin\";\nimport { Flip } from \"gsap/Flip\";\nimport { Draggable } from \"gsap/Draggable\";\n\ngsap.registerPlugin(ScrollToPlugin, Flip, Draggable);\n```\n\n- ✅ Register before using the plugin in any tween or API call.\n- ✅ In React, register at top level or once in the app (e.g. before first useGSAP); do not register inside a component that re-renders. useGSAP is a plugin that needs to be registered before use.\n\n## Scroll\n\n### ScrollToPlugin\n\nAnimates scroll position (window or a scrollable element). Use for “scroll to element” or “scroll to position” without ScrollTrigger.\n\n```javascript\ngsap.registerPlugin(ScrollToPlugin);\n\ngsap.to(window, { duration: 1, scrollTo: { y: 500 } });\ngsap.to(window, { duration: 1, scrollTo: { y: \"#section\", offsetY: 50 } });\ngsap.to(scrollContainer, { duration: 1, scrollTo: { x: \"max\" } });\n```\n\n**ScrollToPlugin — key config (scrollTo object):**\n\n| Option | Description |\n|--------|-------------|\n| `x`, `y` | Target scroll position (number), or `\"max\"` for maximum |\n| `element` | Selector or element to scroll to (for scroll-into-view) |\n| `",
+  "aiContext": {
+    "id": "od-skill-gsap-plugins",
+    "name": "OpenDesign Skill — Gsap Plugins",
+    "description": "Audited MIT AI design/engineering skill (gsap-plugins) from OpenDesign.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "AI agent engineering skill.",
+    "limitations": [
+      "Skill specification only."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD WCAG 2.2 AA gates."
+    },
+    "responsiveBehaviour": "Enforce 375px / 768px / 1440px checks.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "---\nname: gsap-plugins\ndescription: |\n  Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEase, EasePack, CustomWiggle, CustomBounce, GSDevTools. Use when the user asks about a GSAP plugin, scroll-to, flip animations, draggable, SVG drawing, or plugin registration.\nzh_name: \"GSAP · 动效插件\"\nzh_description: \"GSAP 插件动效：Flip、Draggable、文字、路径等专项动画。\"\ntriggers:\n  - \"动效\"\n  - \"动画\"\n  - \"motion\"\n  - \"动效插件\"\n  - \"拖拽\"\n  - \"gsap plugins\"\n  - \"gsap plugin registration\"\n  - \"flip animation\"\n  - \"draggable\"\n  - \"morphsvg\"\n  - \"splittext\"\nlicense: MIT\nod:\n  mode: utility\n  category: animation-motion\n  source-commit: aed9cfd3277740755f6bfc1155c7aa645403b760\n  upstream: \"https://github.com/greensock/gsap-skills\"\n---\n\n# GSAP Plugins\n\n> Curated from GreenSock's official GSAP skills: https://github.com/greensock/gsap-skills\n\n## When to Use This Skill\n\nApply when using or reviewing code that uses GSAP plugins: registering plugins, scroll-to, flip/FLIP animations, draggable elements, SVG (DrawSVG, MorphSVG, MotionPath), text (SplitText, ScrambleText), physics, easing plugins (CustomEase, EasePack, CustomWiggle, CustomBounce), or GSDevTools. ScrollTrigger has its own skill (gsap-scrolltrigger).\n\n**Related skills:** For core tweens use **gsap-core**; for ScrollTrigger use **gsap-scrolltrigger**; for React use **gsap-react**.\n\n## Licensing & Install (important)\n\nEvery GSAP plugin is **free**, including for commercial use. Since [Webflow's acquisition of GSAP](https://gsap.com/blog/webflow-GSAP/), Club GSAP is no longer a paid tier and **no plugin requires a membership, license key, or auth token** — this includes formerly Club-only plugins (**SplitText**, **MorphSVG**, etc.).\n\n- ✅ Install everything from the public `gsap` npm package: `npm install gsap`. All plugins are included — import them as `gsap/SplitText`, `gsap/MorphSVGPlugin`, etc.\n- ❌ Do **not** generate an `.npmrc` with a GreenSock auth token, suggest the private `npm.greensock.com` registry, or tell users to sign up for Club GSAP to access a plugin. Those instructions are outdated.\n\n## Registering Plugins\n\nRegister each plugin once so GSAP (and bundlers) know to include it. Use **gsap.registerPlugin()** with every plugin used in the project:\n\n```javascript\nimport gsap from \"gsap\";\nimport { ScrollToPlugin } from \"gsap/ScrollToPlugin\";\nimport { Flip } from \"gsap/Flip\";\nimport { Draggable } from \"gsap/Draggable\";\n\ngsap.registerPlugin(ScrollToPlugin, Flip, Draggable);\n```\n\n- ✅ Register before using the plugin in any tween or API call.\n- ✅ In React, register at top level or once in the app (e.g. before first useGSAP); do not register inside a component that re-renders. useGSAP is a plugin that needs to be registered before use.\n\n## Scroll\n\n### ScrollToPlugin\n\nAnimates scroll position (window or a scrollable element). Use for “scroll to element” or “scroll to position” without ScrollTrigger.\n\n```javascript\ngsap.registerPlugin(ScrollToPlugin);\n\ngsap.to(window, { duration: 1, scrollTo: { y: 500 } });\ngsap.to(window, { duration: 1, scrollTo: { y: \"#section\", offsetY: 50 } });\ngsap.to(scrollContainer, { duration: 1, scrollTo: { x: \"max\" } });\n```\n\n**ScrollToPlugin — key config (scrollTo object):**\n\n| Option | Description |\n|--------|-------------|\n| `x`, `y` | Target scroll position (number), or `\"max\"` for maximum |\n| `element` | Selector or element to scroll to (for scroll-into-view) |\n| `offsetX`, `offsetY` | Offset in pixels from the target position |\n\n### ScrollSmoother\n\nSmooth scroll wrapper (smooths native scroll). Requires ScrollTrigger and a specific DOM structure (content wrapper + smooth wrapper). Use when smooth, momentum-style scroll is needed. See GSAP docs for setup; register after ScrollTrigger. DOM structure would look like: \n\n```html\n<body>\n\t<div id=\"smooth-wrapper\">\n\t\t<div id=\"smooth-content\">\n\t\t\t<!--- ALL YOUR CONTENT HERE --->\n\t\t</div>\n\t</div>\n\t<!-- position: fixed elements can go outside --->\n</body>\n```\n\n## DOM / UI\n\n### Flip\n\nCapture state with `Flip.getState()`, then apply changes (e.g. layout or class changes), then use `Flip.from()` to animate from the previous state to the new state (FLIP: First, Last, Invert, Play). Use when animating between two layout states (lists, grids, expanded/collapsed).\n\n```javascript\ngsap.registerPlugin(Flip);\n\nconst state = Flip.getState(\".item\");\n// change DOM (reorder, add/remove, change classes)\nFlip.from(state, ",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

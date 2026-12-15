@@ -1,0 +1,84 @@
+{
+  "id": "vb-curved-loop",
+  "slug": "vb-curved-loop",
+  "aliases": [],
+  "name": "Curved Loop (Vue Bits)",
+  "shortDescription": "Flowing looping text path along a customizable curve with drag interaction.",
+  "description": "Flowing looping text path along a customizable curve with drag interaction.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Text Animations",
+  "frameworks": [
+    "vue",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "vue-bits",
+  "sourceUrl": "https://vue-bits.dev/text-animations/curved-loop",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to vue-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "vue-bits",
+    "vue",
+    "link-only",
+    "commons-clause",
+    "text-animations"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add https://vue-bits.dev/r/CurvedLoop.json",
+    "imports": "// Install directly from upstream vue-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://vue-bits.dev/text-animations/curved-loop",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (vue-bits): Curved Loop (Vue Bits) — Flowing looping text path along a customizable curve with drag interaction.\nInstall directly via `npx shadcn@latest add https://vue-bits.dev/r/CurvedLoop.json` or inspect https://vue-bits.dev/text-animations/curved-loop for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "vb-curved-loop",
+    "name": "Curved Loop (Vue Bits)",
+    "description": "Flowing looping text path along a customizable curve with drag interaction.",
+    "source": "vue-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "vue",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add https://vue-bits.dev/r/CurvedLoop.json`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Curved Loop (Vue Bits)\n\n- **Upstream Source:** `vue-bits` (https://vue-bits.dev/text-animations/curved-loop)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add https://vue-bits.dev/r/CurvedLoop.json`\n\nFlowing looping text path along a customizable curve with drag interaction.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

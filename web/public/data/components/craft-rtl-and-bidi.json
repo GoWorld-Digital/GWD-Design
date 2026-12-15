@@ -1,0 +1,87 @@
+{
+  "id": "craft-rtl-and-bidi",
+  "slug": "craft-rtl-and-bidi",
+  "aliases": [
+    "open-design/craft/rtl-and-bidi"
+  ],
+  "name": "Craft Rulebook — RTL and bidirectional craft rules",
+  "shortDescription": "Apache-2.0 UI engineering craft standard (rtl-and-bidi) adapted from OpenDesign / Refero.",
+  "description": "Brand-agnostic UI engineering craft rulebook (craft/rtl-and-bidi.md) adapted under Apache-2.0 from sergiomonteiro-atlas/open-design.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design",
+    "design-systems"
+  ],
+  "category": "Craft Rules",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/blob/main/craft/rtl-and-bidi.md",
+  "license": "Apache-2.0 (adapted from MIT refero_skill)",
+  "licenseStatus": "Adapted under Apache-2.0 from sergiomonteiro-atlas/open-design; Refero & OpenDesign notices preserved.",
+  "commercialUse": "attribution-required",
+  "status": "ADAPTED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 80,
+  "dependencies": [],
+  "tags": [
+    "craft",
+    "open-design",
+    "apache-2.0",
+    "guidelines",
+    "rtl-and-bidi"
+  ],
+  "install": {
+    "command": "# Consult craft rulebook in catalog/external-index/open-design-craft.json (craft/rtl-and-bidi.md)",
+    "imports": "// Governance & prompt rulebook (no runtime package)",
+    "configuration": "Apply rules during component design, state coverage, and WCAG audits.",
+    "usage": "// Inject aiPrompt into coding agent system or task instructions.",
+    "requirements": [
+      "Retain Apache-2.0 / Refero MIT attribution"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Apply the RTL and bidirectional craft rules craft rulebook (craft/rtl-and-bidi.md):\n\n# RTL and bidirectional craft rules Universal rules for right-to-left layout and bidirectional text. The active `DESIGN.md` decides brand visual language; this file decides how that language behaves when the script reads from the right or mixes direction within a line. > Grounded in primary sources: Unicode UAX #9 revision 51 (Sept 2025) > + Unicode 17.0, CSS Logical Properties Level 1, HTML Living Standard > (`dir`, `<bdi>`), Tailwind v4.0/v4.2 changelogs, W3C alreq, > Material 3 RTL guidance, Apple HIG internationalization. ## Base direction and language Every full-page RTL artifact needs `<html dir=\"rtl\" lang=\"ar\">` (or the matching `lang` for Hebrew, Persian, Urdu). The `lang` attribute drives font-stack selection, hyphenation, locale-aware speech synthesis, and search-engine indexing — `dir` alone isn't enough. Three patterns cover the common cases: - **Full-page RTL.** `<html dir=\"rtl\" lang=\"ar\">`. Everything inside inherits. - **Mixed-language subtree.** Nest `<section dir=\"ltr\" lang=\"en\">…</section>` (or vice versa) when an embedded block uses a different script. Code samples, English citations, foreign brand names. - **User-generated content of unknown direction.** `dir=\"auto\"` on the paragraph. The browser resolves direction from the first strong directional character in the run. Setting `lang` without `dir` is fine **at the document root in a default-LTR page** — English doesn't need `dir=\"ltr\"` there because the bidi base direction is already LTR. Inside any",
+  "aiContext": {
+    "id": "craft-rtl-and-bidi",
+    "name": "Craft Rulebook — RTL and bidirectional craft rules",
+    "description": "UI craft rulebook from OpenDesign (craft/rtl-and-bidi.md).",
+    "source": "open-design",
+    "license": "Apache-2.0 (adapted from MIT refero_skill)",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Inject into AI Design agents and design review checklists.",
+    "limitations": [
+      "Guidance document only; not a runtime UI component."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Craft guidance enforces WCAG 2.2 AA and reduced motion."
+    },
+    "responsiveBehaviour": "Guides 375px / 768px / 1440px craft checks.",
+    "relatedIds": [
+      "gwd-core-dark",
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# RTL and bidirectional craft rules\n\nUniversal rules for right-to-left layout and bidirectional text. The\nactive `DESIGN.md` decides brand visual language; this file decides\nhow that language behaves when the script reads from the right or\nmixes direction within a line.\n\n> Grounded in primary sources: Unicode UAX #9 revision 51 (Sept 2025)\n> + Unicode 17.0, CSS Logical Properties Level 1, HTML Living Standard\n> (`dir`, `<bdi>`), Tailwind v4.0/v4.2 changelogs, W3C alreq,\n> Material 3 RTL guidance, Apple HIG internationalization.\n\n## Base direction and language\n\nEvery full-page RTL artifact needs `<html dir=\"rtl\" lang=\"ar\">` (or\nthe matching `lang` for Hebrew, Persian, Urdu). The `lang` attribute\ndrives font-stack selection, hyphenation, locale-aware speech\nsynthesis, and search-engine indexing — `dir` alone isn't enough.\nThree patterns cover the common cases:\n\n- **Full-page RTL.** `<html dir=\"rtl\" lang=\"ar\">`. Everything inside inherits.\n- **Mixed-language subtree.** Nest `<section dir=\"ltr\" lang=\"en\">…</section>` (or vice versa) when an embedded block uses a different script. Code samples, English citations, foreign brand names.\n- **User-generated content of unknown direction.** `dir=\"auto\"` on the paragraph. The browser resolves direction from the first strong directional character in the run.\n\nSetting `lang` without `dir` is fine **at the document root in a\ndefault-LTR page** — English doesn't need `dir=\"ltr\"` there because\nthe bidi base direction is already LTR. Inside any opposite-direction\nancestor, `lang` does not reset the inherited base direction, so set\nboth `lang` and `dir` on the subtree (`<section dir=\"ltr\" lang=\"en\">`).\nSetting `dir` without `lang` is rarely correct — at minimum drop the\nappropriate ISO-639 tag in.\n\n## Logical properties first\n\nHardcoded `left` / `right` is a bug for any layout that might render\nRTL. Use logical properties on the inline axis. Use them on the block\naxis when the writing-mode varies; physical otherwise.\n\n| Logical | LTR resolves to | RTL resolves to |\n|---|---|---|\n| `margin-inline-start` / `padding-inline-start` / `inset-inline-start` | left | right |\n| `margin-inline-end` / `padding-inline-end` / `inset-inline-end` | right | left |\n| `border-inline-start` | border-left | border-right |\n| `border-start-start-radius` | border-top-left-radius | border-top-right-radius |\n| `text-align: start` / `text-align: end` | left / right | right / left |\n| `inline-size` / `block-size` | width / height | width / height |\n\nBrowser support: core inline-axis logical properties are Baseline\nWidely Available (Chrome 87, Safari 14.1, Firefox 66; ≥95% global as\nof 2026-05).\n\n**Tailwind v4 changes the answer for new projects.** v4.0 (2025-01-22)\nfolded inline-axis logical utilities into core (`ms-*`, `me-*`, `ps-*`,\n`pe-*`, `start-*`, `end-*`). v4.2 (2026-02-18) added the block-axis\nset (`mbs-*`, `mbe-*`, `pbs-*`, `pbe-*`) and renamed the inset\nutilities: `start-*` / `end-*` are deprecated (still work) in favor\nof `inset-s-*` / `inset-e-*`. The `tailwindcss-rtl` plugin is obsolete.\nDon't write `[dir=\"rtl\"]:` overrides for spacing on Tailwind v4.\n\n## Bidirectional text\n\nUAX #9 rev 51 (Sept 2025) is a version stamp for Unicode 17.0. No\nalgorithm change; `max_depth = 125` is permanently locked forward.\n\nUAX #9 defines two distinct families of bidi formatting characters\nthat solve different problems:\n\n- **Isolate controls** (modern, prefer these): U+2066 LRI, U+2067 RLI, U+2068 FSI — opened with these, all closed with U+2069 PDI. An isolated run does not affect, and is not affected by, the surrounding paragraph's bidi resolution. Use FSI when the embedded run's direction is unknown ahead of time.\n- **Embedding / override controls** (legacy): U+202A LRE, U+202B RLE, U+202D LRO, U+202E RLO — all closed with U+202C PDF. These nest within the surrounding paragraph rather than isolating from it; LRO/RLO additionally force a direction onto neutral characters. Newer code should use isolates; touch embeddings only when interoperating with text from systems that emit them.\n\n**Use `<bdi>` in HTML; in plain text, pick the isolate that matches\nwhat you know about the run.** UAX #9 §2.7: *\"where available, markup\nshould be used instead of the explicit formatting characters.\"*\n`<bdi>` has been Baseline Widely Available since January 2020.\nReach for control characters only in plain-text contexts (logs,\nplain-text emails, terminal output). When you do:\n\n- **LRI U+2066 + PDI U+2069** for known-LTR runs (English name in an Arabic paragraph, code-style identifiers, phone numbers).\n- **RLI U+2067 + PDI U+2069** for known-RTL runs (Arabic name in an English paragraph).\n- **FSI U+2068 + PDI U+2069** for unknown direction (UGC where the author and language can vary).\n\nDon't reach for FSI as the default — it auto-detects from the first\nstrong character, which is the wrong choice when you already know\nwhat direction the run should be.\n\n`dir=\"auto\"` on a paragraph or `<bdi>` lets the browser detect\ndirection from ",
+  "relatedIds": [
+    "gwd-core-dark"
+  ]
+}

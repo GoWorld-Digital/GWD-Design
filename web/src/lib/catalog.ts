@@ -52,6 +52,7 @@ export interface CatalogFilterOptions {
   section?: ResourceSection | 'all';
   category?: string;
   framework?: string;
+  source?: string;
   status?: ResourceStatus | 'all';
   commercialUse?: CommercialUse | 'all';
   license?: string;
@@ -238,6 +239,7 @@ export function filterResources(
     section = 'all',
     category = 'all',
     framework = 'all',
+    source = 'all',
     status = 'all',
     commercialUse = 'all',
     license = 'all',
@@ -251,6 +253,7 @@ export function filterResources(
   const q = query.trim().toLowerCase();
   const catLower = category.trim().toLowerCase();
   const fwLower = framework.trim().toLowerCase();
+  const srcLower = source.trim().toLowerCase();
   const licLower = license.trim().toLowerCase();
   const tagLower = tag.trim().toLowerCase();
 
@@ -285,6 +288,10 @@ export function filterResources(
     if (framework && fwLower !== 'all') {
       const matchesFw = resource.frameworks.some((fw) => fw.toLowerCase() === fwLower);
       if (!matchesFw) return false;
+    }
+
+    if (source && srcLower !== 'all') {
+      if (resource.source.toLowerCase() !== srcLower) return false;
     }
 
     if (status !== 'all' && resource.status !== status) {

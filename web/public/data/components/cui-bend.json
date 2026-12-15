@@ -1,0 +1,90 @@
+{
+  "id": "cui-bend",
+  "slug": "cui-bend",
+  "aliases": [],
+  "name": "Bend (Canvas UI)",
+  "shortDescription": "The top and bottom of the page fold away over hard edges as you scroll, like the faces of a cube. [WebGL2 + WebGPU · html-in-canvas]",
+  "description": "The top and bottom of the page fold away over hard edges as you scroll, like the faces of a cube. [WebGL2 + WebGPU · html-in-canvas]",
+  "section": "backgrounds",
+  "sections": [
+    "backgrounds",
+    "components"
+  ],
+  "category": "Visual Effects",
+  "frameworks": [
+    "react",
+    "vue",
+    "solid",
+    "svelte",
+    "typescript"
+  ],
+  "source": "canvas-ui",
+  "sourceUrl": "https://canvasui.dev/docs/components/bend",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to canvas-ui. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 79,
+  "dependencies": [],
+  "tags": [
+    "canvas-ui",
+    "webgl2",
+    "webgpu",
+    "link-only",
+    "commons-clause",
+    "html-in-canvas"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add @canvas-ui/bend-react",
+    "imports": "// Install directly from upstream canvas-ui into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://canvasui.dev/docs/components/bend",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (canvas-ui): Bend (Canvas UI) — The top and bottom of the page fold away over hard edges as you scroll, like the faces of a cube. [WebGL2 + WebGPU · html-in-canvas]\nInstall directly via `npx shadcn@latest add @canvas-ui/bend-react` or inspect https://canvasui.dev/docs/components/bend for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "cui-bend",
+    "name": "Bend (Canvas UI)",
+    "description": "The top and bottom of the page fold away over hard edges as you scroll, like the faces of a cube. [WebGL2 + WebGPU · html-in-canvas]",
+    "source": "canvas-ui",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "react",
+      "vue",
+      "solid",
+      "svelte",
+      "typescript"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add @canvas-ui/bend-react`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Bend (Canvas UI)\n\n- **Upstream Source:** `canvas-ui` (https://canvasui.dev/docs/components/bend)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add @canvas-ui/bend-react`\n\nThe top and bottom of the page fold away over hard edges as you scroll, like the faces of a cube. [WebGL2 + WebGPU · html-in-canvas]",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

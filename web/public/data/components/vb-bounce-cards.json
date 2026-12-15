@@ -1,0 +1,84 @@
+{
+  "id": "vb-bounce-cards",
+  "slug": "vb-bounce-cards",
+  "aliases": [],
+  "name": "Bounce Cards (Vue Bits)",
+  "shortDescription": "A fan of photo cards that bounce in, then spread apart and straighten the one you hover.",
+  "description": "A fan of photo cards that bounce in, then spread apart and straighten the one you hover.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "vue",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "vue-bits",
+  "sourceUrl": "https://vue-bits.dev/components/bounce-cards",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to vue-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "vue-bits",
+    "vue",
+    "link-only",
+    "commons-clause",
+    "components"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add https://vue-bits.dev/r/BounceCards.json",
+    "imports": "// Install directly from upstream vue-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://vue-bits.dev/components/bounce-cards",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (vue-bits): Bounce Cards (Vue Bits) — A fan of photo cards that bounce in, then spread apart and straighten the one you hover.\nInstall directly via `npx shadcn@latest add https://vue-bits.dev/r/BounceCards.json` or inspect https://vue-bits.dev/components/bounce-cards for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "vb-bounce-cards",
+    "name": "Bounce Cards (Vue Bits)",
+    "description": "A fan of photo cards that bounce in, then spread apart and straighten the one you hover.",
+    "source": "vue-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "vue",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add https://vue-bits.dev/r/BounceCards.json`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Bounce Cards (Vue Bits)\n\n- **Upstream Source:** `vue-bits` (https://vue-bits.dev/components/bounce-cards)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add https://vue-bits.dev/r/BounceCards.json`\n\nA fan of photo cards that bounce in, then spread apart and straighten the one you hover.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

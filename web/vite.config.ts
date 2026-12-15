@@ -13,6 +13,10 @@ const REPO_ASSET_MOUNTS: ReadonlyArray<{ prefix: string; root: string }> = [
   { prefix: 'pilots/', root: path.resolve(REPO_ROOT, 'pilots') },
   { prefix: 'factory/', root: path.resolve(REPO_ROOT, 'factory') },
   {
+    prefix: 'open-design/frames/',
+    root: path.resolve(REPO_ROOT, 'adapted', 'open-design', 'frames'),
+  },
+  {
     prefix: 'sources/design-prompts/',
     root: path.resolve(REPO_ROOT, 'sources', 'design-prompts'),
   },

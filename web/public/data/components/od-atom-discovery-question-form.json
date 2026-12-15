@@ -1,0 +1,83 @@
+{
+  "id": "od-atom-discovery-question-form",
+  "slug": "od-atom-discovery-question-form",
+  "aliases": [
+    "open-design/atoms/discovery-question-form"
+  ],
+  "name": "OpenDesign Atom — discovery-question-form",
+  "shortDescription": "Structured clarification form for unresolved material requirements.",
+  "description": "Structured clarification form for unresolved material requirements.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design",
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "react",
+    "typescript"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/plugins/_official/atoms/discovery-question-form",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT atom from sergiomonteiro-atlas/open-design; attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 70,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "atom",
+    "mit",
+    "atom",
+    "first-party",
+    "discovery"
+  ],
+  "install": {
+    "command": "# Inspect upstream MIT/Apache-2.0 atom at sergiomonteiro-atlas/open-design: plugins/_official/atoms/discovery-question-form",
+    "imports": "// Audited MIT OpenDesign atom",
+    "configuration": "Retain MIT attribution notice when integrating.",
+    "usage": "// Use specification and craft pattern in GWD workflows.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Implement or integrate the discovery-question-form pattern (MIT): Structured clarification form for unresolved material requirements.",
+  "aiContext": {
+    "id": "od-atom-discovery-question-form",
+    "name": "OpenDesign Atom — discovery-question-form",
+    "description": "Structured clarification form for unresolved material requirements.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Audited OpenDesign atom specification.",
+    "limitations": [
+      "Metadata & workflow specification; inspect upstream folder for full bundle."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Verify WCAG 2.2 AA on integration."
+    },
+    "responsiveBehaviour": "Adapt to GWD responsive breakpoints.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# discovery-question-form\n\n- **Source:** `sergiomonteiro-atlas/open-design` (`plugins/_official/atoms/discovery-question-form`)\n- **License:** `MIT`\n\nStructured clarification form for unresolved material requirements.",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

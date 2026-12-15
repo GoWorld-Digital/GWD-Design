@@ -1,0 +1,87 @@
+{
+  "id": "craft-typography-hierarchy-editorial",
+  "slug": "craft-typography-hierarchy-editorial",
+  "aliases": [
+    "open-design/craft/typography-hierarchy-editorial"
+  ],
+  "name": "Craft Rulebook — Editorial typography hierarchy craft rules",
+  "shortDescription": "Apache-2.0 UI engineering craft standard (typography-hierarchy-editorial) adapted from OpenDesign / Refero.",
+  "description": "Brand-agnostic UI engineering craft rulebook (craft/typography-hierarchy-editorial.md) adapted under Apache-2.0 from sergiomonteiro-atlas/open-design.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design",
+    "design-systems"
+  ],
+  "category": "Craft Rules",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/blob/main/craft/typography-hierarchy-editorial.md",
+  "license": "Apache-2.0 (adapted from MIT refero_skill)",
+  "licenseStatus": "Adapted under Apache-2.0 from sergiomonteiro-atlas/open-design; Refero & OpenDesign notices preserved.",
+  "commercialUse": "attribution-required",
+  "status": "ADAPTED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 80,
+  "dependencies": [],
+  "tags": [
+    "craft",
+    "open-design",
+    "apache-2.0",
+    "guidelines",
+    "typography-hierarchy-editorial"
+  ],
+  "install": {
+    "command": "# Consult craft rulebook in catalog/external-index/open-design-craft.json (craft/typography-hierarchy-editorial.md)",
+    "imports": "// Governance & prompt rulebook (no runtime package)",
+    "configuration": "Apply rules during component design, state coverage, and WCAG audits.",
+    "usage": "// Inject aiPrompt into coding agent system or task instructions.",
+    "requirements": [
+      "Retain Apache-2.0 / Refero MIT attribution"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Apply the Editorial typography hierarchy craft rules craft rulebook (craft/typography-hierarchy-editorial.md):\n\n# Editorial typography hierarchy craft rules Extends `typography.md` + `typography-hierarchy.md`. Defines hierarchy behavior for editorial surfaces: long-form articles, magazine layouts, digital guides, editorial landing pages, and blog posts. > Opt in via `od.craft.requires: [typography, typography-hierarchy, typography-hierarchy-editorial]`. --- ## What \"editorial\" means here Editorial hierarchy means the pacing is authored the way a print art director paces a spread: entry point, tension, rest, disruption, resolution. The reader is moved through content rather than given a uniform reading surface. SaaS hierarchy is additive — elements stack and each gets its turn. Editorial hierarchy is compositional — elements are weighted against each other and some are deliberately suppressed so others can breathe. --- ## Editorial hierarchy principles ### 1. Dramatic scale jumps Editorial type scales are not gradual. The gap between display and body is large — often 3–5× — because the display element is not just a heading, it is a visual event. | Level | Typical range | Notes | |---|---|---| | Display / lede | 56–96 px | (editorial override) May intentionally exceed the default `typography.md` display range | | Deck / standfirst | 18–24 px | Large jump down — intentional | | Body | 16–18 px | Close to deck is fine; they're in the same reading register | | Pull quote | 28–40 px | Disrupts body rhythm; treated as a visual break, not a heading | | Caption / label | 11–13 px | Mi",
+  "aiContext": {
+    "id": "craft-typography-hierarchy-editorial",
+    "name": "Craft Rulebook — Editorial typography hierarchy craft rules",
+    "description": "UI craft rulebook from OpenDesign (craft/typography-hierarchy-editorial.md).",
+    "source": "open-design",
+    "license": "Apache-2.0 (adapted from MIT refero_skill)",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Inject into AI Design agents and design review checklists.",
+    "limitations": [
+      "Guidance document only; not a runtime UI component."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Craft guidance enforces WCAG 2.2 AA and reduced motion."
+    },
+    "responsiveBehaviour": "Guides 375px / 768px / 1440px craft checks.",
+    "relatedIds": [
+      "gwd-core-dark",
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# Editorial typography hierarchy craft rules\n\nExtends `typography.md` + `typography-hierarchy.md`. Defines hierarchy\nbehavior for editorial surfaces: long-form articles, magazine layouts,\ndigital guides, editorial landing pages, and blog posts.\n\n> Opt in via `od.craft.requires: [typography, typography-hierarchy, typography-hierarchy-editorial]`.\n\n---\n\n## What \"editorial\" means here\n\nEditorial hierarchy means the pacing is authored the way a print art director\npaces a spread: entry point, tension, rest, disruption, resolution. The reader\nis moved through content rather than given a uniform reading surface. SaaS\nhierarchy is additive — elements stack and each gets its turn. Editorial\nhierarchy is compositional — elements are weighted against each other and\nsome are deliberately suppressed so others can breathe.\n\n---\n\n## Editorial hierarchy principles\n\n### 1. Dramatic scale jumps\n\nEditorial type scales are not gradual. The gap between display and body\nis large — often 3–5× — because the display element is not just a heading,\nit is a visual event.\n\n| Level | Typical range | Notes |\n|---|---|---|\n| Display / lede | 56–96 px | (editorial override) May intentionally exceed the default `typography.md` display range |\n| Deck / standfirst | 18–24 px | Large jump down — intentional |\n| Body | 16–18 px | Close to deck is fine; they're in the same reading register |\n| Pull quote | 28–40 px | Disrupts body rhythm; treated as a visual break, not a heading |\n| Caption / label | 11–13 px | Minimal — never competes with body |\n\nThe gap between display and deck is the editorial signature. A small step\nhere reads as SaaS, not editorial.\n\n### 2. Whitespace carries hierarchy\n\nEditorial hierarchy is not announced by a heavy heading. It is created by\nthe space that surrounds an element. An article title in a moderate weight\nsurrounded by generous whitespace outranks a bold heading crammed against\nits content.\n\nRules:\n- Above-the-fold display element: minimum 2× the line-height in space above\n  and below before body begins.\n- Pull quotes: full column margin on both sides, or break the grid entirely.\n- Section breaks: use space as the default hierarchy signal. Separators (rules, dingbats,\n  folios, chapter marks) are allowed only when they reinforce publication identity or\n  distinguish unrelated content. For RTL layouts, mirror or adapt separators using\n  logical directions (inline-start, inline-end) rather than physical (left, right).\n- Caption clusters: tighter internal spacing, larger gap from the body above.\n\n### 3. Restrained bold\n\nEditorial systems use weight sparingly. The display element is often set in\na light or regular weight — hierarchy is carried by scale and space, not mass.\n\nBold in editorial context means: this word/phrase matters beyond the sentence.\nIt is not used for section labels, UI chrome, or navigation. One to two bold\nphrases per 400 words of body copy is a working upper bound.\n\nIf everything important is bold, nothing is.\n\n### 4. Display tracking\n\nNegative tracking at large sizes is mandatory for Latin display. At editorial display sizes\n(56 px+), tracking should be `-0.02em` to `-0.05em` (editorial override;\nsee `typography.md` §letter-spacing for the default range). Light display\nweights may go tighter within this range.\n\n**Script-aware exception:** For Arabic, Persian, and Urdu (cursive-joining scripts),\nkeep tracking at `0` — negative letter-spacing breaks cursive joining (see `rtl-and-bidi`).\nHebrew uses logical spacing rules but is not cursive-joining; consult `rtl-and-bidi`\nfor right-to-left baseline adjustments. Hierarchy in these scripts is carried by size,\nweight, and whitespace, not tracking.\n\n---\n\n### 5. Pull quotes as rhythm disruption\n\nA pull quote is not a blockquote. It is a visual interrupt.\n\n| Property | Behavior |\n|---|---|\n| Scale | 28–40 px — above body, below display |\n| Weight | Regular or light — never bold |\n| Tracking | Slightly negative (`-0.01em`) or zero |\n| Alignment | Break from body column — full width, or offset inline-start/inline-end |\n| Spacing | Large above and below — equal to or greater than a section break |\n| Color | May use `var(--accent)` as the only accent use on the page |\n\nPull quotes placed at regular intervals destroy their effect. One per\nlong-form article is usually correct. Two is a maximum.\n\n### 6. Body measure and reading rhythm\n\nLong-form body copy: 60–70 ch line length. Tighter than the `typography.md`\nmax because editorial reading is sustained, not scanning.\n\nLine height: `1.6`–`1.7` for serif body. Slightly more generous than the\nuniversal rule because editorial bodies are set at a reading size, not a UI\nsize.\n\nDo not justify. Use `text-align: start` with a ragged inline-end edge — the\nnatural setting for editorial body copy on screen.\n\n### 7. Asymmetrical rhythm\n\nUniform section spacing reads as a template. Editorial pacing alternates\nbetween compression and expansion:\n\n- Dense section → spacious section → medium section.\n- A tightly spaced image ca",
+  "relatedIds": [
+    "gwd-core-dark"
+  ]
+}

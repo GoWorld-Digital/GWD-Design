@@ -1,0 +1,84 @@
+{
+  "id": "sb-cursor-grid",
+  "slug": "sb-cursor-grid",
+  "aliases": [],
+  "name": "Cursor Grid (Solid Bits)",
+  "shortDescription": "A crisp grid whose cells light up and fade behind the cursor, with grid styles, tiles and click pulses.",
+  "description": "A crisp grid whose cells light up and fade behind the cursor, with grid styles, tiles and click pulses.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Animations",
+  "frameworks": [
+    "solid",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "solid-bits",
+  "sourceUrl": "https://solid-bits.dev/animations/cursor-grid",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to solid-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "solid-bits",
+    "solid",
+    "link-only",
+    "commons-clause",
+    "animations"
+  ],
+  "install": {
+    "command": "npx jsrepo add https://solid-bits.dev/r/CursorGrid.json",
+    "imports": "// Install directly from upstream solid-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://solid-bits.dev/animations/cursor-grid",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (solid-bits): Cursor Grid (Solid Bits) — A crisp grid whose cells light up and fade behind the cursor, with grid styles, tiles and click pulses.\nInstall directly via `npx jsrepo add https://solid-bits.dev/r/CursorGrid.json` or inspect https://solid-bits.dev/animations/cursor-grid for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "sb-cursor-grid",
+    "name": "Cursor Grid (Solid Bits)",
+    "description": "A crisp grid whose cells light up and fade behind the cursor, with grid styles, tiles and click pulses.",
+    "source": "solid-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "solid",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx jsrepo add https://solid-bits.dev/r/CursorGrid.json`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Cursor Grid (Solid Bits)\n\n- **Upstream Source:** `solid-bits` (https://solid-bits.dev/animations/cursor-grid)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx jsrepo add https://solid-bits.dev/r/CursorGrid.json`\n\nA crisp grid whose cells light up and fade behind the cursor, with grid styles, tiles and click pulses.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

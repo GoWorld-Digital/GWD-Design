@@ -1,0 +1,84 @@
+{
+  "id": "od-skill-taste-skill",
+  "slug": "od-skill-taste-skill",
+  "aliases": [
+    "open-design/skills/taste-skill"
+  ],
+  "name": "OpenDesign Skill — Taste Skill",
+  "shortDescription": "Audited MIT AI design/engineering skill (taste-skill) from OpenDesign.",
+  "description": "Audited MIT AI design/engineering skill (taste-skill) from OpenDesign.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design"
+  ],
+  "category": "Agent Skills",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/skills/taste-skill",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT skill from sergiomonteiro-atlas/open-design; notice preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "skill",
+    "mit",
+    "taste-skill"
+  ],
+  "install": {
+    "command": "# Inspect audited MIT skill at sergiomonteiro-atlas/open-design: skills/taste-skill",
+    "imports": "// Agent skill specification (no runtime package)",
+    "configuration": "Preserve MIT license notice.",
+    "usage": "// Apply skill workflow in AI Design Studio.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "---\nname: design-taste-frontend\ndescription: |\n  Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, audit-first on redesigns, strict pre-flight check.\ntriggers:\n  - \"design taste\"\n  - \"anti slop frontend\"\n  - \"premium landing page\"\n  - \"portfolio redesign\"\n  - \"visual taste\"\nod:\n  mode: prototype\n  surface: web\n  platform: desktop\n  scenario: marketing\n  category: creative-direction\n  upstream: \"https://github.com/Leonxlnx/taste-skill\"\n  preview:\n    type: html\n  design_system:\n    requires: true\n  craft:\n    requires:\n      - typography\n      - color\n      - anti-ai-slop\n      - animation-discipline\n  example_prompt: |\n    Create a premium landing page that follows design-taste-frontend: infer the design read, set the dials, avoid AI-slop patterns, and output a polished responsive HTML artifact.\n---\n\n\n# tasteskill: Anti-Slop Frontend Skill\n\n> Landing pages, portfolios, and redesigns. Not dashboards, not data tables, not multi-step product UI.\n> Every rule below is **contextual**. None of it fires automatically. First read the brief, then pull only what fits.\n\n---\n\n## 0. BRIEF INFERENCE (Read the Room Before Anything Else)\n\nBefore touching code or tweaking dials, **infer what the user actually wants**. Most LLM design output is bad because the model jumps to a default aesthetic instead of reading the room.\n\n### 0.A Read these signals first\n1. **Page kind** - landing (SaaS / consumer / agency / event), portfolio (dev / designer / creative studio), redesign (preserve vs overhaul), editorial / blog.\n2. **Vibe words** the user used - \"minimalist\", \"calm\", \"Linear-style\", \"Awwwards\", \"brutalist\", \"premium consumer\", \"Apple-y\", \"playful\", \"serious B2B\", \"editorial\", \"agency-y\", \"glassy\", \"dark tech\".\n3. **Reference signals** - URLs they linked, screenshots they pasted, products they named, brands they're competing with.\n4. **Audience** - B2B procurement panel vs. design-conscious consumer vs. recruiter scanning a portfolio. The audience picks the aesthetic, not your taste.\n5. **Brand assets that already exist** - logo, color, type, photography. For redesigns, these are starting material, not optional input (see Section 11).\n6. **Quiet constraints** - accessibility-first audiences, public-sector, regulated industries, trust-first commerce, kids' products. These constraints OVERRIDE aesthetic preference.\n\n### 0.B Output a one-line \"Design Read\" before generating\nBefore any code, state in one line: **\"Reading this as: \\<page kind> for \\<audience>, with a \\<vibe> language, leaning toward \\<design system or aesthetic family>.\"**\n\nExample reads:\n- *\"Reading this as: B2B SaaS landing for technical buyers, with a Linear-style minimalist language, leaning toward Tailwind utilities + Geist + restrained motion.\"*\n- *\"Reading this as: solo designer portfolio for hiring managers, with an editorial / kinetic-type language, leaning toward native CSS + scroll-driven animation + custom typography.\"*\n- *\"Reading this as: redesign of a public-sector service site, with a trust-first language, leaning toward GOV.UK Frontend or USWDS.\"*\n\n### 0.C If the brief is ambiguous, ask one question, do not guess\nAsk exactly **one** clarifying question - never a multi-question dump - and only when the design read genuinely diverges. Example: *\"Should this feel closer to Linear-clean or Awwwards-experimental?\"*",
+  "aiContext": {
+    "id": "od-skill-taste-skill",
+    "name": "OpenDesign Skill — Taste Skill",
+    "description": "Audited MIT AI design/engineering skill (taste-skill) from OpenDesign.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "AI agent engineering skill.",
+    "limitations": [
+      "Skill specification only."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD WCAG 2.2 AA gates."
+    },
+    "responsiveBehaviour": "Enforce 375px / 768px / 1440px checks.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "---\nname: design-taste-frontend\ndescription: |\n  Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, audit-first on redesigns, strict pre-flight check.\ntriggers:\n  - \"design taste\"\n  - \"anti slop frontend\"\n  - \"premium landing page\"\n  - \"portfolio redesign\"\n  - \"visual taste\"\nod:\n  mode: prototype\n  surface: web\n  platform: desktop\n  scenario: marketing\n  category: creative-direction\n  upstream: \"https://github.com/Leonxlnx/taste-skill\"\n  preview:\n    type: html\n  design_system:\n    requires: true\n  craft:\n    requires:\n      - typography\n      - color\n      - anti-ai-slop\n      - animation-discipline\n  example_prompt: |\n    Create a premium landing page that follows design-taste-frontend: infer the design read, set the dials, avoid AI-slop patterns, and output a polished responsive HTML artifact.\n---\n\n\n# tasteskill: Anti-Slop Frontend Skill\n\n> Landing pages, portfolios, and redesigns. Not dashboards, not data tables, not multi-step product UI.\n> Every rule below is **contextual**. None of it fires automatically. First read the brief, then pull only what fits.\n\n---\n\n## 0. BRIEF INFERENCE (Read the Room Before Anything Else)\n\nBefore touching code or tweaking dials, **infer what the user actually wants**. Most LLM design output is bad because the model jumps to a default aesthetic instead of reading the room.\n\n### 0.A Read these signals first\n1. **Page kind** - landing (SaaS / consumer / agency / event), portfolio (dev / designer / creative studio), redesign (preserve vs overhaul), editorial / blog.\n2. **Vibe words** the user used - \"minimalist\", \"calm\", \"Linear-style\", \"Awwwards\", \"brutalist\", \"premium consumer\", \"Apple-y\", \"playful\", \"serious B2B\", \"editorial\", \"agency-y\", \"glassy\", \"dark tech\".\n3. **Reference signals** - URLs they linked, screenshots they pasted, products they named, brands they're competing with.\n4. **Audience** - B2B procurement panel vs. design-conscious consumer vs. recruiter scanning a portfolio. The audience picks the aesthetic, not your taste.\n5. **Brand assets that already exist** - logo, color, type, photography. For redesigns, these are starting material, not optional input (see Section 11).\n6. **Quiet constraints** - accessibility-first audiences, public-sector, regulated industries, trust-first commerce, kids' products. These constraints OVERRIDE aesthetic preference.\n\n### 0.B Output a one-line \"Design Read\" before generating\nBefore any code, state in one line: **\"Reading this as: \\<page kind> for \\<audience>, with a \\<vibe> language, leaning toward \\<design system or aesthetic family>.\"**\n\nExample reads:\n- *\"Reading this as: B2B SaaS landing for technical buyers, with a Linear-style minimalist language, leaning toward Tailwind utilities + Geist + restrained motion.\"*\n- *\"Reading this as: solo designer portfolio for hiring managers, with an editorial / kinetic-type language, leaning toward native CSS + scroll-driven animation + custom typography.\"*\n- *\"Reading this as: redesign of a public-sector service site, with a trust-first language, leaning toward GOV.UK Frontend or USWDS.\"*\n\n### 0.C If the brief is ambiguous, ask one question, do not guess\nAsk exactly **one** clarifying question - never a multi-question dump - and only when the design read genuinely diverges. Example: *\"Should this feel closer to Linear-clean or Awwwards-experimental?\"*\n\nIf you can confidently infer from context, **do not ask**. Just declare the design read and proceed.\n\n### 0.D Anti-Default Discipline\nDo not default to: AI-purple gradients, centered hero over dark mesh, three equal feature cards, generic glassmorphism on everything, infinite-loop micro-animations everywhere, Inter + slate-900. These are the LLM defaults. Reach past them deliberately based on the design read.\n\n---\n\n## 1. THE THREE DIALS (Core Configuration)\n\nAfter the design read, set three dials. Every layout, motion, and density decision below is gated by these.\n\n* **`DESIGN_VARIANCE: 8`** - 1 = Perfect Symmetry, 10 = Artsy Chaos\n* **`MOTION_INTENSITY: 6`** - 1 = Static, 10 = Cinematic / Physics\n* **`VISUAL_DENSITY: 4`** - 1 = Art Gallery / Airy, 10 = Cockpit / Packed Data\n\n**Baseline:** `8 / 6 / 4`. Use these unless the design read overrides them. Do not ask the user to edit this file - overrides happen conversationally.\n\n### 1.A Dial Inference (design read → dial values)\n| Signal",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

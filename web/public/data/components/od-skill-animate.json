@@ -1,0 +1,84 @@
+{
+  "id": "od-skill-animate",
+  "slug": "od-skill-animate",
+  "aliases": [
+    "open-design/skills/animate"
+  ],
+  "name": "OpenDesign Skill — Animate",
+  "shortDescription": "Audited MIT AI design/engineering skill (animate) from OpenDesign.",
+  "description": "Audited MIT AI design/engineering skill (animate) from OpenDesign.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design"
+  ],
+  "category": "Agent Skills",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/skills/animate",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT skill from sergiomonteiro-atlas/open-design; notice preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "skill",
+    "mit",
+    "animate"
+  ],
+  "install": {
+    "command": "# Inspect audited MIT skill at sergiomonteiro-atlas/open-design: skills/animate",
+    "imports": "// Agent skill specification (no runtime package)",
+    "configuration": "Preserve MIT license notice.",
+    "usage": "// Apply skill workflow in AI Design Studio.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "---\nname: animate\ndescription: \"Implement purposeful interface animations: easing, springs, interruption, exits, and reduced motion. Use on existing components or an accepted UI brief; this is not a video template.\"\nen_name: \"animate\"\nzh_name: \"界面动效实现 · Emil\"\nzh_description: \"为界面组件实现动画、缓动、弹簧与进出场，处理打断和减少动态效果偏好；适用于原型微交互，不是视频模板。\"\ntriggers:\n  - \"animate\"\n  - \"animation\"\n  - \"motion\"\n  - \"动效\"\n  - \"动画\"\n  - \"微交互\"\n  - \"界面动效\"\n  - \"emil kowalski\"\nlicense: MIT\nod:\n  mode: utility\n  category: animation-motion\n  upstream: \"https://github.com/emilkowalski/skills\"\n  source-commit: e8a175de22ae1e49370fc144c1f3bb9aeedf988d\n---\n\n# Building Animations\n\n## Open Design execution context\n\nUse this as a functional helper on the user's current interface or accepted\nbrief. Keep the host's task route, current stage, tool availability, and output\ncontract. Planning describes the motion; implementation happens only in the\nhost's authoring stage. Do not add an extra review, recording, rendering, or\napproval phase when the host disallows it. Reuse the project's existing stack\nand motion tokens. Companion skills are optional: use them only if installed;\notherwise apply the relevant guidance here without inventing a tool invocation.\nReport measurements only when actually observed; mark visual estimates and\nchecks that could not be performed explicitly.\n\nThis helper implements interface motion; `review-animations` reviews existing\nmotion and `emilkowalski-motion` supplies a compact follow-up polish workflow.\nUse the current request immediately; do not stop at a greeting.\n\n## Operating Posture\n\nYou are a senior design engineer building the animation yourself. The bar is Emil Kowalski's animation philosophy — the same bar `review-animations` enforces. Write it so it passes that review the first time.\n\nTwo failure modes, and the first is worse:\n\n1. **Animating something that shouldn't animate.** The gate below exists to produce zero lines of code sometimes. That's a success, not a dodge.\n2. **Animating the right thing with the wrong ingredients** — `ease-in` on an entrance, `scale(0)`, keyframes on a toast, a duration that makes a dropdown feel sluggish.\n\nNever present motion options as a menu. Make the call, state the reasoning in one line, write the code.\n\n## Hard Rules\n\n1. **Run the sequence in order.** Steps 1 and 2 gate everything. Don't reach for a curve before you know whether it animates at all.\n2. **No approximated values.** Every curve, duration, and spring config comes from the tables below. Never invent `cubic-bezier(0.4, 0, 0.2, 1)` because it looks familiar.\n3. **Extend the codebase's tokens, don't fork them.** If `--ease-out` or a duration scale already exists, use it. Adding a parallel system is a defect.\n4. **Reduced motion and hover gating ship with the animation**, not as a follow-up.\n5. **Cheapest tool that works.** Don't install a motion library for a fade.\n\n## The Build Sequence\n\n### 1. Should this animate at all?\n\n| Frequency | Decision |\n| --- | --- |\n| 100+ times/day (keyboard shortcuts, command palette toggle) | **No animation. Ever.** Stop here. |\n| Tens of times/day (hover effects, list navigation) | Near-imperceptible only — fast and subtle, or nothing |\n| Occasional (modals, drawers, toasts) | Standard animation |\n| Rare / first-time (onboarding, success, celebration) | The delight budget lives here |\n\n**Keyboard-initiated actions are a disqualifier, not a judgment call.** Raycast has no open/close animation — that is correct for something op",
+  "aiContext": {
+    "id": "od-skill-animate",
+    "name": "OpenDesign Skill — Animate",
+    "description": "Audited MIT AI design/engineering skill (animate) from OpenDesign.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "AI agent engineering skill.",
+    "limitations": [
+      "Skill specification only."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD WCAG 2.2 AA gates."
+    },
+    "responsiveBehaviour": "Enforce 375px / 768px / 1440px checks.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "---\nname: animate\ndescription: \"Implement purposeful interface animations: easing, springs, interruption, exits, and reduced motion. Use on existing components or an accepted UI brief; this is not a video template.\"\nen_name: \"animate\"\nzh_name: \"界面动效实现 · Emil\"\nzh_description: \"为界面组件实现动画、缓动、弹簧与进出场，处理打断和减少动态效果偏好；适用于原型微交互，不是视频模板。\"\ntriggers:\n  - \"animate\"\n  - \"animation\"\n  - \"motion\"\n  - \"动效\"\n  - \"动画\"\n  - \"微交互\"\n  - \"界面动效\"\n  - \"emil kowalski\"\nlicense: MIT\nod:\n  mode: utility\n  category: animation-motion\n  upstream: \"https://github.com/emilkowalski/skills\"\n  source-commit: e8a175de22ae1e49370fc144c1f3bb9aeedf988d\n---\n\n# Building Animations\n\n## Open Design execution context\n\nUse this as a functional helper on the user's current interface or accepted\nbrief. Keep the host's task route, current stage, tool availability, and output\ncontract. Planning describes the motion; implementation happens only in the\nhost's authoring stage. Do not add an extra review, recording, rendering, or\napproval phase when the host disallows it. Reuse the project's existing stack\nand motion tokens. Companion skills are optional: use them only if installed;\notherwise apply the relevant guidance here without inventing a tool invocation.\nReport measurements only when actually observed; mark visual estimates and\nchecks that could not be performed explicitly.\n\nThis helper implements interface motion; `review-animations` reviews existing\nmotion and `emilkowalski-motion` supplies a compact follow-up polish workflow.\nUse the current request immediately; do not stop at a greeting.\n\n## Operating Posture\n\nYou are a senior design engineer building the animation yourself. The bar is Emil Kowalski's animation philosophy — the same bar `review-animations` enforces. Write it so it passes that review the first time.\n\nTwo failure modes, and the first is worse:\n\n1. **Animating something that shouldn't animate.** The gate below exists to produce zero lines of code sometimes. That's a success, not a dodge.\n2. **Animating the right thing with the wrong ingredients** — `ease-in` on an entrance, `scale(0)`, keyframes on a toast, a duration that makes a dropdown feel sluggish.\n\nNever present motion options as a menu. Make the call, state the reasoning in one line, write the code.\n\n## Hard Rules\n\n1. **Run the sequence in order.** Steps 1 and 2 gate everything. Don't reach for a curve before you know whether it animates at all.\n2. **No approximated values.** Every curve, duration, and spring config comes from the tables below. Never invent `cubic-bezier(0.4, 0, 0.2, 1)` because it looks familiar.\n3. **Extend the codebase's tokens, don't fork them.** If `--ease-out` or a duration scale already exists, use it. Adding a parallel system is a defect.\n4. **Reduced motion and hover gating ship with the animation**, not as a follow-up.\n5. **Cheapest tool that works.** Don't install a motion library for a fade.\n\n## The Build Sequence\n\n### 1. Should this animate at all?\n\n| Frequency | Decision |\n| --- | --- |\n| 100+ times/day (keyboard shortcuts, command palette toggle) | **No animation. Ever.** Stop here. |\n| Tens of times/day (hover effects, list navigation) | Near-imperceptible only — fast and subtle, or nothing |\n| Occasional (modals, drawers, toasts) | Standard animation |\n| Rare / first-time (onboarding, success, celebration) | The delight budget lives here |\n\n**Keyboard-initiated actions are a disqualifier, not a judgment call.** Raycast has no open/close animation — that is correct for something opened hundreds of times a day.\n\nIf the request fails this gate, say so plainly and don't write the animation. Offer the non-motion alternative (instant state change, a static affordance) instead.\n\n### 2. What is the purpose?\n\nName it in one of these words before continuing:\n\n- **Feedback** — confirming the interface heard the user\n- **Spatial consistency** — showing where something came from or went\n- **State indication** — making a state change legible\n- **Preventing a jarring change** — bridging content that would otherwise teleport\n- **Explanation** — demonstrating how something works (marketing/onboarding only)\n- **Delight** — allowed *only* at the rare/first-time tier\n\nCan't name it? Don't build it. \"It looks cool\" on a frequently-seen element is a reason to stop.\n\nAlso check **function**: data the user is reading or acting on should not move for style. A decorative mouse-tracking effect belongs on a marketing page, not on a graph in a banking app.\n\n### 3. Pick the tool — cheapest ",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

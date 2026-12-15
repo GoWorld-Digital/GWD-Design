@@ -1,0 +1,84 @@
+{
+  "id": "od-skill-ui-animation",
+  "slug": "od-skill-ui-animation",
+  "aliases": [
+    "open-design/skills/ui-animation"
+  ],
+  "name": "OpenDesign Skill — Ui Animation",
+  "shortDescription": "Audited MIT AI design/engineering skill (ui-animation) from OpenDesign.",
+  "description": "Audited MIT AI design/engineering skill (ui-animation) from OpenDesign.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design"
+  ],
+  "category": "Agent Skills",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/skills/ui-animation",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT skill from sergiomonteiro-atlas/open-design; notice preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "skill",
+    "mit",
+    "ui-animation"
+  ],
+  "install": {
+    "command": "# Inspect audited MIT skill at sergiomonteiro-atlas/open-design: skills/ui-animation",
+    "imports": "// Agent skill specification (no runtime package)",
+    "configuration": "Preserve MIT license notice.",
+    "usage": "// Apply skill workflow in AI Design Studio.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "---\nname: ui-animation\ndescription: \"Implement, review, and measure UI motion. Reconstruct easing, springs and gestures from a recording using bundled frame extraction, tracking and curve-fitting tools when available.\"\nen_name: \"ui-animation\"\nzh_name: \"录屏动效复刻与分析\"\nzh_description: \"从参考录屏分析动画时长、缓动、弹簧和手势，复刻界面动效；也支持常规动效实现与审查。精确测量需要 FFmpeg 和 Python 依赖。\"\ntriggers:\n  - \"ui-animation\"\n  - \"animation\"\n  - \"motion\"\n  - \"动效\"\n  - \"动画\"\n  - \"录屏\"\n  - \"动效复刻\"\n  - \"缓动\"\n  - \"spring\"\n  - \"easing\"\n  - \"gesture\"\nlicense: MIT\nod:\n  mode: utility\n  category: animation-motion\n  upstream: \"https://github.com/mblode/agent-skills\"\n  source-commit: 5a781a88ed60c1033767b6b6a966887cd93dd912\n---\n\n# UI Animation\n\n## Open Design execution context\n\nUse this as a functional helper on the user's current interface or accepted\nbrief. Keep the host's task route, current stage, tool availability, and output\ncontract. Planning describes the motion; implementation happens only in the\nhost's authoring stage. Do not add an extra review, recording, rendering, or\napproval phase when the host disallows it. Reuse the project's existing stack\nand motion tokens. Companion skills are optional: use them only if installed;\notherwise apply the relevant guidance here without inventing a tool invocation.\nReport measurements only when actually observed; mark visual estimates and\nchecks that could not be performed explicitly.\n\n\n- **IS:** designing, implementing, reviewing, debugging UI motion (springs, gestures, drag, easing, CSS transitions, keyframes, Motion), sweeping an interface for the moments that would genuinely benefit from motion, measuring motion from a recording (extract frames, track, fit curves) to emit code plus a handoff spec, naming a described motion effect (reverse-lookup vocabulary), and gating sparse interface sound.\n- **IS NOT:** choosing overall visual direction, palettes, or typography (use `ui-design` Direction mode), auditing a whole page's UI quality (use `ui-design` Audit mode), or named text-effect specs (use the external `animate-text` skill where installed).\n\n## Reference files\n\n| File | Read when |\n| --- | --- |\n| [references/decision-framework.md](references/decision-framework.md) | Default: deciding whether/why to animate, picking easing character; also the Discovery sweep (\"where should this animate\") |\n| [references/spring-animations.md](references/spring-animations.md) | Spring physics, Motion `useSpring`, configuring spring params, Apple damping/response values, asymmetric open/close character, interruption mechanics |\n| [references/component-patterns.md](references/component-patterns.md) | Buttons, toasts, crossfades, list stagger and removal, hover, step forms, Motion layout morphs and auto height, 3D |\n| [references/clip-path-techniques.md](references/clip-path-techniques.md) | clip-path for reveals, tabs, hold-to-delete, comparison sliders |\n| [references/gesture-drag.md](references/gesture-drag.md) | Drag, swipe-to-dismiss, momentum, pointer capture, velocity handoff, momentum projection, rotary/knob drag, detents, carousel `touch-action` |\n| [references/scroll-animations.md](references/scroll-animations.md) | Scroll-triggered reveals, scrubbed/scroll-driven animation (`animation-timeline`, `useScroll`), parallax, sticky scrollytelling, and when a scroll animation shouldn't exist |\n| [references/performance-deep-dive.md](references/performance-deep-dive.md) | Jank, CSS vs JS, WAAPI, CSS variables trap, Framer Motion caveats |\n| [references/debugging-sym",
+  "aiContext": {
+    "id": "od-skill-ui-animation",
+    "name": "OpenDesign Skill — Ui Animation",
+    "description": "Audited MIT AI design/engineering skill (ui-animation) from OpenDesign.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "AI agent engineering skill.",
+    "limitations": [
+      "Skill specification only."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD WCAG 2.2 AA gates."
+    },
+    "responsiveBehaviour": "Enforce 375px / 768px / 1440px checks.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "---\nname: ui-animation\ndescription: \"Implement, review, and measure UI motion. Reconstruct easing, springs and gestures from a recording using bundled frame extraction, tracking and curve-fitting tools when available.\"\nen_name: \"ui-animation\"\nzh_name: \"录屏动效复刻与分析\"\nzh_description: \"从参考录屏分析动画时长、缓动、弹簧和手势，复刻界面动效；也支持常规动效实现与审查。精确测量需要 FFmpeg 和 Python 依赖。\"\ntriggers:\n  - \"ui-animation\"\n  - \"animation\"\n  - \"motion\"\n  - \"动效\"\n  - \"动画\"\n  - \"录屏\"\n  - \"动效复刻\"\n  - \"缓动\"\n  - \"spring\"\n  - \"easing\"\n  - \"gesture\"\nlicense: MIT\nod:\n  mode: utility\n  category: animation-motion\n  upstream: \"https://github.com/mblode/agent-skills\"\n  source-commit: 5a781a88ed60c1033767b6b6a966887cd93dd912\n---\n\n# UI Animation\n\n## Open Design execution context\n\nUse this as a functional helper on the user's current interface or accepted\nbrief. Keep the host's task route, current stage, tool availability, and output\ncontract. Planning describes the motion; implementation happens only in the\nhost's authoring stage. Do not add an extra review, recording, rendering, or\napproval phase when the host disallows it. Reuse the project's existing stack\nand motion tokens. Companion skills are optional: use them only if installed;\notherwise apply the relevant guidance here without inventing a tool invocation.\nReport measurements only when actually observed; mark visual estimates and\nchecks that could not be performed explicitly.\n\n\n- **IS:** designing, implementing, reviewing, debugging UI motion (springs, gestures, drag, easing, CSS transitions, keyframes, Motion), sweeping an interface for the moments that would genuinely benefit from motion, measuring motion from a recording (extract frames, track, fit curves) to emit code plus a handoff spec, naming a described motion effect (reverse-lookup vocabulary), and gating sparse interface sound.\n- **IS NOT:** choosing overall visual direction, palettes, or typography (use `ui-design` Direction mode), auditing a whole page's UI quality (use `ui-design` Audit mode), or named text-effect specs (use the external `animate-text` skill where installed).\n\n## Reference files\n\n| File | Read when |\n| --- | --- |\n| [references/decision-framework.md](references/decision-framework.md) | Default: deciding whether/why to animate, picking easing character; also the Discovery sweep (\"where should this animate\") |\n| [references/spring-animations.md](references/spring-animations.md) | Spring physics, Motion `useSpring`, configuring spring params, Apple damping/response values, asymmetric open/close character, interruption mechanics |\n| [references/component-patterns.md](references/component-patterns.md) | Buttons, toasts, crossfades, list stagger and removal, hover, step forms, Motion layout morphs and auto height, 3D |\n| [references/clip-path-techniques.md](references/clip-path-techniques.md) | clip-path for reveals, tabs, hold-to-delete, comparison sliders |\n| [references/gesture-drag.md](references/gesture-drag.md) | Drag, swipe-to-dismiss, momentum, pointer capture, velocity handoff, momentum projection, rotary/knob drag, detents, carousel `touch-action` |\n| [references/scroll-animations.md](references/scroll-animations.md) | Scroll-triggered reveals, scrubbed/scroll-driven animation (`animation-timeline`, `useScroll`), parallax, sticky scrollytelling, and when a scroll animation shouldn't exist |\n| [references/performance-deep-dive.md](references/performance-deep-dive.md) | Jank, CSS vs JS, WAAPI, CSS variables trap, Framer Motion caveats |\n| [references/debugging-symptoms.md](references/debugging-symptoms.md) | An animation feels off and the cause isn't named: symptom-indexed tables for sluggish, robotic, cheap, jumpy, and misfiring motion |\n| [references/svg-animation.md](references/svg-animation.md) | Animating vector art: line drawing (`stroke-dashoffset`), SVG transform-origin traps, path morphing, shakes, ambient life |\n| [references/review-format.md](references/review-format.md) | Reviewing animation code: ten standards (each with flag-on-sight triggers), Before/After/Why table, Block/Approve verdict |\n| [references/contextual-animations.md](references/contextual-animations.md) | Contextual icon swaps, word-level stagger entrances, peripheral de-emphasis, fixed-offset exits |\n| [references/transition-recipes.md](references/transition-recipes.md) | Installing a CSS transition: container morph, card resize, badge, dropdown and tooltip (with library origin variables), modal (with `@starting-style` entry), panel and drawer, page slide, icon swap",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

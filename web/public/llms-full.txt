@@ -1,6 +1,6 @@
 # GWD-Design — Complete AI Reference & Verified Cleared Registry
 
-Schema Version: 1 | Generated: 2026-12-15T05:01:53Z
+Schema Version: 1 | Generated: 2026-12-15T15:12:08Z
 
 ## 1. GoWorld.Digital Design & Engineering Standards
 - **Dark-First Technical Studio Aesthetic:** Default canvas `#090a0d`, surface `#111318`, hairline borders `#262a34`, warm ink `#f4f1eb`, muted `#9ca3b3`, soft accent `#dce6fe`, strong focus/action `#93c5fd`.
@@ -682,6 +682,6407 @@ Schema Version: 1 | Generated: 2026-12-15T05:01:53Z
   "accessibility": [
     "Umber #2b251d on parchment #efe7d8 provides 12.1:1 contrast",
     "Use #2b251d or white-on-darkened-terracotta (#9f4526) for small interactive labels to clear 4.5:1 AA"
+  ]
+}
+```
+
+### Account Setup Flow Goals Interests Card Based (`dp-sys-account-setup-flow-goals-interests-card-based`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (account-setup-flow-goals-interests-card-based). Verify third-party font licensing before production.
+- Fonts: General Sans
+```json
+{
+  "colors": {
+    "palette-1": "#FFFFFF",
+    "palette-2": "#000000",
+    "palette-3": "#F3F4F6",
+    "palette-4": "#9CA3AF",
+    "palette-5": "#E5E7EB",
+    "palette-6": "#6B7280"
+  },
+  "typography": {
+    "font-primary": "General Sans",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Acid Yellow Neo Brutalist Mega Footer (`dp-sys-acid-yellow-neo-brutalist-mega-footer`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (acid-yellow-neo-brutalist-mega-footer). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#f2e312",
+    "palette-2": "#e6d400",
+    "palette-3": "#16150f",
+    "palette-4": "#f7f3e3",
+    "palette-5": "#ffffff",
+    "palette-6": "#fffce0",
+    "palette-7": "#047857"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Ai System Configuration Console (`dp-sys-ai-system-configuration-console`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (ai-system-configuration-console). Verify third-party font licensing before production.
+- Fonts: Inter, JetBrains Mono, AI Operating Console
+```json
+{
+  "colors": {
+    "palette-1": "#0f1115",
+    "palette-2": "#d4ff00",
+    "palette-3": "#050608",
+    "palette-4": "#2d333b",
+    "palette-5": "#cbd5e1",
+    "palette-6": "#64748b",
+    "palette-7": "#151B23",
+    "palette-8": "#30363D"
+  },
+  "typography": {
+    "font-primary": "Inter",
+    "font-secondary": "JetBrains Mono"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Architectural Type System Style (`dp-sys-architectural-type-system-style`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (architectural-type-system-style). Verify third-party font licensing before production.
+- Fonts: Inter Tight, JetBrains Mono, Inter
+```json
+{
+  "colors": {
+    "palette-1": "#000000",
+    "palette-2": "#FFFFFF",
+    "palette-3": "#6366f1"
+  },
+  "typography": {
+    "font-primary": "Inter Tight",
+    "font-secondary": "JetBrains Mono"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Atelier Design Spoken Into Being Editorial Serif Burgundy (`dp-sys-atelier-design-spoken-into-being-editorial-serif-burgundy`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (atelier-design-spoken-into-being-editorial-serif-burgundy). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#faf6ef",
+    "palette-2": "#1c1815",
+    "palette-3": "#7b2d3b"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Atelier Early Access Waitlist Minimal Graphite (`dp-sys-atelier-early-access-waitlist-minimal-graphite`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (atelier-early-access-waitlist-minimal-graphite). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#fbfbfa",
+    "palette-2": "#1c1c1e",
+    "palette-3": "#2c2c2e",
+    "palette-4": "#c7c7cc",
+    "palette-5": "#ffffff"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Atlas Studio Charting Your Account Step One Of Three (`dp-sys-atlas-studio-charting-your-account-step-one-of-three`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (atlas-studio-charting-your-account-step-one-of-three). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#07162b",
+    "palette-2": "#aebfd8",
+    "palette-3": "#f0b429",
+    "palette-4": "#f6f1e7",
+    "palette-5": "#34527f",
+    "palette-6": "#f4c44f",
+    "palette-7": "#de9b18",
+    "palette-8": "#f7d070"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Aura Audio Showroom (`dp-sys-aura-audio-showroom`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (aura-audio-showroom). Verify third-party font licensing before production.
+- Fonts: Cabinet Grotesk, Satoshi
+```json
+{
+  "colors": {
+    "palette-1": "#FAF7F5",
+    "palette-2": "#1C1917",
+    "palette-3": "#A67B5B",
+    "palette-4": "#E2E8F0",
+    "palette-5": "#F5F5F4"
+  },
+  "typography": {
+    "font-primary": "Cabinet Grotesk",
+    "font-secondary": "Satoshi"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Aurora Glass Sign In To The Canvas (`dp-sys-aurora-glass-sign-in-to-the-canvas`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (aurora-glass-sign-in-to-the-canvas). Verify third-party font licensing before production.
+- Fonts: Space Grotesk, Inter
+```json
+{
+  "colors": {
+    "palette-1": "#0b0f14",
+    "palette-2": "#2dd4bf",
+    "palette-3": "#e879f9",
+    "palette-4": "#ccfbf1",
+    "palette-5": "#5eead4",
+    "palette-6": "#0f766e",
+    "palette-7": "#fbe9ff",
+    "palette-8": "#f0abfc"
+  },
+  "typography": {
+    "font-primary": "Space Grotesk",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Babybites Sophisticated Palette (`dp-sys-babybites-sophisticated-palette`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (babybites-sophisticated-palette). Verify third-party font licensing before production.
+- Fonts: Sophisticated Playful, Nunito
+```json
+{
+  "colors": {
+    "palette-1": "#171e19",
+    "palette-2": "#ca0013",
+    "palette-3": "#b7c6c2",
+    "palette-4": "#eeebe3",
+    "palette-5": "#ffffff"
+  },
+  "typography": {
+    "font-primary": "Sophisticated Playful",
+    "font-secondary": "Nunito"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Bold Editorial Design Style (`dp-sys-bold-editorial-design-style`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (bold-editorial-design-style). Verify third-party font licensing before production.
+- Fonts: Anton, Plus Jakarta Sans, View
+```json
+{
+  "colors": {
+    "palette-1": "#171e19",
+    "palette-2": "#b7c6c2",
+    "palette-3": "#d5f4f9",
+    "palette-4": "#9f8d8b",
+    "palette-5": "#ffffff",
+    "palette-6": "#d7c5b2",
+    "palette-7": "#bbe2f5",
+    "palette-8": "#302b2f"
+  },
+  "typography": {
+    "font-primary": "Anton",
+    "font-secondary": "Plus Jakarta Sans"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Bold Editorial Studio Style (`dp-sys-bold-editorial-studio-style`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (bold-editorial-studio-style). Verify third-party font licensing before production.
+- Fonts: Inter
+```json
+{
+  "colors": {
+    "palette-1": "#000000",
+    "palette-2": "#FFFFFF",
+    "palette-3": "#525252",
+    "palette-4": "#737373",
+    "palette-5": "#0A0A0A"
+  },
+  "typography": {
+    "font-primary": "Inter",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Bold Editorial Style (`dp-sys-bold-editorial-style`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (bold-editorial-style). Verify third-party font licensing before production.
+- Fonts: Anton, Satoshi
+```json
+{
+  "colors": {
+    "palette-1": "#ffe17c",
+    "palette-2": "#171e19",
+    "palette-3": "#272727",
+    "palette-4": "#b7c6c2",
+    "palette-5": "#ffffff",
+    "palette-6": "#b7c6c220"
+  },
+  "typography": {
+    "font-primary": "Anton",
+    "font-secondary": "Satoshi"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Brutalist E Commerce Page (`dp-sys-brutalist-e-commerce-page`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (brutalist-e-commerce-page). Verify third-party font licensing before production.
+- Fonts: Clash Display, Satoshi
+```json
+{
+  "colors": {
+    "palette-1": "#E4E2DD",
+    "palette-2": "#1E1E1E",
+    "palette-3": "#DB4A2B",
+    "palette-4": "#F8A348",
+    "palette-5": "#FF89A9"
+  },
+  "typography": {
+    "font-primary": "Clash Display",
+    "font-secondary": "Satoshi"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Brutalist Style Ecommerce Page (`dp-sys-brutalist-style-ecommerce-page`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (brutalist-style-ecommerce-page). Verify third-party font licensing before production.
+- Fonts: Raw, Clash Grotesk, General Sans, Modern Brutalist, Raw Campaign
+```json
+{
+  "colors": {
+    "palette-1": "#E3E2DE",
+    "palette-2": "#1B0E0D",
+    "palette-3": "#C72A09",
+    "palette-4": "#31EF07"
+  },
+  "typography": {
+    "font-primary": "Raw",
+    "font-secondary": "Clash Grotesk"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Calendar Ui Warm Editorial Week Planner (`dp-sys-calendar-ui-warm-editorial-week-planner`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (calendar-ui-warm-editorial-week-planner). Verify third-party font licensing before production.
+- Fonts: New event, My calendars, Up next
+```json
+{
+  "colors": {
+    "palette-1": "#faf7f2",
+    "palette-2": "#1a1714",
+    "palette-3": "#8b8178",
+    "palette-4": "#c4623d",
+    "palette-5": "#7a8a6f",
+    "palette-6": "#6f8299",
+    "palette-7": "#cf9749"
+  },
+  "typography": {
+    "font-primary": "New event",
+    "font-secondary": "My calendars"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Card Grid Browse (`dp-sys-card-grid-browse`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (card-grid-browse). Verify third-party font licensing before production.
+- Fonts: General Sans, Minimalist Editorial
+```json
+{
+  "colors": {
+    "palette-1": "#FFFFFF",
+    "palette-2": "#F1F5F9",
+    "palette-3": "#64748B",
+    "palette-4": "#0F172A",
+    "palette-5": "#F8FAFC",
+    "palette-6": "#000000"
+  },
+  "typography": {
+    "font-primary": "General Sans",
+    "font-secondary": "Minimalist Editorial"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Card Swap (`dp-sys-card-swap`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (card-swap). Verify third-party font licensing before production.
+- Fonts: Perspective Design, Fluid Motion, Minimalist Aesthetic, Atmospheric Loops, Card
+```json
+{
+  "colors": {
+    "bg-canvas": "#090a0d",
+    "text-primary": "#f4f1eb"
+  },
+  "typography": {
+    "font-primary": "Perspective Design",
+    "font-secondary": "Fluid Motion"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Champagne Noir Paywall 65A2Fd (`dp-sys-champagne-noir-paywall-65a2fd`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (champagne-noir-paywall-65a2fd). Verify third-party font licensing before production.
+- Fonts: Champagne Noir, Start free trial
+```json
+{
+  "colors": {
+    "palette-1": "#080706",
+    "palette-2": "#0c0b0a",
+    "palette-3": "#161412",
+    "palette-4": "#211d18",
+    "palette-5": "#f6e6bd",
+    "palette-6": "#d9b25f",
+    "palette-7": "#b98f3e",
+    "palette-8": "#f4ecdd"
+  },
+  "typography": {
+    "font-primary": "Champagne Noir",
+    "font-secondary": "Start free trial"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Chrome Extension Landing Page (`dp-sys-chrome-extension-landing-page`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (chrome-extension-landing-page). Verify third-party font licensing before production.
+- Fonts: DevTools, Inter, JetBrains Mono
+```json
+{
+  "colors": {
+    "palette-1": "#f3f4f6",
+    "palette-2": "#ffffff",
+    "palette-3": "#e5e7eb",
+    "palette-4": "#06B6D4",
+    "palette-5": "#d1d5db"
+  },
+  "typography": {
+    "font-primary": "DevTools",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Cinematic Editorial Newsletter Email (`dp-sys-cinematic-editorial-newsletter-email`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (cinematic-editorial-newsletter-email). Verify third-party font licensing before production.
+- Fonts: Read more, Shop, Originals, What, Boutique
+```json
+{
+  "colors": {
+    "palette-1": "#0a0a0a",
+    "palette-2": "#f7f0e4",
+    "palette-3": "#f3ead9",
+    "palette-4": "#ece0cd",
+    "palette-5": "#2a211a"
+  },
+  "typography": {
+    "font-primary": "Read more",
+    "font-secondary": "Shop"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Cinematic Grayscale Newsletter Email (`dp-sys-cinematic-grayscale-newsletter-email`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (cinematic-grayscale-newsletter-email). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#e6e6e4",
+    "palette-2": "#0b0b0b"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Cinematic Noir Style (`dp-sys-cinematic-noir-style`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (cinematic-noir-style). Verify third-party font licensing before production.
+- Fonts: ZTNature, Cinematic Noir
+```json
+{
+  "colors": {
+    "palette-1": "#ef4444",
+    "palette-2": "#000000",
+    "palette-3": "#09090b",
+    "palette-4": "#18181b",
+    "palette-5": "#FFFFFF",
+    "palette-6": "#fafafa",
+    "palette-7": "#e5e5e5",
+    "palette-8": "#888"
+  },
+  "typography": {
+    "font-primary": "ZTNature",
+    "font-secondary": "Cinematic Noir"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Cinematic Style (`dp-sys-cinematic-style`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (cinematic-style). Verify third-party font licensing before production.
+- Fonts: Aspekta, Cinematic
+```json
+{
+  "colors": {
+    "palette-1": "#050505",
+    "palette-2": "#06B6D4",
+    "palette-3": "#EC4899",
+    "palette-4": "#7C3AED",
+    "palette-5": "#111111",
+    "palette-6": "#FFFFFF",
+    "palette-7": "#999999"
+  },
+  "typography": {
+    "font-primary": "Aspekta",
+    "font-secondary": "Cinematic"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Claymorphism Mobile App Pastel Habit Tracker Home (`dp-sys-claymorphism-mobile-app-pastel-habit-tracker-home`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (claymorphism-mobile-app-pastel-habit-tracker-home). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#eef0f5",
+    "palette-2": "#f6f7fb",
+    "palette-3": "#bfe3c6",
+    "palette-4": "#3f6b48",
+    "palette-5": "#ffd9c2",
+    "palette-6": "#a4593a",
+    "palette-7": "#ffe9b0",
+    "palette-8": "#8a6d1f"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Coral Gradient Product Launch Email (`dp-sys-coral-gradient-product-launch-email`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (coral-gradient-product-launch-email). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#e9eaee",
+    "palette-2": "#ffffff",
+    "palette-3": "#161616",
+    "palette-4": "#f4f5f7",
+    "palette-5": "#ff5a2c",
+    "palette-6": "#ff3b6b",
+    "palette-7": "#ff88a6",
+    "palette-8": "#2f5bff"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Counter (`dp-sys-counter`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (counter). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#1A1A1B",
+    "palette-2": "#F9F9F9"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Coverflow Carousels That Turn Heads Dark Coverflow Aurora (`dp-sys-coverflow-carousels-that-turn-heads-dark-coverflow-aurora`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (coverflow-carousels-that-turn-heads-dark-coverflow-aurora). Verify third-party font licensing before production.
+- Fonts: Start free, Inter, Space Grotesk
+```json
+{
+  "colors": {
+    "palette-1": "#0b0f14",
+    "palette-2": "#2dd4bf",
+    "palette-3": "#e879f9",
+    "palette-4": "#0e141b",
+    "palette-5": "#7defe0",
+    "palette-6": "#000"
+  },
+  "typography": {
+    "font-primary": "Start free",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Cream And Sky Playful Saas Pricing (`dp-sys-cream-and-sky-playful-saas-pricing`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (cream-and-sky-playful-saas-pricing). Verify third-party font licensing before production.
+- Fonts: Fraunces, Plus Jakarta Sans
+```json
+{
+  "colors": {
+    "palette-1": "#fdfbf4",
+    "palette-2": "#f0f8ff",
+    "palette-3": "#e0f1ff",
+    "palette-4": "#bfe2ff",
+    "palette-5": "#8fcaff",
+    "palette-6": "#5aadff",
+    "palette-7": "#2e8fff",
+    "palette-8": "#1a72ed"
+  },
+  "typography": {
+    "font-primary": "Fraunces",
+    "font-secondary": "Plus Jakarta Sans"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Cream Paper And Coral Mega Footer (`dp-sys-cream-paper-and-coral-mega-footer`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (cream-paper-and-coral-mega-footer). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#FBF4EC",
+    "palette-2": "#F4E9DB",
+    "palette-3": "#E7D9C7",
+    "palette-4": "#241A12",
+    "palette-5": "#62513F",
+    "palette-6": "#5C4D3C",
+    "palette-7": "#F0552B",
+    "palette-8": "#D6431D"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Create Your Account Promptly Split Image Emerald Sign Up (`dp-sys-create-your-account-promptly-split-image-emerald-sign-up`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (create-your-account-promptly-split-image-emerald-sign-up). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#f8fafc",
+    "palette-2": "#f1f5f9",
+    "palette-3": "#e2e8f0",
+    "palette-4": "#cbd5e1",
+    "palette-5": "#94a3b8",
+    "palette-6": "#64748b",
+    "palette-7": "#475569",
+    "palette-8": "#334155"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Deep Red Style 5B01Cb (`dp-sys-deep-red-style-5b01cb`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (deep-red-style-5b01cb). Verify third-party font licensing before production.
+- Fonts: Inter, Playfair Display, Atmosphere, Hand Reaching, Hand Receiving
+```json
+{
+  "colors": {
+    "palette-1": "#050505",
+    "palette-2": "#FF4500",
+    "palette-3": "#111111",
+    "palette-4": "#ffe0e0",
+    "palette-5": "#111",
+    "palette-6": "#333"
+  },
+  "typography": {
+    "font-primary": "Inter",
+    "font-secondary": "Playfair Display"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Design At The Speed Of Thought Editorial Split Sign Up (`dp-sys-design-at-the-speed-of-thought-editorial-split-sign-up`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (design-at-the-speed-of-thought-editorial-split-sign-up). Verify third-party font licensing before production.
+- Fonts: Fraunces, Georgia, Inter, Create account
+```json
+{
+  "colors": {
+    "palette-1": "#faf6ef",
+    "palette-2": "#7b2d3b",
+    "palette-3": "#1c1815",
+    "palette-4": "#a9485a",
+    "palette-5": "#5e202b",
+    "palette-6": "#f3ecdf",
+    "palette-7": "#2a241f",
+    "palette-8": "#ffffff"
+  },
+  "typography": {
+    "font-primary": "Fraunces",
+    "font-secondary": "Georgia"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Disruptor Beta Launch (`dp-sys-disruptor-beta-launch`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (disruptor-beta-launch). Verify third-party font licensing before production.
+- Fonts: Ranchers, Space Mono, Plus Jakarta Sans, Volt
+```json
+{
+  "colors": {
+    "palette-1": "#000000",
+    "palette-2": "#121212",
+    "palette-3": "#FFFFFF",
+    "palette-4": "#CCFF00"
+  },
+  "typography": {
+    "font-primary": "Ranchers",
+    "font-secondary": "Space Mono"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Editorial Cream Ink Two Path Saas Pricing 3Dee65 (`dp-sys-editorial-cream-ink-two-path-saas-pricing-3dee65`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (editorial-cream-ink-two-path-saas-pricing-3dee65). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#f6f4ef",
+    "palette-2": "#ffffff",
+    "palette-3": "#e7e3da",
+    "palette-4": "#101418",
+    "palette-5": "#1b2127",
+    "palette-6": "#2a323b",
+    "palette-7": "#5a6671",
+    "palette-8": "#7c8893"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Editorial Crimson Dev Tool Pricing (`dp-sys-editorial-crimson-dev-tool-pricing`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (editorial-crimson-dev-tool-pricing). Verify third-party font licensing before production.
+- Fonts: Fraunces, Inter
+```json
+{
+  "colors": {
+    "palette-1": "#ffffff",
+    "palette-2": "#f7f7f8",
+    "palette-3": "#0e0f12",
+    "palette-4": "#5a5d66",
+    "palette-5": "#71747e",
+    "palette-6": "#90939c",
+    "palette-7": "#fff1f2",
+    "palette-8": "#ffe1e3"
+  },
+  "typography": {
+    "font-primary": "Fraunces",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Editorial Feature Announcement (`dp-sys-editorial-feature-announcement`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (editorial-feature-announcement). Verify third-party font licensing before production.
+- Fonts: Paper and Ink, Inter, Fraunces, JetBrains Mono
+```json
+{
+  "colors": {
+    "palette-1": "#F7F5F0",
+    "palette-2": "#111111",
+    "palette-3": "#444444"
+  },
+  "typography": {
+    "font-primary": "Paper and Ink",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Editorial Image Lightbox (`dp-sys-editorial-image-lightbox`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (editorial-image-lightbox). Verify third-party font licensing before production.
+- Fonts: Featured, Aperture Series
+```json
+{
+  "colors": {
+    "palette-1": "#faf6ef",
+    "palette-2": "#1c1815",
+    "palette-3": "#0c0a09",
+    "palette-4": "#7b2d3b",
+    "palette-5": "#5e2029"
+  },
+  "typography": {
+    "font-primary": "Featured",
+    "font-secondary": "Aperture Series"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Editorial Music Player Now Playing (`dp-sys-editorial-music-player-now-playing`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (editorial-music-player-now-playing). Verify third-party font licensing before production.
+- Fonts: Now Playing, Up Next
+```json
+{
+  "colors": {
+    "palette-1": "#fbf6ec",
+    "palette-2": "#efe6d3",
+    "palette-3": "#16261f",
+    "palette-4": "#1f3a2e",
+    "palette-5": "#ff6a4d",
+    "palette-6": "#ff8a6e",
+    "palette-7": "#f2b441"
+  },
+  "typography": {
+    "font-primary": "Now Playing",
+    "font-secondary": "Up Next"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Editorial Saas Onboarding (`dp-sys-editorial-saas-onboarding`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (editorial-saas-onboarding). Verify third-party font licensing before production.
+- Fonts: Editorial Minimalist, Crimson Pro, Inter, Satoshi
+```json
+{
+  "colors": {
+    "palette-1": "#F5F2EF",
+    "palette-2": "#FAF9F6",
+    "palette-3": "#E6E2DE",
+    "palette-4": "#292524",
+    "palette-5": "#78716C",
+    "palette-6": "#A85338",
+    "palette-7": "#FDF3F0"
+  },
+  "typography": {
+    "font-primary": "Editorial Minimalist",
+    "font-secondary": "Crimson Pro"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Editorial Serif Receipt Email (`dp-sys-editorial-serif-receipt-email`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (editorial-serif-receipt-email). Verify third-party font licensing before production.
+- Fonts: Thank you for your order
+```json
+{
+  "colors": {
+    "palette-1": "#faf9f6",
+    "palette-2": "#eceae4",
+    "palette-3": "#1b1b1a",
+    "palette-4": "#182338",
+    "palette-5": "#9a968e",
+    "palette-6": "#e6e3dc"
+  },
+  "typography": {
+    "font-primary": "Thank you for your order",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Editorial Violet Saas Pricing Matrix (`dp-sys-editorial-violet-saas-pricing-matrix`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (editorial-violet-saas-pricing-matrix). Verify third-party font licensing before production.
+- Fonts: Space Grotesk, Inter, JetBrains Mono
+```json
+{
+  "colors": {
+    "palette-1": "#fbfbfa",
+    "palette-2": "#eceae5",
+    "palette-3": "#5b4af0",
+    "palette-4": "#efedfd",
+    "palette-5": "#c9f24a",
+    "palette-6": "#0f1115",
+    "palette-7": "#2b3038",
+    "palette-8": "#4a525f"
+  },
+  "typography": {
+    "font-primary": "Space Grotesk",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Electric Blue Studio Pricing 188A8F (`dp-sys-electric-blue-studio-pricing-188a8f`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (electric-blue-studio-pricing-188a8f). Verify third-party font licensing before production.
+- Fonts: Space Grotesk, JetBrains Mono
+```json
+{
+  "colors": {
+    "palette-1": "#08090c",
+    "palette-2": "#0e1016",
+    "palette-3": "#13161f",
+    "palette-4": "#21242f",
+    "palette-5": "#2563ff",
+    "palette-6": "#4d7bff",
+    "palette-7": "#163fb0",
+    "palette-8": "#bcd1ff"
+  },
+  "typography": {
+    "font-primary": "Space Grotesk",
+    "font-secondary": "JetBrains Mono"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Electric Dark Usage Based Pricing Calculator 20E556 (`dp-sys-electric-dark-usage-based-pricing-calculator-20e556`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (electric-dark-usage-based-pricing-calculator-20e556). Verify third-party font licensing before production.
+- Fonts: Space Grotesk, Inter, JetBrains Mono
+```json
+{
+  "colors": {
+    "palette-1": "#0B0C12",
+    "palette-2": "#11131C",
+    "palette-3": "#161927",
+    "palette-4": "#232739",
+    "palette-5": "#8A90A6",
+    "palette-6": "#B6BBD0",
+    "palette-7": "#FFFFFF",
+    "palette-8": "#C6F24E"
+  },
+  "typography": {
+    "font-primary": "Space Grotesk",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Electric Lime Single Plan Saas Pricing (`dp-sys-electric-lime-single-plan-saas-pricing`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (electric-lime-single-plan-saas-pricing). Verify third-party font licensing before production.
+- Fonts: Space Grotesk, Instrument Sans, JetBrains Mono
+```json
+{
+  "colors": {
+    "palette-1": "#0a0a0b",
+    "palette-2": "#f4f3ef",
+    "palette-3": "#c8f04a",
+    "palette-4": "#bfe0ff",
+    "palette-5": "#ffffff"
+  },
+  "typography": {
+    "font-primary": "Space Grotesk",
+    "font-secondary": "Instrument Sans"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Emerald 4 Tier Saas Pricing Table (`dp-sys-emerald-4-tier-saas-pricing-table`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (emerald-4-tier-saas-pricing-table). Verify third-party font licensing before production.
+- Fonts: Sora, Inter, Most popular
+```json
+{
+  "colors": {
+    "palette-1": "#fbfdfb",
+    "palette-2": "#059669",
+    "palette-3": "#0c1410",
+    "palette-4": "#7d8d85",
+    "palette-5": "#e7efe9",
+    "palette-6": "#ecfdf5",
+    "palette-7": "#d1fae5",
+    "palette-8": "#a7f3d0"
+  },
+  "typography": {
+    "font-primary": "Sora",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Exploded View Assembly (`dp-sys-exploded-view-assembly`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (exploded-view-assembly). Verify third-party font licensing before production.
+- Fonts: Exploded View
+```json
+{
+  "colors": {
+    "bg-canvas": "#090a0d",
+    "text-primary": "#f4f1eb"
+  },
+  "typography": {
+    "font-primary": "Exploded View",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Fintech Wallet Mobile Home Screen (`dp-sys-fintech-wallet-mobile-home-screen`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (fintech-wallet-mobile-home-screen). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#14b896",
+    "palette-2": "#07795f",
+    "palette-3": "#eef0ef",
+    "palette-4": "#e9ebea",
+    "palette-5": "#0aa886",
+    "palette-6": "#1d2722",
+    "palette-7": "#5b6b64",
+    "palette-8": "#ffd166"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Folded Paper Club Invite Email (`dp-sys-folded-paper-club-invite-email`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (folded-paper-club-invite-email). Verify third-party font licensing before production.
+- Fonts: The Night, Entry
+```json
+{
+  "colors": {
+    "palette-1": "#0a0a0a",
+    "palette-2": "#050505",
+    "palette-3": "#e5342b",
+    "palette-4": "#141210"
+  },
+  "typography": {
+    "font-primary": "The Night",
+    "font-secondary": "Entry"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Force Field Background (`dp-sys-force-field-background`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (force-field-background). Verify third-party font licensing before production.
+- Fonts: Inter, Randomize Parameters, Failed to load image
+```json
+{
+  "colors": {
+    "bg-canvas": "#090a0d",
+    "text-primary": "#f4f1eb"
+  },
+  "typography": {
+    "font-primary": "Inter",
+    "font-secondary": "Randomize Parameters"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Forge Launch Waitlist Dark Warm Ember (`dp-sys-forge-launch-waitlist-dark-warm-ember`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (forge-launch-waitlist-dark-warm-ember). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#0a0a0f",
+    "palette-2": "#f4f3ef",
+    "palette-3": "#ff5a4d",
+    "palette-4": "#ff8c3c",
+    "palette-5": "#ffaa5a",
+    "palette-6": "#ffffff",
+    "palette-7": "#b9b8b3"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Formcraft Workspace Settings Cobalt Two Column (`dp-sys-formcraft-workspace-settings-cobalt-two-column`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (formcraft-workspace-settings-cobalt-two-column). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#f8fafc",
+    "palette-2": "#2563eb",
+    "palette-3": "#ffffff",
+    "palette-4": "#0f172a",
+    "palette-5": "#64748b",
+    "palette-6": "#94a3b8",
+    "palette-7": "#334155",
+    "palette-8": "#1e293b"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Forms That Feel Effortless To Fill Fieldcraft (`dp-sys-forms-that-feel-effortless-to-fill-fieldcraft`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (forms-that-feel-effortless-to-fill-fieldcraft). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#10b981",
+    "palette-2": "#ffffff",
+    "palette-3": "#0f172a",
+    "palette-4": "#64748b",
+    "palette-5": "#94a3b8",
+    "palette-6": "#059669",
+    "palette-7": "#047857",
+    "palette-8": "#065f46"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Foundry Your Saas Site Designed Before You Write A Line (`dp-sys-foundry-your-saas-site-designed-before-you-write-a-line`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (foundry-your-saas-site-designed-before-you-write-a-line). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#faf6ef",
+    "palette-2": "#1a1714",
+    "palette-3": "#f1e9da",
+    "palette-4": "#e6dccb",
+    "palette-5": "#6e655a",
+    "palette-6": "#d4642a",
+    "palette-7": "#b8501c",
+    "palette-8": "#6b7244"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Gen Z Social App (`dp-sys-gen-z-social-app`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (gen-z-social-app). Verify third-party font licensing before production.
+- Fonts: Space Grotesk, DM Sans
+```json
+{
+  "colors": {
+    "palette-1": "#ccff00",
+    "palette-2": "#7000ff",
+    "palette-3": "#ff0099",
+    "palette-4": "#0a0a0a",
+    "palette-5": "#000000"
+  },
+  "typography": {
+    "font-primary": "Space Grotesk",
+    "font-secondary": "DM Sans"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Gesture First Navigation System (`dp-sys-gesture-first-navigation-system`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (gesture-first-navigation-system). Verify third-party font licensing before production.
+- Fonts: Manrope
+```json
+{
+  "colors": {
+    "palette-1": "#f3f4f6"
+  },
+  "typography": {
+    "font-primary": "Manrope",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Ghost Cursor (`dp-sys-ghost-cursor`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (ghost-cursor). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#B19EEF",
+    "palette-2": "#111",
+    "palette-3": "#fff"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Glassmorphism Dashboard Frosted Sunrise Analytics Ui (`dp-sys-glassmorphism-dashboard-frosted-sunrise-analytics-ui`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (glassmorphism-dashboard-frosted-sunrise-analytics-ui). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#ffd9a8",
+    "palette-2": "#ff9d7a",
+    "palette-3": "#ff8fa0",
+    "palette-4": "#1c1512",
+    "palette-5": "#5c5049",
+    "palette-6": "#8a7768",
+    "palette-7": "#f2521b",
+    "palette-8": "#d8410f"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Glassmorphism Style (`dp-sys-glassmorphism-style`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (glassmorphism-style). Verify third-party font licensing before production.
+- Fonts: Space Grotesk, JetBrains Mono
+```json
+{
+  "colors": {
+    "palette-1": "#0a0a0a",
+    "palette-2": "#ccff00",
+    "palette-3": "#000000",
+    "palette-4": "#0c0c0c",
+    "palette-5": "#10b981",
+    "palette-6": "#ebebeb"
+  },
+  "typography": {
+    "font-primary": "Space Grotesk",
+    "font-secondary": "JetBrains Mono"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Glow Cursor Button (`dp-sys-glow-cursor-button`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (glow-cursor-button). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "bg-canvas": "#090a0d",
+    "text-primary": "#f4f1eb"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Gooey Gradient Background (`dp-sys-gooey-gradient-background`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (gooey-gradient-background). Verify third-party font licensing before production.
+- Fonts: Gooey, Dongle, SourceGraphic
+```json
+{
+  "colors": {
+    "bg-canvas": "#090a0d",
+    "text-primary": "#f4f1eb"
+  },
+  "typography": {
+    "font-primary": "Gooey",
+    "font-secondary": "Dongle"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Graphic Comparison Report (`dp-sys-graphic-comparison-report`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (graphic-comparison-report). Verify third-party font licensing before production.
+- Fonts: Space Grotesk, Inter, Cobalt, Paper, Ink
+```json
+{
+  "colors": {
+    "palette-1": "#F5F5F2",
+    "palette-2": "#1A1A1A",
+    "palette-3": "#0047FF",
+    "palette-4": "#E6ECFF"
+  },
+  "typography": {
+    "font-primary": "Space Grotesk",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Gridwright Design The Web Type The Prompt Swiss Grid Signal Red (`dp-sys-gridwright-design-the-web-type-the-prompt-swiss-grid-signal-red`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (gridwright-design-the-web-type-the-prompt-swiss-grid-signal-red). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#0a0a0a",
+    "palette-2": "#ffffff",
+    "palette-3": "#ff3b30",
+    "palette-4": "#fafafa",
+    "palette-5": "#111"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### High Contrast Landing Page (`dp-sys-high-contrast-landing-page`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (high-contrast-landing-page). Verify third-party font licensing before production.
+- Fonts: Clash Display, Satoshi
+```json
+{
+  "colors": {
+    "palette-1": "#f2f2f2",
+    "palette-2": "#111111",
+    "palette-3": "#bfbfbf",
+    "palette-4": "#d9d9d9",
+    "palette-5": "#b6b5b5",
+    "palette-6": "#838282"
+  },
+  "typography": {
+    "font-primary": "Clash Display",
+    "font-secondary": "Satoshi"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### High Energy Onboarding (`dp-sys-high-energy-onboarding`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (high-energy-onboarding). Verify third-party font licensing before production.
+- Fonts: Clash Display, Satoshi, Hard Shadows
+```json
+{
+  "colors": {
+    "palette-1": "#2D1B4E",
+    "palette-2": "#FF7D2E",
+    "palette-3": "#00D4FF",
+    "palette-4": "#FFD166",
+    "palette-5": "#F9F7F4"
+  },
+  "typography": {
+    "font-primary": "Clash Display",
+    "font-secondary": "Satoshi"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Horizontal Gallery (`dp-sys-horizontal-gallery`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (horizontal-gallery). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "bg-canvas": "#090a0d",
+    "text-primary": "#f4f1eb"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Hover Reveal Effect (`dp-sys-hover-reveal-effect`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (hover-reveal-effect). Verify third-party font licensing before production.
+- Fonts: Portfolio
+```json
+{
+  "colors": {
+    "bg-canvas": "#090a0d",
+    "text-primary": "#f4f1eb"
+  },
+  "typography": {
+    "font-primary": "Portfolio",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Hyper Saturated Fluid (`dp-sys-hyper-saturated-fluid`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (hyper-saturated-fluid). Verify third-party font licensing before production.
+- Fonts: Hero, Inter, General Sans, Liquid, Glassmorphic
+```json
+{
+  "colors": {
+    "palette-1": "#FDE047",
+    "palette-2": "#0A0A0A",
+    "palette-3": "#171717",
+    "palette-4": "#FFFFFF",
+    "palette-5": "#262626"
+  },
+  "typography": {
+    "font-primary": "Hero",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Hyper Speed Loading State (`dp-sys-hyper-speed-loading-state`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (hyper-speed-loading-state). Verify third-party font licensing before production.
+- Fonts: Outfit, Space Grotesk
+```json
+{
+  "colors": {
+    "palette-1": "#000",
+    "palette-2": "#FDFDFD"
+  },
+  "typography": {
+    "font-primary": "Outfit",
+    "font-secondary": "Space Grotesk"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Hyperspeed Background (`dp-sys-hyperspeed-background`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (hyperspeed-background). Verify third-party font licensing before production.
+- Fonts: Turbulent, Deep, LongRaceDistortion
+```json
+{
+  "colors": {
+    "palette-1": "#1A1A1B",
+    "palette-2": "#F9F9F9"
+  },
+  "typography": {
+    "font-primary": "Turbulent",
+    "font-secondary": "Deep"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Ink And Acid Mono Sitemap Footer (`dp-sys-ink-and-acid-mono-sitemap-footer`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (ink-and-acid-mono-sitemap-footer). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#0a0c0b",
+    "palette-2": "#101413",
+    "palette-3": "#161b19",
+    "palette-4": "#1c2321",
+    "palette-5": "#283230",
+    "palette-6": "#5ff2a6",
+    "palette-7": "#27e08a",
+    "palette-8": "#16c476"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Interactive Card Stack (`dp-sys-interactive-card-stack`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (interactive-card-stack). Verify third-party font licensing before production.
+- Fonts: Reset Animation
+```json
+{
+  "colors": {
+    "palette-1": "#F9F9F9",
+    "palette-2": "#1A1A1B"
+  },
+  "typography": {
+    "font-primary": "Reset Animation",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Interactive Folder (`dp-sys-interactive-folder`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (interactive-folder). Verify third-party font licensing before production.
+- Fonts: DOCUMENTS, RESOURCES, ARTSETS, TUNES, MAILS
+```json
+{
+  "colors": {
+    "palette-1": "#5227FF",
+    "palette-2": "#F9F9F9",
+    "palette-3": "#FF3366",
+    "palette-4": "#00D1FF",
+    "palette-5": "#1A1A1B",
+    "palette-6": "#ffffff"
+  },
+  "typography": {
+    "font-primary": "DOCUMENTS",
+    "font-secondary": "RESOURCES"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Kinetic Orange Style (`dp-sys-kinetic-orange-style`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (kinetic-orange-style). Verify third-party font licensing before production.
+- Fonts: Archivo Black, Space Mono, Inter, Kinetic Orange
+```json
+{
+  "colors": {
+    "palette-1": "#FF4D00",
+    "palette-2": "#000000",
+    "palette-3": "#FFFFFF"
+  },
+  "typography": {
+    "font-primary": "Archivo Black",
+    "font-secondary": "Space Mono"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Laboratory Skincare (`dp-sys-laboratory-skincare`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (laboratory-skincare). Verify third-party font licensing before production.
+- Fonts: Gambetta, Satoshi, Academic Research, Protocol
+```json
+{
+  "colors": {
+    "palette-1": "#F5F3F0",
+    "palette-2": "#2A2824",
+    "palette-3": "#8B7D6D",
+    "palette-4": "#6B665E",
+    "palette-5": "#6B7D6B",
+    "palette-6": "#D4CCC4"
+  },
+  "typography": {
+    "font-primary": "Gambetta",
+    "font-secondary": "Satoshi"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Landing Page Local Small Business (`dp-sys-landing-page-local-small-business`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (landing-page-local-small-business). Verify third-party font licensing before production.
+- Fonts: Get directions
+```json
+{
+  "colors": {
+    "bg-canvas": "#090a0d",
+    "text-primary": "#f4f1eb"
+  },
+  "typography": {
+    "font-primary": "Get directions",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Landing Page Real Estate (`dp-sys-landing-page-real-estate`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (landing-page-real-estate). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "bg-canvas": "#090a0d",
+    "text-primary": "#f4f1eb"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Ledgerline Deep Teal Mint Fintech Startup Dashboard Hero (`dp-sys-ledgerline-deep-teal-mint-fintech-startup-dashboard-hero`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (ledgerline-deep-teal-mint-fintech-startup-dashboard-hero). Verify third-party font licensing before production.
+- Fonts: Live
+```json
+{
+  "colors": {
+    "palette-1": "#0f3d3e",
+    "palette-2": "#0a2a2b",
+    "palette-3": "#134847",
+    "palette-4": "#1b5a58",
+    "palette-5": "#4fd1c5",
+    "palette-6": "#eef5f0"
+  },
+  "typography": {
+    "font-primary": "Live",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Light Beam Button (`dp-sys-light-beam-button`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (light-beam-button). Verify third-party font licensing before production.
+- Fonts: Action, Clicked
+```json
+{
+  "colors": {
+    "palette-1": "#8b5cf6",
+    "palette-2": "#06b6d4",
+    "palette-3": "#030303",
+    "palette-4": "#000000",
+    "palette-5": "#1a1a1a"
+  },
+  "typography": {
+    "font-primary": "Action",
+    "font-secondary": "Clicked"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Light Rays Background (`dp-sys-light-rays-background`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (light-rays-background). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#ffffff",
+    "palette-2": "#00ffff",
+    "palette-3": "#1A1A1B"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Lightning Background (`dp-sys-lightning-background`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (lightning-background). Verify third-party font licensing before production.
+- Fonts: Reply Action, WebGL not supported
+```json
+{
+  "colors": {
+    "palette-1": "#1A1A1B",
+    "palette-2": "#F9F9F9"
+  },
+  "typography": {
+    "font-primary": "Reply Action",
+    "font-secondary": "WebGL not supported"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Loam Warm Earthy Organic Agency Website (`dp-sys-loam-warm-earthy-organic-agency-website`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (loam-warm-earthy-organic-agency-website). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#efe7d8",
+    "palette-2": "#c4633f",
+    "palette-3": "#6b7048",
+    "palette-4": "#cf9a6f",
+    "palette-5": "#2b251d",
+    "palette-6": "#e6dac5",
+    "palette-7": "#f6f0e4",
+    "palette-8": "#a64f30"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Loop Say Hello We Dont Bite Friendly Illustrated Sky (`dp-sys-loop-say-hello-we-dont-bite-friendly-illustrated-sky`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (loop-say-hello-we-dont-bite-friendly-illustrated-sky). Verify third-party font licensing before production.
+- Fonts: Let, Loop, Contact, Log in, Fast replies
+```json
+{
+  "colors": {
+    "palette-1": "#f0f9ff",
+    "palette-2": "#bae6fd",
+    "palette-3": "#fecdd3",
+    "palette-4": "#38bdf8",
+    "palette-5": "#0ea5e9",
+    "palette-6": "#0c4a6e",
+    "palette-7": "#fb7185",
+    "palette-8": "#f43f5e"
+  },
+  "typography": {
+    "font-primary": "Let",
+    "font-secondary": "Loop"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Lumina Saas Landing Page (`dp-sys-lumina-saas-landing-page`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (lumina-saas-landing-page). Verify third-party font licensing before production.
+- Fonts: Cabinet Grotesk, Satoshi, Hard Shadows
+```json
+{
+  "colors": {
+    "palette-1": "#ffe17c",
+    "palette-2": "#171e19",
+    "palette-3": "#b7c6c2",
+    "palette-4": "#ffffff",
+    "palette-5": "#000000"
+  },
+  "typography": {
+    "font-primary": "Cabinet Grotesk",
+    "font-secondary": "Satoshi"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Luxury Focused Design System (`dp-sys-luxury-focused-design-system`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (luxury-focused-design-system). Verify third-party font licensing before production.
+- Fonts: League Spartan
+```json
+{
+  "colors": {
+    "palette-1": "#fdf8f3",
+    "palette-2": "#262626",
+    "palette-3": "#e4a4bd",
+    "palette-4": "#f5f0eb"
+  },
+  "typography": {
+    "font-primary": "League Spartan",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Midnight Editorial Style 5F0A22 (`dp-sys-midnight-editorial-style-5f0a22`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (midnight-editorial-style-5f0a22). Verify third-party font licensing before production.
+- Fonts: Satoshi, Inter, Dashboard, Global, Mobile
+```json
+{
+  "colors": {
+    "palette-1": "#050505",
+    "palette-2": "#FF6B50",
+    "palette-3": "#ebebeb",
+    "palette-4": "#888888",
+    "palette-5": "#1a1a1a",
+    "palette-6": "#333333",
+    "palette-7": "#222222",
+    "palette-8": "#E55A40"
+  },
+  "typography": {
+    "font-primary": "Satoshi",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Midnight Navy Fintech Pricing 656A6D (`dp-sys-midnight-navy-fintech-pricing-656a6d`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (midnight-navy-fintech-pricing-656a6d). Verify third-party font licensing before production.
+- Fonts: Most popular
+```json
+{
+  "colors": {
+    "palette-1": "#06152b",
+    "palette-2": "#0b1f3a",
+    "palette-3": "#0f2747",
+    "palette-4": "#143055",
+    "palette-5": "#1c3f6b",
+    "palette-6": "#27507f",
+    "palette-7": "#5eead4",
+    "palette-8": "#2dd4bf"
+  },
+  "typography": {
+    "font-primary": "Most popular",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Minimalist Beta Capture (`dp-sys-minimalist-beta-capture`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (minimalist-beta-capture). Verify third-party font licensing before production.
+- Fonts: Modern Obsidian, DM Serif Display, Geist Mono, Inter, Editorial Brutalist
+```json
+{
+  "colors": {
+    "palette-1": "#080808",
+    "palette-2": "#FFFFFF",
+    "palette-3": "#E2E8F0",
+    "palette-4": "#F8FAFC",
+    "palette-5": "#94A3B8"
+  },
+  "typography": {
+    "font-primary": "Modern Obsidian",
+    "font-secondary": "DM Serif Display"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Minimalist Wireframe Login (`dp-sys-minimalist-wireframe-login`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (minimalist-wireframe-login). Verify third-party font licensing before production.
+- Fonts: General Sans, Wireframe
+```json
+{
+  "colors": {
+    "palette-1": "#FFFFFF",
+    "palette-2": "#0F172A",
+    "palette-3": "#64748B",
+    "palette-4": "#E2E8F0",
+    "palette-5": "#CBD5E1",
+    "palette-6": "#F1F5F9"
+  },
+  "typography": {
+    "font-primary": "General Sans",
+    "font-secondary": "Wireframe"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Modal Design Success Celebration Pastel Legibility Fixed (`dp-sys-modal-design-success-celebration-pastel-legibility-fixed`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (modal-design-success-celebration-pastel-legibility-fixed). Verify third-party font licensing before production.
+- Fonts: Continue to dashboard
+```json
+{
+  "colors": {
+    "palette-1": "#38bdf8",
+    "palette-2": "#fb7185",
+    "palette-3": "#0369a1",
+    "palette-4": "#be123c",
+    "palette-5": "#075985",
+    "palette-6": "#1f2433",
+    "palette-7": "#5b6172",
+    "palette-8": "#eaf6fd"
+  },
+  "typography": {
+    "font-primary": "Continue to dashboard",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Modal Design Success Celebration Pastel Legibility Fixed 9Fbd65 (`dp-sys-modal-design-success-celebration-pastel-legibility-fixed-9fbd65`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (modal-design-success-celebration-pastel-legibility-fixed-9fbd65). Verify third-party font licensing before production.
+- Fonts: You
+```json
+{
+  "colors": {
+    "palette-1": "#eaf6fd",
+    "palette-2": "#f3fbff",
+    "palette-3": "#fdf9f3",
+    "palette-4": "#38bdf8",
+    "palette-5": "#fb7185",
+    "palette-6": "#fbbf24",
+    "palette-7": "#34d399",
+    "palette-8": "#a78bfa"
+  },
+  "typography": {
+    "font-primary": "You",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Momentum Ship Your Startup Launch Before The Idea Cools (`dp-sys-momentum-ship-your-startup-launch-before-the-idea-cools`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (momentum-ship-your-startup-launch-before-the-idea-cools). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#14b8a6",
+    "palette-2": "#a3e635",
+    "palette-3": "#0d9488",
+    "palette-4": "#5eddc4",
+    "palette-5": "#65a30d",
+    "palette-6": "#fbfdfb",
+    "palette-7": "#0c1a17",
+    "palette-8": "#475a54"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Mosaic Grid Architecture Style (`dp-sys-mosaic-grid-architecture-style`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (mosaic-grid-architecture-style). Verify third-party font licensing before production.
+- Fonts: Technical Minimalist, Paper, Forest, Grid, Forest Green
+```json
+{
+  "colors": {
+    "palette-1": "#F7F7F5",
+    "palette-2": "#1A3C2B",
+    "palette-3": "#3A3A38",
+    "palette-4": "#FF8C69",
+    "palette-5": "#9EFFBF",
+    "palette-6": "#F4D35E"
+  },
+  "typography": {
+    "font-primary": "Technical Minimalist",
+    "font-secondary": "Paper"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Movie Poster Film Premiere Invite Email (`dp-sys-movie-poster-film-premiere-invite-email`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (movie-poster-film-premiere-invite-email). Verify third-party font licensing before production.
+- Fonts: EMPIRE OF SHADOWS, Screenings
+```json
+{
+  "colors": {
+    "palette-1": "#c8102e",
+    "palette-2": "#7c0a1c",
+    "palette-3": "#e0ddcd",
+    "palette-4": "#1a0608"
+  },
+  "typography": {
+    "font-primary": "EMPIRE OF SHADOWS",
+    "font-secondary": "Screenings"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Multi Step Form Flow (`dp-sys-multi-step-form-flow`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (multi-step-form-flow). Verify third-party font licensing before production.
+- Fonts: General Sans, Security Setup, Minimum 8 characters, Identity Verification, Jordan Mitchell
+```json
+{
+  "colors": {
+    "palette-1": "#f9fafb",
+    "palette-2": "#f3f4f6",
+    "palette-3": "#e5e7eb",
+    "palette-4": "#d1d5db",
+    "palette-5": "#9ca3af",
+    "palette-6": "#6b7280",
+    "palette-7": "#4b5563",
+    "palette-8": "#374151"
+  },
+  "typography": {
+    "font-primary": "General Sans",
+    "font-secondary": "Security Setup"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Nature Inspired Style (`dp-sys-nature-inspired-style`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (nature-inspired-style). Verify third-party font licensing before production.
+- Fonts: Forest and Sage, Anton, Inter, Forest, Organic Brutalist
+```json
+{
+  "colors": {
+    "palette-1": "#01472e",
+    "palette-2": "#ccd5ae",
+    "palette-3": "#e9edc9",
+    "palette-4": "#fefae0",
+    "palette-5": "#a3b18a"
+  },
+  "typography": {
+    "font-primary": "Forest and Sage",
+    "font-secondary": "Anton"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Neon Velocity Countdown (`dp-sys-neon-velocity-countdown`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (neon-velocity-countdown). Verify third-party font licensing before production.
+- Fonts: Plus Jakarta Sans, Geist Mono, Inter, Laser Green, Navy Black
+```json
+{
+  "colors": {
+    "palette-1": "#050505",
+    "palette-2": "#BFFF00",
+    "palette-3": "#FFFFFF"
+  },
+  "typography": {
+    "font-primary": "Plus Jakarta Sans",
+    "font-secondary": "Geist Mono"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Neumorphism (`dp-sys-neumorphism`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (neumorphism). Verify third-party font licensing before production.
+- Fonts: Cool Grey, Plus Jakarta Sans, DM Sans
+```json
+{
+  "colors": {
+    "palette-1": "#E0E5EC",
+    "palette-2": "#3D4852",
+    "palette-3": "#6B7280",
+    "palette-4": "#6C63FF",
+    "palette-5": "#8B84FF",
+    "palette-6": "#38B2AC",
+    "palette-7": "#A0AEC0",
+    "palette-8": "#A3B1C6"
+  },
+  "typography": {
+    "font-primary": "Cool Grey",
+    "font-secondary": "Plus Jakarta Sans"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Neural Noir Interface Style (`dp-sys-neural-noir-interface-style`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (neural-noir-interface-style). Verify third-party font licensing before production.
+- Fonts: Playfair Display, Inter
+```json
+{
+  "colors": {
+    "palette-1": "#0a0a0a",
+    "palette-2": "#a78b71",
+    "palette-3": "#c9b8a0",
+    "palette-4": "#e8d5b7"
+  },
+  "typography": {
+    "font-primary": "Playfair Display",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Palette Social First Friendly Sign Up (`dp-sys-palette-social-first-friendly-sign-up`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (palette-social-first-friendly-sign-up). Verify third-party font licensing before production.
+- Fonts: From prompt to UI in one breath, Create account
+```json
+{
+  "colors": {
+    "palette-1": "#fdf9f3",
+    "palette-2": "#ffffff",
+    "palette-3": "#ff7a59",
+    "palette-4": "#c8431f",
+    "palette-5": "#b83a16",
+    "palette-6": "#2bb6a3",
+    "palette-7": "#1fa18f",
+    "palette-8": "#16776a"
+  },
+  "typography": {
+    "font-primary": "From prompt to UI in one breath",
+    "font-secondary": "Create account"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Parallax Stars Background (`dp-sys-parallax-stars-background`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (parallax-stars-background). Verify third-party font licensing before production.
+- Fonts: PURE CSS PARALLAX PIXEL STARS, Lato
+```json
+{
+  "colors": {
+    "palette-1": "#FFF",
+    "palette-2": "#090A0F",
+    "palette-3": "#1B2735",
+    "palette-4": "#38495a"
+  },
+  "typography": {
+    "font-primary": "PURE CSS PARALLAX PIXEL STARS",
+    "font-secondary": "Lato"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Pill Nav (`dp-sys-pill-nav`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (pill-nav). Verify third-party font licensing before production.
+- Fonts: Logo, Home, Products, About, Collection
+```json
+{
+  "colors": {
+    "palette-1": "#F9F9F9",
+    "palette-2": "#1A1A1B",
+    "palette-3": "#FFFFFF"
+  },
+  "typography": {
+    "font-primary": "Logo",
+    "font-secondary": "Home"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Plume Sign In To Your Design Canvas (`dp-sys-plume-sign-in-to-your-design-canvas`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (plume-sign-in-to-your-design-canvas). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#f7fbff",
+    "palette-2": "#38bdf8",
+    "palette-3": "#0ea5e9",
+    "palette-4": "#0284c7",
+    "palette-5": "#0369a1",
+    "palette-6": "#0c4a6e",
+    "palette-7": "#f0f9ff",
+    "palette-8": "#e0f2fe"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Prism Frosted Glass Pastel Agency Studio (`dp-sys-prism-frosted-glass-pastel-agency-studio`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (prism-frosted-glass-pastel-agency-studio). Verify third-party font licensing before production.
+- Fonts: Most loved, Inter, See the work
+```json
+{
+  "colors": {
+    "palette-1": "#fbfcff",
+    "palette-2": "#ffd8c2",
+    "palette-3": "#cfe3ff",
+    "palette-4": "#d3f5e3",
+    "palette-5": "#15161b",
+    "palette-6": "#5c606e",
+    "palette-7": "#e88a5a",
+    "palette-8": "#d9743f"
+  },
+  "typography": {
+    "font-primary": "Most loved",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Questions Set In Serif An Editorial Faq (`dp-sys-questions-set-in-serif-an-editorial-faq`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (questions-set-in-serif-an-editorial-faq). Verify third-party font licensing before production.
+- Fonts: Ask a human, Talk to us, Frequently Asked Questions
+```json
+{
+  "colors": {
+    "palette-1": "#faf6ef",
+    "palette-2": "#fffdf9",
+    "palette-3": "#1c1815",
+    "palette-4": "#5a534c",
+    "palette-5": "#7b2d3b",
+    "palette-6": "#5e2029"
+  },
+  "typography": {
+    "font-primary": "Ask a human",
+    "font-secondary": "Talk to us"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Red Noir Style (`dp-sys-red-noir-style`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (red-noir-style). Verify third-party font licensing before production.
+- Fonts: Manrope, Inter, M0 5 Q 50 10 100 5, Enter your email
+```json
+{
+  "colors": {
+    "palette-1": "#ef233c",
+    "palette-2": "#000000",
+    "palette-3": "#fff",
+    "palette-4": "#1a0505",
+    "palette-5": "#3b82f6"
+  },
+  "typography": {
+    "font-primary": "Manrope",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Red On Cream Editorial Announcement Email (`dp-sys-red-on-cream-editorial-announcement-email`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (red-on-cream-editorial-announcement-email). Verify third-party font licensing before production.
+- Fonts: READ THE CASE STUDY
+```json
+{
+  "colors": {
+    "palette-1": "#ddd8d0",
+    "palette-2": "#c9c4bb",
+    "palette-3": "#c72a09"
+  },
+  "typography": {
+    "font-primary": "READ THE CASE STUDY",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Rolodex Text (`dp-sys-rolodex-text`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (rolodex-text). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "bg-canvas": "#090a0d",
+    "text-primary": "#f4f1eb"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Saas Landing Page For Developer Tool (`dp-sys-saas-landing-page-for-developer-tool`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (saas-landing-page-for-developer-tool). Verify third-party font licensing before production.
+- Fonts: Poster Modernist, Aileron, General Sans
+```json
+{
+  "colors": {
+    "palette-1": "#E3E2DE",
+    "palette-2": "#141414",
+    "palette-3": "#1351AA",
+    "palette-4": "#444343",
+    "palette-5": "#7A7A7A",
+    "palette-6": "#C7C7C7"
+  },
+  "typography": {
+    "font-primary": "Poster Modernist",
+    "font-secondary": "Aileron"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Scroll Journey Line (`dp-sys-scroll-journey-line`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (scroll-journey-line). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "bg-canvas": "#090a0d",
+    "text-primary": "#f4f1eb"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Sectioned Index Page (`dp-sys-sectioned-index-page`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (sectioned-index-page). Verify third-party font licensing before production.
+- Fonts: Minimalist Editorial, General Sans
+```json
+{
+  "colors": {
+    "palette-1": "#FFFFFF",
+    "palette-2": "#111827",
+    "palette-3": "#6B7280",
+    "palette-4": "#9CA3AF",
+    "palette-5": "#F9FAFB",
+    "palette-6": "#F3F4F6",
+    "palette-7": "#000000"
+  },
+  "typography": {
+    "font-primary": "Minimalist Editorial",
+    "font-secondary": "General Sans"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Send Us The Brief Brutalist Contact Form (`dp-sys-send-us-the-brief-brutalist-contact-form`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (send-us-the-brief-brutalist-contact-form). Verify third-party font licensing before production.
+- Fonts: Three blunt steps, Style, Start, Send, We cast it
+```json
+{
+  "colors": {
+    "palette-1": "#f4f1ea",
+    "palette-2": "#0a0a0a",
+    "palette-3": "#e8ff00",
+    "palette-4": "#ffffff"
+  },
+  "typography": {
+    "font-primary": "Three blunt steps",
+    "font-secondary": "Style"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Shiny Text (`dp-sys-shiny-text`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (shiny-text). Verify third-party font licensing before production.
+- Fonts: Shiny Text, Hover to pause, Hover over me to pause the shine, Bouncing back and forth
+```json
+{
+  "colors": {
+    "palette-1": "#b5b5b5",
+    "palette-2": "#ffffff",
+    "palette-3": "#888888",
+    "palette-4": "#3b82f6",
+    "palette-5": "#1A1A1B",
+    "palette-6": "#222224",
+    "palette-7": "#ec4899"
+  },
+  "typography": {
+    "font-primary": "Shiny Text",
+    "font-secondary": "Hover to pause"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Sign In To Verdant Classic Split Emerald (`dp-sys-sign-in-to-verdant-classic-split-emerald`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (sign-in-to-verdant-classic-split-emerald). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#ffffff",
+    "palette-2": "#0f172a",
+    "palette-3": "#64748b",
+    "palette-4": "#94a3b8",
+    "palette-5": "#334155",
+    "palette-6": "#059669",
+    "palette-7": "#047857",
+    "palette-8": "#065f46"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Skeuomorphism Music Player Tactile Leather And Brass Now Playing Ui (`dp-sys-skeuomorphism-music-player-tactile-leather-and-brass-now-playing-ui`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (skeuomorphism-music-player-tactile-leather-and-brass-now-playing-ui). Verify third-party font licensing before production.
+- Fonts: RESONANT, NOW PLAYING
+```json
+{
+  "colors": {
+    "palette-1": "#262a31",
+    "palette-2": "#1b1e24",
+    "palette-3": "#111318",
+    "palette-4": "#2b2f38",
+    "palette-5": "#20232a",
+    "palette-6": "#4a2c1e",
+    "palette-7": "#351d14",
+    "palette-8": "#23110b"
+  },
+  "typography": {
+    "font-primary": "RESONANT",
+    "font-secondary": "NOW PLAYING"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Slate Roi Calculator Pricing (`dp-sys-slate-roi-calculator-pricing`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (slate-roi-calculator-pricing). Verify third-party font licensing before production.
+- Fonts: Space Grotesk, Inter, JetBrains Mono
+```json
+{
+  "colors": {
+    "palette-1": "#0a0f14",
+    "palette-2": "#0c1219",
+    "palette-3": "#0e151d",
+    "palette-4": "#121b25",
+    "palette-5": "#16202c",
+    "palette-6": "#1b2734",
+    "palette-7": "#22313f",
+    "palette-8": "#33485b"
+  },
+  "typography": {
+    "font-primary": "Space Grotesk",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Softly Digital Wellness App (`dp-sys-softly-digital-wellness-app`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (softly-digital-wellness-app). Verify third-party font licensing before production.
+- Fonts: Digital Minimalism, Outfit, Reenie Beanie, Digital Wellness
+```json
+{
+  "colors": {
+    "palette-1": "#292524",
+    "palette-2": "#FDFCF8",
+    "palette-3": "#E8EFE8",
+    "palette-4": "#EFEDF4",
+    "palette-5": "#FFB7B2",
+    "palette-6": "#78716C"
+  },
+  "typography": {
+    "font-primary": "Digital Minimalism",
+    "font-secondary": "Outfit"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Sunset Glow Wordmark Mega Footer (`dp-sys-sunset-glow-wordmark-mega-footer`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (sunset-glow-wordmark-mega-footer). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#0a0608",
+    "palette-2": "#ffa23a",
+    "palette-3": "#ff7322",
+    "palette-4": "#ff4a2a",
+    "palette-5": "#ed2a7e",
+    "palette-6": "#7a1648",
+    "palette-7": "#1b0a14",
+    "palette-8": "#ff6a2c"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Super Shampoo High Conversion Lp (`dp-sys-super-shampoo-high-conversion-lp`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (super-shampoo-high-conversion-lp). Verify third-party font licensing before production.
+- Fonts: Earth and Stone, Clinical Luxury, General Sans, Switzer, Add to Cart
+```json
+{
+  "colors": {
+    "palette-1": "#FDFCF8",
+    "palette-2": "#1C1C1C",
+    "palette-3": "#E2E8E4",
+    "palette-4": "#D4AF37",
+    "palette-5": "#DC2626",
+    "palette-6": "#F5F5F0"
+  },
+  "typography": {
+    "font-primary": "Earth and Stone",
+    "font-secondary": "Clinical Luxury"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Superdesign Editorial Waitlist (`dp-sys-superdesign-editorial-waitlist`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (superdesign-editorial-waitlist). Verify third-party font licensing before production.
+- Fonts: Cinematic Editorial, Clash Grotesk, General Sans
+```json
+{
+  "colors": {
+    "palette-1": "#181818",
+    "palette-2": "#EBDCC4",
+    "palette-3": "#DC9F85",
+    "palette-4": "#B6A596",
+    "palette-5": "#66473B",
+    "palette-6": "#35211A"
+  },
+  "typography": {
+    "font-primary": "Cinematic Editorial",
+    "font-secondary": "Clash Grotesk"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Superdesign Setup Inline Preview (`dp-sys-superdesign-setup-inline-preview`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (superdesign-setup-inline-preview). Verify third-party font licensing before production.
+- Fonts: Technical Minimalist, Live, Inter, JetBrains Mono
+```json
+{
+  "colors": {
+    "palette-1": "#10b981",
+    "palette-2": "#e4e4e7",
+    "palette-3": "#27272a",
+    "palette-4": "#FFFFFF",
+    "palette-5": "#09090B",
+    "palette-6": "#18181B",
+    "palette-7": "#F4F4F5"
+  },
+  "typography": {
+    "font-primary": "Technical Minimalist",
+    "font-secondary": "Live"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Swiss Grid Agency Layout (`dp-sys-swiss-grid-agency-layout`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (swiss-grid-agency-layout). Verify third-party font licensing before production.
+- Fonts: JetBrains Mono
+```json
+{
+  "colors": {
+    "palette-1": "#ffffff",
+    "palette-2": "#0a0a0a",
+    "palette-3": "#1f4fff",
+    "palette-4": "#fff"
+  },
+  "typography": {
+    "font-primary": "JetBrains Mono",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Synapse (`dp-sys-synapse`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (synapse). Verify third-party font licensing before production.
+- Fonts: Vantablack, Instrument Serif, Inter
+```json
+{
+  "colors": {
+    "palette-1": "#030303",
+    "palette-2": "#8B5CF6",
+    "palette-3": "#06B6D4",
+    "palette-4": "#10B981",
+    "palette-5": "#a78bfa",
+    "palette-6": "#ffffff",
+    "palette-7": "#22d3ee"
+  },
+  "typography": {
+    "font-primary": "Vantablack",
+    "font-secondary": "Instrument Serif"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### System Initialization Trust And Transparency (`dp-sys-system-initialization-trust-and-transparency`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (system-initialization-trust-and-transparency). Verify third-party font licensing before production.
+- Fonts: Industrial Editorial, DM Serif Display, Inter, JetBrains Mono
+```json
+{
+  "colors": {
+    "palette-1": "#FAFAF9",
+    "palette-2": "#44403C",
+    "palette-3": "#1C1917",
+    "palette-4": "#57534E",
+    "palette-5": "#E7E5E4",
+    "palette-6": "#F59E0B"
+  },
+  "typography": {
+    "font-primary": "Industrial Editorial",
+    "font-secondary": "DM Serif Display"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### System Interface Feature Announcement (`dp-sys-system-interface-feature-announcement`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (system-interface-feature-announcement). Verify third-party font licensing before production.
+- Fonts: Technical Brutalism, JetBrains Mono, Inter
+```json
+{
+  "colors": {
+    "palette-1": "#F5F5F5",
+    "palette-2": "#1A1A1A",
+    "palette-3": "#00CC00",
+    "palette-4": "#FFA500",
+    "palette-5": "#CCCCCC",
+    "palette-6": "#EBEBEB",
+    "palette-7": "#000000"
+  },
+  "typography": {
+    "font-primary": "Technical Brutalism",
+    "font-secondary": "JetBrains Mono"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Tablekit The Data Table Your Team Actually Wants To Live In (`dp-sys-tablekit-the-data-table-your-team-actually-wants-to-live-in`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (tablekit-the-data-table-your-team-actually-wants-to-live-in). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#f8fafc",
+    "palette-2": "#0f172a",
+    "palette-3": "#eef4ff",
+    "palette-4": "#dbe6ff",
+    "palette-5": "#bdd1ff",
+    "palette-6": "#93b4ff",
+    "palette-7": "#608dff",
+    "palette-8": "#3b6bff"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Teal On Ink Newsletter Mega Footer (`dp-sys-teal-on-ink-newsletter-mega-footer`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (teal-on-ink-newsletter-mega-footer). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#060807",
+    "palette-2": "#080a0a",
+    "palette-3": "#121514",
+    "palette-4": "#0d0f0f",
+    "palette-5": "#5eead4",
+    "palette-6": "#2dd4bf",
+    "palette-7": "#14b8a6"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Technical System Onboarding (`dp-sys-technical-system-onboarding`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (technical-system-onboarding). Verify third-party font licensing before production.
+- Fonts: Space Grotesk, Inter, JetBrains Mono, Tech Borders, Capabilities Matrix
+```json
+{
+  "colors": {
+    "palette-1": "#020617",
+    "palette-2": "#FF4F00",
+    "palette-3": "#0a0f1c",
+    "palette-4": "#0f172a",
+    "palette-5": "#FF6A26",
+    "palette-6": "#1e293b"
+  },
+  "typography": {
+    "font-primary": "Space Grotesk",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### The Atelier Brief An Editorial Intake Form Set Like A Letter (`dp-sys-the-atelier-brief-an-editorial-intake-form-set-like-a-letter`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (the-atelier-brief-an-editorial-intake-form-set-like-a-letter). Verify third-party font licensing before production.
+- Fonts: Selected work, Submit the brief
+```json
+{
+  "colors": {
+    "palette-1": "#faf6ef",
+    "palette-2": "#f3ecdf",
+    "palette-3": "#1c1815",
+    "palette-4": "#54493f",
+    "palette-5": "#7b2d3b",
+    "palette-6": "#5e1f2b",
+    "palette-7": "#c98a93",
+    "palette-8": "#e3aab2"
+  },
+  "typography": {
+    "font-primary": "Selected work",
+    "font-secondary": "Submit the brief"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### The Quote Set In Burgundy (`dp-sys-the-quote-set-in-burgundy`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (the-quote-set-in-burgundy). Verify third-party font licensing before production.
+- Fonts: Fraunces, Inter
+```json
+{
+  "colors": {
+    "palette-1": "#faf6ef",
+    "palette-2": "#1c1815",
+    "palette-3": "#7b2d3b"
+  },
+  "typography": {
+    "font-primary": "Fraunces",
+    "font-secondary": "Inter"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### The Stacking Cards Effect (`dp-sys-the-stacking-cards-effect`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (the-stacking-cards-effect). Verify third-party font licensing before production.
+- Fonts: Stacking Cards
+```json
+{
+  "colors": {
+    "bg-canvas": "#090a0d",
+    "text-primary": "#f4f1eb"
+  },
+  "typography": {
+    "font-primary": "Stacking Cards",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Tubes Interactive Background (`dp-sys-tubes-interactive-background`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (tubes-interactive-background). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#f967fb",
+    "palette-2": "#53bc28",
+    "palette-3": "#6958d5",
+    "palette-4": "#83f36e",
+    "palette-5": "#fe8a2e",
+    "palette-6": "#ff008a",
+    "palette-7": "#60aed5"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Typing Animation (`dp-sys-typing-animation`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (typing-animation). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "bg-canvas": "#090a0d",
+    "text-primary": "#f4f1eb"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Validar Forms That Catch Mistakes Before They Cost You (`dp-sys-validar-forms-that-catch-mistakes-before-they-cost-you`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (validar-forms-that-catch-mistakes-before-they-cost-you). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#f8fafc",
+    "palette-2": "#0f1729",
+    "palette-3": "#475569",
+    "palette-4": "#f0fdfa",
+    "palette-5": "#ccfbf1",
+    "palette-6": "#99f6e4",
+    "palette-7": "#5eead4",
+    "palette-8": "#2dd4bf"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Verdance Agency Website Design Studio Dark Emerald (`dp-sys-verdance-agency-website-design-studio-dark-emerald`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (verdance-agency-website-design-studio-dark-emerald). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#0d1f17",
+    "palette-2": "#0a1711",
+    "palette-3": "#f1ede3",
+    "palette-4": "#b8b3a6",
+    "palette-5": "#1f6f4f",
+    "palette-6": "#2c8a63",
+    "palette-7": "#c9a227"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Verify Its You Aperture Otp 2Fa Graphite Platinum (`dp-sys-verify-its-you-aperture-otp-2fa-graphite-platinum`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (verify-its-you-aperture-otp-2fa-graphite-platinum). Verify third-party font licensing before production.
+- Fonts: Inter
+```json
+{
+  "colors": {
+    "palette-1": "#f6f5f2",
+    "palette-2": "#efeee9",
+    "palette-3": "#1c1c1e",
+    "palette-4": "#c7c7cc",
+    "palette-5": "#9a9aa0",
+    "palette-6": "#222224",
+    "palette-7": "#2c2c2e",
+    "palette-8": "#3a3a3c"
+  },
+  "typography": {
+    "font-primary": "Inter",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Volt Electric Lime Fitness Dashboard A7544C (`dp-sys-volt-electric-lime-fitness-dashboard-a7544c`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (volt-electric-lime-fitness-dashboard-a7544c). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#070A06",
+    "palette-2": "#10130C",
+    "palette-3": "#191E13",
+    "palette-4": "#C6F135",
+    "palette-5": "#A3E635",
+    "palette-6": "#22E3DA",
+    "palette-7": "#EFFAE0",
+    "palette-8": "#C4CDB6"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Warm Terracotta Ai Chat Interface (`dp-sys-warm-terracotta-ai-chat-interface`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (warm-terracotta-ai-chat-interface). Verify third-party font licensing before production.
+- Fonts: New conversation, Terra
+```json
+{
+  "colors": {
+    "palette-1": "#FAF6F0",
+    "palette-2": "#1A1A1A",
+    "palette-3": "#C4552F",
+    "palette-4": "#A8421F",
+    "palette-5": "#E7DCCC",
+    "palette-6": "#F4ECE1",
+    "palette-7": "#F0E3D5",
+    "palette-8": "#EAD6C4"
+  },
+  "typography": {
+    "font-primary": "New conversation",
+    "font-secondary": "Terra"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Welcome Back Lumen Centered Card True Cobalt (`dp-sys-welcome-back-lumen-centered-card-true-cobalt`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (welcome-back-lumen-centered-card-true-cobalt). Verify third-party font licensing before production.
+- Fonts: system-ui, sans-serif
+```json
+{
+  "colors": {
+    "palette-1": "#2563eb",
+    "palette-2": "#eef0ff",
+    "palette-3": "#dde2ff",
+    "palette-4": "#c2caff",
+    "palette-5": "#9aa6ff",
+    "palette-6": "#6b78f6",
+    "palette-7": "#3f46e8",
+    "palette-8": "#2a2fd4"
+  },
+  "typography": {
+    "font-primary": "system-ui, sans-serif",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
+  ]
+}
+```
+
+### Workspace Settings Formcraft Two Column Cobalt (`dp-sys-workspace-settings-formcraft-two-column-cobalt`)
+- Status: `REFERENCE` | License: `CC0-1.0` | Source: `design-prompts`
+- Description: CC0 factored design system tokens from design-prompts (workspace-settings-formcraft-two-column-cobalt). Verify third-party font licensing before production.
+- Fonts: Danger zone
+```json
+{
+  "colors": {
+    "palette-1": "#2563eb",
+    "palette-2": "#1d4ed8",
+    "palette-3": "#eff4ff",
+    "palette-4": "#dbe6fe",
+    "palette-5": "#93b4fd",
+    "palette-6": "#f8fafc",
+    "palette-7": "#ffffff",
+    "palette-8": "#e2e8f0"
+  },
+  "typography": {
+    "font-primary": "Danger zone",
+    "font-secondary": "ui-monospace, monospace"
+  },
+  "spacing": {
+    "base": "4px",
+    "container": "1280px"
+  },
+  "radii": {
+    "sm": "6px",
+    "md": "12px"
+  },
+  "shadows": {
+    "surface": "0 1px 2px rgba(0,0,0,0.25)"
+  },
+  "borders": {
+    "hairline": "1px solid rgba(255,255,255,0.12)"
+  },
+  "motion": {
+    "fast": "150ms cubic-bezier(0.2, 0, 0, 1)"
+  },
+  "breakpoints": {
+    "mobile": "375px",
+    "tablet": "768px",
+    "desktop": "1440px"
+  },
+  "accessibility": [
+    "Verify >=4.5:1 contrast and substitute open OFL fonts if commercial fonts are named in DESIGN.md."
   ]
 }
 ```

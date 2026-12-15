@@ -1,0 +1,84 @@
+{
+  "id": "od-skill-gsap-utils",
+  "slug": "od-skill-gsap-utils",
+  "aliases": [
+    "open-design/skills/gsap-utils"
+  ],
+  "name": "OpenDesign Skill — Gsap Utils",
+  "shortDescription": "Audited MIT AI design/engineering skill (gsap-utils) from OpenDesign.",
+  "description": "Audited MIT AI design/engineering skill (gsap-utils) from OpenDesign.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design"
+  ],
+  "category": "Agent Skills",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/skills/gsap-utils",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT skill from sergiomonteiro-atlas/open-design; notice preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "skill",
+    "mit",
+    "gsap-utils"
+  ],
+  "install": {
+    "command": "# Inspect audited MIT skill at sergiomonteiro-atlas/open-design: skills/gsap-utils",
+    "imports": "// Agent skill specification (no runtime package)",
+    "configuration": "Preserve MIT license notice.",
+    "usage": "// Apply skill workflow in AI Design Studio.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "---\nname: gsap-utils\ndescription: |\n  Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities in GSAP.\nzh_name: \"GSAP · 动画工具函数\"\nzh_description: \"GSAP 动画工具：数值映射、插值、范围限制、随机和吸附。\"\ntriggers:\n  - \"动效\"\n  - \"动画\"\n  - \"motion\"\n  - \"动画工具\"\n  - \"插值\"\n  - \"gsap utils\"\n  - \"clamp animation value\"\n  - \"maprange\"\n  - \"snap animation\"\n  - \"gsap random\"\nlicense: MIT\nod:\n  mode: utility\n  category: animation-motion\n  source-commit: aed9cfd3277740755f6bfc1155c7aa645403b760\n  upstream: \"https://github.com/greensock/gsap-skills\"\n---\n\n# gsap.utils\n\n> Curated from GreenSock's official GSAP skills: https://github.com/greensock/gsap-skills\n\n## When to Use This Skill\n\nApply when writing or reviewing code that uses **gsap.utils** for math, array/collection handling, unit parsing, or value mapping in animations (e.g. mapping scroll to a value, randomizing, snapping to a grid, or normalizing inputs).\n\n**Related skills:** Use with **gsap-core**, **gsap-timeline**, and **gsap-scrolltrigger** when building animations; CustomEase and other easing utilities are in **gsap-plugins**.\n\n## Overview\n\n**gsap.utils** provides pure helpers; no need to register. Use in tween vars (e.g. function-based values), in ScrollTrigger or Observer callbacks, or in any JS that drives GSAP. All are on **gsap.utils** (e.g. `gsap.utils.clamp()`).\n\n**Omitting the value: function form.** Many utils accept the value to transform as the **last** argument. If you omit that argument, the util returns a **function** that accepts the value later. Use the function form when you need to clamp, map, normalize, or snap many values with the same config (e.g. in a mousemove handler or tween callback). **Exception: random()** — pass **true** as the last argument to get a reusable function (do not omit the value); see [random()](https://gsap.com/docs/v3/GSAP/UtilityMethods/random()).\n\n```javascript\n// With value: returns the result\ngsap.utils.clamp(0, 100, 150); // 100\n\n// Without value: returns a function you call with the value later\nlet c = gsap.utils.clamp(0, 100);\nc(150);  // 100\nc(-10);  // 0\n```\n\n## Clamping and Ranges\n\n### clamp(min, max, value?)\n\nConstrains a value between min and max. Omit **value** to get a function: `clamp(min, max)(value)`.\n\n```javascript\ngsap.utils.clamp(0, 100, 150); // 100\ngsap.utils.clamp(0, 100, -10); // 0\n\nlet clampFn = gsap.utils.clamp(0, 100);\nclampFn(150); // 100\n```\n\n### mapRange(inMin, inMax, outMin, outMax, value?)\n\nMaps a value from one range to another. Use when converting scroll position, progress (0–1), or input range to an animation range. Omit **value** to get a function: `mapRange(inMin, inMax, outMin, outMax)(value)`.\n\n```javascript\ngsap.utils.mapRange(0, 100, 0, 500, 50);  // 250\ngsap.utils.mapRange(0, 1, 0, 360, 0.5);   // 180 (progress to degrees)\n\nlet mapFn = gsap.utils.mapRange(0, 100, 0, 500);\nmapFn(50);  // 250\n```\n\n### normalize(min, max, value?)\n\nReturns a value normalized to 0–1 for the given range. Inverse of mapping when the target range is 0–1. Omit **value** to get a function: `normalize(min, max)(value)`.\n\n```javascript\ngsap.utils.normalize(0, 100, 50);   // 0.5\ngsap.utils.normalize(100, 300, 200); // 0.5\n\nlet normFn = gsap.utils.normalize(0, 100);\nnormFn(50); // 0.5\n```\n\n### interpolate(start, end, progress?)\n\nInterpolates between two values at a given progress (0–1). Handles numbers, ",
+  "aiContext": {
+    "id": "od-skill-gsap-utils",
+    "name": "OpenDesign Skill — Gsap Utils",
+    "description": "Audited MIT AI design/engineering skill (gsap-utils) from OpenDesign.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "AI agent engineering skill.",
+    "limitations": [
+      "Skill specification only."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD WCAG 2.2 AA gates."
+    },
+    "responsiveBehaviour": "Enforce 375px / 768px / 1440px checks.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "---\nname: gsap-utils\ndescription: |\n  Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities in GSAP.\nzh_name: \"GSAP · 动画工具函数\"\nzh_description: \"GSAP 动画工具：数值映射、插值、范围限制、随机和吸附。\"\ntriggers:\n  - \"动效\"\n  - \"动画\"\n  - \"motion\"\n  - \"动画工具\"\n  - \"插值\"\n  - \"gsap utils\"\n  - \"clamp animation value\"\n  - \"maprange\"\n  - \"snap animation\"\n  - \"gsap random\"\nlicense: MIT\nod:\n  mode: utility\n  category: animation-motion\n  source-commit: aed9cfd3277740755f6bfc1155c7aa645403b760\n  upstream: \"https://github.com/greensock/gsap-skills\"\n---\n\n# gsap.utils\n\n> Curated from GreenSock's official GSAP skills: https://github.com/greensock/gsap-skills\n\n## When to Use This Skill\n\nApply when writing or reviewing code that uses **gsap.utils** for math, array/collection handling, unit parsing, or value mapping in animations (e.g. mapping scroll to a value, randomizing, snapping to a grid, or normalizing inputs).\n\n**Related skills:** Use with **gsap-core**, **gsap-timeline**, and **gsap-scrolltrigger** when building animations; CustomEase and other easing utilities are in **gsap-plugins**.\n\n## Overview\n\n**gsap.utils** provides pure helpers; no need to register. Use in tween vars (e.g. function-based values), in ScrollTrigger or Observer callbacks, or in any JS that drives GSAP. All are on **gsap.utils** (e.g. `gsap.utils.clamp()`).\n\n**Omitting the value: function form.** Many utils accept the value to transform as the **last** argument. If you omit that argument, the util returns a **function** that accepts the value later. Use the function form when you need to clamp, map, normalize, or snap many values with the same config (e.g. in a mousemove handler or tween callback). **Exception: random()** — pass **true** as the last argument to get a reusable function (do not omit the value); see [random()](https://gsap.com/docs/v3/GSAP/UtilityMethods/random()).\n\n```javascript\n// With value: returns the result\ngsap.utils.clamp(0, 100, 150); // 100\n\n// Without value: returns a function you call with the value later\nlet c = gsap.utils.clamp(0, 100);\nc(150);  // 100\nc(-10);  // 0\n```\n\n## Clamping and Ranges\n\n### clamp(min, max, value?)\n\nConstrains a value between min and max. Omit **value** to get a function: `clamp(min, max)(value)`.\n\n```javascript\ngsap.utils.clamp(0, 100, 150); // 100\ngsap.utils.clamp(0, 100, -10); // 0\n\nlet clampFn = gsap.utils.clamp(0, 100);\nclampFn(150); // 100\n```\n\n### mapRange(inMin, inMax, outMin, outMax, value?)\n\nMaps a value from one range to another. Use when converting scroll position, progress (0–1), or input range to an animation range. Omit **value** to get a function: `mapRange(inMin, inMax, outMin, outMax)(value)`.\n\n```javascript\ngsap.utils.mapRange(0, 100, 0, 500, 50);  // 250\ngsap.utils.mapRange(0, 1, 0, 360, 0.5);   // 180 (progress to degrees)\n\nlet mapFn = gsap.utils.mapRange(0, 100, 0, 500);\nmapFn(50);  // 250\n```\n\n### normalize(min, max, value?)\n\nReturns a value normalized to 0–1 for the given range. Inverse of mapping when the target range is 0–1. Omit **value** to get a function: `normalize(min, max)(value)`.\n\n```javascript\ngsap.utils.normalize(0, 100, 50);   // 0.5\ngsap.utils.normalize(100, 300, 200); // 0.5\n\nlet normFn = gsap.utils.normalize(0, 100);\nnormFn(50); // 0.5\n```\n\n### interpolate(start, end, progress?)\n\nInterpolates between two values at a given progress (0–1). Handles numbers, colors, and objects with matching keys. Omit **progress** to get a function: `interpolate(start, end)(progress)`.\n\n```javascript\ngsap.utils.interpolate(0, 100, 0.5);       // 50\ngsap.utils.interpolate(\"#ff0000\", \"#0000ff\", 0.5); // mid color\ngsap.utils.interpolate({ x: 0, y: 0 }, { x: 100, y: 50 }, 0.5); // { x: 50, y: 25 }\n\nlet lerp = gsap.utils.interpolate(0, 100);\nlerp(0.5); // 50\n```\n\n## Random and Snap\n\n### random(minimum, maximum[, snapIncrement, returnFunction]) / random(array[, returnFunction])\n\nReturns a random number in the range **minimum**–**maximum**, or a random element from an **array**. Optional **snapIncrement** snaps the result to the nearest multiple (e.g. `5` → multiples of 5). **To get a reusable function**, pass **true** as the last argument (**returnFunction**); the returned function takes no args and returns a new random value each time. This is the only util that uses `true` for the function form instead of omitting the value.\n\n```javascript\n// immediate value:",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

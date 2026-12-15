@@ -1,0 +1,84 @@
+{
+  "id": "sb-text-cursor",
+  "slug": "sb-text-cursor",
+  "aliases": [],
+  "name": "Text Cursor (Solid Bits)",
+  "shortDescription": "Text or emoji that trails your cursor as stamped copies, a following chain or a ribbon of letters.",
+  "description": "Text or emoji that trails your cursor as stamped copies, a following chain or a ribbon of letters.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Text Animations",
+  "frameworks": [
+    "solid",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "solid-bits",
+  "sourceUrl": "https://solid-bits.dev/text-animations/text-cursor",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to solid-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "solid-bits",
+    "solid",
+    "link-only",
+    "commons-clause",
+    "text-animations"
+  ],
+  "install": {
+    "command": "npx jsrepo add https://solid-bits.dev/r/TextCursor.json",
+    "imports": "// Install directly from upstream solid-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://solid-bits.dev/text-animations/text-cursor",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (solid-bits): Text Cursor (Solid Bits) — Text or emoji that trails your cursor as stamped copies, a following chain or a ribbon of letters.\nInstall directly via `npx jsrepo add https://solid-bits.dev/r/TextCursor.json` or inspect https://solid-bits.dev/text-animations/text-cursor for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "sb-text-cursor",
+    "name": "Text Cursor (Solid Bits)",
+    "description": "Text or emoji that trails your cursor as stamped copies, a following chain or a ribbon of letters.",
+    "source": "solid-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "solid",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx jsrepo add https://solid-bits.dev/r/TextCursor.json`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Text Cursor (Solid Bits)\n\n- **Upstream Source:** `solid-bits` (https://solid-bits.dev/text-animations/text-cursor)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx jsrepo add https://solid-bits.dev/r/TextCursor.json`\n\nText or emoji that trails your cursor as stamped copies, a following chain or a ribbon of letters.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

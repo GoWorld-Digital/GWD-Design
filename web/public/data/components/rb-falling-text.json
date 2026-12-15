@@ -1,0 +1,87 @@
+{
+  "id": "rb-falling-text",
+  "slug": "rb-falling-text",
+  "aliases": [],
+  "name": "Falling Text (React Bits)",
+  "shortDescription": "Text that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place.",
+  "description": "Text that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Text Animations",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "react-bits",
+  "sourceUrl": "https://reactbits.dev/text-animations/falling-text",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to react-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 78,
+  "dependencies": [
+    "matter-js"
+  ],
+  "tags": [
+    "react-bits",
+    "link-only",
+    "commons-clause",
+    "text-animations"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add @react-bits/FallingText-TS-TW",
+    "imports": "// Install directly from upstream react-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://reactbits.dev/text-animations/falling-text",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (react-bits): Falling Text (React Bits) — Text that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place.\nInstall directly via `npx shadcn@latest add @react-bits/FallingText-TS-TW` or inspect https://reactbits.dev/text-animations/falling-text for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "rb-falling-text",
+    "name": "Falling Text (React Bits)",
+    "description": "Text that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place.",
+    "source": "react-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "matter-js"
+    ],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add @react-bits/FallingText-TS-TW`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Falling Text (React Bits)\n\n- **Upstream Source:** `react-bits` (https://reactbits.dev/text-animations/falling-text)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add @react-bits/FallingText-TS-TW`\n\nText that breaks apart and tumbles into a pile you can drag, throw and swipe, then flies back into place.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

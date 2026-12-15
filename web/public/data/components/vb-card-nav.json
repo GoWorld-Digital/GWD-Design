@@ -1,0 +1,90 @@
+{
+  "id": "vb-card-nav",
+  "slug": "vb-card-nav",
+  "aliases": [],
+  "name": "Card Nav (Vue Bits)",
+  "shortDescription": "A navigation bar that springs open into a row of cards, each with its own links.",
+  "description": "A navigation bar that springs open into a row of cards, each with its own links.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "vue",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "vue-bits",
+  "sourceUrl": "https://vue-bits.dev/components/card-nav",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "External Link-Only metadata pointer to vue-bits. Commons Clause v1.0 prohibits selling, sublicensing, or redistributing components; zero code stored or served by GWD-Design.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [
+    "@hugeicons/vue",
+    "@hugeicons/core-free-icons@4.3.3"
+  ],
+  "tags": [
+    "vue-bits",
+    "vue",
+    "link-only",
+    "commons-clause",
+    "components"
+  ],
+  "install": {
+    "command": "npx shadcn@latest add https://vue-bits.dev/r/CardNav.json",
+    "imports": "// Install directly from upstream vue-bits into your end application.",
+    "configuration": "Review upstream MIT + Commons Clause v1.0 license terms before integrating into commercial apps.",
+    "usage": "// View live demo and docs upstream: https://vue-bits.dev/components/card-nav",
+    "requirements": [
+      "End-application integration only; do NOT redistribute as a UI kit or template pack"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "External Link-Only Reference (vue-bits): Card Nav (Vue Bits) — A navigation bar that springs open into a row of cards, each with its own links.\nInstall directly via `npx shadcn@latest add https://vue-bits.dev/r/CardNav.json` or inspect https://vue-bits.dev/components/card-nav for end-application use, or author an original GoWorld.Digital implementation cleanly under GWD standards.",
+  "aiContext": {
+    "id": "vb-card-nav",
+    "name": "Card Nav (Vue Bits)",
+    "description": "A navigation bar that springs open into a row of cards, each with its own links.",
+    "source": "vue-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "vue",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "@hugeicons/vue",
+      "@hugeicons/core-free-icons@4.3.3"
+    ],
+    "props": [],
+    "usage": "Link-only catalog pointer. Install upstream via `npx shadcn@latest add https://vue-bits.dev/r/CardNav.json`.",
+    "limitations": [
+      "Commons Clause v1.0 prohibits redistributing component source code via GWD-Design",
+      "Zero runtime codeVariants or preview media hosted here"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Verify upstream accessibility and reduced-motion behavior in your target app."
+    },
+    "responsiveBehaviour": "Refer to upstream documentation.",
+    "relatedIds": [
+      "gwd-ascii-stream",
+      "gwd-split-text"
+    ]
+  },
+  "documentationMarkdown": "# Card Nav (Vue Bits)\n\n- **Upstream Source:** `vue-bits` (https://vue-bits.dev/components/card-nav)\n- **License:** `MIT + Commons Clause v1.0` (`restricted-no-redistribution`)\n- **Official Install:** `npx shadcn@latest add https://vue-bits.dev/r/CardNav.json`\n\nA navigation bar that springs open into a row of cards, each with its own links.",
+  "relatedIds": [
+    "gwd-ascii-stream",
+    "gwd-split-text"
+  ]
+}

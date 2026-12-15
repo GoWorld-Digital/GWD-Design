@@ -1,0 +1,87 @@
+{
+  "id": "craft-form-validation",
+  "slug": "craft-form-validation",
+  "aliases": [
+    "open-design/craft/form-validation"
+  ],
+  "name": "Craft Rulebook — Form validation craft rules",
+  "shortDescription": "Apache-2.0 UI engineering craft standard (form-validation) adapted from OpenDesign / Refero.",
+  "description": "Brand-agnostic UI engineering craft rulebook (craft/form-validation.md) adapted under Apache-2.0 from sergiomonteiro-atlas/open-design.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design",
+    "design-systems"
+  ],
+  "category": "Craft Rules",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/blob/main/craft/form-validation.md",
+  "license": "Apache-2.0 (adapted from MIT refero_skill)",
+  "licenseStatus": "Adapted under Apache-2.0 from sergiomonteiro-atlas/open-design; Refero & OpenDesign notices preserved.",
+  "commercialUse": "attribution-required",
+  "status": "ADAPTED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 80,
+  "dependencies": [],
+  "tags": [
+    "craft",
+    "open-design",
+    "apache-2.0",
+    "guidelines",
+    "form-validation"
+  ],
+  "install": {
+    "command": "# Consult craft rulebook in catalog/external-index/open-design-craft.json (craft/form-validation.md)",
+    "imports": "// Governance & prompt rulebook (no runtime package)",
+    "configuration": "Apply rules during component design, state coverage, and WCAG audits.",
+    "usage": "// Inject aiPrompt into coding agent system or task instructions.",
+    "requirements": [
+      "Retain Apache-2.0 / Refero MIT attribution"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Apply the Form validation craft rules craft rulebook (craft/form-validation.md):\n\n# Form validation craft rules Universal rules for form validation lifecycle, error wiring beyond the accessibility baseline, and the schema-as-contract layer that makes the same validation work on the server and the client. The active `DESIGN.md` decides how the field looks; this file decides *when* the field tells the user it's wrong, *how* the error reaches assistive tech, and *where* the rule lives. > Grounded in primary sources: WHATWG HTML Living Standard > (Constraint Validation section under \"Form control infrastructure\"), > CSS Selectors L4 (`:user-invalid`), WCAG 2.2 SC 3.3.x > Understanding pages, ARIA APG forms patterns, Standard Schema spec > (`@standard-schema/spec`), Baymard 2024 inline-validation research > checkout-UX benchmark, WebAIM Million 2026 forms findings. ## Prior art and scope Existing OSS forms guidance for AI agents pins to one layer at a time — `szilu/ux-designer-skill` is UX-opinion grade with no spec anchors, `Community-Access/accessibility-agents/forms-specialist` is WCAG-anchored but AT-only and doesn't reach the platform validity layer or the schema contract. This file connects the four layers a real form spans: **WHATWG Constraint Validation as the platform floor, validation timing as a state machine on the input, WCAG 3.3.x as the announcement and recovery contract, schema as the cross-stack truth.** A11y wiring lives next door in `accessibility-baseline.md` (label + describedby + invalid + `role=\"alert\"` for inline errors); this file p",
+  "aiContext": {
+    "id": "craft-form-validation",
+    "name": "Craft Rulebook — Form validation craft rules",
+    "description": "UI craft rulebook from OpenDesign (craft/form-validation.md).",
+    "source": "open-design",
+    "license": "Apache-2.0 (adapted from MIT refero_skill)",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Inject into AI Design agents and design review checklists.",
+    "limitations": [
+      "Guidance document only; not a runtime UI component."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Craft guidance enforces WCAG 2.2 AA and reduced motion."
+    },
+    "responsiveBehaviour": "Guides 375px / 768px / 1440px craft checks.",
+    "relatedIds": [
+      "gwd-core-dark",
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# Form validation craft rules\n\nUniversal rules for form validation lifecycle, error wiring beyond the\naccessibility baseline, and the schema-as-contract layer that makes\nthe same validation work on the server and the client. The active\n`DESIGN.md` decides how the field looks; this file decides *when* the\nfield tells the user it's wrong, *how* the error reaches assistive\ntech, and *where* the rule lives.\n\n> Grounded in primary sources: WHATWG HTML Living Standard\n> (Constraint Validation section under \"Form control infrastructure\"),\n> CSS Selectors L4 (`:user-invalid`), WCAG 2.2 SC 3.3.x\n> Understanding pages, ARIA APG forms patterns, Standard Schema spec\n> (`@standard-schema/spec`), Baymard 2024 inline-validation research\n> checkout-UX benchmark, WebAIM Million 2026 forms findings.\n\n## Prior art and scope\n\nExisting OSS forms guidance for AI agents pins to one layer at a time\n— `szilu/ux-designer-skill` is UX-opinion grade with no spec anchors,\n`Community-Access/accessibility-agents/forms-specialist` is\nWCAG-anchored but AT-only and doesn't reach the platform validity\nlayer or the schema contract. This file connects the four layers a\nreal form spans: **WHATWG Constraint Validation as the platform\nfloor, validation timing as a state machine on the input, WCAG 3.3.x\nas the announcement and recovery contract, schema as the cross-stack\ntruth.** A11y wiring lives next door in `accessibility-baseline.md`\n(label + describedby + invalid + `role=\"alert\"` for inline errors);\nthis file picks up where that ends.\n\n## The input state machine\n\nEvery input passes through these states. The names trace back to RHF /\nFormik vocabulary on web; the *shape* applies regardless of stack.\nDrive error chrome off the state, not off raw `:invalid` or\nfocus/blur booleans.\n\n| State | Meaning | UI |\n|---|---|---|\n| `pristine` | User has not interacted | No error chrome, no green check |\n| `dirty` | User has typed but not committed (still focused) | No error chrome yet |\n| `touched` | User has blurred at least once after editing | Field-level constraint runs |\n| `invalid-after-touched` | Constraint failed after blur | Show error, link via `aria-describedby` |\n| `invalid-after-submit` | Submit attempted, field still invalid | Same plus focus management to summary or first invalid field |\n| `recovering` | User editing an already-invalid field | Re-validate on `input`, not on next blur |\n| `submitting` | Action in flight | Disable submit, announce status via a polite live region |\n| `server-error` | Server returned an error for this field | Use server's message text; treat as `invalid-after-submit` |\n\nDecision rule that collapses validation-timing debates: errors appear\non transition into `invalid-after-touched`, clear on transition out\nof any invalid state, and never appear from `pristine` or plain\n`dirty`. CSS `:user-invalid` matches the `invalid-after-touched` /\n`invalid-after-submit` states for free.\n\n## Validation timing\n\nBaymard's checkout-UX benchmark (2024-01-09 inline-validation article):\n**31% of sites have no inline validation, and most of the rest fire\ntoo early.** The participant quote that anchors the research: *\"Why\nare you telling me my email address is wrong, I haven't had a chance\nto fill it all out yet?\"* Premature firing is the loudest UX failure\nin this space.\n\nThe four rules:\n\n1. **First blur after edit** runs the field-level constraint. Not on focus, not on first keystroke, not on every keystroke.\n2. **Once a field is invalid, switch to `input`-event re-validation** so the error clears the moment input becomes valid. Don't make the user blur again to dismiss it.\n3. **On submit**, run the schema parse. Move focus to the error summary at the top of the form (a heading-led container with `tabindex=\"-1\"`, no `role=\"alert\"` — see the wiring section), or to the first invalid field if no summary exists. Don't move focus on every keystroke.\n4. **Async checks** split into two paths. *Background preflight* (uniqueness while typing, address lookup) debounces 250-500 ms, announces via a polite live region, and never gates typing or keeps the submit button disabled indefinitely. *Authoritative server validation on submit* is different: the submit path must await the server's response and surface field errors from it, since the server is the truth. Don't conflate the two — the rule is \"don't let a slow background check freeze the form,\" not \"don't ever wait for the server.\"\n\nCSS gets you most of timing rule 1 for free: style off `:user-invalid`\nnot `:invalid`. The `:user-invalid` selector is Baseline Newly\navailable 2023 (Chrome 119, Firefox 88, Safari 16.5; Firefox shipped\nthe prefixed `:-moz-ui-invalid` years earlier and unprefixed in v88)\nand matches only after the user has either submitted the form or\nblurred the field with bad input.\n\n## Constraint Validation API as the platform floor\n\nNative HTML constraints are not an alternative to JS validation; they\nare the substrate the rest of the layers run on. They survive JS\nfailure, t",
+  "relatedIds": [
+    "gwd-core-dark"
+  ]
+}

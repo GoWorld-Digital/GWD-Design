@@ -1,0 +1,84 @@
+{
+  "id": "od-skill-oil-motion",
+  "slug": "od-skill-oil-motion",
+  "aliases": [
+    "open-design/skills/oil-motion"
+  ],
+  "name": "OpenDesign Skill — Oil Motion",
+  "shortDescription": "Audited MIT AI design/engineering skill (oil-motion) from OpenDesign.",
+  "description": "Audited MIT AI design/engineering skill (oil-motion) from OpenDesign.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design"
+  ],
+  "category": "Agent Skills",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/skills/oil-motion",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT skill from sergiomonteiro-atlas/open-design; notice preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "skill",
+    "mit",
+    "oil-motion"
+  ],
+  "install": {
+    "command": "# Inspect audited MIT skill at sergiomonteiro-atlas/open-design: skills/oil-motion",
+    "imports": "// Agent skill specification (no runtime package)",
+    "configuration": "Preserve MIT license notice.",
+    "usage": "// Apply skill workflow in AI Design Studio.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "---\nname: oil-motion\ndescription: \"处理视频和序列帧，编译滚动、指针、拖动与状态驱动的网页动效；内含本地媒体处理脚本和运行时。新素材生成使用宿主工具。\"\nen_name: oil-motion\nzh_name: \"Oil Motion · 交互媒体动效\"\nzh_description: \"处理视频和序列帧，编译滚动、指针、拖动与状态驱动的网页动效；内含本地媒体处理脚本和运行时。新素材生成使用宿主工具。\"\ntriggers:\n  - \"oil-motion\"\n  - \"动效\"\n  - \"动画\"\n  - \"motion\"\n  - \"oil\"\n  - \"滚动\"\n  - \"拖动\"\n  - \"交互媒体\"\n  - \"序列帧\"\nlicense: MIT\nod:\n  mode: utility\n  category: animation-motion\n  upstream: https://github.com/oil-oil/oil-motion\n  source-commit: 07e31f2265f80caa8f2c1df825d85ac24a46307c\n---\n## Open Design 宿主约定\n\n这是当前任务中的功能技能。保留用户选定的任务类型、品牌、技术栈、当前阶段和交付格式；不要因为 @ 选择而改成视频项目。规划阶段只规划，实现阶段才写代码。检查、渲染和导出仅在宿主当前阶段允许且工具真实可用时执行；技能不能额外开启独立 Agent、强制审批或绕过宿主交付边界。\n\n附属文件相对当前技能包根目录读取，按当前问题选读，不把全部参考文档粘入提示词。不读取其他 Agent 的全局配置。素材优先用用户已有文件；需要新图片、视频或音频时使用当前宿主实际提供且用户允许的工具。缺少生成、测量或导出能力时说明具体缺口，交付可验证部分，不声称完成未执行的步骤。遵循当前任务的输出路径，不覆盖输入或历史产物。\n\n\n# Oil Motion\n\n把用户的交互意图转换为可验收的动画素材、时间轴清单和网页运行时。AI 生成负责肢体、结构、材质、遮挡等语义变化；程序负责输入映射、播放控制、媒体处理和性能。\n\n本适配包包含本地媒体处理脚本和网页控制器。运行 Python 脚本前检查 Python 3.10+、支持 `-fps_mode` 的 FFmpeg / ffprobe、Pillow、NumPy、PyYAML；缺少依赖时仅在任务隔离环境中按 `scripts/requirements.txt` 安装，不修改全局环境。纯本地处理不需要 API Key。\n\n运行参考命令前，将 `OIL_MOTION` 设为本次实际加载的技能目录：\n\n```bash\nOIL_MOTION=\"<本次 SKILL.md 所在绝对目录>\"\n```\n\n图片／视频生成交给宿主已有工具。此包不包含上游的生成服务、Keychain 或凭据配置页面；不要尝试调用它们。\n\n## 四个唯一事实源\n\n每项信息只保存在一个位置，其他文件引用它，不复制：\n\n1. `source/concept-contract.yaml`：用户明确要求的对象、视觉、交互和连续性。\n2. `source/motion-brief.yaml`：由合同派生的关键帧、片段和生产计划。\n3. `build/timeline.json`：成片的实际帧率、段落边界、停帧和播放曲线。\n4. `build/motion-budget.json`：交付格式与运行时控制器的自动选择结果。\n\n## 主流程\n\n### 1. 锁定用户意图\n\n用户只有模糊目标时，先读 [references/concepts.md](references/concepts.md)，给出最多三个真正不同的方向；要求已经明确时直接写 Concept Contract。\n\n需要外部案例启发时，按表达目的选读 [references/motion-patterns.md](references/motion-patterns.md)。先分清哪些变化属于素材本身、哪些只是容器编排或 UI 状态，只有前者进入生成流程。\n\n```yaml\nsubject_count: <number>\nsubjects:\n  - identity: <可验证的身份或外观锚点>\nstyle: <用户原词>\nmotion_intent: <动作及视觉结果>\nbackground_owner: video | page\nscene: <背景属于视频时的场景、镜头和光线要求>\ndriver: scroll | pointer | drag | touch | orientation | audio | data | state | time\ninput_semantics: continuous | step | event\ntime_control: scrub | segment-play | autonomous\nnavigation: continuous | paged | none\nclip_continuity: chain | independent\ncontinuity: [<必须保持不变或连续的内容>]\naspect_ratio: 16:9 | 9:16 | 1:1 | 21:9 | custom\ndestination: <页面位置、最大显示尺寸和目标设备>\n```\n\n判断规则：\n\n- `aspect_ratio` 取自 `destination` 的真实容器：横向全屏或 Hero 通常是 `16:9`，竖屏全屏是 `9:16`，卡片、头像等方形视窗是 `1:1`；不要未经确认就默认 `1:1`。容器比例与生成比例不一致时，在合同中写明裁切或补边策略。锁定后关键帧尺寸、视频画幅和编译输出都沿用同一比例，尺寸对照见 [references/prompting.md](references/prompting.md)。\n- `scrub`：输入值与时间轴位置持续对应，输入停止时画面停在当前位置。\n- `segment-play`：输入选择下一状态，片段随后按时间播放；反向输入应从当前画面撤回，不得换源硬切。\n- `autonomous`：动画由时间推进，交互只负责开始、暂停或切换状态。\n- `navigation` 只描述页面如何移动，不决定视频如何播放；分页页面也可以使用连续时间轴。\n- 镜头、环境光、接触阴影、景深或背景连续性重要时使用 `background_owner: video`。只有主体必须透明复用在页面背景上时使用 `page`。\n- 用户已说清的内容直接记录，不改写、不扩写。缺项会改变可生成性、可验收结果或生产路线时，必须先补齐。\n\n### 2. 建立生产计划\n\nMotion Brief 只保存派生计划，不复制合同字段：\n\n```yaml\nconcept_contract: source/concept-contract.yaml\nidentity_bible: source/identity-bible.md | null\nparameter_space: linear | circular | 2d | discrete\nmedia_access: sequential | random\ngesture_policy:\n  unit: continuous | one-gesture-one-step\n  inertia: coalesce | preserve\n  while_active: retarget | queue | ignore\n  boundary: clamp | loop\n  programmatic_navigation: ignore | observe\nstoryboard: <有序视觉阶段>\nkeyframes: <K0…Kn>\nclip_chain: <每段使用的相邻关键帧>\nrest_state: <初始及失去输入时的状态>\nloop: open | closed | none\nanchor: fixed-body | center | bottom | free\nscene_continuity: <仅背景属于视频时填写>\nframe_policy: native | interpolate\ntarget_fps: <由源素材和运行时",
+  "aiContext": {
+    "id": "od-skill-oil-motion",
+    "name": "OpenDesign Skill — Oil Motion",
+    "description": "Audited MIT AI design/engineering skill (oil-motion) from OpenDesign.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "AI agent engineering skill.",
+    "limitations": [
+      "Skill specification only."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD WCAG 2.2 AA gates."
+    },
+    "responsiveBehaviour": "Enforce 375px / 768px / 1440px checks.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "---\nname: oil-motion\ndescription: \"处理视频和序列帧，编译滚动、指针、拖动与状态驱动的网页动效；内含本地媒体处理脚本和运行时。新素材生成使用宿主工具。\"\nen_name: oil-motion\nzh_name: \"Oil Motion · 交互媒体动效\"\nzh_description: \"处理视频和序列帧，编译滚动、指针、拖动与状态驱动的网页动效；内含本地媒体处理脚本和运行时。新素材生成使用宿主工具。\"\ntriggers:\n  - \"oil-motion\"\n  - \"动效\"\n  - \"动画\"\n  - \"motion\"\n  - \"oil\"\n  - \"滚动\"\n  - \"拖动\"\n  - \"交互媒体\"\n  - \"序列帧\"\nlicense: MIT\nod:\n  mode: utility\n  category: animation-motion\n  upstream: https://github.com/oil-oil/oil-motion\n  source-commit: 07e31f2265f80caa8f2c1df825d85ac24a46307c\n---\n## Open Design 宿主约定\n\n这是当前任务中的功能技能。保留用户选定的任务类型、品牌、技术栈、当前阶段和交付格式；不要因为 @ 选择而改成视频项目。规划阶段只规划，实现阶段才写代码。检查、渲染和导出仅在宿主当前阶段允许且工具真实可用时执行；技能不能额外开启独立 Agent、强制审批或绕过宿主交付边界。\n\n附属文件相对当前技能包根目录读取，按当前问题选读，不把全部参考文档粘入提示词。不读取其他 Agent 的全局配置。素材优先用用户已有文件；需要新图片、视频或音频时使用当前宿主实际提供且用户允许的工具。缺少生成、测量或导出能力时说明具体缺口，交付可验证部分，不声称完成未执行的步骤。遵循当前任务的输出路径，不覆盖输入或历史产物。\n\n\n# Oil Motion\n\n把用户的交互意图转换为可验收的动画素材、时间轴清单和网页运行时。AI 生成负责肢体、结构、材质、遮挡等语义变化；程序负责输入映射、播放控制、媒体处理和性能。\n\n本适配包包含本地媒体处理脚本和网页控制器。运行 Python 脚本前检查 Python 3.10+、支持 `-fps_mode` 的 FFmpeg / ffprobe、Pillow、NumPy、PyYAML；缺少依赖时仅在任务隔离环境中按 `scripts/requirements.txt` 安装，不修改全局环境。纯本地处理不需要 API Key。\n\n运行参考命令前，将 `OIL_MOTION` 设为本次实际加载的技能目录：\n\n```bash\nOIL_MOTION=\"<本次 SKILL.md 所在绝对目录>\"\n```\n\n图片／视频生成交给宿主已有工具。此包不包含上游的生成服务、Keychain 或凭据配置页面；不要尝试调用它们。\n\n## 四个唯一事实源\n\n每项信息只保存在一个位置，其他文件引用它，不复制：\n\n1. `source/concept-contract.yaml`：用户明确要求的对象、视觉、交互和连续性。\n2. `source/motion-brief.yaml`：由合同派生的关键帧、片段和生产计划。\n3. `build/timeline.json`：成片的实际帧率、段落边界、停帧和播放曲线。\n4. `build/motion-budget.json`：交付格式与运行时控制器的自动选择结果。\n\n## 主流程\n\n### 1. 锁定用户意图\n\n用户只有模糊目标时，先读 [references/concepts.md](references/concepts.md)，给出最多三个真正不同的方向；要求已经明确时直接写 Concept Contract。\n\n需要外部案例启发时，按表达目的选读 [references/motion-patterns.md](references/motion-patterns.md)。先分清哪些变化属于素材本身、哪些只是容器编排或 UI 状态，只有前者进入生成流程。\n\n```yaml\nsubject_count: <number>\nsubjects:\n  - identity: <可验证的身份或外观锚点>\nstyle: <用户原词>\nmotion_intent: <动作及视觉结果>\nbackground_owner: video | page\nscene: <背景属于视频时的场景、镜头和光线要求>\ndriver: scroll | pointer | drag | touch | orientation | audio | data | state | time\ninput_semantics: continuous | step | event\ntime_control: scrub | segment-play | autonomous\nnavigation: continuous | paged | none\nclip_continuity: chain | independent\ncontinuity: [<必须保持不变或连续的内容>]\naspect_ratio: 16:9 | 9:16 | 1:1 | 21:9 | custom\ndestination: <页面位置、最大显示尺寸和目标设备>\n```\n\n判断规则：\n\n- `aspect_ratio` 取自 `destination` 的真实容器：横向全屏或 Hero 通常是 `16:9`，竖屏全屏是 `9:16`，卡片、头像等方形视窗是 `1:1`；不要未经确认就默认 `1:1`。容器比例与生成比例不一致时，在合同中写明裁切或补边策略。锁定后关键帧尺寸、视频画幅和编译输出都沿用同一比例，尺寸对照见 [references/prompting.md](references/prompting.md)。\n- `scrub`：输入值与时间轴位置持续对应，输入停止时画面停在当前位置。\n- `segment-play`：输入选择下一状态，片段随后按时间播放；反向输入应从当前画面撤回，不得换源硬切。\n- `autonomous`：动画由时间推进，交互只负责开始、暂停或切换状态。\n- `navigation` 只描述页面如何移动，不决定视频如何播放；分页页面也可以使用连续时间轴。\n- 镜头、环境光、接触阴影、景深或背景连续性重要时使用 `background_owner: video`。只有主体必须透明复用在页面背景上时使用 `page`。\n- 用户已说清的内容直接记录，不改写、不扩写。缺项会改变可生成性、可验收结果或生产路线时，必须先补齐。\n\n### 2. 建立生产计划\n\nMotion Brief 只保存派生计划，不复制合同字段：\n\n```yaml\nconcept_contract: source/concept-contract.yaml\nidentity_bible: source/identity-bible.md | null\nparameter_space: linear | circular | 2d | discrete\nmedia_access: sequential | random\ngesture_policy:\n  unit: continuous | one-gesture-one-step\n  inertia: coalesce | preserve\n  while_active: retarget | queue | ignore\n  boundary: clamp | loop\n  programmatic_navigation: ignore | observe\nstoryboard: <有序视觉阶段>\nkeyframes: <K0…Kn>\nclip_chain: <每段使用的相邻关键帧>\nrest_state: <初始及失去输入时的状态>\nloop: open | closed | none\nanchor: fixed-body | center | bottom | free\nscene_continuity: <仅背景属于视频时填写>\nframe_policy: native | interpolate\ntarget_fps: <由源素材和运行时需求决定>\nquality_target: <分辨率、DPR 和文件预算>\npixel_dimensions: <宽x高，由合同的 aspect_ratio 与 DPR 派生>\nreduced_motion: <静态替代状态>\n```\n\n`parameter_space` 描述素材时间轴，不描述页面布局：`linear` 是有起止的时间轴，`circular` 是闭环，`2d` 是二维采样，`discrete` 是互不连续的状态。不要把二维或无序状态压成一条线性视频。\n\n`frame_policy` 与 `target_fps` 的取舍标准见 [references/optimization.md](references/optimization.md)。\n\n整组位移、缩放、旋转、裁切和时间映射由程序完成；关节、结构、材质、接触和遮挡变化由生成模型完成。如果只移动整张图不能保持自然，就生成完整动作，不继续叠加 CSS 补丁。\n\n### 3. 自动选择交付与运行时\n\n在宿主允许运行工具的阶段，用 Brief 中的计划帧数、显示尺寸和参数空间运行 `motion_budget.py --strict`，显式传入合同中的 `background_owner` 和 `time_control`，保存 `build/motion-budget.json`。Pilot 按这个结果挂载到真实页面；之后帧数或尺寸变化就重新预算。脚本分别返回：\n\n- `delivery.selected`：`baked-video | chroma-video | alpha-atlas`。\n- `runtime.controller`：`frame-scrub | segment-playback | autonomous-playback`。\n\n格式选择与播放方式是两件事，不得互相推断。命令和决策顺序见 [references/delivery-selection.md](references/delivery-selection.md)。按结果只读取一条媒体路线：\n\n- `alpha-atlas`：[references/alpha-atlas.md](references/alpha-atlas.md)\n- `chroma-video`：[references/chroma-video.md",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

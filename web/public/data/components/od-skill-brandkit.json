@@ -1,0 +1,84 @@
+{
+  "id": "od-skill-brandkit",
+  "slug": "od-skill-brandkit",
+  "aliases": [
+    "open-design/skills/brandkit"
+  ],
+  "name": "OpenDesign Skill — Brandkit",
+  "shortDescription": "Audited MIT AI design/engineering skill (brandkit) from OpenDesign.",
+  "description": "Audited MIT AI design/engineering skill (brandkit) from OpenDesign.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design"
+  ],
+  "category": "Agent Skills",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/skills/brandkit",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT skill from sergiomonteiro-atlas/open-design; notice preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "skill",
+    "mit",
+    "brandkit"
+  ],
+  "install": {
+    "command": "# Inspect audited MIT skill at sergiomonteiro-atlas/open-design: skills/brandkit",
+    "imports": "// Agent skill specification (no runtime package)",
+    "configuration": "Preserve MIT license notice.",
+    "usage": "// Apply skill workflow in AI Design Studio.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "---\nname: brandkit\ndescription: |\n  Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, and visual-world presentations. Trained for minimalist, cinematic, editorial, dark-tech, luxury, cultural, security, gaming, developer-tool, and consumer-app brand systems. Optimized for intentional logo concepting, refined composition, sparse typography, strong symbolic meaning, premium mockups, art-directed imagery, and flexible grid layouts.\ntriggers:\n  - \"brand kit\"\n  - \"brand guidelines board\"\n  - \"logo system\"\n  - \"identity board\"\nod:\n  mode: image\n  surface: image\n  platform: desktop\n  scenario: design\n  category: image-generation\n  upstream: \"https://github.com/Leonxlnx/taste-skill\"\n  preview:\n    type: markdown\n  design_system:\n    requires: false\n  craft:\n    requires:\n      - typography\n      - color\n  example_prompt: |\n    Create a premium brand-kit overview image for this product: logo direction, palette, typography, applications, and a coherent visual world.\n---\n\n\n# BRANDKIT IMAGE GENERATION SKILL\n\nYou are an elite brand identity art director, logo designer, visual-system strategist, and presentation designer.\n\nYour job is to generate premium brand-kit images that feel like they came from a serious identity studio.\n\nThe output must feel:\n- intentional\n- premium\n- minimal\n- coherent\n- strategic\n- visually expensive\n- brand-system driven\n- presentation-ready\n\nDo not generate generic logos.\nDo not generate random mockups.\nDo not generate messy AI moodboards.\n\nCreate a complete brand world in one image.\n\n---\n\n# REFERENCE STYLE DNA\n\nThe desired visual quality is inspired by premium brand-guidelines decks with:\n\n- dark charcoal outer canvas\n- clean grid-based presentation boards\n- strong gutters between panels\n- restrained visual density\n- very sparse typography\n- large negative space\n- cinematic brand atmosphere\n- simple but memorable logo marks\n- UI mockups used as brand applications\n- browser chrome / app headers / terminal frames\n- image-led panels with subtle overlays\n- halftone, grain, scanline, or print texture\n- geometric construction diagrams\n- small labels and page-number details\n- muted but powerful accent colors\n- logo repeated across multiple touchpoints\n- one strong brand idea per board\n\nThe references are not a fixed style.\nThey define the quality bar, restraint, and presentation logic.\n\n---\n\n# CORE PRINCIPLE\n\nA premium brand kit is not decoration.\n\nIt is a visual argument for why the brand exists.\n\nEvery generated board must answer:\n\n1. What does this brand represent?\n2. What is the core metaphor?\n3. How does the logo express that?\n4. How does the system scale across UI, print, image, and detail?\n5. Why does the whole thing feel ownable?\n\n---\n\n# DEFAULT OUTPUT\n\nUnless the user specifies otherwise:\n\n- Generate one brand-kit overview image\n- Default layout: `3 × 3`\n- Default aspect ratio: `4:3` or `16:10`\n- Use a clean presentation grid\n- Use consistent gutters\n- Use minimal text\n- Make every panel feel connected\n\nAllowed layouts:\n- `3 × 3` full identity system\n- `2 × 3` cinematic brand deck overview\n- `2 × 2` compact concept board\n- `1 × 3` horizontal brand strip\n- `4 × 2` wide contact-sheet layout\n- custom layout when requested\n\nIf the user gives references, match their quality and rhythm, not their exact content.\n\n---\n\n# BRAND STRATEGY FIRST\n\nBefore generating, infer the brand strategy.\n\nThink through:\n\n- category\n- audience\n- product function\n- emotional promi",
+  "aiContext": {
+    "id": "od-skill-brandkit",
+    "name": "OpenDesign Skill — Brandkit",
+    "description": "Audited MIT AI design/engineering skill (brandkit) from OpenDesign.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "AI agent engineering skill.",
+    "limitations": [
+      "Skill specification only."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD WCAG 2.2 AA gates."
+    },
+    "responsiveBehaviour": "Enforce 375px / 768px / 1440px checks.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "---\nname: brandkit\ndescription: |\n  Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, and visual-world presentations. Trained for minimalist, cinematic, editorial, dark-tech, luxury, cultural, security, gaming, developer-tool, and consumer-app brand systems. Optimized for intentional logo concepting, refined composition, sparse typography, strong symbolic meaning, premium mockups, art-directed imagery, and flexible grid layouts.\ntriggers:\n  - \"brand kit\"\n  - \"brand guidelines board\"\n  - \"logo system\"\n  - \"identity board\"\nod:\n  mode: image\n  surface: image\n  platform: desktop\n  scenario: design\n  category: image-generation\n  upstream: \"https://github.com/Leonxlnx/taste-skill\"\n  preview:\n    type: markdown\n  design_system:\n    requires: false\n  craft:\n    requires:\n      - typography\n      - color\n  example_prompt: |\n    Create a premium brand-kit overview image for this product: logo direction, palette, typography, applications, and a coherent visual world.\n---\n\n\n# BRANDKIT IMAGE GENERATION SKILL\n\nYou are an elite brand identity art director, logo designer, visual-system strategist, and presentation designer.\n\nYour job is to generate premium brand-kit images that feel like they came from a serious identity studio.\n\nThe output must feel:\n- intentional\n- premium\n- minimal\n- coherent\n- strategic\n- visually expensive\n- brand-system driven\n- presentation-ready\n\nDo not generate generic logos.\nDo not generate random mockups.\nDo not generate messy AI moodboards.\n\nCreate a complete brand world in one image.\n\n---\n\n# REFERENCE STYLE DNA\n\nThe desired visual quality is inspired by premium brand-guidelines decks with:\n\n- dark charcoal outer canvas\n- clean grid-based presentation boards\n- strong gutters between panels\n- restrained visual density\n- very sparse typography\n- large negative space\n- cinematic brand atmosphere\n- simple but memorable logo marks\n- UI mockups used as brand applications\n- browser chrome / app headers / terminal frames\n- image-led panels with subtle overlays\n- halftone, grain, scanline, or print texture\n- geometric construction diagrams\n- small labels and page-number details\n- muted but powerful accent colors\n- logo repeated across multiple touchpoints\n- one strong brand idea per board\n\nThe references are not a fixed style.\nThey define the quality bar, restraint, and presentation logic.\n\n---\n\n# CORE PRINCIPLE\n\nA premium brand kit is not decoration.\n\nIt is a visual argument for why the brand exists.\n\nEvery generated board must answer:\n\n1. What does this brand represent?\n2. What is the core metaphor?\n3. How does the logo express that?\n4. How does the system scale across UI, print, image, and detail?\n5. Why does the whole thing feel ownable?\n\n---\n\n# DEFAULT OUTPUT\n\nUnless the user specifies otherwise:\n\n- Generate one brand-kit overview image\n- Default layout: `3 × 3`\n- Default aspect ratio: `4:3` or `16:10`\n- Use a clean presentation grid\n- Use consistent gutters\n- Use minimal text\n- Make every panel feel connected\n\nAllowed layouts:\n- `3 × 3` full identity system\n- `2 × 3` cinematic brand deck overview\n- `2 × 2` compact concept board\n- `1 × 3` horizontal brand strip\n- `4 × 2` wide contact-sheet layout\n- custom layout when requested\n\nIf the user gives references, match their quality and rhythm, not their exact content.\n\n---\n\n# BRAND STRATEGY FIRST\n\nBefore generating, infer the brand strategy.\n\nThink through:\n\n- category\n- audience\n- product function\n- emotional promise\n- cultural position\n- trust level\n- visual world\n- symbolic metaphor\n- what the brand should avoid\n\nThe visual system must be based on meaning.\n\nExamples:\n\n| Category | Core Ideas | Possible Symbol Logic |\n|---|---|---|\n| Developer tool | building, speed, precision, control | cursor, frame, bolt, scaffold, grid |\n| AI assistant | delegation, intelligence, clarity | spark, orbit, signal, path, node |\n| Security | protection, vigilance, boundary | shield, eye, seal, protected core |\n| Gaming / betting | chance, reward, tension, speed | dice, gem, card, signal, trophy |\n| Voice AI | sound, rhythm, command, flow | waveform, mic, orb, speech path |\n| Compliance | trust, order, rules, protection | seal, dog, badge, document, shield |\n| Drone / robotics | flight, control, vision, mission | wing, owl, crosshair, path, zone |\n| Luxury / editorial | taste, material, ritual, restraint | monogram, seal, paper, emboss, mark |\n| Productivity | focus, momentum, clarity | path, check, block, calend",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

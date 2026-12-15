@@ -1,0 +1,84 @@
+{
+  "id": "od-atom-code-import",
+  "slug": "od-atom-code-import",
+  "aliases": [
+    "open-design/atoms/code-import"
+  ],
+  "name": "OpenDesign Atom — code-import",
+  "shortDescription": "Read an existing repository's structure into the project cwd as a normalised snapshot.",
+  "description": "Read an existing repository's structure into the project cwd as a normalised snapshot.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design",
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "react",
+    "typescript"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/plugins/_official/atoms/code-import",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT atom from sergiomonteiro-atlas/open-design; attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 70,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "atom",
+    "mit",
+    "atom",
+    "first-party",
+    "code-migration",
+    "phase-7"
+  ],
+  "install": {
+    "command": "# Inspect upstream MIT/Apache-2.0 atom at sergiomonteiro-atlas/open-design: plugins/_official/atoms/code-import",
+    "imports": "// Audited MIT OpenDesign atom",
+    "configuration": "Retain MIT attribution notice when integrating.",
+    "usage": "// Use specification and craft pattern in GWD workflows.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Implement or integrate the code-import pattern (MIT): Read an existing repository's structure into the project cwd as a normalised snapshot.",
+  "aiContext": {
+    "id": "od-atom-code-import",
+    "name": "OpenDesign Atom — code-import",
+    "description": "Read an existing repository's structure into the project cwd as a normalised snapshot.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Audited OpenDesign atom specification.",
+    "limitations": [
+      "Metadata & workflow specification; inspect upstream folder for full bundle."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Verify WCAG 2.2 AA on integration."
+    },
+    "responsiveBehaviour": "Adapt to GWD responsive breakpoints.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# code-import\n\n- **Source:** `sergiomonteiro-atlas/open-design` (`plugins/_official/atoms/code-import`)\n- **License:** `MIT`\n\nRead an existing repository's structure into the project cwd as a normalised snapshot.",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}

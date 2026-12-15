@@ -13,6 +13,9 @@ interface FilterBarProps {
   frameworks?: readonly string[];
   selectedFramework?: string;
   onFrameworkChange?: (value: string) => void;
+  sources?: readonly string[];
+  selectedSource?: string;
+  onSourceChange?: (value: string) => void;
   statuses?: readonly ResourceStatus[];
   selectedStatus?: ResourceStatus | 'all';
   onStatusChange?: (value: ResourceStatus | 'all') => void;
@@ -48,6 +51,9 @@ export function FilterBar({
   frameworks,
   selectedFramework = 'all',
   onFrameworkChange,
+  sources,
+  selectedSource = 'all',
+  onSourceChange,
   statuses = DEFAULT_STATUSES,
   selectedStatus = 'all',
   onStatusChange,
@@ -65,6 +71,7 @@ export function FilterBar({
     query.trim().length > 0 ||
     selectedCategory !== 'all' ||
     selectedFramework !== 'all' ||
+    selectedSource !== 'all' ||
     selectedStatus !== 'all' ||
     selectedCommercialUse !== 'all' ||
     liveOnly;
@@ -104,6 +111,25 @@ export function FilterBar({
                 {frameworks.map((fw) => (
                   <option key={fw} value={fw}>
                     {fw}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
+
+          {sources && sources.length > 0 && onSourceChange && (
+            <label className="flex items-center gap-1.5 text-xs text-[#9ca3b3]">
+              <span className="sr-only">Repository Source</span>
+              <select
+                aria-label="Filter by source repository"
+                value={selectedSource}
+                onChange={(e) => onSourceChange(e.target.value)}
+                className="rounded-lg border border-[#262a34] bg-[#090a0d] px-2.5 py-2 font-mono text-xs text-[#f4f1eb] focus:border-[#93c5fd] focus:outline-none"
+              >
+                <option value="all">All Sources</option>
+                {sources.map((src) => (
+                  <option key={src} value={src}>
+                    {src}
                   </option>
                 ))}
               </select>

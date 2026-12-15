@@ -1,0 +1,84 @@
+{
+  "id": "od-frame-android-pixel",
+  "slug": "od-frame-android-pixel",
+  "aliases": [
+    "open-design/frames/android-pixel"
+  ],
+  "name": "OpenDesign Frame — Android Pixel",
+  "shortDescription": "Self-contained Apache-2.0 HTML/CSS device frame mockup (android-pixel.html) adapted from OpenDesign.",
+  "description": "Clean Apache-2.0 HTML/CSS device chrome (android-pixel.html) adapted from sergiomonteiro-atlas/open-design for responsive presentation previews with zero external assets.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "Layouts",
+  "frameworks": [
+    "html",
+    "css"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/blob/main/assets/frames/android-pixel.html",
+  "license": "Apache-2.0",
+  "licenseStatus": "Adapted under Apache-2.0 from sergiomonteiro-atlas/open-design; upstream attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "ADAPTED",
+  "previewType": "iframe-pilot",
+  "pilotUrl": "/repo-assets/open-design/frames/android-pixel.html",
+  "hasLivePreview": true,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 74,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "apache-2.0",
+    "device-frame",
+    "mockup",
+    "html"
+  ],
+  "install": {
+    "command": "# Adapted locally at adapted/open-design/frames/android-pixel.html",
+    "imports": "<!-- Embed /repo-assets/open-design/frames/android-pixel.html or copy HTML frame -->",
+    "configuration": "Retain Apache-2.0 attribution notice in NOTICE / THIRD_PARTY_NOTICES.md.",
+    "usage": "<iframe src=\"/repo-assets/open-design/frames/android-pixel.html\" sandbox=\"allow-scripts\" title=\"android-pixel frame\" />",
+    "requirements": [
+      "Apache-2.0 attribution notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Use the Apache-2.0 android-pixel.html HTML/CSS device frame structure to wrap responsive product previews cleanly without raster mockup bloat.",
+  "aiContext": {
+    "id": "od-frame-android-pixel",
+    "name": "OpenDesign Frame — Android Pixel",
+    "description": "Apache-2.0 HTML/CSS device frame (android-pixel.html).",
+    "source": "open-design",
+    "license": "Apache-2.0",
+    "frameworks": [
+      "html",
+      "css"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Render inside sandboxed iframe at /repo-assets/open-design/frames/android-pixel.html.",
+    "limitations": [
+      "Retain Apache-2.0 notice on redistribution."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Static HTML/CSS device frame wrapper."
+    },
+    "responsiveBehaviour": "Centered CSS device frame scaling cleanly across viewports.",
+    "relatedIds": [
+      "gwd-bento-frame",
+      "craft-state-coverage"
+    ]
+  },
+  "documentationMarkdown": "# OpenDesign Frame — Android Pixel\n\nAdapted under **Apache-2.0** from `sergiomonteiro-atlas/open-design` (`assets/frames/android-pixel.html`).",
+  "relatedIds": [
+    "gwd-bento-frame",
+    "craft-state-coverage"
+  ]
+}

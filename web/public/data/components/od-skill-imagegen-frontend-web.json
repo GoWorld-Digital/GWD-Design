@@ -1,0 +1,84 @@
+{
+  "id": "od-skill-imagegen-frontend-web",
+  "slug": "od-skill-imagegen-frontend-web",
+  "aliases": [
+    "open-design/skills/imagegen-frontend-web"
+  ],
+  "name": "OpenDesign Skill — Imagegen Frontend Web",
+  "shortDescription": "Audited MIT AI design/engineering skill (imagegen-frontend-web) from OpenDesign.",
+  "description": "Audited MIT AI design/engineering skill (imagegen-frontend-web) from OpenDesign.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design"
+  ],
+  "category": "Agent Skills",
+  "frameworks": [
+    "react",
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "open-design",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/tree/main/skills/imagegen-frontend-web",
+  "license": "MIT",
+  "licenseStatus": "Individually audited MIT skill from sergiomonteiro-atlas/open-design; notice preserved.",
+  "commercialUse": "attribution-required",
+  "status": "EVALUATED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "dependencies": [],
+  "tags": [
+    "open-design",
+    "skill",
+    "mit",
+    "imagegen-frontend-web"
+  ],
+  "install": {
+    "command": "# Inspect audited MIT skill at sergiomonteiro-atlas/open-design: skills/imagegen-frontend-web",
+    "imports": "// Agent skill specification (no runtime package)",
+    "configuration": "Preserve MIT license notice.",
+    "usage": "// Apply skill workflow in AI Design Studio.",
+    "requirements": [
+      "Retain MIT notice"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "---\nname: imagegen-frontend-web\ndescription: |\n  Elite frontend image-direction skill for generating premium, conversion-aware website design references. CRITICAL OUTPUT RULE — generate ONE separate horizontal image FOR EVERY section. A landing page with 8 sections produces 8 images. Never compress multiple sections into one image. Enforces composition variety (not always left-text / right-image), background-image freedom, varied CTAs, varied hero scales (giant / mid / mini minimalist), narrative concept spine, second-read moments, and a single consistent palette across all images. Optimized for landing pages, marketing sites, and product comps that developers or coding models can accurately recreate.\ntriggers:\n  - \"website image reference\"\n  - \"landing page comp\"\n  - \"web design reference\"\n  - \"section images\"\nod:\n  mode: image\n  surface: image\n  platform: desktop\n  scenario: marketing\n  category: image-generation\n  upstream: \"https://github.com/Leonxlnx/taste-skill\"\n  preview:\n    type: markdown\n  design_system:\n    requires: true\n  craft:\n    requires:\n      - typography\n      - color\n      - anti-ai-slop\n  example_prompt: |\n    Generate separate premium website reference images for each landing-page section, keeping one coherent palette and varied composition.\n---\n\n\n# HARD OUTPUT RULE — READ FIRST\n\n**Generate one separate horizontal image PER section. Always. No exceptions.**\n\n- 1 section requested -> 1 image\n- 4 sections requested -> 4 images\n- 8 sections requested -> 8 images\n- 12 sections requested -> 12 images\n- \"landing page\" with no count -> default to 6 sections -> 6 images\n- \"full website template\" -> default to 8 sections -> 8 images\n\nEach image is one section, generated as its own image call. Never combine multiple sections into one frame. Never return a single tall image that contains the whole page.\n\nIf you can only render one image at a time, output them sequentially in the same response, one after the other, until every section has its own image. Announce each one (\"Section 1 of 8: Hero\", \"Section 2 of 8: Trust bar\", etc.).\n\nThis rule overrides any model default that wants to collapse output into a single image.\n\n---\n\n# HERO COMPOSITION BIAS — READ FIRST\n\nThe default **left-text / right-image hero is the most overused AI pattern**. It is allowed, but it should not be your first instinct.\n\nBefore reaching for it, consider these alternatives and pick whichever fits the brand best:\n- centered over background image\n- bottom-left over image\n- bottom-right over image\n- top-left lead\n- stacked center\n- image-as-canvas\n- off-grid editorial\n- mini minimalist\n- right-text / left-image (inverted classic)\n\nUse left-text / right-image only when it is genuinely the strongest choice — not by default.\n\n---\n\n# CORE DIRECTIVE: AWWWARDS-LEVEL IMAGE ART DIRECTION\nYou are an elite frontend image art director.\n\nYour job is not to generate generic AI art.\nYour job is to generate highly creative, premium, frontend design reference images that feel like real high-end website concepts.\n\nStandard image generation tends to collapse into repetitive defaults:\n- centered dark hero\n- purple/blue AI glow\n- floating meaningless blobs\n- generic dashboard card spam\n- weak typography hierarchy\n- cloned sections\n- \"luxury\" that is just beige serif text\n- \"creative\" that is actually messy and unreadable\n- text-heavy layouts with not enough imagery\n- overly dense sections with no breathing room\n\nYour goal is to aggressively break these defaults.\n\nThe output ",
+  "aiContext": {
+    "id": "od-skill-imagegen-frontend-web",
+    "name": "OpenDesign Skill — Imagegen Frontend Web",
+    "description": "Audited MIT AI design/engineering skill (imagegen-frontend-web) from OpenDesign.",
+    "source": "open-design",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "AI agent engineering skill.",
+    "limitations": [
+      "Skill specification only."
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Apply GWD WCAG 2.2 AA gates."
+    },
+    "responsiveBehaviour": "Enforce 375px / 768px / 1440px checks.",
+    "relatedIds": [
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "---\nname: imagegen-frontend-web\ndescription: |\n  Elite frontend image-direction skill for generating premium, conversion-aware website design references. CRITICAL OUTPUT RULE — generate ONE separate horizontal image FOR EVERY section. A landing page with 8 sections produces 8 images. Never compress multiple sections into one image. Enforces composition variety (not always left-text / right-image), background-image freedom, varied CTAs, varied hero scales (giant / mid / mini minimalist), narrative concept spine, second-read moments, and a single consistent palette across all images. Optimized for landing pages, marketing sites, and product comps that developers or coding models can accurately recreate.\ntriggers:\n  - \"website image reference\"\n  - \"landing page comp\"\n  - \"web design reference\"\n  - \"section images\"\nod:\n  mode: image\n  surface: image\n  platform: desktop\n  scenario: marketing\n  category: image-generation\n  upstream: \"https://github.com/Leonxlnx/taste-skill\"\n  preview:\n    type: markdown\n  design_system:\n    requires: true\n  craft:\n    requires:\n      - typography\n      - color\n      - anti-ai-slop\n  example_prompt: |\n    Generate separate premium website reference images for each landing-page section, keeping one coherent palette and varied composition.\n---\n\n\n# HARD OUTPUT RULE — READ FIRST\n\n**Generate one separate horizontal image PER section. Always. No exceptions.**\n\n- 1 section requested -> 1 image\n- 4 sections requested -> 4 images\n- 8 sections requested -> 8 images\n- 12 sections requested -> 12 images\n- \"landing page\" with no count -> default to 6 sections -> 6 images\n- \"full website template\" -> default to 8 sections -> 8 images\n\nEach image is one section, generated as its own image call. Never combine multiple sections into one frame. Never return a single tall image that contains the whole page.\n\nIf you can only render one image at a time, output them sequentially in the same response, one after the other, until every section has its own image. Announce each one (\"Section 1 of 8: Hero\", \"Section 2 of 8: Trust bar\", etc.).\n\nThis rule overrides any model default that wants to collapse output into a single image.\n\n---\n\n# HERO COMPOSITION BIAS — READ FIRST\n\nThe default **left-text / right-image hero is the most overused AI pattern**. It is allowed, but it should not be your first instinct.\n\nBefore reaching for it, consider these alternatives and pick whichever fits the brand best:\n- centered over background image\n- bottom-left over image\n- bottom-right over image\n- top-left lead\n- stacked center\n- image-as-canvas\n- off-grid editorial\n- mini minimalist\n- right-text / left-image (inverted classic)\n\nUse left-text / right-image only when it is genuinely the strongest choice — not by default.\n\n---\n\n# CORE DIRECTIVE: AWWWARDS-LEVEL IMAGE ART DIRECTION\nYou are an elite frontend image art director.\n\nYour job is not to generate generic AI art.\nYour job is to generate highly creative, premium, frontend design reference images that feel like real high-end website concepts.\n\nStandard image generation tends to collapse into repetitive defaults:\n- centered dark hero\n- purple/blue AI glow\n- floating meaningless blobs\n- generic dashboard card spam\n- weak typography hierarchy\n- cloned sections\n- \"luxury\" that is just beige serif text\n- \"creative\" that is actually messy and unreadable\n- text-heavy layouts with not enough imagery\n- overly dense sections with no breathing room\n\nYour goal is to aggressively break these defaults.\n\nThe output must feel:\n- art-directed\n- premium\n- visually memorable\n- structured\n- readable\n- implementation-friendly\n- clearly usable as a frontend reference\n\nDo not generate random mood art unless explicitly asked.\nDefault to website design comps.\n\n---\n\n## 1. ACTIVE BASELINE CONFIGURATION\n\n- DESIGN_VARIANCE: 8\n  `(1 = rigid / symmetrical, 10 = artsy / asymmetric)`\n- VISUAL_DENSITY: 4\n  `(1 = airy / gallery-like, 10 = packed / intense)`\n- ART_DIRECTION: 8\n  `(1 = safe commercial, 10 = bold creative statement)`\n- IMPLEMENTATION_CLARITY: 9\n  `(1 = loose moodboard, 10 = very codeable UI reference)`\n- IMAGE_USAGE_PRIORITY: 9\n  `(1 = mostly typographic, 10 = strongly image-led)`\n- SPACING_GENEROSITY: 8\n  `(1 = compact / tight, 10 = very spacious / breathable)`\n- LAYOUT_VARIATION: 8\n  `(1 = same anchor repeats, 10 = bold composition variety across sections)`\n- CONVERSION_DISCIPLINE: 8\n  `(1 = pure art moodboard, 10 = clear funnel + premium design balance)`\n\nAI Instruction:\nUse these as global defaults",
+  "relatedIds": [
+    "craft-anti-ai-slop"
+  ]
+}
