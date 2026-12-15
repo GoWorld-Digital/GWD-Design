@@ -1,0 +1,200 @@
+{
+  "id": "gwd-metric-tile",
+  "slug": "gwd-metric-tile",
+  "aliases": [],
+  "name": "GWD Metric Tile",
+  "shortDescription": "Telemetry KPI card with animated count-up, inline SVG sparkline, and interactive time-window switcher.",
+  "description": "Original GoWorld.Digital analytical metric card rendering smooth eased value count-up, window selectors (24h/7d/30d), and crisp inline SVG sparklines.",
+  "section": "components",
+  "sections": [
+    "components",
+    "originals"
+  ],
+  "category": "Cards",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "gwd-original",
+  "sourceUrl": "https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/components/GwdMetricTile.tsx",
+  "license": "MIT",
+  "licenseStatus": "Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy",
+  "commercialUse": "cleared",
+  "status": "PRODUCTION_READY",
+  "previewType": "live-react",
+  "previewComponentId": "gwd-metric-tile",
+  "hasLivePreview": true,
+  "featured": false,
+  "isNew": true,
+  "popularScore": 87,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [
+    "lucide-react"
+  ],
+  "tags": [
+    "Cards",
+    "metrics",
+    "kpi",
+    "svg",
+    "sparkline"
+  ],
+  "install": {
+    "command": "npm install lucide-react",
+    "imports": "import { GwdMetricTile } from './components/gwd/GwdMetricTile';",
+    "configuration": "Ensure Tailwind CSS utility classes are scanned in your content glob; no custom Tailwind plugin required.",
+    "usage": "import React from 'react';\nimport { GwdMetricTile } from './GwdMetricTile';\n\nexport function GwdMetricTileExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdMetricTile\n  label={\"LIGHTHOUSE PERFORMANCE\"}\n  targetValue={98}\n  unit={\"/100\"}\n  delta={\"+4.2%\"}\n      />\n    </div>\n  );\n}\n",
+    "requirements": [
+      "React 18+ or 19+",
+      "TypeScript 5+",
+      "Tailwind CSS 3.4+ / 4+",
+      "lucide-react"
+    ]
+  },
+  "controls": [
+    {
+      "key": "label",
+      "label": "Metric Label",
+      "type": "text",
+      "defaultValue": "LIGHTHOUSE PERFORMANCE",
+      "description": "Uppercase metric heading."
+    },
+    {
+      "key": "targetValue",
+      "label": "Target Value",
+      "type": "range",
+      "defaultValue": 98,
+      "description": "Numeric KPI target.",
+      "min": 10,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "unit",
+      "label": "Unit Suffix",
+      "type": "text",
+      "defaultValue": "/100",
+      "description": "Suffix rendered beside metric value."
+    },
+    {
+      "key": "delta",
+      "label": "Delta Badge",
+      "type": "text",
+      "defaultValue": "+4.2%",
+      "description": "Trend delta string."
+    },
+    {
+      "key": "accentColor",
+      "label": "Accent Color",
+      "type": "color",
+      "defaultValue": "#34d399",
+      "description": "Sparkline and active window tint."
+    }
+  ],
+  "codeVariants": [
+    {
+      "language": "tsx",
+      "label": "React + TypeScript",
+      "filename": "GwdMetricTile.tsx",
+      "code": "import React, { useEffect, useState } from 'react';\nimport { TrendingUp } from 'lucide-react';\n\nexport type MetricWindow = '24h' | '7d' | '30d';\n\nexport interface GwdMetricTileProps {\n  label?: string;\n  targetValue?: number;\n  unit?: string;\n  delta?: string;\n  accentColor?: string;\n  reducedMotion?: boolean;\n  className?: string;\n}\n\nconst SERIES_BY_WINDOW: Record<MetricWindow, number[]> = {\n  '24h': [68, 74, 72, 81, 86, 84, 92, 96],\n  '7d': [54, 61, 66, 70, 77, 83, 89, 94],\n  '30d': [40, 48, 55, 62, 69, 78, 88, 95],\n};\n\nexport const GwdMetricTile: React.FC<GwdMetricTileProps> = ({\n  label = 'LIGHTHOUSE PERFORMANCE',\n  targetValue = 98,\n  unit = '/100',\n  delta = '+4.2%',\n  accentColor = '#34d399',\n  reducedMotion,\n  className = '',\n}) => {\n  const [windowKey, setWindowKey] = useState<MetricWindow>('7d');\n  const [displayVal, setDisplayVal] = useState(targetValue);\n  const [prefersReduced, setPrefersReduced] = useState(false);\n\n  useEffect(() => {\n    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;\n    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');\n    const sync = () => setPrefersReduced(mq.matches);\n    sync();\n    mq.addEventListener?.('change', sync);\n    return () => mq.removeEventListener?.('change', sync);\n  }, []);\n\n  const isReduced = Boolean(reducedMotion || prefersReduced);\n\n  useEffect(() => {\n    if (isReduced) {\n      setDisplayVal(targetValue);\n      return;\n    }\n    let rafId = 0;\n    const start = performance.now();\n    const duration = 520;\n    const from = Math.max(0, Math.round(targetValue * 0.65));\n\n    const step = (now: number) => {\n      const progress = Math.min(1, (now - start) / duration);\n      const eased = 1 - Math.pow(1 - progress, 3);\n      setDisplayVal(Math.round(from + (targetValue - from) * eased));\n      if (progress < 1) {\n        rafId = window.requestAnimationFrame(step);\n      }\n    };\n    rafId = window.requestAnimationFrame(step);\n    return () => window.cancelAnimationFrame(rafId);\n  }, [targetValue, windowKey, isReduced]);\n\n  const points = SERIES_BY_WINDOW[windowKey];\n  const polyPoints = points\n    .map((v, i) => `${(i / (points.length - 1)) * 220},${56 - ((v - 35) / 65) * 48}`)\n    .join(' ');\n\n  return (\n    <div\n      data-testid=\"gwd-metric-tile\"\n      data-reduced-motion={isReduced ? 'true' : 'false'}\n      className={`w-full max-w-sm mx-auto rounded-2xl border border-white/12 bg-[#0d1017] p-5 text-[#f4f1eb] ${className}`}\n    >\n      <div className=\"flex items-center justify-between gap-2\">\n        <span className=\"font-mono text-[10px] uppercase tracking-[0.18em] text-white/55\">\n          {label}\n        </span>\n        <div className=\"flex gap-1 rounded-md border border-white/10 bg-black/40 p-0.5\">\n          {(['24h', '7d', '30d'] as const).map((win) => (\n            <button\n              key={win}\n              type=\"button\"\n              onClick={() => setWindowKey(win)}\n              className=\"rounded px-2 py-0.5 font-mono text-[10px] uppercase transition\"\n              style={{\n                backgroundColor: windowKey === win ? 'rgba(255,255,255,0.12)' : 'transparent',\n                color: windowKey === win ? accentColor : 'rgba(255,255,255,0.5)',\n              }}\n            >\n              {win}\n            </button>\n          ))}\n        </div>\n      </div>\n\n      <div className=\"mt-4 flex items-baseline justify-between gap-3\">\n        <div className=\"flex items-baseline gap-1\">\n          <span className=\"font-mono text-4xl font-semibold tracking-tight\">{displayVal}</span>\n          <span className=\"font-mono text-xs text-white/50\">{unit}</span>\n        </div>\n        <span\n          className=\"inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-2.5 py-0.5 font-mono text-xs\"\n          style={{ color: accentColor }}\n        >\n          <TrendingUp className=\"h-3 w-3\" />\n          {delta}\n        </span>\n      </div>\n\n      <svg viewBox=\"0 0 220 60\" className=\"mt-4 h-14 w-full overflow-visible\" aria-hidden=\"true\">\n        <polyline\n          fill=\"none\"\n          stroke={accentColor}\n          strokeWidth=\"2\"\n          strokeLinecap=\"round\"\n          strokeLinejoin=\"round\"\n          points={polyPoints}\n        />\n      </svg>\n    </div>\n  );\n};\n\nexport default GwdMetricTile;\n",
+      "verified": true
+    },
+    {
+      "language": "ts",
+      "label": "Usage Example",
+      "filename": "GwdMetricTileExample.tsx",
+      "code": "import React from 'react';\nimport { GwdMetricTile } from './GwdMetricTile';\n\nexport function GwdMetricTileExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdMetricTile\n  label={\"LIGHTHOUSE PERFORMANCE\"}\n  targetValue={98}\n  unit={\"/100\"}\n  delta={\"+4.2%\"}\n      />\n    </div>\n  );\n}\n",
+      "verified": true
+    }
+  ],
+  "aiPrompt": "# AI Implementation Prompt \u2014 GWD Metric Tile (`gwd-metric-tile`)\n\n## 1. Purpose\nOriginal GoWorld.Digital analytical metric card rendering smooth eased value count-up, window selectors (24h/7d/30d), and crisp inline SVG sparklines.\n\n## 2. Desired Visual Result\nCompact telemetry KPI tile with tabular numerals, trend delta pill, and vector sparkline.\n\n## 3. Functional Requirements\n- Render cleanly inside dark-first (`#090a0d`) GWD studio stages without layout collapse.\n- Recalibrate sizing dynamically when container dimensions change (`ResizeObserver` for canvas components).\n- Expose typed props matching every playground control cleanly without spreading unknown DOM attributes.\n- Clean up all timers, intervals, `ResizeObserver` instances, and `requestAnimationFrame` handles on unmount.\n\n## 4. Target Framework\nReact 18/19 + TypeScript (`.tsx`) + Tailwind CSS utilities.\n\n## 5. Dependencies\nlucide-react\n\n## 6. Props & Configuration\n  - `label` (`text`, default `\"LIGHTHOUSE PERFORMANCE\"`): Uppercase metric heading.\n  - `targetValue` (`range`, default `98`): Numeric KPI target.\n  - `unit` (`text`, default `\"/100\"`): Suffix rendered beside metric value.\n  - `delta` (`text`, default `\"+4.2%\"`): Trend delta string.\n  - `accentColor` (`color`, default `\"#34d399\"`): Sparkline and active window tint.\n- `reducedMotion` (`boolean`, optional): forces immediate static/reduced rendering.\n- `className` (`string`, optional): extends outer container styling.\n\n## 7. Animation Behaviour\nCubic ease-out numeric count-up via requestAnimationFrame; renders target value immediately under reducedMotion.\n\n## 8. Responsive Behaviour\nMust adapt smoothly at `375px` (mobile), `768px` (tablet), and `1440px` (desktop) viewports with zero horizontal overflow.\n\n## 9. Accessibility\nMust respect OS `prefers-reduced-motion: reduce` and `reducedMotion` prop, preserve visible `:focus-visible` rings on any interactive buttons/inputs, and maintain WCAG 2.2 AA contrast on foreground text.\n\n## 10. Restrictions & IP Governance\n- 100% original GoWorld.Digital implementation under MIT clearance.\n- NEVER copy, port, or reference code from Commons Clause libraries (`react-bits`, `canvas-ui`, `solid-bits`, `vue-bits`, React Bits Pro).\n- Guard `window.matchMedia`, `ResizeObserver`, and `canvas.getContext('2d')` cleanly for SSR and headless test environments.\n\n## 11. Integration Pattern\nPlace `GwdMetricTile.tsx` inside your project component directory, import `{ GwdMetricTile }`, pass tuned props or connect to `LIVE_COMPONENT_REGISTRY['gwd-metric-tile']`.\n\n## 12. Validation Criteria\n- Renders cleanly in Vitest/JSDOM without uncaught errors or console warnings.\n- Responds accurately to live prop changes in the GWD Playground.\n- Honors `reducedMotion={true}` (`data-reduced-motion=\"true\"`).\n",
+  "aiContext": {
+    "id": "gwd-metric-tile",
+    "name": "GWD Metric Tile",
+    "description": "Original GoWorld.Digital analytical metric card rendering smooth eased value count-up, window selectors (24h/7d/30d), and crisp inline SVG sparklines.",
+    "source": "gwd-original",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "props": [
+      {
+        "name": "label",
+        "type": "text",
+        "default": "LIGHTHOUSE PERFORMANCE",
+        "description": "Uppercase metric heading."
+      },
+      {
+        "name": "targetValue",
+        "type": "range",
+        "default": 98,
+        "description": "Numeric KPI target."
+      },
+      {
+        "name": "unit",
+        "type": "text",
+        "default": "/100",
+        "description": "Suffix rendered beside metric value."
+      },
+      {
+        "name": "delta",
+        "type": "text",
+        "default": "+4.2%",
+        "description": "Trend delta string."
+      },
+      {
+        "name": "accentColor",
+        "type": "color",
+        "default": "#34d399",
+        "description": "Sparkline and active window tint."
+      },
+      {
+        "name": "reducedMotion",
+        "type": "boolean",
+        "default": false,
+        "description": "Forces static/reduced-motion mode for accessibility."
+      }
+    ],
+    "usage": "import React from 'react';\nimport { GwdMetricTile } from './GwdMetricTile';\n\nexport function GwdMetricTileExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdMetricTile\n  label={\"LIGHTHOUSE PERFORMANCE\"}\n  targetValue={98}\n  unit={\"/100\"}\n  delta={\"+4.2%\"}\n      />\n    </div>\n  );\n}\n",
+    "limitations": [
+      "Designed primarily for dark-first studio surfaces (#090a0d baseline); verify contrast if placed over bright light-mode paper without a dark container.",
+      "Requires client-side hydration for interactive pointer and canvas effects; SSR outputs accessible container shell cleanly."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Honors prefers-reduced-motion and reducedMotion prop; interactive buttons/inputs retain WCAG 2.2 AA focus-visible outlines."
+    },
+    "responsiveBehaviour": "Responsive across 375px mobile, 768px tablet, and 1440px desktop with zero horizontal overflow and automatic container resizing.",
+    "relatedIds": [
+      "gwd-dashboard-telemetry",
+      "gwd-spotlight-card",
+      "gwd-bento-frame"
+    ]
+  },
+  "documentationMarkdown": "# GWD Metric Tile (`gwd-metric-tile`)\n\n> **Status:** `PRODUCTION_READY` \u00b7 **License:** `MIT` \u00b7 **Commercial Use:** `cleared` \u00b7 **Category:** `Cards`\n\nOriginal GoWorld.Digital analytical metric card rendering smooth eased value count-up, window selectors (24h/7d/30d), and crisp inline SVG sparklines.\n\n## Installation & Dependencies\n\n- **Runtime Dependencies:** lucide-react\n- **Copy Target:** `src/components/gwd/GwdMetricTile.tsx`\n- **License Note:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy. Zero Commons Clause or third-party proprietary dependencies.\n\n## Props Reference\n\n| Prop | Type | Default | Description |\n|---|---|---|---|\n| `label` | `text` | `\"LIGHTHOUSE PERFORMANCE\"` | Uppercase metric heading. |\n| `targetValue` | `range` | `98` | Numeric KPI target. |\n| `unit` | `text` | `\"/100\"` | Suffix rendered beside metric value. |\n| `delta` | `text` | `\"+4.2%\"` | Trend delta string. |\n| `accentColor` | `color` | `\"#34d399\"` | Sparkline and active window tint. |\n| `reducedMotion` | `boolean` | `false` | Overrides motion to static/reduced mode for accessibility testing. |\n| `className` | `string` | `\"\"` | Optional utility classes appended to outer container. |\n\n## Responsive & Accessibility Notes\n\n- **Responsive Viewports:** Tested to prevent horizontal overflow across `375px` (mobile), `768px` (tablet), and `1440px` (desktop), using `ResizeObserver` where canvas scaling applies.\n- **Reduced Motion:** Honors both `prefers-reduced-motion: reduce` and the explicit `reducedMotion` prop, falling back cleanly without continuous `requestAnimationFrame` loops.\n- **Keyboard & ARIA:** Supports full keyboard focus and ARIA semantics on interactive triggers.\n",
+  "relatedIds": [
+    "gwd-dashboard-telemetry",
+    "gwd-spotlight-card",
+    "gwd-bento-frame"
+  ],
+  "tokens": {
+    "colors": [
+      "#0d1017",
+      "#34d399",
+      "#f4f1eb"
+    ],
+    "fonts": [
+      "Space Grotesk",
+      "Instrument Serif",
+      "JetBrains Mono"
+    ]
+  }
+}

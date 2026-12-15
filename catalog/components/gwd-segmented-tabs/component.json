@@ -1,0 +1,163 @@
+{
+  "id": "gwd-segmented-tabs",
+  "slug": "gwd-segmented-tabs",
+  "aliases": [],
+  "name": "GWD Segmented Tabs",
+  "shortDescription": "Accessible ARIA tablist with ResizeObserver-measured sliding indicator and keyboard arrow switching.",
+  "description": "Original GoWorld.Digital segmented tab bar supporting pill and underline modes, ArrowLeft/ArrowRight keyboard switching, and dynamic ResizeObserver measurement.",
+  "section": "components",
+  "sections": [
+    "components",
+    "originals"
+  ],
+  "category": "Navigation",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "gwd-original",
+  "sourceUrl": "https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/components/GwdSegmentedTabs.tsx",
+  "license": "MIT",
+  "licenseStatus": "Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy",
+  "commercialUse": "cleared",
+  "status": "PRODUCTION_READY",
+  "previewType": "live-react",
+  "previewComponentId": "gwd-segmented-tabs",
+  "hasLivePreview": true,
+  "featured": false,
+  "isNew": true,
+  "popularScore": 88,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [],
+  "tags": [
+    "Navigation",
+    "UI Components",
+    "tabs",
+    "aria",
+    "indicator"
+  ],
+  "install": {
+    "command": "# Zero third-party deps \u2014 copy GwdSegmentedTabs.tsx into src/components/gwd/",
+    "imports": "import { GwdSegmentedTabs } from './components/gwd/GwdSegmentedTabs';",
+    "configuration": "Ensure Tailwind CSS utility classes are scanned in your content glob; no custom Tailwind plugin required.",
+    "usage": "import React from 'react';\nimport { GwdSegmentedTabs } from './GwdSegmentedTabs';\n\nexport function GwdSegmentedTabsExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdSegmentedTabs\n  accentColor={\"#dce6fe\"}\n  variant={\"pill\"}\n      />\n    </div>\n  );\n}\n",
+    "requirements": [
+      "React 18+ or 19+",
+      "TypeScript 5+",
+      "Tailwind CSS 3.4+ / 4+"
+    ]
+  },
+  "controls": [
+    {
+      "key": "accentColor",
+      "label": "Active Accent",
+      "type": "color",
+      "defaultValue": "#dce6fe",
+      "description": "Selected tab text and underline accent."
+    },
+    {
+      "key": "variant",
+      "label": "Indicator Style",
+      "type": "select",
+      "defaultValue": "pill",
+      "description": "Visual indicator geometry.",
+      "options": [
+        {
+          "label": "Pill Backdrop",
+          "value": "pill"
+        },
+        {
+          "label": "Underline",
+          "value": "underline"
+        }
+      ]
+    }
+  ],
+  "codeVariants": [
+    {
+      "language": "tsx",
+      "label": "React + TypeScript",
+      "filename": "GwdSegmentedTabs.tsx",
+      "code": "import React, { useEffect, useRef, useState } from 'react';\n\nexport interface GwdSegmentedTabsProps {\n  accentColor?: string;\n  variant?: 'pill' | 'underline';\n  reducedMotion?: boolean;\n  className?: string;\n}\n\nconst TAB_ITEMS = [\n  {\n    id: 'tokens',\n    label: 'Design Tokens',\n    summary: 'Verified semantic color, radius, and typography tokens ready for Tailwind CSS.',\n  },\n  {\n    id: 'accessibility',\n    label: 'WCAG 2.2 AA',\n    summary: 'Keyboard arrow navigation, ARIA tablist roles, and automatic reduced-motion handling.',\n  },\n  {\n    id: 'telemetry',\n    label: 'Runtime Telemetry',\n    summary: 'Zero external animation engine overhead with ResizeObserver indicator alignment.',\n  },\n];\n\nexport const GwdSegmentedTabs: React.FC<GwdSegmentedTabsProps> = ({\n  accentColor = '#dce6fe',\n  variant = 'pill',\n  reducedMotion,\n  className = '',\n}) => {\n  const [activeIdx, setActiveIdx] = useState(0);\n  const [indicator, setIndicator] = useState({ left: 0, width: 0 });\n  const [prefersReduced, setPrefersReduced] = useState(false);\n  const listRef = useRef<HTMLDivElement>(null);\n  const btnRefs = useRef<Array<HTMLButtonElement | null>>([]);\n\n  useEffect(() => {\n    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;\n    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');\n    const sync = () => setPrefersReduced(mq.matches);\n    sync();\n    mq.addEventListener?.('change', sync);\n    return () => mq.removeEventListener?.('change', sync);\n  }, []);\n\n  const isReduced = Boolean(reducedMotion || prefersReduced);\n\n  const measureIndicator = () => {\n    const activeBtn = btnRefs.current[activeIdx];\n    if (!activeBtn) return;\n    setIndicator({\n      left: activeBtn.offsetLeft,\n      width: activeBtn.offsetWidth,\n    });\n  };\n\n  useEffect(() => {\n    measureIndicator();\n    if (typeof ResizeObserver === 'undefined' || !listRef.current) return;\n    const observer = new ResizeObserver(() => measureIndicator());\n    observer.observe(listRef.current);\n    return () => observer.disconnect();\n  }, [activeIdx, variant]);\n\n  const handleKeyDown = (e: React.KeyboardEvent, idx: number) => {\n    if (e.key === 'ArrowRight') {\n      e.preventDefault();\n      const next = (idx + 1) % TAB_ITEMS.length;\n      setActiveIdx(next);\n      btnRefs.current[next]?.focus();\n    } else if (e.key === 'ArrowLeft') {\n      e.preventDefault();\n      const prev = (idx - 1 + TAB_ITEMS.length) % TAB_ITEMS.length;\n      setActiveIdx(prev);\n      btnRefs.current[prev]?.focus();\n    }\n  };\n\n  const activeTab = TAB_ITEMS[activeIdx];\n\n  return (\n    <div\n      data-testid=\"gwd-segmented-tabs\"\n      data-reduced-motion={isReduced ? 'true' : 'false'}\n      className={`w-full rounded-xl border border-white/10 bg-[#0c0e13] p-6 text-[#f4f1eb] ${className}`}\n    >\n      <div\n        ref={listRef}\n        role=\"tablist\"\n        aria-label=\"Studio architecture inspector\"\n        className={\n          variant === 'underline'\n            ? 'relative flex flex-wrap gap-2 border-b border-white/10 pb-1'\n            : 'relative inline-flex max-w-full flex-wrap gap-1 rounded-xl border border-white/10 bg-[#141821] p-1'\n        }\n      >\n        {indicator.width > 0 && (\n          <span\n            aria-hidden=\"true\"\n            style={{\n              left: `${indicator.left}px`,\n              width: `${indicator.width}px`,\n              backgroundColor: variant === 'underline' ? accentColor : 'rgba(255,255,255,0.12)',\n              transition: isReduced ? 'none' : 'left 220ms cubic-bezier(0.22, 1, 0.36, 1), width 220ms cubic-bezier(0.22, 1, 0.36, 1)',\n            }}\n            className={\n              variant === 'underline'\n                ? 'pointer-events-none absolute bottom-0 h-0.5 rounded-full'\n                : 'pointer-events-none absolute top-1 bottom-1 rounded-lg'\n            }\n          />\n        )}\n\n        {TAB_ITEMS.map((tab, idx) => {\n          const selected = idx === activeIdx;\n          return (\n            <button\n              key={tab.id}\n              ref={(el) => {\n                btnRefs.current[idx] = el;\n              }}\n              type=\"button\"\n              role=\"tab\"\n              aria-selected={selected}\n              tabIndex={selected ? 0 : -1}\n              onClick={() => setActiveIdx(idx)}\n              onKeyDown={(e) => handleKeyDown(e, idx)}\n              style={{ color: selected ? accentColor : 'rgba(255,255,255,0.62)' }}\n              className=\"relative z-10 rounded-lg px-3.5 py-1.5 text-xs font-medium transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-white\"\n            >\n              {tab.label}\n            </button>\n          );\n        })}\n      </div>\n\n      <div\n        role=\"tabpanel\"\n        className=\"mt-4 rounded-lg border border-white/10 bg-[#131720] p-4\"\n      >\n        <p className=\"font-mono text-[11px] uppercase tracking-[0.18em] text-white/50\">\n          {activeTab.id}\n        </p>\n        <p className=\"mt-1.5 text-sm text-white/85\">{activeTab.summary}</p>\n      </div>\n    </div>\n  );\n};\n\nexport default GwdSegmentedTabs;\n",
+      "verified": true
+    },
+    {
+      "language": "ts",
+      "label": "Usage Example",
+      "filename": "GwdSegmentedTabsExample.tsx",
+      "code": "import React from 'react';\nimport { GwdSegmentedTabs } from './GwdSegmentedTabs';\n\nexport function GwdSegmentedTabsExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdSegmentedTabs\n  accentColor={\"#dce6fe\"}\n  variant={\"pill\"}\n      />\n    </div>\n  );\n}\n",
+      "verified": true
+    }
+  ],
+  "aiPrompt": "# AI Implementation Prompt \u2014 GWD Segmented Tabs (`gwd-segmented-tabs`)\n\n## 1. Purpose\nOriginal GoWorld.Digital segmented tab bar supporting pill and underline modes, ArrowLeft/ArrowRight keyboard switching, and dynamic ResizeObserver measurement.\n\n## 2. Desired Visual Result\nClean pill or underline navigation rail with gliding backdrop indicator and panel content.\n\n## 3. Functional Requirements\n- Render cleanly inside dark-first (`#090a0d`) GWD studio stages without layout collapse.\n- Recalibrate sizing dynamically when container dimensions change (`ResizeObserver` for canvas components).\n- Expose typed props matching every playground control cleanly without spreading unknown DOM attributes.\n- Clean up all timers, intervals, `ResizeObserver` instances, and `requestAnimationFrame` handles on unmount.\n\n## 4. Target Framework\nReact 18/19 + TypeScript (`.tsx`) + Tailwind CSS utilities.\n\n## 5. Dependencies\nNone (pure React + TypeScript + Web APIs)\n\n## 6. Props & Configuration\n  - `accentColor` (`color`, default `\"#dce6fe\"`): Selected tab text and underline accent.\n  - `variant` (`select`, default `\"pill\"`): Visual indicator geometry.\n- `reducedMotion` (`boolean`, optional): forces immediate static/reduced rendering.\n- `className` (`string`, optional): extends outer container styling.\n\n## 7. Animation Behaviour\nMeasures active tab offsetLeft/offsetWidth via ResizeObserver and animates left/width smoothly unless reducedMotion is true.\n\n## 8. Responsive Behaviour\nMust adapt smoothly at `375px` (mobile), `768px` (tablet), and `1440px` (desktop) viewports with zero horizontal overflow.\n\n## 9. Accessibility\nMust respect OS `prefers-reduced-motion: reduce` and `reducedMotion` prop, preserve visible `:focus-visible` rings on any interactive buttons/inputs, and maintain WCAG 2.2 AA contrast on foreground text.\n\n## 10. Restrictions & IP Governance\n- 100% original GoWorld.Digital implementation under MIT clearance.\n- NEVER copy, port, or reference code from Commons Clause libraries (`react-bits`, `canvas-ui`, `solid-bits`, `vue-bits`, React Bits Pro).\n- Guard `window.matchMedia`, `ResizeObserver`, and `canvas.getContext('2d')` cleanly for SSR and headless test environments.\n\n## 11. Integration Pattern\nPlace `GwdSegmentedTabs.tsx` inside your project component directory, import `{ GwdSegmentedTabs }`, pass tuned props or connect to `LIVE_COMPONENT_REGISTRY['gwd-segmented-tabs']`.\n\n## 12. Validation Criteria\n- Renders cleanly in Vitest/JSDOM without uncaught errors or console warnings.\n- Responds accurately to live prop changes in the GWD Playground.\n- Honors `reducedMotion={true}` (`data-reduced-motion=\"true\"`).\n",
+  "aiContext": {
+    "id": "gwd-segmented-tabs",
+    "name": "GWD Segmented Tabs",
+    "description": "Original GoWorld.Digital segmented tab bar supporting pill and underline modes, ArrowLeft/ArrowRight keyboard switching, and dynamic ResizeObserver measurement.",
+    "source": "gwd-original",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [
+      {
+        "name": "accentColor",
+        "type": "color",
+        "default": "#dce6fe",
+        "description": "Selected tab text and underline accent."
+      },
+      {
+        "name": "variant",
+        "type": "select",
+        "default": "pill",
+        "description": "Visual indicator geometry."
+      },
+      {
+        "name": "reducedMotion",
+        "type": "boolean",
+        "default": false,
+        "description": "Forces static/reduced-motion mode for accessibility."
+      }
+    ],
+    "usage": "import React from 'react';\nimport { GwdSegmentedTabs } from './GwdSegmentedTabs';\n\nexport function GwdSegmentedTabsExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdSegmentedTabs\n  accentColor={\"#dce6fe\"}\n  variant={\"pill\"}\n      />\n    </div>\n  );\n}\n",
+    "limitations": [
+      "Designed primarily for dark-first studio surfaces (#090a0d baseline); verify contrast if placed over bright light-mode paper without a dark container.",
+      "Requires client-side hydration for interactive pointer and canvas effects; SSR outputs accessible container shell cleanly."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Honors prefers-reduced-motion and reducedMotion prop; interactive buttons/inputs retain WCAG 2.2 AA focus-visible outlines."
+    },
+    "responsiveBehaviour": "Responsive across 375px mobile, 768px tablet, and 1440px desktop with zero horizontal overflow and automatic container resizing.",
+    "relatedIds": [
+      "gwd-floating-dock",
+      "gwd-command-palette",
+      "gwd-showcase-split"
+    ]
+  },
+  "documentationMarkdown": "# GWD Segmented Tabs (`gwd-segmented-tabs`)\n\n> **Status:** `PRODUCTION_READY` \u00b7 **License:** `MIT` \u00b7 **Commercial Use:** `cleared` \u00b7 **Category:** `Navigation`\n\nOriginal GoWorld.Digital segmented tab bar supporting pill and underline modes, ArrowLeft/ArrowRight keyboard switching, and dynamic ResizeObserver measurement.\n\n## Installation & Dependencies\n\n- **Runtime Dependencies:** None (React + Tailwind CSS + standard Web APIs only)\n- **Copy Target:** `src/components/gwd/GwdSegmentedTabs.tsx`\n- **License Note:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy. Zero Commons Clause or third-party proprietary dependencies.\n\n## Props Reference\n\n| Prop | Type | Default | Description |\n|---|---|---|---|\n| `accentColor` | `color` | `\"#dce6fe\"` | Selected tab text and underline accent. |\n| `variant` | `select` | `\"pill\"` | Visual indicator geometry. |\n| `reducedMotion` | `boolean` | `false` | Overrides motion to static/reduced mode for accessibility testing. |\n| `className` | `string` | `\"\"` | Optional utility classes appended to outer container. |\n\n## Responsive & Accessibility Notes\n\n- **Responsive Viewports:** Tested to prevent horizontal overflow across `375px` (mobile), `768px` (tablet), and `1440px` (desktop), using `ResizeObserver` where canvas scaling applies.\n- **Reduced Motion:** Honors both `prefers-reduced-motion: reduce` and the explicit `reducedMotion` prop, falling back cleanly without continuous `requestAnimationFrame` loops.\n- **Keyboard & ARIA:** Supports full keyboard focus and ARIA semantics on interactive triggers.\n",
+  "relatedIds": [
+    "gwd-floating-dock",
+    "gwd-command-palette",
+    "gwd-showcase-split"
+  ],
+  "tokens": {
+    "colors": [
+      "#0c0e13",
+      "#141821",
+      "#dce6fe"
+    ],
+    "fonts": [
+      "Space Grotesk",
+      "Instrument Serif",
+      "JetBrains Mono"
+    ]
+  }
+}

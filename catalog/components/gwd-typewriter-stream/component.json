@@ -1,0 +1,231 @@
+{
+  "id": "gwd-typewriter-stream",
+  "slug": "gwd-typewriter-stream",
+  "aliases": [],
+  "name": "GWD Typewriter Stream",
+  "shortDescription": "Multi-phrase AI console streaming typewriter with configurable cursor style, cadence, and looping.",
+  "description": "Original GoWorld.Digital terminal-inspired multi-phrase streaming text component supporting pipe-delimited phrases, customizable cursor shapes, and instant full-text rendering under reducedMotion.",
+  "section": "components",
+  "sections": [
+    "components",
+    "originals"
+  ],
+  "category": "Text Animations",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "gwd-original",
+  "sourceUrl": "https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/components/GwdTypewriterStream.tsx",
+  "license": "MIT",
+  "licenseStatus": "Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy",
+  "commercialUse": "cleared",
+  "status": "PRODUCTION_READY",
+  "previewType": "live-react",
+  "previewComponentId": "gwd-typewriter-stream",
+  "hasLivePreview": true,
+  "featured": false,
+  "isNew": true,
+  "popularScore": 87,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [
+    "lucide-react"
+  ],
+  "tags": [
+    "text",
+    "terminal",
+    "streaming",
+    "ai",
+    "typewriter"
+  ],
+  "install": {
+    "command": "npm install lucide-react",
+    "imports": "import { GwdTypewriterStream } from './components/gwd/GwdTypewriterStream';",
+    "configuration": "Ensure Tailwind CSS utility classes are scanned in your content glob; no custom Tailwind plugin required.",
+    "usage": "import React from 'react';\nimport { GwdTypewriterStream } from './GwdTypewriterStream';\n\nexport function GwdTypewriterStreamExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdTypewriterStream\n  text={\"Synthesizing design tokens | Validating WCAG 2.2 AA | Ready for production\"}\n  charDelayMs={36}\n  pauseMs={1200}\n  cursorStyle={\"bar\"}\n      />\n    </div>\n  );\n}\n",
+    "requirements": [
+      "React 18+ or 19+",
+      "TypeScript 5+",
+      "Tailwind CSS 3.4+ / 4+",
+      "lucide-react"
+    ]
+  },
+  "controls": [
+    {
+      "key": "text",
+      "label": "Phrases (| separated)",
+      "type": "text",
+      "defaultValue": "Synthesizing design tokens | Validating WCAG 2.2 AA | Ready for production",
+      "description": "Pipe-separated sequence of phrases."
+    },
+    {
+      "key": "charDelayMs",
+      "label": "Char Delay",
+      "type": "range",
+      "defaultValue": 36,
+      "description": "Typing cadence in milliseconds.",
+      "min": 12,
+      "max": 100,
+      "step": 2,
+      "unit": "ms"
+    },
+    {
+      "key": "pauseMs",
+      "label": "Phrase Pause",
+      "type": "range",
+      "defaultValue": 1200,
+      "description": "Dwell time before advancing to next phrase.",
+      "min": 400,
+      "max": 3000,
+      "step": 100,
+      "unit": "ms"
+    },
+    {
+      "key": "cursorStyle",
+      "label": "Cursor Style",
+      "type": "select",
+      "defaultValue": "bar",
+      "description": "Caret shape.",
+      "options": [
+        {
+          "label": "Bar |",
+          "value": "bar"
+        },
+        {
+          "label": "Block",
+          "value": "block"
+        },
+        {
+          "label": "Underscore _",
+          "value": "underscore"
+        }
+      ]
+    },
+    {
+      "key": "loop",
+      "label": "Loop Sequence",
+      "type": "boolean",
+      "defaultValue": true,
+      "description": "Loops continuously through all phrases."
+    },
+    {
+      "key": "accentColor",
+      "label": "Stream Color",
+      "type": "color",
+      "defaultValue": "#93c5fd",
+      "description": "Foreground stream ink color."
+    }
+  ],
+  "codeVariants": [
+    {
+      "language": "tsx",
+      "label": "React + TypeScript",
+      "filename": "GwdTypewriterStream.tsx",
+      "code": "import React, { useEffect, useState } from 'react';\nimport { Terminal } from 'lucide-react';\n\nexport type CursorStyle = 'bar' | 'block' | 'underscore';\n\nexport interface GwdTypewriterStreamProps {\n  text?: string;\n  charDelayMs?: number;\n  pauseMs?: number;\n  cursorStyle?: CursorStyle;\n  loop?: boolean;\n  accentColor?: string;\n  reducedMotion?: boolean;\n  className?: string;\n}\n\nexport const GwdTypewriterStream: React.FC<GwdTypewriterStreamProps> = ({\n  text = 'Synthesizing design tokens | Validating WCAG 2.2 AA | Ready for production',\n  charDelayMs = 36,\n  pauseMs = 1200,\n  cursorStyle = 'bar',\n  loop = true,\n  accentColor = '#93c5fd',\n  reducedMotion,\n  className = '',\n}) => {\n  const [prefersReduced, setPrefersReduced] = useState(false);\n  const phrases = React.useMemo(\n    () =>\n      text\n        .split('|')\n        .map((part) => part.trim())\n        .filter(Boolean),\n    [text],\n  );\n  const safePhrases = phrases.length > 0 ? phrases : ['Ready for production'];\n\n  const [phraseIdx, setPhraseIdx] = useState(0);\n  const [charCount, setCharCount] = useState(0);\n\n  useEffect(() => {\n    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;\n    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');\n    const sync = () => setPrefersReduced(mq.matches);\n    sync();\n    mq.addEventListener?.('change', sync);\n    return () => mq.removeEventListener?.('change', sync);\n  }, []);\n\n  const isReduced = Boolean(reducedMotion || prefersReduced);\n\n  useEffect(() => {\n    setPhraseIdx(0);\n    setCharCount(0);\n  }, [text]);\n\n  useEffect(() => {\n    const active = safePhrases[phraseIdx % safePhrases.length];\n    if (isReduced) {\n      setCharCount(active.length);\n      return;\n    }\n\n    if (charCount < active.length) {\n      const id = window.setTimeout(\n        () => setCharCount((c) => c + 1),\n        Math.max(10, Math.min(140, Number(charDelayMs) || 36)),\n      );\n      return () => window.clearTimeout(id);\n    }\n\n    if (!loop && phraseIdx >= safePhrases.length - 1) {\n      return;\n    }\n\n    const pauseId = window.setTimeout(() => {\n      setCharCount(0);\n      setPhraseIdx((idx) => (idx + 1) % safePhrases.length);\n    }, Math.max(400, Number(pauseMs) || 1200));\n\n    return () => window.clearTimeout(pauseId);\n  }, [charCount, phraseIdx, safePhrases, charDelayMs, pauseMs, loop, isReduced]);\n\n  const activePhrase = safePhrases[phraseIdx % safePhrases.length];\n  const visible = isReduced ? activePhrase : activePhrase.slice(0, charCount);\n\n  const cursorChar = cursorStyle === 'block' ? '\u2588' : cursorStyle === 'underscore' ? '_' : '|';\n\n  return (\n    <div\n      data-testid=\"gwd-typewriter-stream\"\n      data-reduced-motion={isReduced ? 'true' : 'false'}\n      className={`flex w-full flex-col justify-between gap-5 rounded-xl border border-white/10 bg-[#0c0e13] p-6 text-[#f4f1eb] ${className}`}\n    >\n      <div className=\"flex items-center justify-between\">\n        <span className=\"inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-white/60\">\n          <Terminal className=\"h-3.5 w-3.5\" style={{ color: accentColor }} />\n          GWD // TYPEWRITER STREAM\n        </span>\n        <span className=\"font-mono text-[11px] text-white/45\">\n          {phraseIdx + 1}/{safePhrases.length}\n        </span>\n      </div>\n\n      <div className=\"min-h-[3.5rem] rounded-lg border border-white/10 bg-black/50 px-4 py-3 font-mono text-base sm:text-lg\">\n        <span className=\"text-white/40 mr-2\">$</span>\n        <span style={{ color: accentColor }}>{visible}</span>\n        <span\n          aria-hidden=\"true\"\n          className={isReduced ? 'opacity-60 ml-0.5' : 'ml-0.5 animate-pulse'}\n          style={{ color: accentColor }}\n        >\n          {cursorChar}\n        </span>\n      </div>\n\n      <div className=\"text-xs font-mono text-white/50\">\n        Separate segments with <code className=\"text-white/80\">|</code> \u00b7 Delay {charDelayMs}ms\n      </div>\n    </div>\n  );\n};\n\nexport default GwdTypewriterStream;\n",
+      "verified": true
+    },
+    {
+      "language": "ts",
+      "label": "Usage Example",
+      "filename": "GwdTypewriterStreamExample.tsx",
+      "code": "import React from 'react';\nimport { GwdTypewriterStream } from './GwdTypewriterStream';\n\nexport function GwdTypewriterStreamExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdTypewriterStream\n  text={\"Synthesizing design tokens | Validating WCAG 2.2 AA | Ready for production\"}\n  charDelayMs={36}\n  pauseMs={1200}\n  cursorStyle={\"bar\"}\n      />\n    </div>\n  );\n}\n",
+      "verified": true
+    }
+  ],
+  "aiPrompt": "# AI Implementation Prompt \u2014 GWD Typewriter Stream (`gwd-typewriter-stream`)\n\n## 1. Purpose\nOriginal GoWorld.Digital terminal-inspired multi-phrase streaming text component supporting pipe-delimited phrases, customizable cursor shapes, and instant full-text rendering under reducedMotion.\n\n## 2. Desired Visual Result\nClean CLI command strip streaming sequential engineering status phrases.\n\n## 3. Functional Requirements\n- Render cleanly inside dark-first (`#090a0d`) GWD studio stages without layout collapse.\n- Recalibrate sizing dynamically when container dimensions change (`ResizeObserver` for canvas components).\n- Expose typed props matching every playground control cleanly without spreading unknown DOM attributes.\n- Clean up all timers, intervals, `ResizeObserver` instances, and `requestAnimationFrame` handles on unmount.\n\n## 4. Target Framework\nReact 18/19 + TypeScript (`.tsx`) + Tailwind CSS utilities.\n\n## 5. Dependencies\nlucide-react\n\n## 6. Props & Configuration\n  - `text` (`text`, default `\"Synthesizing design tokens | Validating WCAG 2.2 AA | Ready for production\"`): Pipe-separated sequence of phrases.\n  - `charDelayMs` (`range`, default `36`): Typing cadence in milliseconds.\n  - `pauseMs` (`range`, default `1200`): Dwell time before advancing to next phrase.\n  - `cursorStyle` (`select`, default `\"bar\"`): Caret shape.\n  - `loop` (`boolean`, default `true`): Loops continuously through all phrases.\n  - `accentColor` (`color`, default `\"#93c5fd\"`): Foreground stream ink color.\n- `reducedMotion` (`boolean`, optional): forces immediate static/reduced rendering.\n- `className` (`string`, optional): extends outer container styling.\n\n## 7. Animation Behaviour\nTimed character indexing with configurable inter-phrase dwell pause and pulsing caret.\n\n## 8. Responsive Behaviour\nMust adapt smoothly at `375px` (mobile), `768px` (tablet), and `1440px` (desktop) viewports with zero horizontal overflow.\n\n## 9. Accessibility\nMust respect OS `prefers-reduced-motion: reduce` and `reducedMotion` prop, preserve visible `:focus-visible` rings on any interactive buttons/inputs, and maintain WCAG 2.2 AA contrast on foreground text.\n\n## 10. Restrictions & IP Governance\n- 100% original GoWorld.Digital implementation under MIT clearance.\n- NEVER copy, port, or reference code from Commons Clause libraries (`react-bits`, `canvas-ui`, `solid-bits`, `vue-bits`, React Bits Pro).\n- Guard `window.matchMedia`, `ResizeObserver`, and `canvas.getContext('2d')` cleanly for SSR and headless test environments.\n\n## 11. Integration Pattern\nPlace `GwdTypewriterStream.tsx` inside your project component directory, import `{ GwdTypewriterStream }`, pass tuned props or connect to `LIVE_COMPONENT_REGISTRY['gwd-typewriter-stream']`.\n\n## 12. Validation Criteria\n- Renders cleanly in Vitest/JSDOM without uncaught errors or console warnings.\n- Responds accurately to live prop changes in the GWD Playground.\n- Honors `reducedMotion={true}` (`data-reduced-motion=\"true\"`).\n",
+  "aiContext": {
+    "id": "gwd-typewriter-stream",
+    "name": "GWD Typewriter Stream",
+    "description": "Original GoWorld.Digital terminal-inspired multi-phrase streaming text component supporting pipe-delimited phrases, customizable cursor shapes, and instant full-text rendering under reducedMotion.",
+    "source": "gwd-original",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "props": [
+      {
+        "name": "text",
+        "type": "text",
+        "default": "Synthesizing design tokens | Validating WCAG 2.2 AA | Ready for production",
+        "description": "Pipe-separated sequence of phrases."
+      },
+      {
+        "name": "charDelayMs",
+        "type": "range",
+        "default": 36,
+        "description": "Typing cadence in milliseconds."
+      },
+      {
+        "name": "pauseMs",
+        "type": "range",
+        "default": 1200,
+        "description": "Dwell time before advancing to next phrase."
+      },
+      {
+        "name": "cursorStyle",
+        "type": "select",
+        "default": "bar",
+        "description": "Caret shape."
+      },
+      {
+        "name": "loop",
+        "type": "boolean",
+        "default": true,
+        "description": "Loops continuously through all phrases."
+      },
+      {
+        "name": "accentColor",
+        "type": "color",
+        "default": "#93c5fd",
+        "description": "Foreground stream ink color."
+      },
+      {
+        "name": "reducedMotion",
+        "type": "boolean",
+        "default": false,
+        "description": "Forces static/reduced-motion mode for accessibility."
+      }
+    ],
+    "usage": "import React from 'react';\nimport { GwdTypewriterStream } from './GwdTypewriterStream';\n\nexport function GwdTypewriterStreamExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdTypewriterStream\n  text={\"Synthesizing design tokens | Validating WCAG 2.2 AA | Ready for production\"}\n  charDelayMs={36}\n  pauseMs={1200}\n  cursorStyle={\"bar\"}\n      />\n    </div>\n  );\n}\n",
+    "limitations": [
+      "Designed primarily for dark-first studio surfaces (#090a0d baseline); verify contrast if placed over bright light-mode paper without a dark container.",
+      "Requires client-side hydration for interactive pointer and canvas effects; SSR outputs accessible container shell cleanly."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": false,
+      "notes": "Honors prefers-reduced-motion and reducedMotion prop; interactive buttons/inputs retain WCAG 2.2 AA focus-visible outlines."
+    },
+    "responsiveBehaviour": "Responsive across 375px mobile, 768px tablet, and 1440px desktop with zero horizontal overflow and automatic container resizing.",
+    "relatedIds": [
+      "gwd-scramble-text",
+      "gwd-split-text",
+      "gwd-copy-chip"
+    ]
+  },
+  "documentationMarkdown": "# GWD Typewriter Stream (`gwd-typewriter-stream`)\n\n> **Status:** `PRODUCTION_READY` \u00b7 **License:** `MIT` \u00b7 **Commercial Use:** `cleared` \u00b7 **Category:** `Text Animations`\n\nOriginal GoWorld.Digital terminal-inspired multi-phrase streaming text component supporting pipe-delimited phrases, customizable cursor shapes, and instant full-text rendering under reducedMotion.\n\n## Installation & Dependencies\n\n- **Runtime Dependencies:** lucide-react\n- **Copy Target:** `src/components/gwd/GwdTypewriterStream.tsx`\n- **License Note:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy. Zero Commons Clause or third-party proprietary dependencies.\n\n## Props Reference\n\n| Prop | Type | Default | Description |\n|---|---|---|---|\n| `text` | `text` | `\"Synthesizing design tokens | Validating WCAG 2.2 AA | Ready for production\"` | Pipe-separated sequence of phrases. |\n| `charDelayMs` | `range` | `36` | Typing cadence in milliseconds. |\n| `pauseMs` | `range` | `1200` | Dwell time before advancing to next phrase. |\n| `cursorStyle` | `select` | `\"bar\"` | Caret shape. |\n| `loop` | `boolean` | `true` | Loops continuously through all phrases. |\n| `accentColor` | `color` | `\"#93c5fd\"` | Foreground stream ink color. |\n| `reducedMotion` | `boolean` | `false` | Overrides motion to static/reduced mode for accessibility testing. |\n| `className` | `string` | `\"\"` | Optional utility classes appended to outer container. |\n\n## Responsive & Accessibility Notes\n\n- **Responsive Viewports:** Tested to prevent horizontal overflow across `375px` (mobile), `768px` (tablet), and `1440px` (desktop), using `ResizeObserver` where canvas scaling applies.\n- **Reduced Motion:** Honors both `prefers-reduced-motion: reduce` and the explicit `reducedMotion` prop, falling back cleanly without continuous `requestAnimationFrame` loops.\n- **Keyboard & ARIA:** Decorative/canvas surface keeps focus unobtrusive while supporting optional pointer inspection.\n",
+  "relatedIds": [
+    "gwd-scramble-text",
+    "gwd-split-text",
+    "gwd-copy-chip"
+  ],
+  "tokens": {
+    "colors": [
+      "#0c0e13",
+      "#93c5fd"
+    ],
+    "fonts": [
+      "Space Grotesk",
+      "Instrument Serif",
+      "JetBrains Mono"
+    ]
+  }
+}

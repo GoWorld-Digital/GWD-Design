@@ -1,0 +1,246 @@
+{
+  "id": "gwd-portal",
+  "slug": "gwd-portal",
+  "aliases": [],
+  "name": "GWD Portal",
+  "shortDescription": "Layered geometric depth portal with pointer perspective parallax, glow bloom, and interactive warp toggle.",
+  "description": "Original GoWorld.Digital geometric tunnel stage projecting concentric circular, hexagonal, or octagonal depth rings with interactive pointer parallax and an accessible Enter/Exit Portal Dive trigger.",
+  "section": "originals",
+  "sections": [
+    "originals",
+    "backgrounds",
+    "components"
+  ],
+  "category": "Visual Effects",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "gwd-original",
+  "sourceUrl": "https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/flagships/GwdPortal.tsx",
+  "license": "MIT",
+  "licenseStatus": "Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy",
+  "commercialUse": "cleared",
+  "status": "GWD_ORIGINAL",
+  "previewType": "shader-canvas",
+  "previewComponentId": "gwd-portal",
+  "hasLivePreview": true,
+  "featured": true,
+  "isNew": true,
+  "popularScore": 98,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [],
+  "tags": [
+    "Canvas",
+    "3D effects",
+    "Interactive backgrounds",
+    "Generative graphics",
+    "portal",
+    "parallax"
+  ],
+  "install": {
+    "command": "# Zero third-party deps \u2014 copy GwdPortal.tsx into src/components/gwd/",
+    "imports": "import { GwdPortal } from './components/gwd/GwdPortal';",
+    "configuration": "Ensure Tailwind CSS utility classes are scanned in your content glob; no custom Tailwind plugin required.",
+    "usage": "import React from 'react';\nimport { GwdPortal } from './GwdPortal';\n\nexport function GwdPortalExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdPortal\n  ringCount={16}\n  rotationSpeed={0.9}\n  glowIntensity={0.7}\n  geometry={\"rings\"}\n      />\n    </div>\n  );\n}\n",
+    "requirements": [
+      "React 18+ or 19+",
+      "TypeScript 5+",
+      "Tailwind CSS 3.4+ / 4+"
+    ]
+  },
+  "controls": [
+    {
+      "key": "ringCount",
+      "label": "Ring Density",
+      "type": "range",
+      "defaultValue": 16,
+      "description": "Number of depth layers rendered simultaneously.",
+      "min": 6,
+      "max": 28,
+      "step": 1
+    },
+    {
+      "key": "rotationSpeed",
+      "label": "Rotation Speed",
+      "type": "range",
+      "defaultValue": 0.9,
+      "description": "Base angular velocity of depth layers.",
+      "min": 0,
+      "max": 3,
+      "step": 0.1,
+      "unit": "x"
+    },
+    {
+      "key": "glowIntensity",
+      "label": "Glow Intensity",
+      "type": "range",
+      "defaultValue": 0.7,
+      "description": "Opacity of radial core illumination.",
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "key": "geometry",
+      "label": "Geometry",
+      "type": "select",
+      "defaultValue": "rings",
+      "description": "Ring silhouette profile.",
+      "options": [
+        {
+          "label": "Rings",
+          "value": "rings"
+        },
+        {
+          "label": "Hexagon",
+          "value": "hex"
+        },
+        {
+          "label": "Octagon",
+          "value": "octagon"
+        }
+      ]
+    },
+    {
+      "key": "color",
+      "label": "Primary Ink",
+      "type": "color",
+      "defaultValue": "#dce6fe",
+      "description": "Primary ring stroke color."
+    },
+    {
+      "key": "accentColor",
+      "label": "Core Accent",
+      "type": "color",
+      "defaultValue": "#34d399",
+      "description": "Radial core and highlight ring color."
+    },
+    {
+      "key": "diving",
+      "label": "Warp Dive State",
+      "type": "boolean",
+      "defaultValue": false,
+      "description": "Engages accelerated dive traversal."
+    }
+  ],
+  "codeVariants": [
+    {
+      "language": "tsx",
+      "label": "React + TypeScript",
+      "filename": "GwdPortal.tsx",
+      "code": "import React, { useEffect, useRef, useState } from 'react';\n\nexport type PortalGeometry = 'rings' | 'hex' | 'octagon';\n\nexport interface GwdPortalProps {\n  ringCount?: number;\n  rotationSpeed?: number;\n  glowIntensity?: number;\n  geometry?: PortalGeometry;\n  color?: string;\n  accentColor?: string;\n  diving?: boolean;\n  reducedMotion?: boolean;\n  className?: string;\n}\n\nfunction usePrefersReducedMotion(override?: boolean): boolean {\n  const [prefers, setPrefers] = useState(false);\n\n  useEffect(() => {\n    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;\n    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');\n    const sync = () => setPrefers(mq.matches);\n    sync();\n    mq.addEventListener?.('change', sync);\n    return () => mq.removeEventListener?.('change', sync);\n  }, []);\n\n  return Boolean(override || prefers);\n}\n\nexport const GwdPortal: React.FC<GwdPortalProps> = ({\n  ringCount = 16,\n  rotationSpeed = 0.9,\n  glowIntensity = 0.7,\n  geometry = 'rings',\n  color = '#dce6fe',\n  accentColor = '#34d399',\n  diving = false,\n  reducedMotion,\n  className = '',\n}) => {\n  const containerRef = useRef<HTMLDivElement>(null);\n  const canvasRef = useRef<HTMLCanvasElement>(null);\n  const pointerRef = useRef<{ x: number; y: number }>({ x: 0, y: 0 });\n  const [localDiving, setLocalDiving] = useState(diving);\n  const isReduced = usePrefersReducedMotion(reducedMotion);\n\n  useEffect(() => {\n    setLocalDiving(diving);\n  }, [diving]);\n\n  useEffect(() => {\n    const container = containerRef.current;\n    const canvas = canvasRef.current;\n    if (!container || !canvas) return;\n    const ctx = canvas.getContext('2d');\n    if (!ctx) return;\n\n    const rings = Math.max(4, Math.min(32, Math.round(Number(ringCount) || 16)));\n    let width = Math.max(240, container.clientWidth || 640);\n    let height = Math.max(200, container.clientHeight || 360);\n    let rafId = 0;\n    let phase = 0;\n\n    const configureCanvas = () => {\n      width = Math.max(240, container.clientWidth || 640);\n      height = Math.max(200, container.clientHeight || 360);\n      const dpr = Math.min(window.devicePixelRatio || 1, 2);\n      canvas.width = Math.floor(width * dpr);\n      canvas.height = Math.floor(height * dpr);\n      canvas.style.width = `${width}px`;\n      canvas.style.height = `${height}px`;\n      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);\n    };\n\n    const drawPolygon = (cx: number, cy: number, radius: number, sides: number, rot: number) => {\n      ctx.beginPath();\n      for (let s = 0; s <= sides; s++) {\n        const angle = rot + (s / sides) * Math.PI * 2;\n        const x = cx + Math.cos(angle) * radius;\n        const y = cy + Math.sin(angle) * radius;\n        if (s === 0) ctx.moveTo(x, y);\n        else ctx.lineTo(x, y);\n      }\n      ctx.closePath();\n      ctx.stroke();\n    };\n\n    const renderPortal = (t: number) => {\n      ctx.fillStyle = '#06080d';\n      ctx.fillRect(0, 0, width, height);\n\n      const cx = width * 0.5;\n      const cy = height * 0.5;\n      const maxRadius = Math.min(width, height) * 0.46;\n      const glow = Math.max(0.05, Math.min(1, Number(glowIntensity) || 0.7));\n\n      // Ambient portal core glow\n      const radial = ctx.createRadialGradient(\n        cx + pointerRef.current.x * 18,\n        cy + pointerRef.current.y * 18,\n        4,\n        cx,\n        cy,\n        maxRadius * 1.15,\n      );\n      radial.addColorStop(0, `${accentColor}44`);\n      radial.addColorStop(0.35, `${color}1f`);\n      radial.addColorStop(1, 'transparent');\n      ctx.fillStyle = radial;\n      ctx.globalAlpha = glow;\n      ctx.fillRect(0, 0, width, height);\n      ctx.globalAlpha = 1;\n\n      const diveBoost = localDiving ? 2.4 : 1;\n\n      for (let i = 0; i < rings; i++) {\n        const rawDepth = ((i / rings) + (isReduced ? 0 : t * 0.22 * diveBoost)) % 1;\n        const perspective = Math.pow(rawDepth, 1.55);\n        const radius = Math.max(4, perspective * maxRadius);\n        const offsetX = pointerRef.current.x * (1 - perspective) * 34;\n        const offsetY = pointerRef.current.y * (1 - perspective) * 34;\n        const rot = t * (0.25 + (i % 3) * 0.08) * (i % 2 === 0 ? 1 : -1);\n\n        ctx.strokeStyle = i % 3 === 0 ? accentColor : color;\n        ctx.globalAlpha = Math.max(0.08, Math.sin(rawDepth * Math.PI) * (0.35 + glow * 0.55));\n        ctx.lineWidth = 0.8 + perspective * 1.6;\n\n        if (geometry === 'hex') {\n          drawPolygon(cx + offsetX, cy + offsetY, radius, 6, rot);\n        } else if (geometry === 'octagon') {\n          drawPolygon(cx + offsetX, cy + offsetY, radius, 8, rot);\n        } else {\n          ctx.beginPath();\n          ctx.ellipse(\n            cx + offsetX,\n            cy + offsetY,\n            radius,\n            radius * (0.94 + Math.abs(pointerRef.current.y) * 0.06),\n            rot,\n            0,\n            Math.PI * 2,\n          );\n          ctx.stroke();\n        }\n      }\n\n      ctx.globalAlpha = 0.9;\n      ctx.strokeStyle = accentColor;\n      ctx.lineWidth = 1.5;\n      ctx.beginPath();\n      ctx.arc(cx + pointerRef.current.x * 16, cy + pointerRef.current.y * 16, localDiving ? 14 : 9, 0, Math.PI * 2);\n      ctx.stroke();\n      ctx.globalAlpha = 1;\n    };\n\n    configureCanvas();\n    renderPortal(0.3);\n\n    let observer: ResizeObserver | null = null;\n    if (typeof ResizeObserver !== 'undefined') {\n      observer = new ResizeObserver(() => {\n        configureCanvas();\n        if (isReduced) renderPortal(0.3);\n      });\n      observer.observe(container);\n    }\n\n    if (!isReduced) {\n      let last = performance.now();\n      const tick = (now: number) => {\n        const dt = Math.min(0.05, (now - last) / 1000);\n        last = now;\n        phase += dt * Math.max(0, Number(rotationSpeed) || 0.9);\n        renderPortal(phase);\n        rafId = window.requestAnimationFrame(tick);\n      };\n      rafId = window.requestAnimationFrame(tick);\n    }\n\n    return () => {\n      if (rafId) window.cancelAnimationFrame(rafId);\n      observer?.disconnect();\n    };\n  }, [ringCount, rotationSpeed, glowIntensity, geometry, color, accentColor, localDiving, isReduced]);\n\n  return (\n    <div\n      ref={containerRef}\n      onPointerMove={(e) => {\n        const rect = containerRef.current?.getBoundingClientRect();\n        if (!rect || !rect.width || !rect.height) return;\n        pointerRef.current = {\n          x: ((e.clientX - rect.left) / rect.width - 0.5) * 2,\n          y: ((e.clientY - rect.top) / rect.height - 0.5) * 2,\n        };\n      }}\n      onPointerLeave={() => {\n        pointerRef.current = { x: 0, y: 0 };\n      }}\n      data-testid=\"gwd-portal\"\n      data-reduced-motion={isReduced ? 'true' : 'false'}\n      className={`relative w-full h-full min-h-[340px] overflow-hidden rounded-xl border border-white/10 bg-[#06080d] ${className}`}\n    >\n      <canvas ref={canvasRef} className=\"block w-full h-full\" aria-hidden=\"true\" />\n      <div className=\"absolute inset-0 flex items-center justify-center pointer-events-none\">\n        <button\n          type=\"button\"\n          onClick={() => setLocalDiving((prev) => !prev)}\n          className=\"pointer-events-auto rounded-full border border-white/25 bg-black/55 px-5 py-2 text-xs font-mono uppercase tracking-[0.2em] text-[#f4f1eb] backdrop-blur-md transition hover:border-white/60 hover:bg-black/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white\"\n        >\n          {localDiving ? 'Exit Portal Dive' : 'Enter Portal'}\n        </button>\n      </div>\n      <div className=\"pointer-events-none absolute inset-x-4 bottom-3 flex items-center justify-between text-[11px] font-mono uppercase tracking-[0.18em] text-white/60\">\n        <span>GWD // PORTAL \u00b7 {geometry}</span>\n        <span>{localDiving ? 'WARP ENGAGED' : 'PARALLAX READY'}</span>\n      </div>\n    </div>\n  );\n};\n\nexport default GwdPortal;\n",
+      "verified": true
+    },
+    {
+      "language": "ts",
+      "label": "Usage Example",
+      "filename": "GwdPortalExample.tsx",
+      "code": "import React from 'react';\nimport { GwdPortal } from './GwdPortal';\n\nexport function GwdPortalExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdPortal\n  ringCount={16}\n  rotationSpeed={0.9}\n  glowIntensity={0.7}\n  geometry={\"rings\"}\n      />\n    </div>\n  );\n}\n",
+      "verified": true
+    }
+  ],
+  "aiPrompt": "# AI Implementation Prompt \u2014 GWD Portal (`gwd-portal`)\n\n## 1. Purpose\nOriginal GoWorld.Digital geometric tunnel stage projecting concentric circular, hexagonal, or octagonal depth rings with interactive pointer parallax and an accessible Enter/Exit Portal Dive trigger.\n\n## 2. Desired Visual Result\nHypnotic precision wireframe depth vortex converging toward a luminous central focal core.\n\n## 3. Functional Requirements\n- Render cleanly inside dark-first (`#090a0d`) GWD studio stages without layout collapse.\n- Recalibrate sizing dynamically when container dimensions change (`ResizeObserver` for canvas components).\n- Expose typed props matching every playground control cleanly without spreading unknown DOM attributes.\n- Clean up all timers, intervals, `ResizeObserver` instances, and `requestAnimationFrame` handles on unmount.\n\n## 4. Target Framework\nReact 18/19 + TypeScript (`.tsx`) + Tailwind CSS utilities.\n\n## 5. Dependencies\nNone (pure React + TypeScript + Web APIs)\n\n## 6. Props & Configuration\n  - `ringCount` (`range`, default `16`): Number of depth layers rendered simultaneously.\n  - `rotationSpeed` (`range`, default `0.9`): Base angular velocity of depth layers.\n  - `glowIntensity` (`range`, default `0.7`): Opacity of radial core illumination.\n  - `geometry` (`select`, default `\"rings\"`): Ring silhouette profile.\n  - `color` (`color`, default `\"#dce6fe\"`): Primary ring stroke color.\n  - `accentColor` (`color`, default `\"#34d399\"`): Radial core and highlight ring color.\n  - `diving` (`boolean`, default `false`): Engages accelerated dive traversal.\n- `reducedMotion` (`boolean`, optional): forces immediate static/reduced rendering.\n- `className` (`string`, optional): extends outer container styling.\n\n## 7. Animation Behaviour\nPower-curved depth scaling per ring with pointer offset parallax and 2.4x velocity dive state; renders static architectural aperture when reducedMotion is true.\n\n## 8. Responsive Behaviour\nMust adapt smoothly at `375px` (mobile), `768px` (tablet), and `1440px` (desktop) viewports with zero horizontal overflow.\n\n## 9. Accessibility\nMust respect OS `prefers-reduced-motion: reduce` and `reducedMotion` prop, preserve visible `:focus-visible` rings on any interactive buttons/inputs, and maintain WCAG 2.2 AA contrast on foreground text.\n\n## 10. Restrictions & IP Governance\n- 100% original GoWorld.Digital implementation under MIT clearance.\n- NEVER copy, port, or reference code from Commons Clause libraries (`react-bits`, `canvas-ui`, `solid-bits`, `vue-bits`, React Bits Pro).\n- Guard `window.matchMedia`, `ResizeObserver`, and `canvas.getContext('2d')` cleanly for SSR and headless test environments.\n\n## 11. Integration Pattern\nPlace `GwdPortal.tsx` inside your project component directory, import `{ GwdPortal }`, pass tuned props or connect to `LIVE_COMPONENT_REGISTRY['gwd-portal']`.\n\n## 12. Validation Criteria\n- Renders cleanly in Vitest/JSDOM without uncaught errors or console warnings.\n- Responds accurately to live prop changes in the GWD Playground.\n- Honors `reducedMotion={true}` (`data-reduced-motion=\"true\"`).\n",
+  "aiContext": {
+    "id": "gwd-portal",
+    "name": "GWD Portal",
+    "description": "Original GoWorld.Digital geometric tunnel stage projecting concentric circular, hexagonal, or octagonal depth rings with interactive pointer parallax and an accessible Enter/Exit Portal Dive trigger.",
+    "source": "gwd-original",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [
+      {
+        "name": "ringCount",
+        "type": "range",
+        "default": 16,
+        "description": "Number of depth layers rendered simultaneously."
+      },
+      {
+        "name": "rotationSpeed",
+        "type": "range",
+        "default": 0.9,
+        "description": "Base angular velocity of depth layers."
+      },
+      {
+        "name": "glowIntensity",
+        "type": "range",
+        "default": 0.7,
+        "description": "Opacity of radial core illumination."
+      },
+      {
+        "name": "geometry",
+        "type": "select",
+        "default": "rings",
+        "description": "Ring silhouette profile."
+      },
+      {
+        "name": "color",
+        "type": "color",
+        "default": "#dce6fe",
+        "description": "Primary ring stroke color."
+      },
+      {
+        "name": "accentColor",
+        "type": "color",
+        "default": "#34d399",
+        "description": "Radial core and highlight ring color."
+      },
+      {
+        "name": "diving",
+        "type": "boolean",
+        "default": false,
+        "description": "Engages accelerated dive traversal."
+      },
+      {
+        "name": "reducedMotion",
+        "type": "boolean",
+        "default": false,
+        "description": "Forces static/reduced-motion mode for accessibility."
+      }
+    ],
+    "usage": "import React from 'react';\nimport { GwdPortal } from './GwdPortal';\n\nexport function GwdPortalExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdPortal\n  ringCount={16}\n  rotationSpeed={0.9}\n  glowIntensity={0.7}\n  geometry={\"rings\"}\n      />\n    </div>\n  );\n}\n",
+    "limitations": [
+      "Designed primarily for dark-first studio surfaces (#090a0d baseline); verify contrast if placed over bright light-mode paper without a dark container.",
+      "Requires client-side hydration for interactive pointer and canvas effects; SSR outputs accessible container shell cleanly."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Honors prefers-reduced-motion and reducedMotion prop; interactive buttons/inputs retain WCAG 2.2 AA focus-visible outlines."
+    },
+    "responsiveBehaviour": "Responsive across 375px mobile, 768px tablet, and 1440px desktop with zero horizontal overflow and automatic container resizing.",
+    "relatedIds": [
+      "gwd-orbit-telemetry",
+      "gwd-gradient-motion",
+      "gwd-hero-lab",
+      "gwd-beam-border"
+    ]
+  },
+  "documentationMarkdown": "# GWD Portal (`gwd-portal`)\n\n> **Status:** `GWD_ORIGINAL` \u00b7 **License:** `MIT` \u00b7 **Commercial Use:** `cleared` \u00b7 **Category:** `Visual Effects`\n\nOriginal GoWorld.Digital geometric tunnel stage projecting concentric circular, hexagonal, or octagonal depth rings with interactive pointer parallax and an accessible Enter/Exit Portal Dive trigger.\n\n## Installation & Dependencies\n\n- **Runtime Dependencies:** None (React + Tailwind CSS + standard Web APIs only)\n- **Copy Target:** `src/components/gwd/GwdPortal.tsx`\n- **License Note:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy. Zero Commons Clause or third-party proprietary dependencies.\n\n## Props Reference\n\n| Prop | Type | Default | Description |\n|---|---|---|---|\n| `ringCount` | `range` | `16` | Number of depth layers rendered simultaneously. |\n| `rotationSpeed` | `range` | `0.9` | Base angular velocity of depth layers. |\n| `glowIntensity` | `range` | `0.7` | Opacity of radial core illumination. |\n| `geometry` | `select` | `\"rings\"` | Ring silhouette profile. |\n| `color` | `color` | `\"#dce6fe\"` | Primary ring stroke color. |\n| `accentColor` | `color` | `\"#34d399\"` | Radial core and highlight ring color. |\n| `diving` | `boolean` | `false` | Engages accelerated dive traversal. |\n| `reducedMotion` | `boolean` | `false` | Overrides motion to static/reduced mode for accessibility testing. |\n| `className` | `string` | `\"\"` | Optional utility classes appended to outer container. |\n\n## Responsive & Accessibility Notes\n\n- **Responsive Viewports:** Tested to prevent horizontal overflow across `375px` (mobile), `768px` (tablet), and `1440px` (desktop), using `ResizeObserver` where canvas scaling applies.\n- **Reduced Motion:** Honors both `prefers-reduced-motion: reduce` and the explicit `reducedMotion` prop, falling back cleanly without continuous `requestAnimationFrame` loops.\n- **Keyboard & ARIA:** Supports full keyboard focus and ARIA semantics on interactive triggers.\n",
+  "relatedIds": [
+    "gwd-orbit-telemetry",
+    "gwd-gradient-motion",
+    "gwd-hero-lab",
+    "gwd-beam-border"
+  ],
+  "tokens": {
+    "colors": [
+      "#06080d",
+      "#dce6fe",
+      "#34d399"
+    ],
+    "fonts": [
+      "Space Grotesk",
+      "Instrument Serif",
+      "JetBrains Mono"
+    ]
+  }
+}

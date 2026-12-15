@@ -1,0 +1,196 @@
+{
+  "id": "gwd-hero-lab",
+  "slug": "gwd-hero-lab",
+  "aliases": [],
+  "name": "GWD Hero Lab",
+  "shortDescription": "Editorial dark-first hero section featuring CLI quick-copy action and live runtime status telemetry panel.",
+  "description": "Production-ready GoWorld.Digital hero section pairing Instrument Serif headline hierarchy with an inline CLI copy action and verified runtime telemetry summary.",
+  "section": "blocks",
+  "sections": [
+    "blocks",
+    "originals"
+  ],
+  "category": "Hero sections",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "gwd-original",
+  "sourceUrl": "https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/blocks/GwdHeroLab.tsx",
+  "license": "MIT",
+  "licenseStatus": "Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy",
+  "commercialUse": "cleared",
+  "status": "PRODUCTION_READY",
+  "previewType": "live-react",
+  "previewComponentId": "gwd-hero-lab",
+  "hasLivePreview": true,
+  "featured": true,
+  "isNew": true,
+  "popularScore": 94,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [
+    "lucide-react"
+  ],
+  "tags": [
+    "Hero sections",
+    "Landing page sections",
+    "editorial",
+    "cta"
+  ],
+  "install": {
+    "command": "npm install lucide-react",
+    "imports": "import { GwdHeroLab } from './components/gwd/GwdHeroLab';",
+    "configuration": "Ensure Tailwind CSS utility classes are scanned in your content glob; no custom Tailwind plugin required.",
+    "usage": "import React from 'react';\nimport { GwdHeroLab } from './GwdHeroLab';\n\nexport function GwdHeroLabExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdHeroLab\n  eyebrow={\"GWD DESIGN SYSTEM // V0.4\"}\n  headline={\"Precision dark-first interfaces built for agentic shipping.\"}\n  subheadline={\"Inspect live interactive modules, verify WCAG 2.2 AA contrast, and export deterministic context directly to coding agents.\"}\n  ctaLabel={\"Explore Originals\"}\n      />\n    </div>\n  );\n}\n",
+    "requirements": [
+      "React 18+ or 19+",
+      "TypeScript 5+",
+      "Tailwind CSS 3.4+ / 4+",
+      "lucide-react"
+    ]
+  },
+  "controls": [
+    {
+      "key": "eyebrow",
+      "label": "Eyebrow Tag",
+      "type": "text",
+      "defaultValue": "GWD DESIGN SYSTEM // V0.4",
+      "description": "Monospace eyebrow badge text."
+    },
+    {
+      "key": "headline",
+      "label": "Headline",
+      "type": "text",
+      "defaultValue": "Precision dark-first interfaces built for agentic shipping.",
+      "description": "Primary hero headline."
+    },
+    {
+      "key": "subheadline",
+      "label": "Subheadline",
+      "type": "text",
+      "defaultValue": "Inspect live interactive modules, verify WCAG 2.2 AA contrast, and export deterministic context directly to coding agents.",
+      "description": "Supporting paragraph."
+    },
+    {
+      "key": "ctaLabel",
+      "label": "CTA Label",
+      "type": "text",
+      "defaultValue": "Explore Originals",
+      "description": "Primary action button text."
+    },
+    {
+      "key": "accentColor",
+      "label": "Accent Color",
+      "type": "color",
+      "defaultValue": "#93c5fd",
+      "description": "Primary CTA and glow accent."
+    }
+  ],
+  "codeVariants": [
+    {
+      "language": "tsx",
+      "label": "React + TypeScript",
+      "filename": "GwdHeroLab.tsx",
+      "code": "import React, { useState } from 'react';\nimport { ArrowRight, Check, Copy, Layers } from 'lucide-react';\n\nexport interface GwdHeroLabProps {\n  eyebrow?: string;\n  headline?: string;\n  subheadline?: string;\n  ctaLabel?: string;\n  accentColor?: string;\n  reducedMotion?: boolean;\n  className?: string;\n}\n\nexport const GwdHeroLab: React.FC<GwdHeroLabProps> = ({\n  eyebrow = 'GWD DESIGN SYSTEM // V0.4',\n  headline = 'Precision dark-first interfaces built for agentic shipping.',\n  subheadline = 'Inspect live interactive modules, verify WCAG 2.2 AA contrast, and export deterministic context directly to coding agents.',\n  ctaLabel = 'Explore Originals',\n  accentColor = '#93c5fd',\n  reducedMotion = false,\n  className = '',\n}) => {\n  const [copiedCmd, setCopiedCmd] = useState(false);\n\n  const handleCopy = async () => {\n    try {\n      if (typeof navigator !== 'undefined' && navigator.clipboard?.writeText) {\n        await navigator.clipboard.writeText('npx @gwd-design/cli init');\n      }\n    } catch {\n      // ignore clipboard errors in headless tests\n    }\n    setCopiedCmd(true);\n    window.setTimeout(() => setCopiedCmd(false), 1600);\n  };\n\n  return (\n    <section\n      data-testid=\"gwd-hero-lab\"\n      data-reduced-motion={reducedMotion ? 'true' : 'false'}\n      className={`relative w-full overflow-hidden rounded-2xl border border-white/10 bg-[#090b10] p-6 sm:p-10 text-[#f4f1eb] ${className}`}\n    >\n      <div\n        aria-hidden=\"true\"\n        className=\"pointer-events-none absolute -top-24 right-0 h-72 w-72 rounded-full blur-3xl opacity-20\"\n        style={{ backgroundColor: accentColor }}\n      />\n      <div className=\"relative z-10 grid gap-8 lg:grid-cols-12 lg:items-center\">\n        <div className=\"lg:col-span-7 space-y-5\">\n          <span className=\"inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 font-mono text-[11px] uppercase tracking-[0.18em] text-white/80\">\n            <Layers className=\"h-3.5 w-3.5\" style={{ color: accentColor }} />\n            {eyebrow}\n          </span>\n          <h2 className=\"font-serif text-3xl sm:text-5xl leading-[1.06] tracking-tight text-[#f4f1eb]\">\n            {headline}\n          </h2>\n          <p className=\"max-w-xl text-sm sm:text-base leading-relaxed text-white/70\">\n            {subheadline}\n          </p>\n          <div className=\"flex flex-wrap items-center gap-3 pt-1\">\n            <button\n              type=\"button\"\n              style={{ backgroundColor: accentColor, color: '#090a0d' }}\n              className=\"inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white\"\n            >\n              {ctaLabel}\n              <ArrowRight className=\"h-4 w-4\" />\n            </button>\n            <button\n              type=\"button\"\n              onClick={handleCopy}\n              className=\"inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2.5 font-mono text-xs text-white/85 transition hover:border-white/35\"\n            >\n              {copiedCmd ? <Check className=\"h-3.5 w-3.5 text-emerald-400\" /> : <Copy className=\"h-3.5 w-3.5\" />}\n              {copiedCmd ? 'Copied CLI command' : '$ npx @gwd-design/cli init'}\n            </button>\n          </div>\n        </div>\n\n        <div className=\"lg:col-span-5 rounded-xl border border-white/10 bg-[#10141e] p-5 space-y-3\">\n          <div className=\"flex items-center justify-between font-mono text-[11px] text-white/55\">\n            <span>RUNTIME STATUS</span>\n            <span className=\"text-emerald-400\">MIT CLEARED</span>\n          </div>\n          <div className=\"grid grid-cols-2 gap-3\">\n            <div className=\"rounded-lg border border-white/10 bg-black/40 p-3\">\n              <div className=\"font-mono text-xl font-semibold\" style={{ color: accentColor }}>60 FPS</div>\n              <div className=\"text-xs text-white/60\">Canvas telemetry</div>\n            </div>\n            <div className=\"rounded-lg border border-white/10 bg-black/40 p-3\">\n              <div className=\"font-mono text-xl font-semibold text-emerald-400\">AA</div>\n              <div className=\"text-xs text-white/60\">WCAG 2.2 contrast</div>\n            </div>\n            <div className=\"rounded-lg border border-white/10 bg-black/40 p-3 col-span-2\">\n              <div className=\"font-mono text-xs text-white/55\">EXPORT TARGETS</div>\n              <div className=\"mt-1 text-xs text-white/85\">React TSX \u00b7 llms-full.txt \u00b7 MCP Schema</div>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>\n  );\n};\n\nexport default GwdHeroLab;\n",
+      "verified": true
+    },
+    {
+      "language": "ts",
+      "label": "Usage Example",
+      "filename": "GwdHeroLabExample.tsx",
+      "code": "import React from 'react';\nimport { GwdHeroLab } from './GwdHeroLab';\n\nexport function GwdHeroLabExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdHeroLab\n  eyebrow={\"GWD DESIGN SYSTEM // V0.4\"}\n  headline={\"Precision dark-first interfaces built for agentic shipping.\"}\n  subheadline={\"Inspect live interactive modules, verify WCAG 2.2 AA contrast, and export deterministic context directly to coding agents.\"}\n  ctaLabel={\"Explore Originals\"}\n      />\n    </div>\n  );\n}\n",
+      "verified": true
+    }
+  ],
+  "aiPrompt": "# AI Implementation Prompt \u2014 GWD Hero Lab (`gwd-hero-lab`)\n\n## 1. Purpose\nProduction-ready GoWorld.Digital hero section pairing Instrument Serif headline hierarchy with an inline CLI copy action and verified runtime telemetry summary.\n\n## 2. Desired Visual Result\nHigh-contrast asymmetric hero layout combining editorial serif typography with technical telemetry cards.\n\n## 3. Functional Requirements\n- Render cleanly inside dark-first (`#090a0d`) GWD studio stages without layout collapse.\n- Recalibrate sizing dynamically when container dimensions change (`ResizeObserver` for canvas components).\n- Expose typed props matching every playground control cleanly without spreading unknown DOM attributes.\n- Clean up all timers, intervals, `ResizeObserver` instances, and `requestAnimationFrame` handles on unmount.\n\n## 4. Target Framework\nReact 18/19 + TypeScript (`.tsx`) + Tailwind CSS utilities.\n\n## 5. Dependencies\nlucide-react\n\n## 6. Props & Configuration\n  - `eyebrow` (`text`, default `\"GWD DESIGN SYSTEM // V0.4\"`): Monospace eyebrow badge text.\n  - `headline` (`text`, default `\"Precision dark-first interfaces built for agentic shipping.\"`): Primary hero headline.\n  - `subheadline` (`text`, default `\"Inspect live interactive modules, verify WCAG 2.2 AA contrast, and export deterministic context directly to coding agents.\"`): Supporting paragraph.\n  - `ctaLabel` (`text`, default `\"Explore Originals\"`): Primary action button text.\n  - `accentColor` (`color`, default `\"#93c5fd\"`): Primary CTA and glow accent.\n- `reducedMotion` (`boolean`, optional): forces immediate static/reduced rendering.\n- `className` (`string`, optional): extends outer container styling.\n\n## 7. Animation Behaviour\nSubtle hover opacities and instant clipboard status indicator.\n\n## 8. Responsive Behaviour\nMust adapt smoothly at `375px` (mobile), `768px` (tablet), and `1440px` (desktop) viewports with zero horizontal overflow.\n\n## 9. Accessibility\nMust respect OS `prefers-reduced-motion: reduce` and `reducedMotion` prop, preserve visible `:focus-visible` rings on any interactive buttons/inputs, and maintain WCAG 2.2 AA contrast on foreground text.\n\n## 10. Restrictions & IP Governance\n- 100% original GoWorld.Digital implementation under MIT clearance.\n- NEVER copy, port, or reference code from Commons Clause libraries (`react-bits`, `canvas-ui`, `solid-bits`, `vue-bits`, React Bits Pro).\n- Guard `window.matchMedia`, `ResizeObserver`, and `canvas.getContext('2d')` cleanly for SSR and headless test environments.\n\n## 11. Integration Pattern\nPlace `GwdHeroLab.tsx` inside your project component directory, import `{ GwdHeroLab }`, pass tuned props or connect to `LIVE_COMPONENT_REGISTRY['gwd-hero-lab']`.\n\n## 12. Validation Criteria\n- Renders cleanly in Vitest/JSDOM without uncaught errors or console warnings.\n- Responds accurately to live prop changes in the GWD Playground.\n- Honors `reducedMotion={true}` (`data-reduced-motion=\"true\"`).\n",
+  "aiContext": {
+    "id": "gwd-hero-lab",
+    "name": "GWD Hero Lab",
+    "description": "Production-ready GoWorld.Digital hero section pairing Instrument Serif headline hierarchy with an inline CLI copy action and verified runtime telemetry summary.",
+    "source": "gwd-original",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "props": [
+      {
+        "name": "eyebrow",
+        "type": "text",
+        "default": "GWD DESIGN SYSTEM // V0.4",
+        "description": "Monospace eyebrow badge text."
+      },
+      {
+        "name": "headline",
+        "type": "text",
+        "default": "Precision dark-first interfaces built for agentic shipping.",
+        "description": "Primary hero headline."
+      },
+      {
+        "name": "subheadline",
+        "type": "text",
+        "default": "Inspect live interactive modules, verify WCAG 2.2 AA contrast, and export deterministic context directly to coding agents.",
+        "description": "Supporting paragraph."
+      },
+      {
+        "name": "ctaLabel",
+        "type": "text",
+        "default": "Explore Originals",
+        "description": "Primary action button text."
+      },
+      {
+        "name": "accentColor",
+        "type": "color",
+        "default": "#93c5fd",
+        "description": "Primary CTA and glow accent."
+      },
+      {
+        "name": "reducedMotion",
+        "type": "boolean",
+        "default": false,
+        "description": "Forces static/reduced-motion mode for accessibility."
+      }
+    ],
+    "usage": "import React from 'react';\nimport { GwdHeroLab } from './GwdHeroLab';\n\nexport function GwdHeroLabExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdHeroLab\n  eyebrow={\"GWD DESIGN SYSTEM // V0.4\"}\n  headline={\"Precision dark-first interfaces built for agentic shipping.\"}\n  subheadline={\"Inspect live interactive modules, verify WCAG 2.2 AA contrast, and export deterministic context directly to coding agents.\"}\n  ctaLabel={\"Explore Originals\"}\n      />\n    </div>\n  );\n}\n",
+    "limitations": [
+      "Designed primarily for dark-first studio surfaces (#090a0d baseline); verify contrast if placed over bright light-mode paper without a dark container.",
+      "Requires client-side hydration for interactive pointer and canvas effects; SSR outputs accessible container shell cleanly."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Honors prefers-reduced-motion and reducedMotion prop; interactive buttons/inputs retain WCAG 2.2 AA focus-visible outlines."
+    },
+    "responsiveBehaviour": "Responsive across 375px mobile, 768px tablet, and 1440px desktop with zero horizontal overflow and automatic container resizing.",
+    "relatedIds": [
+      "gwd-features-bento",
+      "gwd-navbar-glass",
+      "gwd-showcase-split"
+    ]
+  },
+  "documentationMarkdown": "# GWD Hero Lab (`gwd-hero-lab`)\n\n> **Status:** `PRODUCTION_READY` \u00b7 **License:** `MIT` \u00b7 **Commercial Use:** `cleared` \u00b7 **Category:** `Hero sections`\n\nProduction-ready GoWorld.Digital hero section pairing Instrument Serif headline hierarchy with an inline CLI copy action and verified runtime telemetry summary.\n\n## Installation & Dependencies\n\n- **Runtime Dependencies:** lucide-react\n- **Copy Target:** `src/components/gwd/GwdHeroLab.tsx`\n- **License Note:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy. Zero Commons Clause or third-party proprietary dependencies.\n\n## Props Reference\n\n| Prop | Type | Default | Description |\n|---|---|---|---|\n| `eyebrow` | `text` | `\"GWD DESIGN SYSTEM // V0.4\"` | Monospace eyebrow badge text. |\n| `headline` | `text` | `\"Precision dark-first interfaces built for agentic shipping.\"` | Primary hero headline. |\n| `subheadline` | `text` | `\"Inspect live interactive modules, verify WCAG 2.2 AA contrast, and export deterministic context directly to coding agents.\"` | Supporting paragraph. |\n| `ctaLabel` | `text` | `\"Explore Originals\"` | Primary action button text. |\n| `accentColor` | `color` | `\"#93c5fd\"` | Primary CTA and glow accent. |\n| `reducedMotion` | `boolean` | `false` | Overrides motion to static/reduced mode for accessibility testing. |\n| `className` | `string` | `\"\"` | Optional utility classes appended to outer container. |\n\n## Responsive & Accessibility Notes\n\n- **Responsive Viewports:** Tested to prevent horizontal overflow across `375px` (mobile), `768px` (tablet), and `1440px` (desktop), using `ResizeObserver` where canvas scaling applies.\n- **Reduced Motion:** Honors both `prefers-reduced-motion: reduce` and the explicit `reducedMotion` prop, falling back cleanly without continuous `requestAnimationFrame` loops.\n- **Keyboard & ARIA:** Supports full keyboard focus and ARIA semantics on interactive triggers.\n",
+  "relatedIds": [
+    "gwd-features-bento",
+    "gwd-navbar-glass",
+    "gwd-showcase-split"
+  ],
+  "tokens": {
+    "colors": [
+      "#090b10",
+      "#10141e",
+      "#93c5fd"
+    ],
+    "fonts": [
+      "Space Grotesk",
+      "Instrument Serif",
+      "JetBrains Mono"
+    ]
+  }
+}

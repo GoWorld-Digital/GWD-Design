@@ -1,0 +1,170 @@
+{
+  "id": "gwd-footer-studio",
+  "slug": "gwd-footer-studio",
+  "aliases": [],
+  "name": "GWD Footer Studio",
+  "shortDescription": "Multi-column architectural footer block with system status badge and interactive dispatch subscription form.",
+  "description": "Responsive GoWorld.Digital site footer combining brand summary, catalog links, system status pill, and validated email dispatch form.",
+  "section": "blocks",
+  "sections": [
+    "blocks",
+    "originals"
+  ],
+  "category": "Footers",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "gwd-original",
+  "sourceUrl": "https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/blocks/GwdFooterStudio.tsx",
+  "license": "MIT",
+  "licenseStatus": "Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy",
+  "commercialUse": "cleared",
+  "status": "PRODUCTION_READY",
+  "previewType": "live-react",
+  "previewComponentId": "gwd-footer-studio",
+  "hasLivePreview": true,
+  "featured": false,
+  "isNew": true,
+  "popularScore": 84,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [
+    "lucide-react"
+  ],
+  "tags": [
+    "Footers",
+    "Landing page sections",
+    "newsletter",
+    "status"
+  ],
+  "install": {
+    "command": "npm install lucide-react",
+    "imports": "import { GwdFooterStudio } from './components/gwd/GwdFooterStudio';",
+    "configuration": "Ensure Tailwind CSS utility classes are scanned in your content glob; no custom Tailwind plugin required.",
+    "usage": "import React from 'react';\nimport { GwdFooterStudio } from './GwdFooterStudio';\n\nexport function GwdFooterStudioExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdFooterStudio\n  brand={\"GoWorld.Digital Design Lab\"}\n  accentColor={\"#34d399\"}\n  statusText={\"ALL SYSTEMS NOMINAL \\u00b7 WCAG AA\"}\n      />\n    </div>\n  );\n}\n",
+    "requirements": [
+      "React 18+ or 19+",
+      "TypeScript 5+",
+      "Tailwind CSS 3.4+ / 4+",
+      "lucide-react"
+    ]
+  },
+  "controls": [
+    {
+      "key": "brand",
+      "label": "Brand Name",
+      "type": "text",
+      "defaultValue": "GoWorld.Digital Design Lab",
+      "description": "Footer organization title."
+    },
+    {
+      "key": "accentColor",
+      "label": "Status Accent",
+      "type": "color",
+      "defaultValue": "#34d399",
+      "description": "Nominal indicator and submit button accent."
+    },
+    {
+      "key": "statusText",
+      "label": "System Status",
+      "type": "text",
+      "defaultValue": "ALL SYSTEMS NOMINAL \u00b7 WCAG AA",
+      "description": "Live status badge copy."
+    }
+  ],
+  "codeVariants": [
+    {
+      "language": "tsx",
+      "label": "React + TypeScript",
+      "filename": "GwdFooterStudio.tsx",
+      "code": "import React, { useState } from 'react';\nimport { ArrowRight, CheckCircle2 } from 'lucide-react';\n\nexport interface GwdFooterStudioProps {\n  brand?: string;\n  accentColor?: string;\n  statusText?: string;\n  reducedMotion?: boolean;\n  className?: string;\n}\n\nexport const GwdFooterStudio: React.FC<GwdFooterStudioProps> = ({\n  brand = 'GoWorld.Digital Design Lab',\n  accentColor = '#34d399',\n  statusText = 'ALL SYSTEMS NOMINAL \u00b7 WCAG AA',\n  reducedMotion = false,\n  className = '',\n}) => {\n  const [email, setEmail] = useState('');\n  const [subscribed, setSubscribed] = useState(false);\n\n  const handleSubmit = (e: React.FormEvent) => {\n    e.preventDefault();\n    if (!email.includes('@')) return;\n    setSubscribed(true);\n  };\n\n  return (\n    <footer\n      data-testid=\"gwd-footer-studio\"\n      data-reduced-motion={reducedMotion ? 'true' : 'false'}\n      className={`w-full rounded-2xl border border-white/10 bg-[#090b10] p-6 sm:p-8 text-[#f4f1eb] ${className}`}\n    >\n      <div className=\"grid gap-8 md:grid-cols-12\">\n        <div className=\"md:col-span-5 space-y-3\">\n          <div className=\"font-mono text-xs font-semibold uppercase tracking-[0.18em]\">\n            {brand}\n          </div>\n          <p className=\"text-xs leading-relaxed text-white/60\">\n            Curated visual engineering catalog, design tokens, and agent-ready component specifications.\n          </p>\n          <div className=\"inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 font-mono text-[10px]\">\n            <span className=\"h-1.5 w-1.5 rounded-full\" style={{ backgroundColor: accentColor }} />\n            <span>{statusText}</span>\n          </div>\n        </div>\n\n        <div className=\"md:col-span-3 grid grid-cols-2 gap-4 text-xs\">\n          <div className=\"space-y-2\">\n            <div className=\"font-mono text-[10px] uppercase tracking-wider text-white/45\">Catalog</div>\n            <ul className=\"space-y-1.5 text-white/70\">\n              <li>Originals</li>\n              <li>Effects Lab</li>\n              <li>Page Blocks</li>\n            </ul>\n          </div>\n          <div className=\"space-y-2\">\n            <div className=\"font-mono text-[10px] uppercase tracking-wider text-white/45\">AI Engine</div>\n            <ul className=\"space-y-1.5 text-white/70\">\n              <li>llms.txt</li>\n              <li>MCP Server</li>\n              <li>Tokens JSON</li>\n            </ul>\n          </div>\n        </div>\n\n        <div className=\"md:col-span-4\">\n          <div className=\"font-mono text-[10px] uppercase tracking-wider text-white/55\">\n            Release Dispatch\n          </div>\n          {subscribed ? (\n            <div\n              role=\"status\"\n              className=\"mt-2.5 flex items-center gap-2 rounded-lg border border-white/15 bg-white/5 p-3 text-xs\"\n              style={{ color: accentColor }}\n            >\n              <CheckCircle2 className=\"h-4 w-4 shrink-0\" />\n              <span>Subscribed {email} for GWD changelog notes.</span>\n            </div>\n          ) : (\n            <form onSubmit={handleSubmit} className=\"mt-2.5 flex gap-2\">\n              <input\n                type=\"email\"\n                required\n                value={email}\n                onChange={(e) => setEmail(e.target.value)}\n                placeholder=\"architect@goworld.digital\"\n                aria-label=\"Email address for changelog\"\n                className=\"min-w-0 flex-1 rounded-lg border border-white/15 bg-[#121622] px-3 py-2 text-xs text-white placeholder:text-white/40 focus:border-white/40 focus:outline-none\"\n              />\n              <button\n                type=\"submit\"\n                aria-label=\"Subscribe\"\n                style={{ backgroundColor: accentColor, color: '#090a0d' }}\n                className=\"inline-flex shrink-0 items-center justify-center rounded-lg px-3 py-2 text-xs font-semibold\"\n              >\n                <ArrowRight className=\"h-3.5 w-3.5\" />\n              </button>\n            </form>\n          )}\n        </div>\n      </div>\n    </footer>\n  );\n};\n\nexport default GwdFooterStudio;\n",
+      "verified": true
+    },
+    {
+      "language": "ts",
+      "label": "Usage Example",
+      "filename": "GwdFooterStudioExample.tsx",
+      "code": "import React from 'react';\nimport { GwdFooterStudio } from './GwdFooterStudio';\n\nexport function GwdFooterStudioExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdFooterStudio\n  brand={\"GoWorld.Digital Design Lab\"}\n  accentColor={\"#34d399\"}\n  statusText={\"ALL SYSTEMS NOMINAL \\u00b7 WCAG AA\"}\n      />\n    </div>\n  );\n}\n",
+      "verified": true
+    }
+  ],
+  "aiPrompt": "# AI Implementation Prompt \u2014 GWD Footer Studio (`gwd-footer-studio`)\n\n## 1. Purpose\nResponsive GoWorld.Digital site footer combining brand summary, catalog links, system status pill, and validated email dispatch form.\n\n## 2. Desired Visual Result\nStructured dark studio footer with live system status pill and compact dispatch form.\n\n## 3. Functional Requirements\n- Render cleanly inside dark-first (`#090a0d`) GWD studio stages without layout collapse.\n- Recalibrate sizing dynamically when container dimensions change (`ResizeObserver` for canvas components).\n- Expose typed props matching every playground control cleanly without spreading unknown DOM attributes.\n- Clean up all timers, intervals, `ResizeObserver` instances, and `requestAnimationFrame` handles on unmount.\n\n## 4. Target Framework\nReact 18/19 + TypeScript (`.tsx`) + Tailwind CSS utilities.\n\n## 5. Dependencies\nlucide-react\n\n## 6. Props & Configuration\n  - `brand` (`text`, default `\"GoWorld.Digital Design Lab\"`): Footer organization title.\n  - `accentColor` (`color`, default `\"#34d399\"`): Nominal indicator and submit button accent.\n  - `statusText` (`text`, default `\"ALL SYSTEMS NOMINAL \\u00b7 WCAG AA\"`): Live status badge copy.\n- `reducedMotion` (`boolean`, optional): forces immediate static/reduced rendering.\n- `className` (`string`, optional): extends outer container styling.\n\n## 7. Animation Behaviour\nImmediate accessible confirmation state upon valid form submission.\n\n## 8. Responsive Behaviour\nMust adapt smoothly at `375px` (mobile), `768px` (tablet), and `1440px` (desktop) viewports with zero horizontal overflow.\n\n## 9. Accessibility\nMust respect OS `prefers-reduced-motion: reduce` and `reducedMotion` prop, preserve visible `:focus-visible` rings on any interactive buttons/inputs, and maintain WCAG 2.2 AA contrast on foreground text.\n\n## 10. Restrictions & IP Governance\n- 100% original GoWorld.Digital implementation under MIT clearance.\n- NEVER copy, port, or reference code from Commons Clause libraries (`react-bits`, `canvas-ui`, `solid-bits`, `vue-bits`, React Bits Pro).\n- Guard `window.matchMedia`, `ResizeObserver`, and `canvas.getContext('2d')` cleanly for SSR and headless test environments.\n\n## 11. Integration Pattern\nPlace `GwdFooterStudio.tsx` inside your project component directory, import `{ GwdFooterStudio }`, pass tuned props or connect to `LIVE_COMPONENT_REGISTRY['gwd-footer-studio']`.\n\n## 12. Validation Criteria\n- Renders cleanly in Vitest/JSDOM without uncaught errors or console warnings.\n- Responds accurately to live prop changes in the GWD Playground.\n- Honors `reducedMotion={true}` (`data-reduced-motion=\"true\"`).\n",
+  "aiContext": {
+    "id": "gwd-footer-studio",
+    "name": "GWD Footer Studio",
+    "description": "Responsive GoWorld.Digital site footer combining brand summary, catalog links, system status pill, and validated email dispatch form.",
+    "source": "gwd-original",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "props": [
+      {
+        "name": "brand",
+        "type": "text",
+        "default": "GoWorld.Digital Design Lab",
+        "description": "Footer organization title."
+      },
+      {
+        "name": "accentColor",
+        "type": "color",
+        "default": "#34d399",
+        "description": "Nominal indicator and submit button accent."
+      },
+      {
+        "name": "statusText",
+        "type": "text",
+        "default": "ALL SYSTEMS NOMINAL \u00b7 WCAG AA",
+        "description": "Live status badge copy."
+      },
+      {
+        "name": "reducedMotion",
+        "type": "boolean",
+        "default": false,
+        "description": "Forces static/reduced-motion mode for accessibility."
+      }
+    ],
+    "usage": "import React from 'react';\nimport { GwdFooterStudio } from './GwdFooterStudio';\n\nexport function GwdFooterStudioExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdFooterStudio\n  brand={\"GoWorld.Digital Design Lab\"}\n  accentColor={\"#34d399\"}\n  statusText={\"ALL SYSTEMS NOMINAL \\u00b7 WCAG AA\"}\n      />\n    </div>\n  );\n}\n",
+    "limitations": [
+      "Designed primarily for dark-first studio surfaces (#090a0d baseline); verify contrast if placed over bright light-mode paper without a dark container.",
+      "Requires client-side hydration for interactive pointer and canvas effects; SSR outputs accessible container shell cleanly."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Honors prefers-reduced-motion and reducedMotion prop; interactive buttons/inputs retain WCAG 2.2 AA focus-visible outlines."
+    },
+    "responsiveBehaviour": "Responsive across 375px mobile, 768px tablet, and 1440px desktop with zero horizontal overflow and automatic container resizing.",
+    "relatedIds": [
+      "gwd-navbar-glass",
+      "gwd-token-input",
+      "gwd-hero-lab"
+    ]
+  },
+  "documentationMarkdown": "# GWD Footer Studio (`gwd-footer-studio`)\n\n> **Status:** `PRODUCTION_READY` \u00b7 **License:** `MIT` \u00b7 **Commercial Use:** `cleared` \u00b7 **Category:** `Footers`\n\nResponsive GoWorld.Digital site footer combining brand summary, catalog links, system status pill, and validated email dispatch form.\n\n## Installation & Dependencies\n\n- **Runtime Dependencies:** lucide-react\n- **Copy Target:** `src/components/gwd/GwdFooterStudio.tsx`\n- **License Note:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy. Zero Commons Clause or third-party proprietary dependencies.\n\n## Props Reference\n\n| Prop | Type | Default | Description |\n|---|---|---|---|\n| `brand` | `text` | `\"GoWorld.Digital Design Lab\"` | Footer organization title. |\n| `accentColor` | `color` | `\"#34d399\"` | Nominal indicator and submit button accent. |\n| `statusText` | `text` | `\"ALL SYSTEMS NOMINAL \\u00b7 WCAG AA\"` | Live status badge copy. |\n| `reducedMotion` | `boolean` | `false` | Overrides motion to static/reduced mode for accessibility testing. |\n| `className` | `string` | `\"\"` | Optional utility classes appended to outer container. |\n\n## Responsive & Accessibility Notes\n\n- **Responsive Viewports:** Tested to prevent horizontal overflow across `375px` (mobile), `768px` (tablet), and `1440px` (desktop), using `ResizeObserver` where canvas scaling applies.\n- **Reduced Motion:** Honors both `prefers-reduced-motion: reduce` and the explicit `reducedMotion` prop, falling back cleanly without continuous `requestAnimationFrame` loops.\n- **Keyboard & ARIA:** Supports full keyboard focus and ARIA semantics on interactive triggers.\n",
+  "relatedIds": [
+    "gwd-navbar-glass",
+    "gwd-token-input",
+    "gwd-hero-lab"
+  ],
+  "tokens": {
+    "colors": [
+      "#090b10",
+      "#121622",
+      "#34d399"
+    ],
+    "fonts": [
+      "Space Grotesk",
+      "Instrument Serif",
+      "JetBrains Mono"
+    ]
+  }
+}

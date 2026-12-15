@@ -1,0 +1,214 @@
+{
+  "id": "gwd-magnetic-button",
+  "slug": "gwd-magnetic-button",
+  "aliases": [],
+  "name": "GWD Magnetic Button",
+  "shortDescription": "Tactile pointer-tracking CTA button with configurable pull physics, optional pulse halo, and style variants.",
+  "description": "Original GoWorld.Digital magnetic call-to-action button that translates smoothly toward cursor offset within bounds and resets cleanly on pointer leave or blur.",
+  "section": "components",
+  "sections": [
+    "components",
+    "originals"
+  ],
+  "category": "Buttons",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "gwd-original",
+  "sourceUrl": "https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/components/GwdMagneticButton.tsx",
+  "license": "MIT",
+  "licenseStatus": "Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy",
+  "commercialUse": "cleared",
+  "status": "PRODUCTION_READY",
+  "previewType": "live-react",
+  "previewComponentId": "gwd-magnetic-button",
+  "hasLivePreview": true,
+  "featured": true,
+  "isNew": true,
+  "popularScore": 93,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [
+    "lucide-react"
+  ],
+  "tags": [
+    "Buttons",
+    "Micro Interactions",
+    "magnetic",
+    "cta",
+    "interactive"
+  ],
+  "install": {
+    "command": "npm install lucide-react",
+    "imports": "import { GwdMagneticButton } from './components/gwd/GwdMagneticButton';",
+    "configuration": "Ensure Tailwind CSS utility classes are scanned in your content glob; no custom Tailwind plugin required.",
+    "usage": "import React from 'react';\nimport { GwdMagneticButton } from './GwdMagneticButton';\n\nexport function GwdMagneticButtonExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdMagneticButton\n  label={\"Launch Workspace\"}\n  strength={0.35}\n  variant={\"primary\"}\n  accentColor={\"#dce6fe\"}\n      />\n    </div>\n  );\n}\n",
+    "requirements": [
+      "React 18+ or 19+",
+      "TypeScript 5+",
+      "Tailwind CSS 3.4+ / 4+",
+      "lucide-react"
+    ]
+  },
+  "controls": [
+    {
+      "key": "label",
+      "label": "Button Label",
+      "type": "text",
+      "defaultValue": "Launch Workspace",
+      "description": "Action text rendered inside button."
+    },
+    {
+      "key": "strength",
+      "label": "Magnetic Pull",
+      "type": "range",
+      "defaultValue": 0.35,
+      "description": "Cursor displacement factor.",
+      "min": 0,
+      "max": 0.75,
+      "step": 0.05
+    },
+    {
+      "key": "variant",
+      "label": "Surface Variant",
+      "type": "select",
+      "defaultValue": "primary",
+      "description": "Visual button treatment.",
+      "options": [
+        {
+          "label": "Primary",
+          "value": "primary"
+        },
+        {
+          "label": "Outline",
+          "value": "outline"
+        },
+        {
+          "label": "Ghost",
+          "value": "ghost"
+        }
+      ]
+    },
+    {
+      "key": "accentColor",
+      "label": "Accent Color",
+      "type": "color",
+      "defaultValue": "#dce6fe",
+      "description": "Fill or border accent color."
+    },
+    {
+      "key": "pulseRing",
+      "label": "Pulse Halo",
+      "type": "boolean",
+      "defaultValue": true,
+      "description": "Toggles ambient ping ring around CTA."
+    }
+  ],
+  "codeVariants": [
+    {
+      "language": "tsx",
+      "label": "React + TypeScript",
+      "filename": "GwdMagneticButton.tsx",
+      "code": "import React, { useEffect, useRef, useState } from 'react';\nimport { ArrowUpRight } from 'lucide-react';\n\nexport type MagneticVariant = 'primary' | 'outline' | 'ghost';\n\nexport interface GwdMagneticButtonProps {\n  label?: string;\n  strength?: number;\n  variant?: MagneticVariant;\n  accentColor?: string;\n  pulseRing?: boolean;\n  reducedMotion?: boolean;\n  onClick?: () => void;\n  className?: string;\n}\n\nexport const GwdMagneticButton: React.FC<GwdMagneticButtonProps> = ({\n  label = 'Launch Workspace',\n  strength = 0.35,\n  variant = 'primary',\n  accentColor = '#dce6fe',\n  pulseRing = true,\n  reducedMotion,\n  onClick,\n  className = '',\n}) => {\n  const btnRef = useRef<HTMLButtonElement>(null);\n  const [offset, setOffset] = useState({ x: 0, y: 0 });\n  const [clicks, setClicks] = useState(0);\n  const [prefersReduced, setPrefersReduced] = useState(false);\n\n  useEffect(() => {\n    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;\n    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');\n    const sync = () => setPrefersReduced(mq.matches);\n    sync();\n    mq.addEventListener?.('change', sync);\n    return () => mq.removeEventListener?.('change', sync);\n  }, []);\n\n  const isReduced = Boolean(reducedMotion || prefersReduced);\n\n  const handlePointerMove = (e: React.PointerEvent<HTMLButtonElement>) => {\n    if (isReduced || !btnRef.current) return;\n    const rect = btnRef.current.getBoundingClientRect();\n    const dx = e.clientX - (rect.left + rect.width / 2);\n    const dy = e.clientY - (rect.top + rect.height / 2);\n    const pull = Math.max(0, Math.min(0.75, Number(strength) || 0.35));\n    setOffset({ x: dx * pull, y: dy * pull });\n  };\n\n  const resetOffset = () => setOffset({ x: 0, y: 0 });\n\n  const buttonStyle: React.CSSProperties =\n    variant === 'primary'\n      ? { backgroundColor: accentColor, color: '#090a0d', borderColor: accentColor }\n      : variant === 'outline'\n        ? { backgroundColor: 'transparent', color: accentColor, borderColor: `${accentColor}88` }\n        : { backgroundColor: 'rgba(255,255,255,0.06)', color: '#f4f1eb', borderColor: 'transparent' };\n\n  return (\n    <div\n      data-testid=\"gwd-magnetic-button\"\n      data-reduced-motion={isReduced ? 'true' : 'false'}\n      className={`flex min-h-[240px] w-full flex-col items-center justify-center gap-4 rounded-xl border border-white/10 bg-[#0c0e13] p-6 ${className}`}\n    >\n      <div className=\"relative inline-flex items-center justify-center\">\n        {pulseRing && !isReduced && (\n          <span\n            aria-hidden=\"true\"\n            className=\"pointer-events-none absolute -inset-1.5 rounded-full opacity-35 animate-ping\"\n            style={{ border: `1px solid ${accentColor}` }}\n          />\n        )}\n        <button\n          ref={btnRef}\n          type=\"button\"\n          onPointerMove={handlePointerMove}\n          onPointerLeave={resetOffset}\n          onBlur={resetOffset}\n          onClick={() => {\n            setClicks((c) => c + 1);\n            onClick?.();\n          }}\n          style={{\n            ...buttonStyle,\n            transform: isReduced\n              ? 'none'\n              : `translate3d(${offset.x.toFixed(1)}px, ${offset.y.toFixed(1)}px, 0)`,\n            transition:\n              offset.x === 0 && offset.y === 0\n                ? 'transform 280ms cubic-bezier(0.22, 1, 0.36, 1)'\n                : 'transform 60ms linear',\n          }}\n          className=\"relative inline-flex items-center gap-2 rounded-full border px-6 py-3 text-sm font-semibold tracking-tight focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white\"\n        >\n          <span>{label}</span>\n          <ArrowUpRight className=\"h-4 w-4\" />\n        </button>\n      </div>\n      <span className=\"font-mono text-[11px] uppercase tracking-[0.16em] text-white/50\">\n        Variant: {variant} \u00b7 Pull {strength} \u00b7 Activations: {clicks}\n      </span>\n    </div>\n  );\n};\n\nexport default GwdMagneticButton;\n",
+      "verified": true
+    },
+    {
+      "language": "ts",
+      "label": "Usage Example",
+      "filename": "GwdMagneticButtonExample.tsx",
+      "code": "import React from 'react';\nimport { GwdMagneticButton } from './GwdMagneticButton';\n\nexport function GwdMagneticButtonExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdMagneticButton\n  label={\"Launch Workspace\"}\n  strength={0.35}\n  variant={\"primary\"}\n  accentColor={\"#dce6fe\"}\n      />\n    </div>\n  );\n}\n",
+      "verified": true
+    }
+  ],
+  "aiPrompt": "# AI Implementation Prompt \u2014 GWD Magnetic Button (`gwd-magnetic-button`)\n\n## 1. Purpose\nOriginal GoWorld.Digital magnetic call-to-action button that translates smoothly toward cursor offset within bounds and resets cleanly on pointer leave or blur.\n\n## 2. Desired Visual Result\nHigh-contrast pill CTA with magnetic spring displacement and subtle perimeter pulse ring.\n\n## 3. Functional Requirements\n- Render cleanly inside dark-first (`#090a0d`) GWD studio stages without layout collapse.\n- Recalibrate sizing dynamically when container dimensions change (`ResizeObserver` for canvas components).\n- Expose typed props matching every playground control cleanly without spreading unknown DOM attributes.\n- Clean up all timers, intervals, `ResizeObserver` instances, and `requestAnimationFrame` handles on unmount.\n\n## 4. Target Framework\nReact 18/19 + TypeScript (`.tsx`) + Tailwind CSS utilities.\n\n## 5. Dependencies\nlucide-react\n\n## 6. Props & Configuration\n  - `label` (`text`, default `\"Launch Workspace\"`): Action text rendered inside button.\n  - `strength` (`range`, default `0.35`): Cursor displacement factor.\n  - `variant` (`select`, default `\"primary\"`): Visual button treatment.\n  - `accentColor` (`color`, default `\"#dce6fe\"`): Fill or border accent color.\n  - `pulseRing` (`boolean`, default `true`): Toggles ambient ping ring around CTA.\n- `reducedMotion` (`boolean`, optional): forces immediate static/reduced rendering.\n- `className` (`string`, optional): extends outer container styling.\n\n## 7. Animation Behaviour\nTracks relative pointer offset to compute damped translate3d coordinates; snaps back with cubic-bezier easing.\n\n## 8. Responsive Behaviour\nMust adapt smoothly at `375px` (mobile), `768px` (tablet), and `1440px` (desktop) viewports with zero horizontal overflow.\n\n## 9. Accessibility\nMust respect OS `prefers-reduced-motion: reduce` and `reducedMotion` prop, preserve visible `:focus-visible` rings on any interactive buttons/inputs, and maintain WCAG 2.2 AA contrast on foreground text.\n\n## 10. Restrictions & IP Governance\n- 100% original GoWorld.Digital implementation under MIT clearance.\n- NEVER copy, port, or reference code from Commons Clause libraries (`react-bits`, `canvas-ui`, `solid-bits`, `vue-bits`, React Bits Pro).\n- Guard `window.matchMedia`, `ResizeObserver`, and `canvas.getContext('2d')` cleanly for SSR and headless test environments.\n\n## 11. Integration Pattern\nPlace `GwdMagneticButton.tsx` inside your project component directory, import `{ GwdMagneticButton }`, pass tuned props or connect to `LIVE_COMPONENT_REGISTRY['gwd-magnetic-button']`.\n\n## 12. Validation Criteria\n- Renders cleanly in Vitest/JSDOM without uncaught errors or console warnings.\n- Responds accurately to live prop changes in the GWD Playground.\n- Honors `reducedMotion={true}` (`data-reduced-motion=\"true\"`).\n",
+  "aiContext": {
+    "id": "gwd-magnetic-button",
+    "name": "GWD Magnetic Button",
+    "description": "Original GoWorld.Digital magnetic call-to-action button that translates smoothly toward cursor offset within bounds and resets cleanly on pointer leave or blur.",
+    "source": "gwd-original",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "props": [
+      {
+        "name": "label",
+        "type": "text",
+        "default": "Launch Workspace",
+        "description": "Action text rendered inside button."
+      },
+      {
+        "name": "strength",
+        "type": "range",
+        "default": 0.35,
+        "description": "Cursor displacement factor."
+      },
+      {
+        "name": "variant",
+        "type": "select",
+        "default": "primary",
+        "description": "Visual button treatment."
+      },
+      {
+        "name": "accentColor",
+        "type": "color",
+        "default": "#dce6fe",
+        "description": "Fill or border accent color."
+      },
+      {
+        "name": "pulseRing",
+        "type": "boolean",
+        "default": true,
+        "description": "Toggles ambient ping ring around CTA."
+      },
+      {
+        "name": "reducedMotion",
+        "type": "boolean",
+        "default": false,
+        "description": "Forces static/reduced-motion mode for accessibility."
+      }
+    ],
+    "usage": "import React from 'react';\nimport { GwdMagneticButton } from './GwdMagneticButton';\n\nexport function GwdMagneticButtonExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdMagneticButton\n  label={\"Launch Workspace\"}\n  strength={0.35}\n  variant={\"primary\"}\n  accentColor={\"#dce6fe\"}\n      />\n    </div>\n  );\n}\n",
+    "limitations": [
+      "Designed primarily for dark-first studio surfaces (#090a0d baseline); verify contrast if placed over bright light-mode paper without a dark container.",
+      "Requires client-side hydration for interactive pointer and canvas effects; SSR outputs accessible container shell cleanly."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Honors prefers-reduced-motion and reducedMotion prop; interactive buttons/inputs retain WCAG 2.2 AA focus-visible outlines."
+    },
+    "responsiveBehaviour": "Responsive across 375px mobile, 768px tablet, and 1440px desktop with zero horizontal overflow and automatic container resizing.",
+    "relatedIds": [
+      "gwd-copy-chip",
+      "gwd-spotlight-card",
+      "gwd-hero-lab"
+    ]
+  },
+  "documentationMarkdown": "# GWD Magnetic Button (`gwd-magnetic-button`)\n\n> **Status:** `PRODUCTION_READY` \u00b7 **License:** `MIT` \u00b7 **Commercial Use:** `cleared` \u00b7 **Category:** `Buttons`\n\nOriginal GoWorld.Digital magnetic call-to-action button that translates smoothly toward cursor offset within bounds and resets cleanly on pointer leave or blur.\n\n## Installation & Dependencies\n\n- **Runtime Dependencies:** lucide-react\n- **Copy Target:** `src/components/gwd/GwdMagneticButton.tsx`\n- **License Note:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy. Zero Commons Clause or third-party proprietary dependencies.\n\n## Props Reference\n\n| Prop | Type | Default | Description |\n|---|---|---|---|\n| `label` | `text` | `\"Launch Workspace\"` | Action text rendered inside button. |\n| `strength` | `range` | `0.35` | Cursor displacement factor. |\n| `variant` | `select` | `\"primary\"` | Visual button treatment. |\n| `accentColor` | `color` | `\"#dce6fe\"` | Fill or border accent color. |\n| `pulseRing` | `boolean` | `true` | Toggles ambient ping ring around CTA. |\n| `reducedMotion` | `boolean` | `false` | Overrides motion to static/reduced mode for accessibility testing. |\n| `className` | `string` | `\"\"` | Optional utility classes appended to outer container. |\n\n## Responsive & Accessibility Notes\n\n- **Responsive Viewports:** Tested to prevent horizontal overflow across `375px` (mobile), `768px` (tablet), and `1440px` (desktop), using `ResizeObserver` where canvas scaling applies.\n- **Reduced Motion:** Honors both `prefers-reduced-motion: reduce` and the explicit `reducedMotion` prop, falling back cleanly without continuous `requestAnimationFrame` loops.\n- **Keyboard & ARIA:** Supports full keyboard focus and ARIA semantics on interactive triggers.\n",
+  "relatedIds": [
+    "gwd-copy-chip",
+    "gwd-spotlight-card",
+    "gwd-hero-lab"
+  ],
+  "tokens": {
+    "colors": [
+      "#0c0e13",
+      "#dce6fe",
+      "#090a0d"
+    ],
+    "fonts": [
+      "Space Grotesk",
+      "Instrument Serif",
+      "JetBrains Mono"
+    ]
+  }
+}
