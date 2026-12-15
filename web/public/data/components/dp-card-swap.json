@@ -1,0 +1,98 @@
+{
+  "id": "dp-card-swap",
+  "slug": "card-swap",
+  "aliases": [
+    "design-prompts/card-swap"
+  ],
+  "name": "Card Swap",
+  "shortDescription": "An elegant card swapping animation component with depth perception and perspective. Features automated cycling of cards with a premium floating feel.",
+  "description": "An elegant card swapping animation component with depth perception and perspective. Features automated cycling of cards with a premium floating feel.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/card-swap/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 78,
+  "visualScore": 5,
+  "deslopScore": 2,
+  "dependencies": [],
+  "tags": [
+    "Components",
+    "design-prompts",
+    "cc0",
+    "ui component",
+    "animation",
+    "image gallery"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/card-swap/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/card-swap/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "You are given a task to integrate an existing React component in the codebase\n\n~~~/README.md\n# CardSwapShowcase\n\nAn elegant card swapping animation component with depth perception and perspective. Features automated cycling of cards with a premium floating feel, powered by GSAP.\n\n## Dependencies\n\n- `gsap`: ^3.12.5\n- `framer-motion`: ^11.11.17\n- `lucide-react`: ^0.460.0\n\n## Props\n\n### CardSwapProps\n\n| Prop | Type | Default | Description |\n|------|------|---------|-------------|\n| `width` | `number \\| string` | `500` | Width of the cards |\n| `height` | `number \\| string` | `400` | Height of the cards |\n| `cardDistance` | `number` | `60` | Horizontal spacing between stacked cards |\n| `verticalDistance` | `number` | `70` | Vertical spacing between stacked cards |\n| `delay` | `number` | `5000` | Delay between swaps in milliseconds |\n| `pauseOnHover` | `boolean` | `false` | Pause the animation on mouse enter |\n| `skewAmount` | `number` | `6` | Initial skew applied to cards for depth |\n| `easing` | `'linear' \\| 'elastic'` | `'elastic'` | Animation easing style |\n| `onCardClick` | `(idx: number) => void` | - | Callback when a card is clicked |\n| `children` | `ReactNode` | - | Card elements to display |\n\n### CardProps\n\nExtends `React.HTMLAttributes<HTMLDivElement>`.\n\n| Prop | Type | Description |\n|------|------|-------------|\n| `customClass` | `string` | Additional CSS classes for the card |\n\n## Usage\n\n```tsx\nimport { CardSwap, Card } from '@/sd-components/b2f54efd-719a-454b-830b-2bf1c09122cc';\n\nfunction Example() {\n  return (\n    <CardSwap delay={4000} cardDistance={40}>\n      <Card>\n        <h3>Card 1</h3>\n        <p>Content</p>\n      </Card>\n      <Card>\n        <h3>Card 2</h3>\n        <p>Content</p>\n      </Card>\n    </CardSwap>\n  );\n}\n```\n~~~\n\n~~~/src/App.tsx\n/**\n * Demo application for the CardSwap component.\n * Showcases the elegant card swapping animation in a minimalist environment.\n */\nimport React from 'react';\nimport CardSwap, { Card } from './Component';\n\nexport default function App() {\n  const cards = [\n    {\n      id: 1,\n      title: \"Perspective Design\",\n      description: \"Crafting interfaces with depth and intention.\",\n      color: \"bg-primary\",\n      image: \"https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop\"\n    },\n    {\n      id: 2,\n      title: \"Fluid Motion\",\n      description: \"Seamless transitions that feel natural and responsive.\",\n      color: \"bg-accent\",\n      image: \"https://images.unsplash.com/photo-1633356122544-f134324a6cee?q=80&w=800&auto=format&fit=crop\"\n    },\n    {\n      id: 3,\n      title: \"Minimalist Aesthetic\",\n      description: \"Less is more when every detail is refined.\",\n      color: \"bg-secondary\",\n      image: \"https://images.unsplash.com/photo-1614850523296-d8c1af93d400?q=80&w=800&auto=format&fit=crop\"\n    },\n    {\n      id: 4,\n      title: \"Atmospheric Loops\",\n      description: \"Creating a sense of calm through continuous motion.\",\n      color: \"bg-muted\",\n      image: \"https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?q=80&w=800&auto=format&fit=crop\"\n    }\n  ];\n\n  return (\n    <div className=\"flex min-h-screen items-center justify-center bg-background p-20 overflow-hidden\">\n      <div className=\"flex flex-col items-center gap-12\">\n        <h1 className=\"text-2xl font-medium text-foreground tracking-tight opacity-80\">\n          Card Swap Showcase\n        </h1>\n        \n        <div className=\"relative w-[500px] h-[400px]\">\n          <CardSwap\n            width={400}\n            height={300}\n            cardDistance={40}\n            verticalDistance={40}\n            delay={4000}\n            pauseOnHover={true}\n            skewAmount={4}\n          >\n            {cards.map((card) => (\n              <Card key={card.id} className=\"p-0 overflow-hidden group\">\n                <div className=\"relative h-full w-full flex flex-col\">\n                  <div className=\"flex-1 overflow-hidden\">\n                    <img \n                      src={card.image} \n                      alt={card.title} \n                      className=\"w-full h-full object-cover transition-transform duration-700 group-hover:scale-110\"\n                    />\n                    <div className=\"absolute inset-0 bg-gradient-to-t from-black/60 to-transparent\" />\n                  </div>\n                  <div className=\"absolute bottom-0 left-0 right-0 p-8 text-white\">\n                    <h3 className=\"text-xl font-medium mb-2\">{card.title}</h3>\n                    <p className=\"text-sm text-white/70 leading-relaxed max-w-[80%]\">\n                      {card.description}\n                    </p>\n                  </div>\n                </div>\n              </Card>\n            ))}\n          </CardSwap>\n        </div>\n\n        <button \n          onClick={() => window.location.reload()}\n          className=\"mt-8 px-6 py-2 rounded-full border border-border text-sm text-muted-foreground hover:bg-muted hover:text-foreground transition-all duration-300\"\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-card-swap",
+    "name": "Card Swap",
+    "description": "An elegant card swapping animation component with depth perception and perspective. Features automated cycling of cards with a premium floating feel.",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Card Swap\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`card-swap`, pinned `6c609069`)\n- **Category:** Components (mapped: `UI Components`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nAn elegant card swapping animation component with depth perception and perspective. Features automated cycling of cards with a premium floating feel.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** None extracted\n- **Fonts:** `Perspective Design`, `Fluid Motion`, `Minimalist Aesthetic`, `Atmospheric Loops`, `Card` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Card Swap\n\n> Category: Components  ·  Industry: General\n> Auto-scaffolded from prompt [`card-swap`](../../prompts/card-swap/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nAn elegant card swapping animation component with depth perception and perspective. Features automated cycling of cards with a premium floating feel.\n\nSource: ReactBits\n\n## 2. Color Palette & Roles\n\n_No colors captured from the source prompt._\n\n## 3. Typography\n\n- `Perspective Design`\n- `Fluid Motion`\n- `Minimalist Aesthetic`\n- `Atmospheric Loops`\n- `An elegant perspective card swapping animation component`\n- `Card`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- - `framer-motion`: ^11\n- title: \"Fluid Motion\",\n- description: \"Creating a sense of calm through continuous motion\n- className=\"w-full h-full object-cover transition-transform duration-700 group-hover:scale-110\"\n- className=\"mt-8 px-6 py-2 rounded-full border border-border text-sm text-muted-foreground hover:bg-muted hover:text-foreground transition-all duration-300\"\n\n## 8. Voice & Brand\n\nAn elegant card swapping animation component with depth perception and perspective. Features automated cycling of cards with a premium floating feel.\n\nSource: ReactBits\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/card-swap/preview.png",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/card-swap/preview.png",
+  "tokens": {
+    "fonts": [
+      "Perspective Design",
+      "Fluid Motion",
+      "Minimalist Aesthetic",
+      "Atmospheric Loops",
+      "Card"
+    ]
+  }
+}

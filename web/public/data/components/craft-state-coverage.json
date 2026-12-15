@@ -1,0 +1,99 @@
+{
+  "id": "craft-state-coverage",
+  "slug": "craft-state-coverage",
+  "aliases": [
+    "state-coverage-craft"
+  ],
+  "name": "Five-State Coverage & Recovery Craft Rules",
+  "shortDescription": "Mandatory Loading, Empty, Error (what/why/retry), Edge, and Interactive states with ARIA live regions and retry backoff.",
+  "description": "Universal state-coverage craft rulebook adapted from Apache-2.0 OpenDesign craft/state-coverage.md. Eliminates populated-only UI prototypes by requiring deterministic loading thresholds, informative empty states, recoverable errors, and live-region focus rules.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design",
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "react",
+    "typescript",
+    "html",
+    "css"
+  ],
+  "source": "open-design/craft/state-coverage.md",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/blob/main/craft/state-coverage.md",
+  "license": "Apache-2.0",
+  "licenseStatus": "Apache-2.0 OpenDesign craft rulebook. Attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "ADAPTED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 77,
+  "visualScore": 9,
+  "deslopScore": 10,
+  "dependencies": [],
+  "tags": [
+    "craft",
+    "states",
+    "loading",
+    "empty",
+    "error-recovery",
+    "aria",
+    "open-design"
+  ],
+  "install": {
+    "command": "# Reference state-coverage specification",
+    "imports": "// Guidance rulebook adapted with OpenDesign Apache-2.0 attribution.",
+    "configuration": "Ensure every stateful route implements Loading, Empty, Error, and Populated views.",
+    "usage": "// Pair with PreviewErrorBoundary and CatalogStates in GWD web views.",
+    "requirements": [
+      "Preserve OpenDesign (Apache-2.0) attribution"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Apply OpenDesign State Coverage Craft Rules (Apache-2.0): never ship populated-only UI. Implement (1) Loading with skeleton/spinner and 15s slow notice + 60s timeout cap, (2) Empty with headline + explanation + primary reset CTA, (3) Error answering what happened, why, and retry/recovery action while preserving user input, (4) ARIA role='status'/'alert' live regions mounted prior to injection.",
+  "aiContext": {
+    "id": "craft-state-coverage",
+    "name": "Five-State Coverage & Recovery Craft Rules",
+    "description": "Loading, empty, error, and ARIA live-region craft rules adapted from open-design/craft/state-coverage.md.",
+    "source": "open-design/craft/state-coverage.md",
+    "license": "Apache-2.0",
+    "frameworks": [
+      "react",
+      "typescript",
+      "html",
+      "css"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "State-machine baseline for interactive forms, catalogs, and data panels.",
+    "limitations": [
+      "Craft specification only"
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Enforces role='alert', role='status', and focus return on submit failures."
+    },
+    "responsiveBehaviour": "Applies across all viewports.",
+    "relatedIds": [
+      "craft-accessibility-baseline",
+      "craft-anti-ai-slop"
+    ]
+  },
+  "documentationMarkdown": "# State Coverage Craft Rules\n\n> **Attribution:** Adapted from `sergiomonteiro-atlas/open-design` (`craft/state-coverage.md`, Apache-2.0, Copyright 2026 Open Design contributors).\n\n## Required States\n1. **Loading:** Skeleton/spinner (300ms–10s), progress bar with cancel (10–60s), hard stop + retry at 60s.\n2. **Empty:** Clear headline, plain explanation, actionable reset CTA.\n3. **Error:** What happened + why + retry button while preserving user input.",
+  "relatedIds": [
+    "craft-accessibility-baseline",
+    "craft-anti-ai-slop"
+  ],
+  "tokens": {
+    "colors": [
+      "#090a0d",
+      "#fbbf24",
+      "#fb7185"
+    ]
+  }
+}

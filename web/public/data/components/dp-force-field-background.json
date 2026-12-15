@@ -1,0 +1,96 @@
+{
+  "id": "dp-force-field-background",
+  "slug": "force-field-background",
+  "aliases": [
+    "design-prompts/force-field-background"
+  ],
+  "name": "Force Field Background",
+  "shortDescription": "An interactive, particle-based force field background effect that reacts to mouse movement. Uses p5.js to render particles based on image brightness maps, creating a fluid, magnetic visual…",
+  "description": "An interactive, particle-based force field background effect that reacts to mouse movement. Uses p5.js to render particles based on image brightness maps, creating a fluid, magnetic visual experience.",
+  "section": "backgrounds",
+  "sections": [
+    "backgrounds",
+    "components"
+  ],
+  "category": "Backgrounds",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/force-field-background/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 76,
+  "visualScore": 8,
+  "deslopScore": 2,
+  "dependencies": [],
+  "tags": [
+    "Animations & Backgrounds",
+    "design-prompts",
+    "cc0",
+    "animation",
+    "background"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/force-field-background/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/force-field-background/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "You are given a task to integrate an existing React component in the codebase\n\n~~~/README.md\n# ForceFieldBackground\n\nA high-performance, interactive particle system background that reacts to mouse movement with a magnetic \"force field\" effect. Built with p5.js and React.\n\n## Features\n\n- **Interactive Force Field**: Particles disperse as the mouse moves through them.\n- **Image-Based Mapping**: Particles are generated based on the brightness map of an underlying image (defaults to a mountain landscape).\n- **Dynamic Physics**: Fluid motion with friction and restoration forces.\n- **Customizable**: Control hue, saturation, particle density, stroke width, and force field physics.\n- **Production Ready**: Responsive canvas resizing, proper React cleanup, and TypeScript support.\n\n## Dependencies\n\n- `p5`: For high-performance canvas rendering\n- `react`: Core framework\n\n## Usage\n\n```tsx\nimport { ForceFieldBackground } from '@/sd-components/febbd3b8-b30b-407b-a997-55442e42be27';\n\nfunction MyPage() {\n  return (\n    <div className=\"relative w-screen h-screen\">\n      <ForceFieldBackground \n        hue={210} \n        spacing={10} \n        forceStrength={15}\n      />\n      \n      <div className=\"absolute inset-0 z-10 flex items-center justify-center pointer-events-none\">\n        <h1 className=\"text-white text-6xl font-bold mix-blend-overlay\">\n          Hello World\n        </h1>\n      </div>\n    </div>\n  );\n}\n```\n\n## Props\n\n| Prop | Type | Default | Description |\n|------|------|---------|-------------|\n| `imageUrl` | string | (Mountain Image) | Source image URL for particle mapping |\n| `hue` | number | 210 | Base color hue (0-360) |\n| `saturation` | number | 100 | Color saturation (0-100) |\n| `spacing` | number | 10 | Grid spacing (lower = more particles) |\n| `density` | number | 2.0 | Random density factor |\n| `minStroke` | number | 2 | Minimum particle size |\n| `maxStroke` | number | 6 | Maximum particle size |\n| `forceStrength` | number | 10 | Strength of cursor repulsion |\n| `magnifierRadius` | number | 150 | Radius of interaction area |\n| `friction` | number | 0.9 | Movement friction (0.5-0.99) |\n| `restoreSpeed` | number | 0.05 | Speed of return to origin |\n\n## Notes\n\n- The component automatically fills its parent container. Ensure the parent has dimensions.\n- Mouse interaction is relative to the canvas.\n- For best performance, avoid setting `spacing` lower than 5 on large screens.\n~~~\n\n~~~/src/App.tsx\nimport React, { useState } from 'react';\nimport { ForceFieldBackground } from './Component';\nimport { RefreshCw, Zap, Sliders, Maximize, Palette } from 'lucide-react';\n\nexport default function App() {\n  const [params, setParams] = useState({\n    hue: 210,\n    saturation: 100,\n    minStroke: 2,\n    maxStroke: 6,\n    spacing: 10,\n    forceStrength: 10,\n    magnifierRadius: 150\n  });\n\n  const randomize = () => {\n    setParams({\n      ...params,\n      hue: Math.floor(Math.random() * 360),\n      minStroke: parseFloat((Math.random() * 3 + 1).toFixed(1)),\n      maxStroke: parseFloat((Math.random() * 8 + 4).toFixed(1)),\n      spacing: Math.floor(Math.random() * 8 + 8),\n      magnifierRadius: Math.floor(Math.random() * 100 + 100)\n    });\n  };\n\n  return (\n    <div className=\"relative w-full min-h-screen font-sans text-white bg-black overflow-hidden\">\n      {/* Background Component */}\n      <div className=\"absolute inset-0 z-0\">\n        <ForceFieldBackground \n          hue={params.hue}\n          saturation={params.saturation}\n          minStroke={params.minStroke}\n          maxStroke={params.maxStroke}\n          spacing={params.spacing}\n          forceStrength={params.forceStrength}\n          magnifierRadius={params.magnifierRadius}\n        />\n      </div>\n\n      {/* Foreground Content Overlay */}\n      <div className=\"relative z-10 flex flex-col items-center justify-center min-h-screen pointer-events-none\">\n        <div className=\"text-center space-y-8 p-8 max-w-4xl mix-blend-difference\">\n          <h1 className=\"text-7xl md:text-9xl font-bold tracking-tighter leading-none bg-clip-text text-transparent bg-gradient-to-b from-white to-white/50\"\n              style={{ fontFamily: '\"Inter\", sans-serif' }}>\n            FORCE FIELD\n          </h1>\n          <p className=\"text-xl md:text-2xl font-light tracking-[0.5em] text-white/80 uppercase\">\n            Interactive Particle System\n          </p>\n        </div>\n      </div>\n\n      {/* Floating Controls (Pointer events enabled) */}\n      <div className=\"fixed bottom-8 left-1/2 -translate-x-1/2 z-20 flex gap-4 pointer-events-auto\">\n        <div className=\"bg-black/40 backdrop-blur-md border border-white/10 p-4 rounded-2xl shadow-2xl flex items-center gap-6 animate-in slide-in-from-bottom-10 fade-in duration-700\">\n          \n          <div className=\"flex flex-col gap-2\">\n            <div className=\"flex items-center gap-2 text-xs text-white/50 uppercase tracking-wider\">\n              <Palette className=\"w-3 h-3\" /> Hue\n            </div>\n            <input \n              type=\"range\" mi\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-force-field-background",
+    "name": "Force Field Background",
+    "description": "An interactive, particle-based force field background effect that reacts to mouse movement. Uses p5.js to render particles based on image brightness maps, creating a fluid, magnetic visual…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Force Field Background\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`force-field-background`, pinned `6c609069`)\n- **Category:** Animations & Backgrounds (mapped: `Backgrounds`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nAn interactive, particle-based force field background effect that reacts to mouse movement. Uses p5.js to render particles based on image brightness maps, creating a fluid, magnetic visual experience.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** None extracted\n- **Fonts:** `Inter`, `Randomize Parameters`, `Failed to load image` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Force Field Background\n\n> Category: Animations & Backgrounds  ·  Industry: General\n> Auto-scaffolded from prompt [`force-field-background`](../../prompts/force-field-background/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nAn interactive, particle-based force field background effect that reacts to mouse movement. Uses p5.js to render particles based on image brightness maps, creating a fluid, magnetic visual experience.\n\nSource: https://codepen.io/vainsan/pen/ByoXMoB\n\n## 2. Color Palette & Roles\n\n_No colors captured from the source prompt._\n\n## 3. Typography\n\n- `Inter`\n- `Randomize Parameters`\n- `Failed to load image`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- - **Dynamic Physics**: Fluid motion with friction and restoration forces\n- <div className=\"bg-black/40 backdrop-blur-md border border-white/10 p-4 rounded-2xl shadow-2xl flex items-center gap-6 animate-in slide-in-from-bottom-10 fade-in duration-700\">\n- className=\"ml-4 p-3 rounded-full bg-white/10 hover:bg-white/20 transition-colors border border-white/10 group\"\n- <RefreshCw className=\"w-5 h-5 text-white/80 group-hover:rotate-180 transition-transform duration-500\" />\n\n## 8. Voice & Brand\n\nAn interactive, particle-based force field background effect that reacts to mouse movement. Uses p5.js to render particles based on image brightness maps, creating a fluid, magnetic visual experience.\n\nSource: https://codepen.io/vainsan/pen/ByoXMoB\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/force-field-background/preview.png",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/force-field-background/preview.png",
+  "tokens": {
+    "fonts": [
+      "Inter",
+      "Randomize Parameters",
+      "Failed to load image"
+    ]
+  }
+}

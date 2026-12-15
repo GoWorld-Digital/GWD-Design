@@ -1,0 +1,101 @@
+{
+  "id": "ref-react-bits",
+  "slug": "react-bits",
+  "aliases": [
+    "davidhdev-react-bits"
+  ],
+  "name": "React Bits (External Reference · Link-Only)",
+  "shortDescription": "External React animated UI catalog (223 components, 200 sounds, 5 tools) indexed strictly link-only under MIT + Commons Clause v1.0.",
+  "description": "Pointer-only reference entry for sergiomonteiro-atlas/react-bits (fork of DavidHDev/react-bits). Covers 223 animated React components across Text Animations, Animations, Components, Micro, and Backgrounds plus 200 Web Audio UI sounds and 5 creative tools. Strictly NO code redistributed in GWD-Design due to David Haz's MIT + Commons Clause v1.0 restrictions prohibiting redistribution, bundling, hosting, or porting of the components, sounds, or tools.",
+  "section": "components",
+  "sections": [
+    "components",
+    "backgrounds"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "react",
+    "typescript",
+    "javascript",
+    "tailwind"
+  ],
+  "source": "sergiomonteiro-atlas/react-bits",
+  "sourceUrl": "https://github.com/DavidHDev/react-bits",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "LINK-ONLY FIREWALL: Prohibits selling, sublicensing, bundling, hosting tools, or redistributing ported components/sounds. End-app usage permitted directly from upstream.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 65,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [],
+  "tags": [
+    "link-only",
+    "commons-clause",
+    "external-reference",
+    "react",
+    "animations",
+    "backgrounds"
+  ],
+  "install": {
+    "command": "# Do NOT redistribute inside GWD libraries. Direct end-app reference: https://reactbits.dev",
+    "imports": "// Not distributed by GWD-Design due to MIT + Commons Clause v1.0 component redistribution ban.",
+    "configuration": "Consult docs/audits/SOURCE_AND_LICENSE_AUDIT.md §2.1 before referencing in client-only end applications.",
+    "usage": "// For GWD commercial/reusable templates, use GWD Originals (status: GWD_ORIGINAL) instead.",
+    "requirements": [
+      "Direct upstream installation only in end applications; never bundle into GWD reusable kits or templates"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "GOVERNANCE NOTICE: React Bits is indexed link-only under MIT + Commons Clause v1.0. NEVER copy, port, or reconstruct React Bits component source code or its 5 studio tools. If a similar motion/effect capability is needed, build cleanly using GWD_ORIGINAL primitives (gwd-split-text, gwd-ascii-stream, gwd-particle-field, gwd-interactive-grid).",
+  "aiContext": {
+    "id": "ref-react-bits",
+    "name": "React Bits (External Reference · Link-Only)",
+    "description": "Link-only governance reference documenting upstream React Bits scope (223 components, 200 sounds, 5 tools) and Commons Clause boundary.",
+    "source": "sergiomonteiro-atlas/react-bits",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "react",
+      "typescript",
+      "javascript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Reference pointer only. Code distribution is blocked by GWD license firewall.",
+    "limitations": [
+      "Zero codeVariants redistributed (MIT + Commons Clause v1.0)",
+      "Prohibits hosting or cloning Background Studio, Texture Lab, Shape Magic, Center Stage, or Sound Lab",
+      "Pro showcase media (public/rbp/) belongs to separate paid Pro license"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "External upstream catalog not audited per-component; use GWD Originals for WCAG-verified delivery."
+    },
+    "responsiveBehaviour": "External upstream reference.",
+    "relatedIds": [
+      "gwd-split-text",
+      "gwd-particle-field",
+      "ref-canvas-ui"
+    ]
+  },
+  "documentationMarkdown": "# React Bits — Link-Only Governance Reference\n\n- **Upstream:** `DavidHDev/react-bits` (tracked via `sergiomonteiro-atlas/react-bits`)\n- **Verified Counts:** 223 free components, 200 sounds + `SoundEngine`, 5 tools, 1,295 `public/r/` registry entries.\n- **License Block:** **MIT + Commons Clause v1.0 (David Haz)**. Prohibits selling, sublicensing, or redistributing components, sounds, exports, or ported versions in any bundle, library, or hosted tool.\n- **GWD Policy:** `link-only` reference. Zero code imported into `GWD-Design`.",
+  "relatedIds": [
+    "gwd-split-text",
+    "gwd-particle-field",
+    "ref-canvas-ui"
+  ],
+  "tokens": {
+    "colors": [
+      "#111318",
+      "#f43f5e"
+    ]
+  }
+}

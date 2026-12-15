@@ -1,0 +1,250 @@
+{
+  "id": "gwd-split-text",
+  "slug": "gwd-split-text",
+  "aliases": [
+    "split-text"
+  ],
+  "name": "GWD Split Text",
+  "shortDescription": "Staggered character, word, or line kinetic typography reveal with replay control and reduced-motion bypass.",
+  "description": "Original GoWorld.Digital segmented typography animator splitting text into characters, words, or lines with smooth cubic-bezier entrance transitions and instant reduced-motion accessibility.",
+  "section": "components",
+  "sections": [
+    "components",
+    "originals"
+  ],
+  "category": "Text Animations",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "gwd-original",
+  "sourceUrl": "https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/components/GwdSplitText.tsx",
+  "license": "MIT",
+  "licenseStatus": "Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy",
+  "commercialUse": "cleared",
+  "status": "PRODUCTION_READY",
+  "previewType": "live-react",
+  "previewComponentId": "gwd-split-text",
+  "hasLivePreview": true,
+  "featured": true,
+  "isNew": true,
+  "popularScore": 94,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [
+    "lucide-react"
+  ],
+  "tags": [
+    "text",
+    "typography",
+    "stagger",
+    "reveal",
+    "editorial"
+  ],
+  "install": {
+    "command": "npm install lucide-react",
+    "imports": "import { GwdSplitText } from './components/gwd/GwdSplitText';",
+    "configuration": "Ensure Tailwind CSS utility classes are scanned in your content glob; no custom Tailwind plugin required.",
+    "usage": "import React from 'react';\nimport { GwdSplitText } from './GwdSplitText';\n\nexport function GwdSplitTextExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdSplitText\n  text={\"Design engineering built for real velocity.\"}\n  splitBy={\"words\"}\n  staggerMs={45}\n  durationMs={520}\n      />\n    </div>\n  );\n}\n",
+    "requirements": [
+      "React 18+ or 19+",
+      "TypeScript 5+",
+      "Tailwind CSS 3.4+ / 4+",
+      "lucide-react"
+    ]
+  },
+  "controls": [
+    {
+      "key": "text",
+      "label": "Display Text",
+      "type": "text",
+      "defaultValue": "Design engineering built for real velocity.",
+      "description": "Text content to segment and animate."
+    },
+    {
+      "key": "splitBy",
+      "label": "Split Granularity",
+      "type": "select",
+      "defaultValue": "words",
+      "description": "Unit used to split text.",
+      "options": [
+        {
+          "label": "Words",
+          "value": "words"
+        },
+        {
+          "label": "Characters",
+          "value": "chars"
+        },
+        {
+          "label": "Lines",
+          "value": "lines"
+        }
+      ]
+    },
+    {
+      "key": "staggerMs",
+      "label": "Stagger Delay",
+      "type": "range",
+      "defaultValue": 45,
+      "description": "Delay between adjacent segments.",
+      "min": 10,
+      "max": 120,
+      "step": 5,
+      "unit": "ms"
+    },
+    {
+      "key": "durationMs",
+      "label": "Duration",
+      "type": "range",
+      "defaultValue": 520,
+      "description": "Individual segment transition duration.",
+      "min": 200,
+      "max": 1200,
+      "step": 20,
+      "unit": "ms"
+    },
+    {
+      "key": "direction",
+      "label": "Motion Style",
+      "type": "select",
+      "defaultValue": "up",
+      "description": "Entrance direction or blur reveal.",
+      "options": [
+        {
+          "label": "Slide Up",
+          "value": "up"
+        },
+        {
+          "label": "Slide Down",
+          "value": "down"
+        },
+        {
+          "label": "Focus Blur",
+          "value": "blur"
+        }
+      ]
+    },
+    {
+      "key": "accentColor",
+      "label": "Text Color",
+      "type": "color",
+      "defaultValue": "#dce6fe",
+      "description": "Rendered headline tint."
+    }
+  ],
+  "codeVariants": [
+    {
+      "language": "tsx",
+      "label": "React + TypeScript",
+      "filename": "GwdSplitText.tsx",
+      "code": "import React, { useEffect, useState } from 'react';\nimport { RotateCcw } from 'lucide-react';\n\nexport type SplitMode = 'chars' | 'words' | 'lines';\nexport type SplitDirection = 'up' | 'down' | 'blur';\n\nexport interface GwdSplitTextProps {\n  text?: string;\n  splitBy?: SplitMode;\n  staggerMs?: number;\n  durationMs?: number;\n  direction?: SplitDirection;\n  accentColor?: string;\n  reducedMotion?: boolean;\n  className?: string;\n}\n\nexport const GwdSplitText: React.FC<GwdSplitTextProps> = ({\n  text = 'Design engineering built for real velocity.',\n  splitBy = 'words',\n  staggerMs = 45,\n  durationMs = 520,\n  direction = 'up',\n  accentColor = '#dce6fe',\n  reducedMotion,\n  className = '',\n}) => {\n  const [prefersReduced, setPrefersReduced] = useState(false);\n  const [revealed, setRevealed] = useState(false);\n  const [replayKey, setReplayKey] = useState(0);\n\n  useEffect(() => {\n    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;\n    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');\n    const sync = () => setPrefersReduced(mq.matches);\n    sync();\n    mq.addEventListener?.('change', sync);\n    return () => mq.removeEventListener?.('change', sync);\n  }, []);\n\n  const isReduced = Boolean(reducedMotion || prefersReduced);\n\n  useEffect(() => {\n    if (isReduced) {\n      setRevealed(true);\n      return;\n    }\n    setRevealed(false);\n    const id = window.setTimeout(() => setRevealed(true), 24);\n    return () => window.clearTimeout(id);\n  }, [text, splitBy, direction, replayKey, isReduced]);\n\n  const segments = React.useMemo(() => {\n    if (splitBy === 'chars') return Array.from(text);\n    if (splitBy === 'lines') return text.split(/\\n|(?<=[.!?])\\s+/);\n    return text.split(/(\\s+)/);\n  }, [text, splitBy]);\n\n  const initialTransform =\n    direction === 'down'\n      ? 'translateY(-14px)'\n      : direction === 'blur'\n        ? 'scale(0.96)'\n        : 'translateY(14px)';\n\n  return (\n    <div\n      data-testid=\"gwd-split-text\"\n      data-reduced-motion={isReduced ? 'true' : 'false'}\n      className={`flex w-full flex-col justify-between gap-6 rounded-xl border border-white/10 bg-[#0c0e13] p-6 text-[#f4f1eb] ${className}`}\n    >\n      <div className=\"flex items-center justify-between gap-3\">\n        <span className=\"font-mono text-[11px] uppercase tracking-[0.2em] text-white/55\">\n          GWD // SPLIT TEXT · {splitBy}\n        </span>\n        <button\n          type=\"button\"\n          onClick={() => setReplayKey((k) => k + 1)}\n          className=\"inline-flex items-center gap-1.5 rounded-md border border-white/15 bg-white/5 px-2.5 py-1 text-xs font-mono text-white/80 transition hover:border-white/35 hover:text-white\"\n        >\n          <RotateCcw className=\"h-3 w-3\" />\n          Replay\n        </button>\n      </div>\n\n      <p\n        key={replayKey}\n        aria-label={text}\n        className=\"font-serif text-3xl leading-tight tracking-tight sm:text-4xl\"\n        style={{ color: accentColor }}\n      >\n        {segments.map((seg, idx) => {\n          if (/^\\s+$/.test(seg) && splitBy === 'words') {\n            return <span key={idx}>{seg}</span>;\n          }\n          const delay = isReduced ? 0 : idx * Math.max(0, Number(staggerMs) || 45);\n          return (\n            <span\n              key={idx}\n              aria-hidden=\"true\"\n              className={splitBy === 'lines' ? 'block' : 'inline-block'}\n              style={{\n                opacity: revealed || isReduced ? 1 : 0,\n                transform: revealed || isReduced ? 'none' : initialTransform,\n                filter:\n                  revealed || isReduced\n                    ? 'none'\n                    : direction === 'blur'\n                      ? 'blur(6px)'\n                      : 'none',\n                transition: isReduced\n                  ? 'none'\n                  : `opacity ${durationMs}ms cubic-bezier(0.22, 1, 0.36, 1) ${delay}ms, transform ${durationMs}ms cubic-bezier(0.22, 1, 0.36, 1) ${delay}ms, filter ${durationMs}ms ease ${delay}ms`,\n              }}\n            >\n              {seg === ' ' ? '\\u00A0' : seg}\n            </span>\n          );\n        })}\n      </p>\n\n      <div className=\"text-xs font-mono text-white/50\">\n        Stagger {staggerMs}ms · Duration {durationMs}ms · Direction {direction}\n      </div>\n    </div>\n  );\n};\n\nexport default GwdSplitText;\n",
+      "verified": true
+    },
+    {
+      "language": "ts",
+      "label": "Usage Example",
+      "filename": "GwdSplitTextExample.tsx",
+      "code": "import React from 'react';\nimport { GwdSplitText } from './GwdSplitText';\n\nexport function GwdSplitTextExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdSplitText\n  text={\"Design engineering built for real velocity.\"}\n  splitBy={\"words\"}\n  staggerMs={45}\n  durationMs={520}\n      />\n    </div>\n  );\n}\n",
+      "verified": true
+    }
+  ],
+  "aiPrompt": "# AI Implementation Prompt — GWD Split Text (`gwd-split-text`)\n\n## 1. Purpose\nOriginal GoWorld.Digital segmented typography animator splitting text into characters, words, or lines with smooth cubic-bezier entrance transitions and instant reduced-motion accessibility.\n\n## 2. Desired Visual Result\nCrisp editorial serif headline assembling sequentially with balanced timing and zero layout shift.\n\n## 3. Functional Requirements\n- Render cleanly inside dark-first (`#090a0d`) GWD studio stages without layout collapse.\n- Recalibrate sizing dynamically when container dimensions change (`ResizeObserver` for canvas components).\n- Expose typed props matching every playground control cleanly without spreading unknown DOM attributes.\n- Clean up all timers, intervals, `ResizeObserver` instances, and `requestAnimationFrame` handles on unmount.\n\n## 4. Target Framework\nReact 18/19 + TypeScript (`.tsx`) + Tailwind CSS utilities.\n\n## 5. Dependencies\nlucide-react\n\n## 6. Props & Configuration\n  - `text` (`text`, default `\"Design engineering built for real velocity.\"`): Text content to segment and animate.\n  - `splitBy` (`select`, default `\"words\"`): Unit used to split text.\n  - `staggerMs` (`range`, default `45`): Delay between adjacent segments.\n  - `durationMs` (`range`, default `520`): Individual segment transition duration.\n  - `direction` (`select`, default `\"up\"`): Entrance direction or blur reveal.\n  - `accentColor` (`color`, default `\"#dce6fe\"`): Rendered headline tint.\n- `reducedMotion` (`boolean`, optional): forces immediate static/reduced rendering.\n- `className` (`string`, optional): extends outer container styling.\n\n## 7. Animation Behaviour\nApplies staggered CSS opacity, translateY/scale, and optional blur transitions per split segment.\n\n## 8. Responsive Behaviour\nMust adapt smoothly at `375px` (mobile), `768px` (tablet), and `1440px` (desktop) viewports with zero horizontal overflow.\n\n## 9. Accessibility\nMust respect OS `prefers-reduced-motion: reduce` and `reducedMotion` prop, preserve visible `:focus-visible` rings on any interactive buttons/inputs, and maintain WCAG 2.2 AA contrast on foreground text.\n\n## 10. Restrictions & IP Governance\n- 100% original GoWorld.Digital implementation under MIT clearance.\n- NEVER copy, port, or reference code from Commons Clause libraries (`react-bits`, `canvas-ui`, `solid-bits`, `vue-bits`, React Bits Pro).\n- Guard `window.matchMedia`, `ResizeObserver`, and `canvas.getContext('2d')` cleanly for SSR and headless test environments.\n\n## 11. Integration Pattern\nPlace `GwdSplitText.tsx` inside your project component directory, import `{ GwdSplitText }`, pass tuned props or connect to `LIVE_COMPONENT_REGISTRY['gwd-split-text']`.\n\n## 12. Validation Criteria\n- Renders cleanly in Vitest/JSDOM without uncaught errors or console warnings.\n- Responds accurately to live prop changes in the GWD Playground.\n- Honors `reducedMotion={true}` (`data-reduced-motion=\"true\"`).\n",
+  "aiContext": {
+    "id": "gwd-split-text",
+    "name": "GWD Split Text",
+    "description": "Original GoWorld.Digital segmented typography animator splitting text into characters, words, or lines with smooth cubic-bezier entrance transitions and instant reduced-motion accessibility.",
+    "source": "gwd-original",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [
+      "lucide-react"
+    ],
+    "props": [
+      {
+        "name": "text",
+        "type": "text",
+        "default": "Design engineering built for real velocity.",
+        "description": "Text content to segment and animate."
+      },
+      {
+        "name": "splitBy",
+        "type": "select",
+        "default": "words",
+        "description": "Unit used to split text."
+      },
+      {
+        "name": "staggerMs",
+        "type": "range",
+        "default": 45,
+        "description": "Delay between adjacent segments."
+      },
+      {
+        "name": "durationMs",
+        "type": "range",
+        "default": 520,
+        "description": "Individual segment transition duration."
+      },
+      {
+        "name": "direction",
+        "type": "select",
+        "default": "up",
+        "description": "Entrance direction or blur reveal."
+      },
+      {
+        "name": "accentColor",
+        "type": "color",
+        "default": "#dce6fe",
+        "description": "Rendered headline tint."
+      },
+      {
+        "name": "reducedMotion",
+        "type": "boolean",
+        "default": false,
+        "description": "Forces static/reduced-motion mode for accessibility."
+      }
+    ],
+    "usage": "import React from 'react';\nimport { GwdSplitText } from './GwdSplitText';\n\nexport function GwdSplitTextExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdSplitText\n  text={\"Design engineering built for real velocity.\"}\n  splitBy={\"words\"}\n  staggerMs={45}\n  durationMs={520}\n      />\n    </div>\n  );\n}\n",
+    "limitations": [
+      "Designed primarily for dark-first studio surfaces (#090a0d baseline); verify contrast if placed over bright light-mode paper without a dark container.",
+      "Requires client-side hydration for interactive pointer and canvas effects; SSR outputs accessible container shell cleanly."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Honors prefers-reduced-motion and reducedMotion prop; interactive buttons/inputs retain WCAG 2.2 AA focus-visible outlines."
+    },
+    "responsiveBehaviour": "Responsive across 375px mobile, 768px tablet, and 1440px desktop with zero horizontal overflow and automatic container resizing.",
+    "relatedIds": [
+      "gwd-scramble-text",
+      "gwd-typewriter-stream",
+      "gwd-scroll-reveal",
+      "gwd-hero-lab"
+    ]
+  },
+  "documentationMarkdown": "# GWD Split Text (`gwd-split-text`)\n\n> **Status:** `PRODUCTION_READY` · **License:** `MIT` · **Commercial Use:** `cleared` · **Category:** `Text Animations`\n\nOriginal GoWorld.Digital segmented typography animator splitting text into characters, words, or lines with smooth cubic-bezier entrance transitions and instant reduced-motion accessibility.\n\n## Installation & Dependencies\n\n- **Runtime Dependencies:** lucide-react\n- **Copy Target:** `src/components/gwd/GwdSplitText.tsx`\n- **License Note:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy. Zero Commons Clause or third-party proprietary dependencies.\n\n## Props Reference\n\n| Prop | Type | Default | Description |\n|---|---|---|---|\n| `text` | `text` | `\"Design engineering built for real velocity.\"` | Text content to segment and animate. |\n| `splitBy` | `select` | `\"words\"` | Unit used to split text. |\n| `staggerMs` | `range` | `45` | Delay between adjacent segments. |\n| `durationMs` | `range` | `520` | Individual segment transition duration. |\n| `direction` | `select` | `\"up\"` | Entrance direction or blur reveal. |\n| `accentColor` | `color` | `\"#dce6fe\"` | Rendered headline tint. |\n| `reducedMotion` | `boolean` | `false` | Overrides motion to static/reduced mode for accessibility testing. |\n| `className` | `string` | `\"\"` | Optional utility classes appended to outer container. |\n\n## Responsive & Accessibility Notes\n\n- **Responsive Viewports:** Tested to prevent horizontal overflow across `375px` (mobile), `768px` (tablet), and `1440px` (desktop), using `ResizeObserver` where canvas scaling applies.\n- **Reduced Motion:** Honors both `prefers-reduced-motion: reduce` and the explicit `reducedMotion` prop, falling back cleanly without continuous `requestAnimationFrame` loops.\n- **Keyboard & ARIA:** Supports full keyboard focus and ARIA semantics on interactive triggers.\n",
+  "relatedIds": [
+    "gwd-scramble-text",
+    "gwd-typewriter-stream",
+    "gwd-scroll-reveal",
+    "gwd-hero-lab"
+  ],
+  "tokens": {
+    "colors": [
+      "#0c0e13",
+      "#dce6fe",
+      "#f4f1eb"
+    ],
+    "fonts": [
+      "Space Grotesk",
+      "Instrument Serif",
+      "JetBrains Mono"
+    ]
+  }
+}

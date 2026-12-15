@@ -1,0 +1,105 @@
+{
+  "id": "dp-interactive-folder",
+  "slug": "interactive-folder",
+  "aliases": [
+    "design-prompts/interactive-folder"
+  ],
+  "name": "Interactive Folder",
+  "shortDescription": "An interactive, premium folder component with a playful opening animation and drifting paper elements. Features smooth CSS transitions and mouse-tracking interactions.",
+  "description": "An interactive, premium folder component with a playful opening animation and drifting paper elements. Features smooth CSS transitions and mouse-tracking interactions.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/interactive-folder/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 70,
+  "visualScore": 4,
+  "deslopScore": 2,
+  "dependencies": [],
+  "tags": [
+    "Components",
+    "design-prompts",
+    "cc0",
+    "animation",
+    "ui component"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/interactive-folder/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/interactive-folder/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "You are given a task to integrate an existing React component in the codebase\n\n~~~/README.md\n# InteractiveFolder\n\nA premium, interactive folder component with a playful opening animation and \"drifting\" paper elements that respond to mouse movement.\n\n## Dependencies\n- `react`: ^18.2.0\n- `framer-motion`: ^11.0.8\n- `lucide-react`: ^0.344.0\n- `clsx`: ^2.1.0\n- `tailwind-merge`: ^2.2.1\n\n## Props\n\n| Prop | Type | Default | Description |\n|------|------|---------|-------------|\n| `color` | `string` | `\"#5227FF\"` | The main brand color for the folder flap. |\n| `size` | `number` | `1` | Scale factor for the component. |\n| `label` | `string` | `undefined` | Optional text label displayed on the folder when closed. |\n| `items` | `React.ReactNode[]` | `[]` | Array of elements (icons, text, etc.) to show as papers inside. |\n| `className` | `string` | `\"\"` | Additional CSS classes for the wrapper. |\n\n## Usage Example\n\n```tsx\nimport { InteractiveFolder } from '@/sd-components/1f6b23dd-a749-47ba-ba67-0451c5edd13a';\nimport { FileText, Image, Code } from 'lucide-react';\n\nexport default function MyGallery() {\n  return (\n    <InteractiveFolder \n      size={1.5}\n      color=\"#5227FF\"\n      label=\"DOCUMENTS\"\n      items={[\n        <FileText className=\"w-6 h-6 text-slate-400\" />,\n        <Image className=\"w-6 h-6 text-slate-400\" />,\n        <Code className=\"w-6 h-6 text-slate-400\" />\n      ]}\n    />\n  );\n}\n```\n~~~\n\n~~~/src/App.tsx\nimport React from 'react';\nimport { InteractiveFolder } from './Component';\nimport { FileText, Image as ImageIcon, Music, Code, Mail } from 'lucide-react';\n\nexport default function App() {\n  return (\n    <div className=\"w-full min-h-screen bg-[#F9F9F9] flex flex-col items-center justify-center p-20 gap-24\">\n      {/* Centered Showcase Section */}\n      <div className=\"relative group\">\n        <div className=\"absolute -inset-20 bg-gradient-to-tr from-primary/5 via-transparent to-primary/5 rounded-full blur-3xl opacity-50\" />\n        <InteractiveFolder \n          size={2} \n          color=\"#5227FF\" \n          label=\"RESOURCES\"\n          items={[\n            <FileText key=\"1\" className=\"w-6 h-6 text-slate-400\" />,\n            <ImageIcon key=\"2\" className=\"w-6 h-6 text-slate-400\" />,\n            <Code key=\"3\" className=\"w-6 h-6 text-slate-400\" />\n          ]}\n        />\n      </div>\n\n      {/* Variation Section */}\n      <div className=\"flex flex-wrap items-center justify-center gap-20\">\n        <div className=\"flex flex-col items-center gap-4\">\n          <InteractiveFolder \n            size={1} \n            color=\"#FF3366\" \n            label=\"ARTSETS\"\n            items={[\n              <ImageIcon key=\"1\" className=\"w-5 h-5 text-pink-400\" />,\n              <ImageIcon key=\"2\" className=\"w-5 h-5 text-pink-300\" />\n            ]}\n          />\n        </div>\n\n        <div className=\"flex flex-col items-center gap-4\">\n          <InteractiveFolder \n            size={1} \n            color=\"#00D1FF\" \n            label=\"TUNES\"\n            items={[\n              <Music key=\"1\" className=\"w-5 h-5 text-cyan-400\" />\n            ]}\n          />\n        </div>\n\n        <div className=\"flex flex-col items-center gap-4\">\n          <InteractiveFolder \n            size={1} \n            color=\"#1A1A1B\" \n            label=\"MAILS\"\n            items={[\n              <Mail key=\"1\" className=\"w-5 h-5 text-slate-500\" />\n            ]}\n          />\n        </div>\n      </div>\n\n      {/* Footer Info */}\n      <div className=\"mt-8 text-center\">\n        <h1 className=\"text-xl font-medium text-foreground tracking-tight\">Interactive Folder</h1>\n        <p className=\"text-muted-foreground text-sm mt-1\">Click to reveal and hover to drift</p>\n      </div>\n    </div>\n  );\n}\n~~~\n\n~~~/package.json\n{\n  \"name\": \"interactive-folder\",\n  \"description\": \"A playful interactive folder component with drift animation\",\n  \"dependencies\": {\n    \"react\": \"^18.2.0\",\n    \"react-dom\": \"^18.2.0\",\n    \"lucide-react\": \"^0.344.0\",\n    \"framer-motion\": \"^11.0.8\",\n    \"clsx\": \"^2.1.0\",\n    \"tailwind-merge\": \"^2.2.1\"\n  }\n}\n~~~\n\n~~~/src/Component.tsx\n/**\n * InteractiveFolder Component\n * A premium, interactive folder UI element that opens on click\n * to reveal contents with a \"drifting\" animation effect.\n */\n\nimport React, { useState } from 'react';\nimport { motion, AnimatePresence } from 'framer-motion';\n\nexport interface FolderProps {\n  /** Main color of the folder */\n  color?: string;\n  /** Scale factor for the folder */\n  size?: number;\n  /** Array of React elements to display as \"papers\" inside the folder */\n  items?: React.ReactNode[];\n  /** Optional CSS class for the wrapper */\n  className?: string;\n  /** Title or label to display on the folder */\n  label?: string;\n}\n\nconst darkenColor = (hex: string, percent: number): string => {\n  let color = hex.startsWith('#') ? hex.slice(1) : hex;\n  if (color.length === 3) {\n    color = color.split('').map(c => c + c).join('');\n  }\n  const num = parseInt(color, 16);\n  let r = (num >> 16) & 0xff;\n  let g = (num >> 8) & 0xff;\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-interactive-folder",
+    "name": "Interactive Folder",
+    "description": "An interactive, premium folder component with a playful opening animation and drifting paper elements. Features smooth CSS transitions and mouse-tracking interactions.",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Interactive Folder\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`interactive-folder`, pinned `6c609069`)\n- **Category:** Components (mapped: `UI Components`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nAn interactive, premium folder component with a playful opening animation and drifting paper elements. Features smooth CSS transitions and mouse-tracking interactions.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#5227FF`, `#F9F9F9`, `#FF3366`, `#00D1FF`, `#1A1A1B`, `#ffffff`\n- **Fonts:** `DOCUMENTS`, `RESOURCES`, `ARTSETS`, `TUNES`, `MAILS` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Interactive Folder\n\n> Category: Components  ·  Industry: General\n> Auto-scaffolded from prompt [`interactive-folder`](../../prompts/interactive-folder/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nAn interactive, premium folder component with a playful opening animation and drifting paper elements. Features smooth CSS transitions and mouse-tracking interactions.\n\nSource: ReactBits\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#5227FF`\n- `#F9F9F9`\n- `#FF3366`\n- `#00D1FF`\n- `#1A1A1B`\n- `#ffffff`\n\n## 3. Typography\n\n- `DOCUMENTS`\n- `RESOURCES`\n- `ARTSETS`\n- `TUNES`\n- `MAILS`\n- `A playful interactive folder component with drift animation`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- - `framer-motion`: ^11\n- <p className=\"text-muted-foreground text-sm mt-1\">Click to reveal and hover to drift</p>\n- \"framer-motion\": \"^11\n- import { motion, AnimatePresence } from 'framer-motion';\n- className=\"relative w-[110px] h-[85px] transition-all duration-500 rounded-tr-[12px] rounded-br-[12px] rounded-bl-[12px]\"\n\n## 8. Voice & Brand\n\nAn interactive, premium folder component with a playful opening animation and drifting paper elements. Features smooth CSS transitions and mouse-tracking interactions.\n\nSource: ReactBits\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/interactive-folder/preview.mp4",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/interactive-folder/preview.mp4",
+  "tokens": {
+    "colors": [
+      "#5227FF",
+      "#F9F9F9",
+      "#FF3366",
+      "#00D1FF",
+      "#1A1A1B",
+      "#ffffff"
+    ],
+    "fonts": [
+      "DOCUMENTS",
+      "RESOURCES",
+      "ARTSETS",
+      "TUNES",
+      "MAILS"
+    ]
+  }
+}

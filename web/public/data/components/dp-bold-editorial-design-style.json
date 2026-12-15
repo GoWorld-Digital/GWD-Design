@@ -1,0 +1,108 @@
+{
+  "id": "dp-bold-editorial-design-style",
+  "slug": "bold-editorial-design-style",
+  "aliases": [
+    "design-prompts/bold-editorial-design-style"
+  ],
+  "name": "Bold Editorial Design Style",
+  "shortDescription": "A premium, bold editorial design system characterized by high-contrast brutalist typography and a sophisticated dark navy and sage color palette. Optimized for creative agencies, design…",
+  "description": "A premium, bold editorial design system characterized by high-contrast brutalist typography and a sophisticated dark navy and sage color palette. Optimized for creative agencies, design portfolios, luxury architecture, and high-end digital studios. Features include 'Anton' display headers, a custom crosshair cursor, floating ambient gradients, asymmetric masonry layouts, and smooth scroll-triggered reveal animations. The aesthetic balances minimalist white space with massive, impactful type and subtle micro-interactions like mix-blend-mode navigation and grayscale-to-color image transitions.",
+  "section": "blocks",
+  "sections": [
+    "blocks"
+  ],
+  "category": "Product showcases",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/bold-editorial-design-style/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 73,
+  "visualScore": 8,
+  "deslopScore": 8,
+  "dependencies": [],
+  "tags": [
+    "Portfolios",
+    "design-prompts",
+    "cc0",
+    "navy",
+    "sage",
+    "portfolio",
+    "landing page",
+    "style"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/bold-editorial-design-style/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/bold-editorial-design-style/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "{\n  \"summary\": \"Create a high-end, premium portfolio system using a dark navy base (#171e19), massive Anton display typography, and an asymmetric layout. The design should feel editorial and cinematic, utilizing generous negative space, smooth CSS transitions, and high-contrast sections.\",\n  \"style\": {\n    \"description\": \"The style is a mix of Brutalist typography and luxury minimalism. It uses Anton (uppercase, heavy) for all primary headings and Plus Jakarta Sans for clean, legible body text. The primary colors are Navy (#171e19) and Sage (#b7c6c2), supported by Cyan (#d5f4f9) and Taupe (#9f8d8b). Interactions focus on fluid motion (cubic-bezier(0.16, 1, 0.3, 1)) and depth through blurred floating shapes and hover-reveal masks.\",\n    \"prompt\": \"Apply a design system with the following specifications: Colors: Navy (#171e19), Sage (#b7c6c2), White (#ffffff), Taupe (#9f8d8b), Beige (#d7c5b2), Cyan (#d5f4f9), Soft Blue (#bbe2f5), and Charcoal (#302b2f). Typography: Primary headings in 'Anton', uppercase, tracking-tighter, with font-sizes ranging from 8xl to 18vw. Body text in 'Plus Jakarta Sans' (weights 300, 400, 600). Elements: Use 1px borders, crosshair cursor style, and mix-blend-mode: difference for fixed navigation. Animations: Floating ambient blurs using 120px blur radius, and scroll reveals with transform: translateY(10px) and opacity transition over 1000ms. Hover states: Scale 1.1x on images, circular 'View' buttons with 0.5s cubic-bezier timing.\"\n  },\n  \"layout_and_structure\": {\n    \"description\": \"The layout uses a multi-section structure alternating between dark and light backgrounds. It features a full-screen hero, an asymmetric masonry portfolio grid, a featured project section with offset imagery, and a massive footer.\",\n    \"prompts\": [\n      {\n        \"part\": \"Navigation\",\n        \"prompt\": \"Fixed top bar, full width, 32px-48px padding. Mix-blend-mode: difference. Logo in Anton font, 2xl, tracking-widest. Nav links in small (12px) uppercase tracking-widest font. 'Get in Touch' button with 1px white border, transitioning to white background on hover.\"\n      },\n      {\n        \"part\": \"Hero Section\",\n        \"prompt\": \"Full viewport height. Background: Navy (#171e19). Include two floating, blurred circles (Sage and Soft Blue) at 20% opacity. Central text: Anton font, size 18vw, leading 0.85, uppercase. Second line of text uses '.text-outline' (1px Sage stroke, transparent fill). Bottom row: Small uppercase Taupe text (max-width 320px) on the left, bouncing arrow icon in a circular border on the right.\"\n      },\n      {\n        \"part\": \"Portfolio Grid\",\n        \"prompt\": \"Background: White (#ffffff). Heading: 'Selected Works' in Anton, 9xl, Navy. Grid: 2-column masonry; even-numbered items should have a 4rem (64px) top margin. Project cards: 3:4 or 4:5 aspect ratio images. On hover: Image scales 1.1x and a Navy 60% overlay appears with a white circular 'View' tag in the center.\"\n      },\n      {\n        \"part\": \"Featured Asymmetric Section\",\n        \"prompt\": \"Background: Navy. Two-column layout. Left: Grayscale image with a Cyan decorative background square (#d5f4f9, 20% opacity) offset by -48px. Right: Sage colored 'Anton' label, followed by a 7xl heading and Taupe body text. Include an arrow icon link that shifts +8px right on hover.\"\n      },\n      {\n        \"part\": \"Capabilities Section\",\n        \"prompt\": \"Background: Light Gray (#fafafa). Split 12-column grid. Columns 1-4: 'Capabilities' label in Taupe, followed by a list where items have a 40px horizontal line prefix that extends to 64px on hover. Columns 5-12: Large 6xl light-weight heading with italicized accent words in Taupe.\"\n      },\n      {\n        \"part\": \"Testimonial Carousel\",\n        \"prompt\": \"Background: Charcoal (#302b2f). Features a decorative quotation mark in the background (Navy, 30rem size, 30% opacity). Main quote: Anton font, 5xl, uppercase. Bio section: 64px colored circular avatar and Anton-style name title.\"\n      },\n      {\n        \"part\": \"Footer\",\n        \"prompt\": \"Background: Navy. Massive 'Let's Create' heading in Anton (9xl). Email link in Sage, size 4xl, underlined with 8px offset. Footer bottom: 1px top border (White, 10% opacity), copyright on left, legal links on right, all in 12px uppercase tracking-widest typography.\"\n      }\n    ]\n  },\n  \"special_ui_components\": [\n    {\n      \"component\": \"Hover Reveal Viewport\",\n      \"description\": \"A circular 'View' badge that appears on image hover.\",\n      \"prompt\": \"Inside a relative container with overflow-hidden, create an absolute inset-0 overlay with background navy/60 and opacity-0. On parent hover, transition opacity to 100. Center a 96px x 96px white circle containing 'VIEW' in Anton font, 14px, tracking-widest.\"\n    },\n    {\n      \"component\": \"Ambient Background Orbs\",\n      \"description\": \"Slow-moving, blurred decorative background elements.\",\n      \"prompt\": \"Create 384px (w/h) div elements with 120px Gaussian blur. Set opacity to 20%. Apply a CSS a\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-bold-editorial-design-style",
+    "name": "Bold Editorial Design Style",
+    "description": "A premium, bold editorial design system characterized by high-contrast brutalist typography and a sophisticated dark navy and sage color palette. Optimized for creative agencies, design…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Bold Editorial Design Style\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`bold-editorial-design-style`, pinned `6c609069`)\n- **Category:** Portfolios (mapped: `Product showcases`)\n- **Industry:** Personal & Portfolio\n- **Author:** Shirley Lou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA premium, bold editorial design system characterized by high-contrast brutalist typography and a sophisticated dark navy and sage color palette. Optimized for creative agencies, design portfolios, luxury architecture, and high-end digital studios. Features include 'Anton' display headers, a custom crosshair cursor, floating ambient gradients, asymmetric masonry layouts, and smooth scroll-triggered reveal animations. The aesthetic balances minimalist white space with massive, impactful type and subtle micro-interactions like mix-blend-mode navigation and grayscale-to-color image transitions.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#171e19`, `#b7c6c2`, `#d5f4f9`, `#9f8d8b`, `#ffffff`, `#d7c5b2`, `#bbe2f5`, `#302b2f`\n- **Fonts:** `Anton`, `Plus Jakarta Sans`, `View` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Bold Editorial Design Style\n\n> Category: Portfolios  ·  Industry: Personal & Portfolio\n> Auto-scaffolded from prompt [`bold-editorial-design-style`](../../prompts/bold-editorial-design-style/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nThe style is a mix of Brutalist typography and luxury minimalism. It uses Anton (uppercase, heavy) for all primary headings and Plus Jakarta Sans for clean, legible body text. The primary colors are Navy (#171e19) and Sage (#b7c6c2), supported by Cyan (#d5f4f9) and Taupe (#9f8d8b). Interactions focus on fluid motion (cubic-bezier(0.16, 1, 0.3, 1)) and depth through blurred floating shapes and hover-reveal masks.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#171e19`\n- `#b7c6c2`\n- `#d5f4f9`\n- `#9f8d8b`\n- `#ffffff`\n- `#d7c5b2`\n- `#bbe2f5`\n- `#302b2f`\n\n## 3. Typography\n\n- `Anton`\n- `Plus Jakarta Sans`\n- `View`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\nApply a design system with the following specifications: Colors: Navy (#171e19), Sage (#b7c6c2), White (#ffffff), Taupe (#9f8d8b), Beige (#d7c5b2), Cyan (#d5f4f9), Soft Blue (#bbe2f5), and Charcoal (#302b2f). Typography: Primary headings in 'Anton', uppercase, tracking-tighter, with font-sizes ranging from 8xl to 18vw. Body text in 'Plus Jakarta Sans' (weights 300, 400, 600). Elements: Use 1px borders, crosshair cursor style, and mix-blend-mode: difference for fixed navigation. Animations: Floating ambient blurs using 120px blur radius, and scroll reveals with transform: translateY(10px) and opacity transition over 1000ms. Hover states: Scale 1.1x on images, circular 'View' buttons with 0.5s cubic-bezier timing.\n\n## 5. Layout\n\nThe layout uses a multi-section structure alternating between dark and light backgrounds. It features a full-screen hero, an asymmetric masonry portfolio grid, a featured project section with offset imagery, and a massive footer.\n\n## 6. Components\n\n- **Hover Reveal Viewport** — A circular 'View' badge that appears on image hover.\n- **Ambient Background Orbs** — Slow-moving, blurred decor",
+  "relatedIds": [],
+  "industry": "Personal & Portfolio",
+  "author": "Shirley Lou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/bold-editorial-design-style/preview.png",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/bold-editorial-design-style/preview.png",
+  "tokens": {
+    "colors": [
+      "#171e19",
+      "#b7c6c2",
+      "#d5f4f9",
+      "#9f8d8b",
+      "#ffffff",
+      "#d7c5b2",
+      "#bbe2f5",
+      "#302b2f"
+    ],
+    "fonts": [
+      "Anton",
+      "Plus Jakarta Sans",
+      "View"
+    ]
+  }
+}

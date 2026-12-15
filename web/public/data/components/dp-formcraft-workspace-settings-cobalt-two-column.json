@@ -1,0 +1,111 @@
+{
+  "id": "dp-formcraft-workspace-settings-cobalt-two-column",
+  "slug": "formcraft-workspace-settings-cobalt-two-column",
+  "aliases": [
+    "design-prompts/formcraft-workspace-settings-cobalt-two-column"
+  ],
+  "name": "Formcraft — Workspace Settings (cobalt two-column)",
+  "shortDescription": "A two-column SaaS workspace-settings screen: sticky app nav, left section nav, grouped settings cards with toggles, a segmented control, selectable delivery cards, and a fixed save bar, in…",
+  "description": "A two-column SaaS workspace-settings screen: sticky app nav, left section nav, grouped settings cards with toggles, a segmented control, selectable delivery cards, and a fixed save bar, in Inter on slate with one cobalt accent.",
+  "section": "components",
+  "sections": [
+    "components",
+    "blocks"
+  ],
+  "category": "Forms",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/formcraft-workspace-settings-cobalt-two-column/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 35,
+  "visualScore": 6,
+  "deslopScore": 5,
+  "dependencies": [],
+  "tags": [
+    "Forms & Contact",
+    "design-prompts",
+    "cc0",
+    "form",
+    "settings",
+    "saas",
+    "two-column",
+    "toggle",
+    "tailwind",
+    "inter",
+    "cobalt",
+    "sticky-nav",
+    "responsive"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/formcraft-workspace-settings-cobalt-two-column/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/formcraft-workspace-settings-cobalt-two-column/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "{\"summary\": \"A two-column workspace-settings screen on a light SaaS canvas: a sticky translucent app nav and breadcrumb header, a left in-page section nav, and a right column of grouped settings cards (Profile, Form behaviour, Notifications, Response delivery, Danger zone). Inputs sit in slate-filled bordered rows with right-aligned controls; toggles, a segmented control, icon-led notification rows, and selectable delivery-destination cards carry one disciplined cobalt accent. A fixed bottom save bar with an unsaved-changes indicator persists across the page. Everything reflows from a two-column desktop grid to a single stacked column on mobile.\", \"style\": {\"description\": \"Calm, modern product-settings aesthetic on a near-white (#f8fafc) canvas with a slate ink palette and one disciplined cobalt-blue accent (#2563eb). Inter typeface, soft rounded cards with hairline borders and a very light card shadow, generous padding, and translucent backdrop-blurred sticky chrome top and bottom.\", \"prompt\": \"Use a light, calm SaaS settings visual style. Page background slate-50 #f8fafc; cards and chrome white #ffffff (sticky bars at 85-90% opacity with backdrop-blur). Text in slate: headings/primary #0f172a (ink-900), body/secondary #64748b (ink-500), muted #94a3b8 (ink-400), strong-label #334155 (ink-700) and #1e293b (ink-800). Single accent color cobalt blue #2563eb (cobalt-600), hover #1d4ed8 (cobalt-700), light accent fill #eff4ff (cobalt-50), accent text #1d4ed8 (cobalt-700); focus ring rgba(37,99,235,0.12) at 4px. Borders #e2e8f0 (ink-200, often at 70-80% opacity) and #f1f5f9 (ink-100) for inner row dividers; input fill slate-50 at 60% (#f8fafc/60) turning white #fff on focus, input border #e2e8f0. Danger uses rose: border #fecdd3 (rose-200), text #be123c (rose-700)/#e11d48 (rose-600), hover fill rose-50; success uses emerald-500 #10b981; the unsaved-changes dot is amber-400 #fbbf24. Typeface Inter (weights 400/500/600/700/800), system fallback, antialiased with -webkit-font-smoothing and optimizeLegibility. Headings extrabold with tight tracking (page H1 ~26px, card H2 ~16px); labels semibold ~13.5px; helper/body ~12.5-13px. Rounded corners: lg (8px) on inputs/buttons/icon tiles, xl (12px) on inner grouped field boxes and destination cards, 2xl (16px) on the settings cards. Elevation: a very light card shadow (0 1px 2px rgba(15,23,42,.04), 0 1px 3px rgba(15,23,42,.06)), shadow-sm on primary buttons, and an upward bar shadow on the fixed footer. Selection highlight cobalt-100 #dbe6fe. Keep cobalt rare: only the primary button, selected nav item, focus rings, selected destination card, links, and notification icon tiles.\"}, \"layout_and_structure\": {\"description\": \"A max-w-6xl page with a sticky top app nav, a white breadcrumb + title header band, then a body that is a CSS grid of [208px sidebar | 1fr content] on large screens and a single stacked column on mobile. The left sidebar is a sticky in-page section nav; the right column is a vertical stack (gap-7) of rounded settings cards, each card a titled header strip plus rows. A fixed bottom save bar spans the viewport. The sidebar nav becomes a horizontal scrollable strip and every label/field row collapses to stacked on mobile.\", \"prompts\": [{\"part\": \"Sticky app nav\", \"prompt\": \"Sticky top header, full width, white at 85% opacity with backdrop-blur-md and a bottom hairline (ink-200/70). Inside a max-w-6xl row (h-16, px-6): left = a cobalt-600 rounded-lg logo tile (h-8 w-8) holding a white lucide:square-pen icon plus an extrabold 'Formcraft' wordmark; then primary nav links 'Forms / Responses / Integrations / Settings' (13.5px medium ink-500, hover bg ink-50) with the active 'Settings' link in a cobalt-50 pill with cobalt-700 semibold text. Right cluster: a ghost search icon button, a bell icon button with a cobalt notification dot ringed in white, and an avatar pill (rounded-full ink-200 border, h-7 avatar image + 'Bonnie G.' name).\"}, {\"part\": \"Breadcrumb + page header band\", \"prompt\": \"A white section with a bottom hairline. Inside max-w-6xl (pt-9 pb-7 px-6): a breadcrumb row (12.5px ink-400) 'Home > Account > Settings' with lucide:chevron-right separators and the current crumb in ink-700; below it a flex header that is column on mobile and row on sm+: left = an extrabold ~26px 'Workspace settings' H1 with a slate-500 description paragraph ('Manage your profile, how your forms behave, and where responses are delivered. Changes apply across every form in this workspace.'); right = a small status line in ink-500 with an emerald lucide:check-circle-2 icon: 'All systems synced · 2 min ago'.\"}, {\"part\": \"Two-column body grid + in-page nav\", \"prompt\": \"Main wraps a max-w-6xl (pt-8, pb-32 to clear the fixed bar) grid: grid-cols-1 on mobile, lg:grid-cols-[208px_minmax(0,1fr)] with gap-7. Left aside is lg:sticky lg:top-24: a vertical nav (flex-col on lg, horizontal overflow-x-auto strip on mobile) of section links each a rounded-lg row with a lucide icon + label (Profile\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-formcraft-workspace-settings-cobalt-two-column",
+    "name": "Formcraft — Workspace Settings (cobalt two-column)",
+    "description": "A two-column SaaS workspace-settings screen: sticky app nav, left section nav, grouped settings cards with toggles, a segmented control, selectable delivery cards, and a fixed save bar, in…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Formcraft — Workspace Settings (cobalt two-column)\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`formcraft-workspace-settings-cobalt-two-column`, pinned `6c609069`)\n- **Category:** Forms & Contact (mapped: `Forms`)\n- **Industry:** SaaS\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA two-column SaaS workspace-settings screen: sticky app nav, left section nav, grouped settings cards with toggles, a segmented control, selectable delivery cards, and a fixed save bar, in Inter on slate with one cobalt accent.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#f8fafc`, `#2563eb`, `#ffffff`, `#0f172a`, `#64748b`, `#94a3b8`, `#334155`, `#1e293b`, `#1d4ed8`, `#eff4ff`\n- **Fonts:** None extracted (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Formcraft — Workspace Settings (cobalt two-column)\n\n> Category: Forms & Contact  ·  Industry: SaaS\n> Auto-scaffolded from prompt [`formcraft-workspace-settings-cobalt-two-column`](../../prompts/formcraft-workspace-settings-cobalt-two-column/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nCalm, modern product-settings aesthetic on a near-white (#f8fafc) canvas with a slate ink palette and one disciplined cobalt-blue accent (#2563eb). Inter typeface, soft rounded cards with hairline borders and a very light card shadow, generous padding, and translucent backdrop-blurred sticky chrome top and bottom.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#f8fafc`\n- `#2563eb`\n- `#ffffff`\n- `#0f172a`\n- `#64748b`\n- `#94a3b8`\n- `#334155`\n- `#1e293b`\n- `#1d4ed8`\n- `#eff4ff`\n- `#e2e8f0`\n- `#f1f5f9`\n- `#fff`\n- `#fecdd3`\n- `#be123c`\n- `#e11d48`\n\n## 3. Typography\n\n_REVIEW: no font families captured._\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\nUse a light, calm SaaS settings visual style. Page background slate-50 #f8fafc; cards and chrome white #ffffff (sticky bars at 85-90% opacity with backdrop-blur). Text in slate: headings/primary #0f172a (ink-900), body/secondary #64748b (ink-500), muted #94a3b8 (ink-400), strong-label #334155 (ink-700) and #1e293b (ink-800). Single accent color cobalt blue #2563eb (cobalt-600), hover #1d4ed8 (cobalt-700), light accent fill #eff4ff (cobalt-50), accent text #1d4ed8 (cobalt-700); focus ring rgba(37,99,235,0.12) at 4px. Borders #e2e8f0 (ink-200, often at 70-80% opacity) and #f1f5f9 (ink-100) for inner row dividers; input fill slate-50 at 60% (#f8fafc/60) turning white #fff on focus, input border #e2e8f0. Danger uses rose: border #fecdd3 (rose-200), text #be123c (rose-700)/#e11d48 (rose-600), hover fill rose-50; success uses emerald-500 #10b981; the unsaved-changes dot is amber-400 #fbbf24. T …\n\n## 5. Layout\n\nA max-w-6xl page with a sticky top app nav, a white breadcrumb + title header band, then a body that is a CSS grid of [208px sidebar | 1fr content] on large screens and a",
+  "relatedIds": [],
+  "industry": "SaaS",
+  "author": "Jason Zhou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/formcraft-workspace-settings-cobalt-two-column/preview.png",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/formcraft-workspace-settings-cobalt-two-column/preview.png",
+  "tokens": {
+    "colors": [
+      "#f8fafc",
+      "#2563eb",
+      "#ffffff",
+      "#0f172a",
+      "#64748b",
+      "#94a3b8",
+      "#334155",
+      "#1e293b",
+      "#1d4ed8",
+      "#eff4ff"
+    ]
+  }
+}

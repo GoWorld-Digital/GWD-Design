@@ -1,0 +1,239 @@
+{
+  "id": "gwd-gradient-motion",
+  "slug": "gwd-gradient-motion",
+  "aliases": [],
+  "name": "GWD Gradient Motion",
+  "shortDescription": "Multi-stop animated aurora and mesh gradient stage with curated color presets, softness, grain, and cursor drift.",
+  "description": "Original GoWorld.Digital atmospheric dark-first backdrop rendering soft composited light fields on Canvas 2D with optional film grain and pointer light drift.",
+  "section": "originals",
+  "sections": [
+    "originals",
+    "backgrounds",
+    "components"
+  ],
+  "category": "Backgrounds",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "gwd-original",
+  "sourceUrl": "https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/flagships/GwdGradientMotion.tsx",
+  "license": "MIT",
+  "licenseStatus": "Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy",
+  "commercialUse": "cleared",
+  "status": "GWD_ORIGINAL",
+  "previewType": "shader-canvas",
+  "previewComponentId": "gwd-gradient-motion",
+  "hasLivePreview": true,
+  "featured": true,
+  "isNew": true,
+  "popularScore": 95,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [],
+  "tags": [
+    "Gradients",
+    "Shader effects",
+    "Canvas",
+    "Interactive backgrounds",
+    "mesh",
+    "aurora"
+  ],
+  "install": {
+    "command": "# Zero third-party deps — copy GwdGradientMotion.tsx into src/components/gwd/",
+    "imports": "import { GwdGradientMotion } from './components/gwd/GwdGradientMotion';",
+    "configuration": "Ensure Tailwind CSS utility classes are scanned in your content glob; no custom Tailwind plugin required.",
+    "usage": "import React from 'react';\nimport { GwdGradientMotion } from './GwdGradientMotion';\n\nexport function GwdGradientMotionExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdGradientMotion\n  palette={\"obsidian-ice\"}\n  speed={0.7}\n  softness={68}\n  grain={0.08}\n      />\n    </div>\n  );\n}\n",
+    "requirements": [
+      "React 18+ or 19+",
+      "TypeScript 5+",
+      "Tailwind CSS 3.4+ / 4+"
+    ]
+  },
+  "controls": [
+    {
+      "key": "palette",
+      "label": "Color Palette",
+      "type": "select",
+      "defaultValue": "obsidian-ice",
+      "description": "Curated dark-first chromatic theme.",
+      "options": [
+        {
+          "label": "Obsidian Ice",
+          "value": "obsidian-ice"
+        },
+        {
+          "label": "Emerald Telemetry",
+          "value": "emerald-telemetry"
+        },
+        {
+          "label": "Amber Noir",
+          "value": "amber-noir"
+        },
+        {
+          "label": "Studio Violet",
+          "value": "studio-violet"
+        }
+      ]
+    },
+    {
+      "key": "speed",
+      "label": "Motion Speed",
+      "type": "range",
+      "defaultValue": 0.7,
+      "description": "Orb drift velocity.",
+      "min": 0.1,
+      "max": 2.5,
+      "step": 0.1,
+      "unit": "x"
+    },
+    {
+      "key": "softness",
+      "label": "Diffusion",
+      "type": "range",
+      "defaultValue": 68,
+      "description": "Radial falloff softness.",
+      "min": 25,
+      "max": 120,
+      "step": 5,
+      "unit": "px"
+    },
+    {
+      "key": "grain",
+      "label": "Film Grain",
+      "type": "range",
+      "defaultValue": 0.08,
+      "description": "Subtle dithered grain overlay intensity.",
+      "min": 0,
+      "max": 0.3,
+      "step": 0.02
+    },
+    {
+      "key": "cursorDrift",
+      "label": "Cursor Light Drift",
+      "type": "boolean",
+      "defaultValue": true,
+      "description": "Shifts primary light orbs gently with pointer coordinates."
+    },
+    {
+      "key": "showOverlayLabel",
+      "label": "Show Specimen Header",
+      "type": "boolean",
+      "defaultValue": true,
+      "description": "Displays editorial overlay typography inside stage."
+    }
+  ],
+  "codeVariants": [
+    {
+      "language": "tsx",
+      "label": "React + TypeScript",
+      "filename": "GwdGradientMotion.tsx",
+      "code": "import React, { useEffect, useRef, useState } from 'react';\n\nexport type GradientPalettePreset =\n  | 'obsidian-ice'\n  | 'emerald-telemetry'\n  | 'amber-noir'\n  | 'studio-violet';\n\nexport interface GwdGradientMotionProps {\n  palette?: GradientPalettePreset;\n  speed?: number;\n  softness?: number;\n  grain?: number;\n  cursorDrift?: boolean;\n  showOverlayLabel?: boolean;\n  reducedMotion?: boolean;\n  className?: string;\n}\n\nconst PALETTES: Record<GradientPalettePreset, { base: string; stops: [string, string, string] }> = {\n  'obsidian-ice': {\n    base: '#07090e',\n    stops: ['#1d4ed8', '#38bdf8', '#6366f1'],\n  },\n  'emerald-telemetry': {\n    base: '#060b0a',\n    stops: ['#059669', '#34d399', '#0ea5e9'],\n  },\n  'amber-noir': {\n    base: '#0c0907',\n    stops: ['#d97706', '#fbbf24', '#e11d48'],\n  },\n  'studio-violet': {\n    base: '#09070e',\n    stops: ['#7c3aed', '#c084fc', '#3b82f6'],\n  },\n};\n\nfunction usePrefersReducedMotion(override?: boolean): boolean {\n  const [prefers, setPrefers] = useState(false);\n\n  useEffect(() => {\n    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;\n    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');\n    const sync = () => setPrefers(mq.matches);\n    sync();\n    mq.addEventListener?.('change', sync);\n    return () => mq.removeEventListener?.('change', sync);\n  }, []);\n\n  return Boolean(override || prefers);\n}\n\nexport const GwdGradientMotion: React.FC<GwdGradientMotionProps> = ({\n  palette = 'obsidian-ice',\n  speed = 0.7,\n  softness = 68,\n  grain = 0.08,\n  cursorDrift = true,\n  showOverlayLabel = true,\n  reducedMotion,\n  className = '',\n}) => {\n  const containerRef = useRef<HTMLDivElement>(null);\n  const canvasRef = useRef<HTMLCanvasElement>(null);\n  const pointerRef = useRef<{ x: number; y: number }>({ x: 0.5, y: 0.5 });\n  const isReduced = usePrefersReducedMotion(reducedMotion);\n\n  useEffect(() => {\n    const container = containerRef.current;\n    const canvas = canvasRef.current;\n    if (!container || !canvas) return;\n    const ctx = canvas.getContext('2d');\n    if (!ctx) return;\n\n    const theme = PALETTES[palette] ?? PALETTES['obsidian-ice'];\n    let width = Math.max(240, container.clientWidth || 640);\n    let height = Math.max(200, container.clientHeight || 360);\n    let rafId = 0;\n    let time = 0;\n\n    const configureCanvas = () => {\n      width = Math.max(240, container.clientWidth || 640);\n      height = Math.max(200, container.clientHeight || 360);\n      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);\n      canvas.width = Math.floor(width * dpr);\n      canvas.height = Math.floor(height * dpr);\n      canvas.style.width = `${width}px`;\n      canvas.style.height = `${height}px`;\n      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);\n    };\n\n    const drawStage = (t: number) => {\n      ctx.globalCompositeOperation = 'source-over';\n      ctx.fillStyle = theme.base;\n      ctx.fillRect(0, 0, width, height);\n\n      const blurFactor = Math.max(0.25, Math.min(1.5, (Number(softness) || 68) / 70));\n      const pxShift = cursorDrift ? (pointerRef.current.x - 0.5) * width * 0.22 : 0;\n      const pyShift = cursorDrift ? (pointerRef.current.y - 0.5) * height * 0.22 : 0;\n\n      ctx.globalCompositeOperation = 'screen';\n      const nodes = [\n        {\n          x: width * (0.3 + 0.18 * Math.sin(t * 0.7)) + pxShift * 0.7,\n          y: height * (0.38 + 0.16 * Math.cos(t * 0.55)) + pyShift * 0.7,\n          r: Math.max(width, height) * 0.45 * blurFactor,\n          color: theme.stops[0],\n        },\n        {\n          x: width * (0.72 + 0.16 * Math.cos(t * 0.6)) - pxShift * 0.5,\n          y: height * (0.45 + 0.2 * Math.sin(t * 0.5)) - pyShift * 0.5,\n          r: Math.max(width, height) * 0.4 * blurFactor,\n          color: theme.stops[1],\n        },\n        {\n          x: width * (0.5 + 0.22 * Math.sin(t * 0.45 + 1.2)) + pxShift * 0.35,\n          y: height * (0.68 + 0.15 * Math.cos(t * 0.8 + 0.8)) + pyShift * 0.35,\n          r: Math.max(width, height) * 0.42 * blurFactor,\n          color: theme.stops[2],\n        },\n      ];\n\n      for (const orb of nodes) {\n        const grad = ctx.createRadialGradient(orb.x, orb.y, 0, orb.x, orb.y, orb.r);\n        grad.addColorStop(0, `${orb.color}aa`);\n        grad.addColorStop(0.5, `${orb.color}38`);\n        grad.addColorStop(1, 'transparent');\n        ctx.fillStyle = grad;\n        ctx.fillRect(0, 0, width, height);\n      }\n\n      ctx.globalCompositeOperation = 'source-over';\n\n      const grainAlpha = Math.max(0, Math.min(0.4, Number(grain) || 0));\n      if (grainAlpha > 0.01) {\n        ctx.fillStyle = `rgba(255,255,255,${(grainAlpha * 0.28).toFixed(3)})`;\n        const step = 6;\n        for (let y = 0; y < height; y += step) {\n          for (let x = ((y + Math.floor(t * 17)) % 2) * 3; x < width; x += step * 2) {\n            if (((x * 13 + y * 7) % 11) > 7) {\n              ctx.fillRect(x, y, 1, 1);\n            }\n          }\n        }\n      }\n    };\n\n    configureCanvas();\n    drawStage(0.4);\n\n    let observer: ResizeObserver | null = null;\n    if (typeof ResizeObserver !== 'undefined') {\n      observer = new ResizeObserver(() => {\n        configureCanvas();\n        if (isReduced) drawStage(0.4);\n      });\n      observer.observe(container);\n    }\n\n    if (!isReduced) {\n      let last = performance.now();\n      const tick = (now: number) => {\n        const dt = Math.min(0.05, (now - last) / 1000);\n        last = now;\n        time += dt * Math.max(0.05, Number(speed) || 0.7);\n        drawStage(time);\n        rafId = window.requestAnimationFrame(tick);\n      };\n      rafId = window.requestAnimationFrame(tick);\n    }\n\n    return () => {\n      if (rafId) window.cancelAnimationFrame(rafId);\n      observer?.disconnect();\n    };\n  }, [palette, speed, softness, grain, cursorDrift, isReduced]);\n\n  return (\n    <div\n      ref={containerRef}\n      onPointerMove={(e) => {\n        if (!cursorDrift) return;\n        const rect = containerRef.current?.getBoundingClientRect();\n        if (!rect || !rect.width || !rect.height) return;\n        pointerRef.current = {\n          x: (e.clientX - rect.left) / rect.width,\n          y: (e.clientY - rect.top) / rect.height,\n        };\n      }}\n      data-testid=\"gwd-gradient-motion\"\n      data-reduced-motion={isReduced ? 'true' : 'false'}\n      className={`relative w-full h-full min-h-[340px] overflow-hidden rounded-xl border border-white/10 bg-[#07090e] ${className}`}\n    >\n      <canvas ref={canvasRef} className=\"block w-full h-full\" aria-hidden=\"true\" />\n      {showOverlayLabel && (\n        <div className=\"pointer-events-none absolute inset-0 flex flex-col justify-between p-5\">\n          <span className=\"inline-flex w-fit items-center rounded-full border border-white/20 bg-black/35 px-3 py-1 text-[11px] font-mono uppercase tracking-[0.18em] text-[#f4f1eb]/90 backdrop-blur-md\">\n            GWD // AURORA STAGE · {palette}\n          </span>\n          <div className=\"max-w-md\">\n            <p className=\"font-serif text-3xl text-[#f4f1eb] tracking-tight\">\n              Restrained chromatic depth.\n            </p>\n            <p className=\"mt-1 text-xs text-white/70\">\n              Multi-stop procedural light stage with cursor drift &amp; zero external shader blobs.\n            </p>\n          </div>\n        </div>\n      )}\n    </div>\n  );\n};\n\nexport default GwdGradientMotion;\n",
+      "verified": true
+    },
+    {
+      "language": "ts",
+      "label": "Usage Example",
+      "filename": "GwdGradientMotionExample.tsx",
+      "code": "import React from 'react';\nimport { GwdGradientMotion } from './GwdGradientMotion';\n\nexport function GwdGradientMotionExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdGradientMotion\n  palette={\"obsidian-ice\"}\n  speed={0.7}\n  softness={68}\n  grain={0.08}\n      />\n    </div>\n  );\n}\n",
+      "verified": true
+    }
+  ],
+  "aiPrompt": "# AI Implementation Prompt — GWD Gradient Motion (`gwd-gradient-motion`)\n\n## 1. Purpose\nOriginal GoWorld.Digital atmospheric dark-first backdrop rendering soft composited light fields on Canvas 2D with optional film grain and pointer light drift.\n\n## 2. Desired Visual Result\nRestrained deep obsidian stage layered with smoothly drifting multi-stop chromatic orbs and micro grain.\n\n## 3. Functional Requirements\n- Render cleanly inside dark-first (`#090a0d`) GWD studio stages without layout collapse.\n- Recalibrate sizing dynamically when container dimensions change (`ResizeObserver` for canvas components).\n- Expose typed props matching every playground control cleanly without spreading unknown DOM attributes.\n- Clean up all timers, intervals, `ResizeObserver` instances, and `requestAnimationFrame` handles on unmount.\n\n## 4. Target Framework\nReact 18/19 + TypeScript (`.tsx`) + Tailwind CSS utilities.\n\n## 5. Dependencies\nNone (pure React + TypeScript + Web APIs)\n\n## 6. Props & Configuration\n  - `palette` (`select`, default `\"obsidian-ice\"`): Curated dark-first chromatic theme.\n  - `speed` (`range`, default `0.7`): Orb drift velocity.\n  - `softness` (`range`, default `68`): Radial falloff softness.\n  - `grain` (`range`, default `0.08`): Subtle dithered grain overlay intensity.\n  - `cursorDrift` (`boolean`, default `true`): Shifts primary light orbs gently with pointer coordinates.\n  - `showOverlayLabel` (`boolean`, default `true`): Displays editorial overlay typography inside stage.\n- `reducedMotion` (`boolean`, optional): forces immediate static/reduced rendering.\n- `className` (`string`, optional): extends outer container styling.\n\n## 7. Animation Behaviour\nThree screen-composited radial gradients orbit gently on harmonic trajectories with optional cursor parallax.\n\n## 8. Responsive Behaviour\nMust adapt smoothly at `375px` (mobile), `768px` (tablet), and `1440px` (desktop) viewports with zero horizontal overflow.\n\n## 9. Accessibility\nMust respect OS `prefers-reduced-motion: reduce` and `reducedMotion` prop, preserve visible `:focus-visible` rings on any interactive buttons/inputs, and maintain WCAG 2.2 AA contrast on foreground text.\n\n## 10. Restrictions & IP Governance\n- 100% original GoWorld.Digital implementation under MIT clearance.\n- NEVER copy, port, or reference code from Commons Clause libraries (`react-bits`, `canvas-ui`, `solid-bits`, `vue-bits`, React Bits Pro).\n- Guard `window.matchMedia`, `ResizeObserver`, and `canvas.getContext('2d')` cleanly for SSR and headless test environments.\n\n## 11. Integration Pattern\nPlace `GwdGradientMotion.tsx` inside your project component directory, import `{ GwdGradientMotion }`, pass tuned props or connect to `LIVE_COMPONENT_REGISTRY['gwd-gradient-motion']`.\n\n## 12. Validation Criteria\n- Renders cleanly in Vitest/JSDOM without uncaught errors or console warnings.\n- Responds accurately to live prop changes in the GWD Playground.\n- Honors `reducedMotion={true}` (`data-reduced-motion=\"true\"`).\n",
+  "aiContext": {
+    "id": "gwd-gradient-motion",
+    "name": "GWD Gradient Motion",
+    "description": "Original GoWorld.Digital atmospheric dark-first backdrop rendering soft composited light fields on Canvas 2D with optional film grain and pointer light drift.",
+    "source": "gwd-original",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [
+      {
+        "name": "palette",
+        "type": "select",
+        "default": "obsidian-ice",
+        "description": "Curated dark-first chromatic theme."
+      },
+      {
+        "name": "speed",
+        "type": "range",
+        "default": 0.7,
+        "description": "Orb drift velocity."
+      },
+      {
+        "name": "softness",
+        "type": "range",
+        "default": 68,
+        "description": "Radial falloff softness."
+      },
+      {
+        "name": "grain",
+        "type": "range",
+        "default": 0.08,
+        "description": "Subtle dithered grain overlay intensity."
+      },
+      {
+        "name": "cursorDrift",
+        "type": "boolean",
+        "default": true,
+        "description": "Shifts primary light orbs gently with pointer coordinates."
+      },
+      {
+        "name": "showOverlayLabel",
+        "type": "boolean",
+        "default": true,
+        "description": "Displays editorial overlay typography inside stage."
+      },
+      {
+        "name": "reducedMotion",
+        "type": "boolean",
+        "default": false,
+        "description": "Forces static/reduced-motion mode for accessibility."
+      }
+    ],
+    "usage": "import React from 'react';\nimport { GwdGradientMotion } from './GwdGradientMotion';\n\nexport function GwdGradientMotionExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdGradientMotion\n  palette={\"obsidian-ice\"}\n  speed={0.7}\n  softness={68}\n  grain={0.08}\n      />\n    </div>\n  );\n}\n",
+    "limitations": [
+      "Designed primarily for dark-first studio surfaces (#090a0d baseline); verify contrast if placed over bright light-mode paper without a dark container.",
+      "Requires client-side hydration for interactive pointer and canvas effects; SSR outputs accessible container shell cleanly."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": false,
+      "notes": "Honors prefers-reduced-motion and reducedMotion prop; interactive buttons/inputs retain WCAG 2.2 AA focus-visible outlines."
+    },
+    "responsiveBehaviour": "Responsive across 375px mobile, 768px tablet, and 1440px desktop with zero horizontal overflow and automatic container resizing.",
+    "relatedIds": [
+      "gwd-noise-overlay",
+      "gwd-portal",
+      "gwd-hero-lab",
+      "gwd-spotlight-card"
+    ]
+  },
+  "documentationMarkdown": "# GWD Gradient Motion (`gwd-gradient-motion`)\n\n> **Status:** `GWD_ORIGINAL` · **License:** `MIT` · **Commercial Use:** `cleared` · **Category:** `Backgrounds`\n\nOriginal GoWorld.Digital atmospheric dark-first backdrop rendering soft composited light fields on Canvas 2D with optional film grain and pointer light drift.\n\n## Installation & Dependencies\n\n- **Runtime Dependencies:** None (React + Tailwind CSS + standard Web APIs only)\n- **Copy Target:** `src/components/gwd/GwdGradientMotion.tsx`\n- **License Note:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy. Zero Commons Clause or third-party proprietary dependencies.\n\n## Props Reference\n\n| Prop | Type | Default | Description |\n|---|---|---|---|\n| `palette` | `select` | `\"obsidian-ice\"` | Curated dark-first chromatic theme. |\n| `speed` | `range` | `0.7` | Orb drift velocity. |\n| `softness` | `range` | `68` | Radial falloff softness. |\n| `grain` | `range` | `0.08` | Subtle dithered grain overlay intensity. |\n| `cursorDrift` | `boolean` | `true` | Shifts primary light orbs gently with pointer coordinates. |\n| `showOverlayLabel` | `boolean` | `true` | Displays editorial overlay typography inside stage. |\n| `reducedMotion` | `boolean` | `false` | Overrides motion to static/reduced mode for accessibility testing. |\n| `className` | `string` | `\"\"` | Optional utility classes appended to outer container. |\n\n## Responsive & Accessibility Notes\n\n- **Responsive Viewports:** Tested to prevent horizontal overflow across `375px` (mobile), `768px` (tablet), and `1440px` (desktop), using `ResizeObserver` where canvas scaling applies.\n- **Reduced Motion:** Honors both `prefers-reduced-motion: reduce` and the explicit `reducedMotion` prop, falling back cleanly without continuous `requestAnimationFrame` loops.\n- **Keyboard & ARIA:** Decorative/canvas surface keeps focus unobtrusive while supporting optional pointer inspection.\n",
+  "relatedIds": [
+    "gwd-noise-overlay",
+    "gwd-portal",
+    "gwd-hero-lab",
+    "gwd-spotlight-card"
+  ],
+  "tokens": {
+    "colors": [
+      "#07090e",
+      "#1d4ed8",
+      "#38bdf8",
+      "#6366f1"
+    ],
+    "fonts": [
+      "Space Grotesk",
+      "Instrument Serif",
+      "JetBrains Mono"
+    ]
+  }
+}

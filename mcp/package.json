@@ -1,0 +1,24 @@
+{
+  "name": "@gwd-design/mcp-server",
+  "version": "1.0.0",
+  "description": "License-gated Model Context Protocol (MCP) server and catalog query engine for GoWorld.Digital GWD-Design.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "gwd-design-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test dist/mcp.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}

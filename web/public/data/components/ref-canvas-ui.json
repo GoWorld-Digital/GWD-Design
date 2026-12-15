@@ -1,0 +1,105 @@
+{
+  "id": "ref-canvas-ui",
+  "slug": "canvas-ui",
+  "aliases": [
+    "davidhdev-canvas-ui"
+  ],
+  "name": "Canvas UI (External Reference · Link-Only)",
+  "shortDescription": "External WebGL2 + WebGPU GPU effects library (40 components across 6 frameworks) indexed strictly link-only under MIT + Commons Clause v1.0.",
+  "description": "Pointer-only reference entry for sergiomonteiro-atlas/canvas-ui (fork of DavidHDev/canvas-ui). Catalogs 40 GPU effects with dual WebGL2/GLSL and WebGPU (vgpu/WGSL) engines plus HTML-in-Canvas capture studies. Strictly NO source code or bolt.glb model redistributed due to MIT + Commons Clause v1.0.",
+  "section": "backgrounds",
+  "sections": [
+    "backgrounds",
+    "components"
+  ],
+  "category": "3D and Canvas",
+  "frameworks": [
+    "typescript",
+    "webgl",
+    "webgpu",
+    "glsl",
+    "react",
+    "vue",
+    "solid"
+  ],
+  "source": "sergiomonteiro-atlas/canvas-ui",
+  "sourceUrl": "https://github.com/DavidHDev/canvas-ui",
+  "license": "MIT + Commons Clause v1.0",
+  "licenseStatus": "LINK-ONLY FIREWALL: Prohibits redistributing components alone, in bundles, or as ported versions. Upstream paper-design/shaders is Apache-2.0 separately.",
+  "commercialUse": "restricted-no-redistribution",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 62,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [],
+  "tags": [
+    "link-only",
+    "commons-clause",
+    "webgl",
+    "webgpu",
+    "glsl",
+    "shader",
+    "canvas",
+    "3d"
+  ],
+  "install": {
+    "command": "# Do NOT redistribute inside GWD libraries. Direct upstream study: https://canvasui.dev/",
+    "imports": "// Not distributed by GWD-Design due to MIT + Commons Clause v1.0 component redistribution ban.",
+    "configuration": "Study progressive HTML-in-Canvas fallback concepts only; build original shaders or source Apache-2.0 paper-design/shaders directly if needed.",
+    "usage": "// Use GWD Originals (gwd-portal, gwd-orbit-telemetry, gwd-neural-field) for redistributable canvas graphics.",
+    "requirements": [
+      "Zero Canvas UI source code or bolt.glb may enter GWD-Design library/ or mcp/ exports"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "GOVERNANCE NOTICE: Canvas UI is indexed link-only under MIT + Commons Clause v1.0. NEVER copy, port, or adapt Canvas UI shaders, wrappers, or bolt.glb. For cleared GPU/Canvas effects, use GWD_ORIGINAL components (gwd-portal, gwd-orbit-telemetry, gwd-particle-field) or author clean GLSL/Canvas 2D shaders from scratch.",
+  "aiContext": {
+    "id": "ref-canvas-ui",
+    "name": "Canvas UI (External Reference · Link-Only)",
+    "description": "Link-only governance reference documenting upstream Canvas UI (40 WebGL2/WebGPU components) and Commons Clause boundary.",
+    "source": "sergiomonteiro-atlas/canvas-ui",
+    "license": "MIT + Commons Clause v1.0",
+    "frameworks": [
+      "typescript",
+      "webgl",
+      "webgpu",
+      "glsl"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Reference pointer only. Code distribution is blocked by GWD license firewall.",
+    "limitations": [
+      "Zero codeVariants redistributed (MIT + Commons Clause v1.0)",
+      "Custom asset bolt.glb is also covered by Commons Clause restrictions"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "External upstream reference."
+    },
+    "responsiveBehaviour": "External upstream reference.",
+    "relatedIds": [
+      "gwd-portal",
+      "gwd-orbit-telemetry",
+      "ref-openshaders"
+    ]
+  },
+  "documentationMarkdown": "# Canvas UI — Link-Only Governance Reference\n\n- **Upstream:** `DavidHDev/canvas-ui` (tracked via `sergiomonteiro-atlas/canvas-ui`)\n- **Verified Counts:** 40 components (40/40 WebGL2 + WebGPU `vgpu` builds across 6 frameworks).\n- **License Block:** **MIT + Commons Clause v1.0 (David Haz)**.\n- **Note:** `Canvas` surface shader cites `paper-design/shaders` (`Apache-2.0`). If paper texture shaders are ever required, source upstream `paper-design/shaders` directly under Apache-2.0.",
+  "relatedIds": [
+    "gwd-portal",
+    "gwd-orbit-telemetry",
+    "ref-openshaders"
+  ],
+  "tokens": {
+    "colors": [
+      "#111318",
+      "#f43f5e"
+    ]
+  }
+}

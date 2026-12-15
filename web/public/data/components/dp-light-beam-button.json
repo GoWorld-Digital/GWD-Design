@@ -1,0 +1,101 @@
+{
+  "id": "dp-light-beam-button",
+  "slug": "light-beam-button",
+  "aliases": [
+    "design-prompts/light-beam-button"
+  ],
+  "name": "Light Beam Button",
+  "shortDescription": "A high-performance button with a rotating light beam border effect using CSS @property and conic gradients. Features a shiny hover state and gradient border animation.",
+  "description": "A high-performance button with a rotating light beam border effect using CSS @property and conic gradients. Features a shiny hover state and gradient border animation.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/light-beam-button/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 72,
+  "visualScore": 4,
+  "deslopScore": 2,
+  "dependencies": [],
+  "tags": [
+    "Components",
+    "design-prompts",
+    "cc0",
+    "button",
+    "ui component"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/light-beam-button/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/light-beam-button/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "You are given a task to integrate an existing React component in the codebase\n\n~~~/README.md\n# LightBeamButton\n\nA futuristic button component featuring a rotating light beam border effect, implemented with high-performance CSS `@property` animations.\n\n## Features\n- 🚀 **Hardware Accelerated**: Uses CSS variables and transforms for 60fps animations\n- 🎨 **Customizable**: Supports custom classes and children\n- 💡 **Visual Effects**: Includes rotating gradient border, internal glow, and hover shine\n- 🌙 **Dark Mode Optimized**: Designed specifically for dark-themed interfaces\n\n## Usage\n\n```tsx\nimport { LightBeamButton } from '@/sd-components/218cf3c1-df31-4f2a-9aa0-6968d34dc15b';\nimport { ArrowRight } from 'lucide-react';\n\nfunction MyComponent() {\n  return (\n    <LightBeamButton onClick={() => console.log('Action')}>\n      Start Building <ArrowRight size={16} />\n    </LightBeamButton>\n  );\n}\n```\n\n## Props\n\n| Prop | Type | Default | Description |\n|------|------|---------|-------------|\n| `children` | `ReactNode` | Required | Content to display inside the button |\n| `className` | `string` | `undefined` | Additional CSS classes |\n| `onClick` | `() => void` | `undefined` | Click handler |\n| `gradientColors` | `[string, string, string]` | `['#8b5cf6', '#06b6d4', '#8b5cf6']` | Array of 3 colors for the gradient beam |\n\n## Dependencies\n\n- `framer-motion`: For interaction states (hover/tap)\n- `clsx`, `tailwind-merge`: For class handling\n~~~\n\n~~~/src/App.tsx\nimport React from 'react';\nimport { LightBeamButton } from './Component';\nimport { ArrowRight, Sparkles } from 'lucide-react';\n\nexport default function App() {\n  return (\n    <div className=\"flex min-h-screen w-full flex-col items-center justify-center gap-12 bg-[#030303] p-8 text-white\">\n      <div className=\"text-center space-y-4\">\n        <h2 className=\"text-2xl font-serif text-neutral-400\">LightBeam Button</h2>\n        <p className=\"text-neutral-600 max-w-md mx-auto\">\n          A high-performance button with CSS @property animation for a rotating light beam effect.\n        </p>\n      </div>\n\n      <div className=\"flex flex-col gap-8 items-center\">\n        {/* Default Variant */}\n        <LightBeamButton onClick={() => console.log('Clicked')}>\n          Start Building <ArrowRight size={16} />\n        </LightBeamButton>\n\n        {/* Text Only */}\n        <LightBeamButton className=\"px-10\">\n          Explore Protocol\n        </LightBeamButton>\n\n        {/* With Icon Left */}\n        <LightBeamButton>\n          <Sparkles size={16} className=\"text-violet-400\" />\n          <span>Mint NFT</span>\n        </LightBeamButton>\n      </div>\n      \n      <div className=\"mt-12 p-6 border border-white/5 rounded-2xl bg-white/5 backdrop-blur-sm max-w-lg\">\n        <h3 className=\"text-sm font-medium text-neutral-400 mb-4\">Dark Background Recommended</h3>\n        <p className=\"text-xs text-neutral-500\">\n          This component relies on \"screen\" or additive blending concepts visually, so it works best on dark backgrounds (#000000 to #1a1a1a).\n        </p>\n      </div>\n    </div>\n  );\n}\n~~~\n\n~~~/package.json\n{\n  \"name\": \"light-beam-button\",\n  \"version\": \"1.0.0\",\n  \"description\": \"A high-performance button with a rotating light beam border effect\",\n  \"dependencies\": {\n    \"react\": \"^18.2.0\",\n    \"react-dom\": \"^18.2.0\",\n    \"framer-motion\": \"^10.16.4\",\n    \"clsx\": \"^2.1.0\",\n    \"tailwind-merge\": \"^2.2.1\",\n    \"lucide-react\": \"^0.344.0\"\n  }\n}\n~~~\n\n~~~/src/Component.tsx\nimport React from 'react';\nimport { motion } from 'framer-motion';\nimport { clsx, type ClassValue } from 'clsx';\nimport { twMerge } from 'tailwind-merge';\n\nfunction cn(...inputs: ClassValue[]) {\n  return twMerge(clsx(inputs));\n}\n\nexport interface LightBeamButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {\n  children: React.ReactNode;\n  className?: string;\n  gradientColors?: [string, string, string]; // Optional custom gradient colors\n}\n\n/**\n * LightBeamButton\n * \n * A high-performance button with a rotating light beam border effect.\n * Uses CSS @property for smooth gradient rotation animations on the border.\n */\nexport function LightBeamButton({ \n  children, \n  className, \n  onClick,\n  gradientColors = [\"#8b5cf6\", \"#06b6d4\", \"#8b5cf6\"], // Violet -> Cyan -> Violet\n  ...props \n}: LightBeamButtonProps) {\n  // Construct the gradient string dynamically based on props\n  const gradientString = `conic-gradient(from var(--gradient-angle), transparent 0%, ${gradientColors[0]} 40%, ${gradientColors[1]} 50%, transparent 60%, transparent 100%)`;\n\n  return (\n    <>\n      <style>{`\n        @property --gradient-angle {\n          syntax: \"<angle>\";\n          initial-value: 0deg;\n          inherits: false;\n        }\n        @keyframes border-spin {\n          from { --gradient-angle: 0deg; }\n          to { --gradient-angle: 360deg; }\n        }\n        .animate-border-spin {\n          animation: border-spin 2s linear infinite;\n        }\n      `}</style>\n      \n      <motion.button\n        whileHover={{ scale: 1.02 }}\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-light-beam-button",
+    "name": "Light Beam Button",
+    "description": "A high-performance button with a rotating light beam border effect using CSS @property and conic gradients. Features a shiny hover state and gradient border animation.",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Light Beam Button\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`light-beam-button`, pinned `6c609069`)\n- **Category:** Components (mapped: `UI Components`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA high-performance button with a rotating light beam border effect using CSS @property and conic gradients. Features a shiny hover state and gradient border animation.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#8b5cf6`, `#06b6d4`, `#030303`, `#000000`, `#1a1a1a`\n- **Fonts:** `Action`, `Clicked` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Light Beam Button\n\n> Category: Components  ·  Industry: General\n> Auto-scaffolded from prompt [`light-beam-button`](../../prompts/light-beam-button/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nA high-performance button with a rotating light beam border effect using CSS @property and conic gradients. Features a shiny hover state and gradient border animation.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#8b5cf6`\n- `#06b6d4`\n- `#030303`\n- `#000000`\n- `#1a1a1a`\n\n## 3. Typography\n\n- `Action`\n- `Clicked`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- - 💡 **Visual Effects**: Includes rotating gradient border, internal glow, and hover shine\n- - `framer-motion`: For interaction states (hover/tap)\n- \"framer-motion\": \"^10\n- import { motion } from 'framer-motion';\n- <motion\n\n## 8. Voice & Brand\n\nA high-performance button with a rotating light beam border effect using CSS @property and conic gradients. Features a shiny hover state and gradient border animation.\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/light-beam-button/preview.png",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/light-beam-button/preview.png",
+  "tokens": {
+    "colors": [
+      "#8b5cf6",
+      "#06b6d4",
+      "#030303",
+      "#000000",
+      "#1a1a1a"
+    ],
+    "fonts": [
+      "Action",
+      "Clicked"
+    ]
+  }
+}

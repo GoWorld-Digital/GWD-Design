@@ -1,0 +1,235 @@
+{
+  "id": "gwd-particle-field",
+  "slug": "gwd-particle-field",
+  "aliases": [],
+  "name": "GWD Particle Field",
+  "shortDescription": "High-FPS procedural flow-field and constellation particle canvas with repel, attract, and orbit pointer modes.",
+  "description": "Original GoWorld.Digital Canvas 2D particle swarm combining smooth trigonometric curl-style steering with constellation linking and configurable cursor physics.",
+  "section": "originals",
+  "sections": [
+    "originals",
+    "backgrounds",
+    "components"
+  ],
+  "category": "Backgrounds",
+  "frameworks": [
+    "react",
+    "typescript",
+    "tailwind"
+  ],
+  "source": "gwd-original",
+  "sourceUrl": "https://github.com/GoWorld-Digital/GWD-Design/tree/main/web/src/originals/flagships/GwdParticleField.tsx",
+  "license": "MIT",
+  "licenseStatus": "Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy",
+  "commercialUse": "cleared",
+  "status": "GWD_ORIGINAL",
+  "previewType": "shader-canvas",
+  "previewComponentId": "gwd-particle-field",
+  "hasLivePreview": true,
+  "featured": true,
+  "isNew": true,
+  "popularScore": 96,
+  "visualScore": null,
+  "deslopScore": null,
+  "dependencies": [],
+  "tags": [
+    "Particles",
+    "Canvas",
+    "Interactive backgrounds",
+    "flow-field",
+    "constellation"
+  ],
+  "install": {
+    "command": "# Zero third-party deps — copy GwdParticleField.tsx into src/components/gwd/",
+    "imports": "import { GwdParticleField } from './components/gwd/GwdParticleField';",
+    "configuration": "Ensure Tailwind CSS utility classes are scanned in your content glob; no custom Tailwind plugin required.",
+    "usage": "import React from 'react';\nimport { GwdParticleField } from './GwdParticleField';\n\nexport function GwdParticleFieldExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdParticleField\n  particleCount={85}\n  speed={1}\n  particleSize={2.2}\n  linkOpacity={0.25}\n      />\n    </div>\n  );\n}\n",
+    "requirements": [
+      "React 18+ or 19+",
+      "TypeScript 5+",
+      "Tailwind CSS 3.4+ / 4+"
+    ]
+  },
+  "controls": [
+    {
+      "key": "particleCount",
+      "label": "Particle Count",
+      "type": "range",
+      "defaultValue": 85,
+      "description": "Active particle count.",
+      "min": 25,
+      "max": 180,
+      "step": 5
+    },
+    {
+      "key": "speed",
+      "label": "Flow Speed",
+      "type": "range",
+      "defaultValue": 1,
+      "description": "Particle drift velocity multiplier.",
+      "min": 0.1,
+      "max": 3,
+      "step": 0.1,
+      "unit": "x"
+    },
+    {
+      "key": "particleSize",
+      "label": "Particle Radius",
+      "type": "range",
+      "defaultValue": 2.2,
+      "description": "Base particle dot radius in pixels.",
+      "min": 1,
+      "max": 5,
+      "step": 0.2,
+      "unit": "px"
+    },
+    {
+      "key": "linkOpacity",
+      "label": "Constellation Links",
+      "type": "range",
+      "defaultValue": 0.25,
+      "description": "Maximum opacity of short-range particle links.",
+      "min": 0,
+      "max": 0.8,
+      "step": 0.05
+    },
+    {
+      "key": "pointerMode",
+      "label": "Pointer Physics",
+      "type": "select",
+      "defaultValue": "repel",
+      "description": "Interaction field applied around pointer.",
+      "options": [
+        {
+          "label": "Repel",
+          "value": "repel"
+        },
+        {
+          "label": "Attract",
+          "value": "attract"
+        },
+        {
+          "label": "Orbit",
+          "value": "orbit"
+        }
+      ]
+    },
+    {
+      "key": "color",
+      "label": "Particle Color",
+      "type": "color",
+      "defaultValue": "#93c5fd",
+      "description": "Fill and link color."
+    }
+  ],
+  "codeVariants": [
+    {
+      "language": "tsx",
+      "label": "React + TypeScript",
+      "filename": "GwdParticleField.tsx",
+      "code": "import React, { useEffect, useRef, useState } from 'react';\n\nexport type ParticlePointerMode = 'repel' | 'attract' | 'orbit';\n\nexport interface GwdParticleFieldProps {\n  particleCount?: number;\n  speed?: number;\n  particleSize?: number;\n  linkOpacity?: number;\n  pointerMode?: ParticlePointerMode;\n  color?: string;\n  reducedMotion?: boolean;\n  className?: string;\n}\n\ninterface FlowParticle {\n  x: number;\n  y: number;\n  vx: number;\n  vy: number;\n  sizeOffset: number;\n}\n\nfunction usePrefersReducedMotion(override?: boolean): boolean {\n  const [prefers, setPrefers] = useState(false);\n\n  useEffect(() => {\n    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return;\n    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');\n    const sync = () => setPrefers(mq.matches);\n    sync();\n    mq.addEventListener?.('change', sync);\n    return () => mq.removeEventListener?.('change', sync);\n  }, []);\n\n  return Boolean(override || prefers);\n}\n\nexport const GwdParticleField: React.FC<GwdParticleFieldProps> = ({\n  particleCount = 85,\n  speed = 1.0,\n  particleSize = 2.2,\n  linkOpacity = 0.25,\n  pointerMode = 'repel',\n  color = '#93c5fd',\n  reducedMotion,\n  className = '',\n}) => {\n  const containerRef = useRef<HTMLDivElement>(null);\n  const canvasRef = useRef<HTMLCanvasElement>(null);\n  const pointerRef = useRef<{ x: number; y: number; active: boolean }>({ x: 0, y: 0, active: false });\n  const isReduced = usePrefersReducedMotion(reducedMotion);\n\n  useEffect(() => {\n    const container = containerRef.current;\n    const canvas = canvasRef.current;\n    if (!container || !canvas) return;\n    const ctx = canvas.getContext('2d');\n    if (!ctx) return;\n\n    const count = Math.max(15, Math.min(200, Math.round(Number(particleCount) || 85)));\n    let width = Math.max(240, container.clientWidth || 640);\n    let height = Math.max(200, container.clientHeight || 360);\n    let rafId = 0;\n    let time = 0;\n\n    const particles: FlowParticle[] = Array.from({ length: count }, (_, idx) => ({\n      x: ((idx * 73) % 997) / 997 * width,\n      y: ((idx * 137) % 991) / 991 * height,\n      vx: 0,\n      vy: 0,\n      sizeOffset: (idx % 4) * 0.35,\n    }));\n\n    const configureCanvas = () => {\n      const prevW = width;\n      const prevH = height;\n      width = Math.max(240, container.clientWidth || 640);\n      height = Math.max(200, container.clientHeight || 360);\n      if (prevW > 0 && prevH > 0) {\n        const sx = width / prevW;\n        const sy = height / prevH;\n        for (const p of particles) {\n          p.x *= sx;\n          p.y *= sy;\n        }\n      }\n      const dpr = Math.min(window.devicePixelRatio || 1, 2);\n      canvas.width = Math.floor(width * dpr);\n      canvas.height = Math.floor(height * dpr);\n      canvas.style.width = `${width}px`;\n      canvas.style.height = `${height}px`;\n      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);\n    };\n\n    const draw = (dt: number) => {\n      ctx.fillStyle = '#07090e';\n      ctx.fillRect(0, 0, width, height);\n\n      const moveSpeed = Math.max(0.1, Number(speed) || 1);\n      const baseSize = Math.max(0.8, Number(particleSize) || 2.2);\n      const maxLinkAlpha = Math.max(0, Math.min(1, Number(linkOpacity) || 0));\n\n      if (!isReduced) {\n        time += dt * moveSpeed;\n        for (const p of particles) {\n          const angle =\n            Math.sin((p.x / width) * Math.PI * 2 + time * 0.6) +\n            Math.cos((p.y / height) * Math.PI * 2 - time * 0.45);\n          p.vx = p.vx * 0.92 + Math.cos(angle) * 26 * moveSpeed * 0.08;\n          p.vy = p.vy * 0.92 + Math.sin(angle) * 26 * moveSpeed * 0.08;\n\n          if (pointerRef.current.active) {\n            const dx = p.x - pointerRef.current.x;\n            const dy = p.y - pointerRef.current.y;\n            const dist = Math.hypot(dx, dy);\n            if (dist > 4 && dist < 140) {\n              const force = (1 - dist / 140) * 140 * dt;\n              if (pointerMode === 'repel') {\n                p.vx += (dx / dist) * force;\n                p.vy += (dy / dist) * force;\n              } else if (pointerMode === 'attract') {\n                p.vx -= (dx / dist) * force;\n                p.vy -= (dy / dist) * force;\n              } else {\n                p.vx += (-dy / dist) * force;\n                p.vy += (dx / dist) * force;\n              }\n            }\n          }\n\n          p.x += p.vx * dt * 2.4;\n          p.y += p.vy * dt * 2.4;\n          if (p.x < 0) p.x += width;\n          if (p.x > width) p.x -= width;\n          if (p.y < 0) p.y += height;\n          if (p.y > height) p.y -= height;\n        }\n      }\n\n      if (maxLinkAlpha > 0.01) {\n        const threshold = 95;\n        ctx.strokeStyle = color;\n        ctx.lineWidth = 0.8;\n        for (let i = 0; i < particles.length; i++) {\n          for (let j = i + 1; j < particles.length; j++) {\n            const dx = particles[j].x - particles[i].x;\n            const dy = particles[j].y - particles[i].y;\n            const d = Math.hypot(dx, dy);\n            if (d < threshold) {\n              ctx.globalAlpha = (1 - d / threshold) * maxLinkAlpha;\n              ctx.beginPath();\n              ctx.moveTo(particles[i].x, particles[i].y);\n              ctx.lineTo(particles[j].x, particles[j].y);\n              ctx.stroke();\n            }\n          }\n        }\n      }\n\n      ctx.fillStyle = color;\n      for (const p of particles) {\n        ctx.globalAlpha = 0.72;\n        ctx.beginPath();\n        ctx.arc(p.x, p.y, baseSize + p.sizeOffset, 0, Math.PI * 2);\n        ctx.fill();\n      }\n      ctx.globalAlpha = 1;\n    };\n\n    configureCanvas();\n    draw(0);\n\n    let observer: ResizeObserver | null = null;\n    if (typeof ResizeObserver !== 'undefined') {\n      observer = new ResizeObserver(() => {\n        configureCanvas();\n        if (isReduced) draw(0);\n      });\n      observer.observe(container);\n    }\n\n    if (!isReduced) {\n      let last = performance.now();\n      const tick = (now: number) => {\n        const dt = Math.min(0.05, (now - last) / 1000);\n        last = now;\n        draw(dt);\n        rafId = window.requestAnimationFrame(tick);\n      };\n      rafId = window.requestAnimationFrame(tick);\n    }\n\n    return () => {\n      if (rafId) window.cancelAnimationFrame(rafId);\n      observer?.disconnect();\n    };\n  }, [particleCount, speed, particleSize, linkOpacity, pointerMode, color, isReduced]);\n\n  return (\n    <div\n      ref={containerRef}\n      onPointerMove={(e) => {\n        const rect = containerRef.current?.getBoundingClientRect();\n        if (!rect) return;\n        pointerRef.current = { x: e.clientX - rect.left, y: e.clientY - rect.top, active: true };\n      }}\n      onPointerLeave={() => {\n        pointerRef.current.active = false;\n      }}\n      data-testid=\"gwd-particle-field\"\n      data-reduced-motion={isReduced ? 'true' : 'false'}\n      className={`relative w-full h-full min-h-[340px] overflow-hidden rounded-xl border border-white/10 bg-[#07090e] ${className}`}\n    >\n      <canvas ref={canvasRef} className=\"block w-full h-full\" aria-hidden=\"true\" />\n      <div className=\"pointer-events-none absolute inset-x-4 bottom-3 flex items-center justify-between text-[11px] font-mono uppercase tracking-[0.18em] text-white/60\">\n        <span>GWD // PARTICLE FIELD · {pointerMode}</span>\n        <span>{particleCount} PARTICLES</span>\n      </div>\n    </div>\n  );\n};\n\nexport default GwdParticleField;\n",
+      "verified": true
+    },
+    {
+      "language": "ts",
+      "label": "Usage Example",
+      "filename": "GwdParticleFieldExample.tsx",
+      "code": "import React from 'react';\nimport { GwdParticleField } from './GwdParticleField';\n\nexport function GwdParticleFieldExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdParticleField\n  particleCount={85}\n  speed={1}\n  particleSize={2.2}\n  linkOpacity={0.25}\n      />\n    </div>\n  );\n}\n",
+      "verified": true
+    }
+  ],
+  "aiPrompt": "# AI Implementation Prompt — GWD Particle Field (`gwd-particle-field`)\n\n## 1. Purpose\nOriginal GoWorld.Digital Canvas 2D particle swarm combining smooth trigonometric curl-style steering with constellation linking and configurable cursor physics.\n\n## 2. Desired Visual Result\nFluid constellation of glowing particles drifting along continuous vector currents.\n\n## 3. Functional Requirements\n- Render cleanly inside dark-first (`#090a0d`) GWD studio stages without layout collapse.\n- Recalibrate sizing dynamically when container dimensions change (`ResizeObserver` for canvas components).\n- Expose typed props matching every playground control cleanly without spreading unknown DOM attributes.\n- Clean up all timers, intervals, `ResizeObserver` instances, and `requestAnimationFrame` handles on unmount.\n\n## 4. Target Framework\nReact 18/19 + TypeScript (`.tsx`) + Tailwind CSS utilities.\n\n## 5. Dependencies\nNone (pure React + TypeScript + Web APIs)\n\n## 6. Props & Configuration\n  - `particleCount` (`range`, default `85`): Active particle count.\n  - `speed` (`range`, default `1`): Particle drift velocity multiplier.\n  - `particleSize` (`range`, default `2.2`): Base particle dot radius in pixels.\n  - `linkOpacity` (`range`, default `0.25`): Maximum opacity of short-range particle links.\n  - `pointerMode` (`select`, default `\"repel\"`): Interaction field applied around pointer.\n  - `color` (`color`, default `\"#93c5fd\"`): Fill and link color.\n- `reducedMotion` (`boolean`, optional): forces immediate static/reduced rendering.\n- `className` (`string`, optional): extends outer container styling.\n\n## 7. Animation Behaviour\nTrigonometric flow field with toroidal screen wrapping and pointer force vector modes (repel, attract, orbit).\n\n## 8. Responsive Behaviour\nMust adapt smoothly at `375px` (mobile), `768px` (tablet), and `1440px` (desktop) viewports with zero horizontal overflow.\n\n## 9. Accessibility\nMust respect OS `prefers-reduced-motion: reduce` and `reducedMotion` prop, preserve visible `:focus-visible` rings on any interactive buttons/inputs, and maintain WCAG 2.2 AA contrast on foreground text.\n\n## 10. Restrictions & IP Governance\n- 100% original GoWorld.Digital implementation under MIT clearance.\n- NEVER copy, port, or reference code from Commons Clause libraries (`react-bits`, `canvas-ui`, `solid-bits`, `vue-bits`, React Bits Pro).\n- Guard `window.matchMedia`, `ResizeObserver`, and `canvas.getContext('2d')` cleanly for SSR and headless test environments.\n\n## 11. Integration Pattern\nPlace `GwdParticleField.tsx` inside your project component directory, import `{ GwdParticleField }`, pass tuned props or connect to `LIVE_COMPONENT_REGISTRY['gwd-particle-field']`.\n\n## 12. Validation Criteria\n- Renders cleanly in Vitest/JSDOM without uncaught errors or console warnings.\n- Responds accurately to live prop changes in the GWD Playground.\n- Honors `reducedMotion={true}` (`data-reduced-motion=\"true\"`).\n",
+  "aiContext": {
+    "id": "gwd-particle-field",
+    "name": "GWD Particle Field",
+    "description": "Original GoWorld.Digital Canvas 2D particle swarm combining smooth trigonometric curl-style steering with constellation linking and configurable cursor physics.",
+    "source": "gwd-original",
+    "license": "MIT",
+    "frameworks": [
+      "react",
+      "typescript",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [
+      {
+        "name": "particleCount",
+        "type": "range",
+        "default": 85,
+        "description": "Active particle count."
+      },
+      {
+        "name": "speed",
+        "type": "range",
+        "default": 1,
+        "description": "Particle drift velocity multiplier."
+      },
+      {
+        "name": "particleSize",
+        "type": "range",
+        "default": 2.2,
+        "description": "Base particle dot radius in pixels."
+      },
+      {
+        "name": "linkOpacity",
+        "type": "range",
+        "default": 0.25,
+        "description": "Maximum opacity of short-range particle links."
+      },
+      {
+        "name": "pointerMode",
+        "type": "select",
+        "default": "repel",
+        "description": "Interaction field applied around pointer."
+      },
+      {
+        "name": "color",
+        "type": "color",
+        "default": "#93c5fd",
+        "description": "Fill and link color."
+      },
+      {
+        "name": "reducedMotion",
+        "type": "boolean",
+        "default": false,
+        "description": "Forces static/reduced-motion mode for accessibility."
+      }
+    ],
+    "usage": "import React from 'react';\nimport { GwdParticleField } from './GwdParticleField';\n\nexport function GwdParticleFieldExample() {\n  return (\n    <div className=\"p-6 bg-[#090a0d]\">\n      <GwdParticleField\n  particleCount={85}\n  speed={1}\n  particleSize={2.2}\n  linkOpacity={0.25}\n      />\n    </div>\n  );\n}\n",
+    "limitations": [
+      "Designed primarily for dark-first studio surfaces (#090a0d baseline); verify contrast if placed over bright light-mode paper without a dark container.",
+      "Requires client-side hydration for interactive pointer and canvas effects; SSR outputs accessible container shell cleanly."
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": false,
+      "notes": "Honors prefers-reduced-motion and reducedMotion prop; interactive buttons/inputs retain WCAG 2.2 AA focus-visible outlines."
+    },
+    "responsiveBehaviour": "Responsive across 375px mobile, 768px tablet, and 1440px desktop with zero horizontal overflow and automatic container resizing.",
+    "relatedIds": [
+      "gwd-neural-field",
+      "gwd-interactive-grid",
+      "gwd-ascii-stream",
+      "gwd-orbit-telemetry"
+    ]
+  },
+  "documentationMarkdown": "# GWD Particle Field (`gwd-particle-field`)\n\n> **Status:** `GWD_ORIGINAL` · **License:** `MIT` · **Commercial Use:** `cleared` · **Category:** `Backgrounds`\n\nOriginal GoWorld.Digital Canvas 2D particle swarm combining smooth trigonometric curl-style steering with constellation linking and configurable cursor physics.\n\n## Installation & Dependencies\n\n- **Runtime Dependencies:** None (React + Tailwind CSS + standard Web APIs only)\n- **Copy Target:** `src/components/gwd/GwdParticleField.tsx`\n- **License Note:** Original GWD implementation; commercial clearance governed by GoWorld.Digital IP policy. Zero Commons Clause or third-party proprietary dependencies.\n\n## Props Reference\n\n| Prop | Type | Default | Description |\n|---|---|---|---|\n| `particleCount` | `range` | `85` | Active particle count. |\n| `speed` | `range` | `1` | Particle drift velocity multiplier. |\n| `particleSize` | `range` | `2.2` | Base particle dot radius in pixels. |\n| `linkOpacity` | `range` | `0.25` | Maximum opacity of short-range particle links. |\n| `pointerMode` | `select` | `\"repel\"` | Interaction field applied around pointer. |\n| `color` | `color` | `\"#93c5fd\"` | Fill and link color. |\n| `reducedMotion` | `boolean` | `false` | Overrides motion to static/reduced mode for accessibility testing. |\n| `className` | `string` | `\"\"` | Optional utility classes appended to outer container. |\n\n## Responsive & Accessibility Notes\n\n- **Responsive Viewports:** Tested to prevent horizontal overflow across `375px` (mobile), `768px` (tablet), and `1440px` (desktop), using `ResizeObserver` where canvas scaling applies.\n- **Reduced Motion:** Honors both `prefers-reduced-motion: reduce` and the explicit `reducedMotion` prop, falling back cleanly without continuous `requestAnimationFrame` loops.\n- **Keyboard & ARIA:** Decorative/canvas surface keeps focus unobtrusive while supporting optional pointer inspection.\n",
+  "relatedIds": [
+    "gwd-neural-field",
+    "gwd-interactive-grid",
+    "gwd-ascii-stream",
+    "gwd-orbit-telemetry"
+  ],
+  "tokens": {
+    "colors": [
+      "#07090e",
+      "#93c5fd"
+    ],
+    "fonts": [
+      "Space Grotesk",
+      "Instrument Serif",
+      "JetBrains Mono"
+    ]
+  }
+}

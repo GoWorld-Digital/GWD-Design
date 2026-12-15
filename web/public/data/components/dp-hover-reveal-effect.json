@@ -1,0 +1,95 @@
+{
+  "id": "dp-hover-reveal-effect",
+  "slug": "hover-reveal-effect",
+  "aliases": [
+    "design-prompts/hover-reveal-effect"
+  ],
+  "name": "Hover reveal effect",
+  "shortDescription": "Source: https://x.com/emilylambert/status/2005113433780617713",
+  "description": "Source: https://x.com/emilylambert/status/2005113433780617713",
+  "section": "backgrounds",
+  "sections": [
+    "backgrounds",
+    "components"
+  ],
+  "category": "Backgrounds",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/hover-reveal-effect/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 76,
+  "visualScore": 5,
+  "deslopScore": 4,
+  "dependencies": [],
+  "tags": [
+    "Animations & Backgrounds",
+    "design-prompts",
+    "cc0",
+    "landing page",
+    "hover effect",
+    "animation"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/hover-reveal-effect/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/hover-reveal-effect/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "I want to create a personal portfolio landing page for \\[YOUR NAME\\]. The page should be a full-screen hero section with a large headshot image \\[IMAGE ONE\\] as the background, centered and covering the entire viewport. My name should appear in the top left corner in a large, elegant serif font (like Playfair Display) with the first and last name stacked on separate lines. In the top right corner, add a \"Portfolio\" link. At the bottom right, include social media icons for Instagram, X/Twitter, YouTube, and LinkedIn that link to my profiles - use solid filled SVG icons so they're clearly visible.\\\n\\\nThe main interactive feature should be a blob cursor effect that follows the mouse. When the user hovers over the page, an organic, gooey blob shape should appear and follow the cursor with a slight lag for a smooth, fluid feel. This blob should act as a \"reveal\" mask that shows a second version of the headshot \\[IMAGE TWO\\] - so as the user moves their cursor around, they're essentially revealing an alternate image underneath. The blob should have a trailing effect where smaller, fading blob shapes follow behind based on cursor speed - faster movement creates more pronounced trails. Add subtle animated wave lines in the background that respond gently to mouse movement.\\\n\\\nAll text elements (my name, the Portfolio link, and the social icons) should dynamically invert to white when the blob cursor hovers over them, so they remain visible against the revealed image. The transitions should be smooth with a 300ms duration. Add a subtle parallax effect where elements shift slightly in the opposite direction of cursor movement to create depth. The overall aesthetic should be minimal and sophisticated with a white background, letting the photography and interactive elements be the focal point.",
+  "aiContext": {
+    "id": "dp-hover-reveal-effect",
+    "name": "Hover reveal effect",
+    "description": "Source: https://x.com/emilylambert/status/2005113433780617713",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Hover reveal effect\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`hover-reveal-effect`, pinned `6c609069`)\n- **Category:** Animations & Backgrounds (mapped: `Backgrounds`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nSource: https://x.com/emilylambert/status/2005113433780617713\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** None extracted\n- **Fonts:** `Portfolio` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Hover reveal effect\n\n> Category: Animations & Backgrounds  ·  Industry: General\n> Auto-scaffolded from prompt [`hover-reveal-effect`](../../prompts/hover-reveal-effect/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nSource: https://x.com/emilylambert/status/2005113433780617713\n\n## 2. Color Palette & Roles\n\n_No colors captured from the source prompt._\n\n## 3. Typography\n\n- `Portfolio`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- The transitions should be smooth with a 300ms duration\n\n## 8. Voice & Brand\n\nSource: https://x.com/emilylambert/status/2005113433780617713\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/hover-reveal-effect/preview.png",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/hover-reveal-effect/preview.png",
+  "tokens": {
+    "fonts": [
+      "Portfolio"
+    ]
+  }
+}

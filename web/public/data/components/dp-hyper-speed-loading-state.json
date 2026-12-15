@@ -1,0 +1,98 @@
+{
+  "id": "dp-hyper-speed-loading-state",
+  "slug": "hyper-speed-loading-state",
+  "aliases": [
+    "design-prompts/hyper-speed-loading-state"
+  ],
+  "name": "Hyper-Speed Loading State",
+  "shortDescription": "Loading animation UI featuring a character-like loader with animated lines, a body made from geometric shapes, and moving horizontal lines across the background. The loader have smooth…",
+  "description": "Loading animation UI featuring a character-like loader with animated lines, a body made from geometric shapes, and moving horizontal lines across the background. The loader have smooth animations with multiple synchronized motion effects including rotation, translation, and opacity fades.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/hyper-speed-loading-state/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 80,
+  "visualScore": 3,
+  "deslopScore": 5,
+  "dependencies": [],
+  "tags": [
+    "Components",
+    "design-prompts",
+    "cc0",
+    "animation",
+    "loading"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/hyper-speed-loading-state/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/hyper-speed-loading-state/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Create a complete loading animation UI featuring the spinner design from the provided code: a character-like loader with animated lines, a body made from geometric shapes, and moving horizontal lines across the background. The loader should have smooth animations with multiple synchronized motion effects including rotation, translation, and opacity fades. The design should showcase the full animation in action with a clean, centered presentation and minimal background to highlight the animation effects.\n\nHere is a reference implementation:\n\n~~~html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Hyper-Speed Loading State</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n  <script src=\"https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js\"></script>\n  <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n  <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n  <link href=\"https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Space+Grotesk:wght@500;700&display=swap\" rel=\"stylesheet\">\n  <style>\n    @view-transition {\n      navigation: auto;\n    }\n\n    /* --- REPLICATED LOADER CSS --- */\n    .loader {\n      position: absolute;\n      top: 50%;\n      margin-left: -50px;\n      left: 50%;\n      animation: speeder 0.4s linear infinite;\n      z-index: 10;\n    }\n\n    .loader > span {\n      height: 5px;\n      width: 35px;\n      background: #000;\n      position: absolute;\n      top: -19px;\n      left: 60px;\n      border-radius: 2px 10px 1px 0;\n    }\n\n    .base span {\n      position: absolute;\n      width: 0;\n      height: 0;\n      border-top: 6px solid transparent;\n      border-right: 100px solid #000;\n      border-bottom: 6px solid transparent;\n    }\n\n    .base span:before {\n      content: \"\";\n      height: 22px;\n      width: 22px;\n      border-radius: 50%;\n      background: #000;\n      position: absolute;\n      right: -110px;\n      top: -16px;\n    }\n\n    .base span:after {\n      content: \"\";\n      position: absolute;\n      width: 0;\n      height: 0;\n      border-top: 0 solid transparent;\n      border-right: 55px solid #000;\n      border-bottom: 16px solid transparent;\n      top: -16px;\n      right: -98px;\n    }\n\n    .face {\n      position: absolute;\n      height: 12px;\n      width: 20px;\n      background: #000;\n      border-radius: 20px 20px 0 0;\n      transform: rotate(-40deg);\n      right: -125px;\n      top: -15px;\n    }\n\n    .face:after {\n      content: \"\";\n      height: 12px;\n      width: 12px;\n      background: #000;\n      right: 4px;\n      top: 7px;\n      position: absolute;\n      transform: rotate(40deg);\n      transform-origin: 50% 50%;\n      border-radius: 0 0 0 2px;\n    }\n\n    .loader > span > span:nth-child(1),\n    .loader > span > span:nth-child(2),\n    .loader > span > span:nth-child(3),\n    .loader > span > span:nth-child(4) {\n      width: 30px;\n      height: 1px;\n      background: #000;\n      position: absolute;\n      animation: fazer1 0.2s linear infinite;\n    }\n\n    .loader > span > span:nth-child(2) {\n      top: 3px;\n      animation: fazer2 0.4s linear infinite;\n    }\n\n    .loader > span > span:nth-child(3) {\n      top: 1px;\n      animation: fazer3 0.4s linear infinite;\n      animation-delay: -1s;\n    }\n\n    .loader > span > span:nth-child(4) {\n      top: 4px;\n      animation: fazer4 1s linear infinite;\n      animation-delay: -1s;\n    }\n\n    @keyframes fazer1 {\n      0% { left: 0; }\n      100% { left: -80px; opacity: 0; }\n    }\n    @keyframes fazer2 {\n      0% { left: 0; }\n      100% { left: -100px; opacity: 0; }\n    }\n    @keyframes fazer3 {\n      0% { left: 0; }\n      100% { left: -50px; opacity: 0; }\n    }\n    @keyframes fazer4 {\n      0% { left: 0; }\n      100% { left: -150px; opacity: 0; }\n    }\n\n    @keyframes speeder {\n      0% { transform: translate(2px, 1px) rotate(0deg); }\n      10% { transform: translate(-1px, -3px) rotate(-1deg); }\n      20% { transform: translate(-2px, 0px) rotate(1deg); }\n      30% { transform: translate(1px, 2px) rotate(0deg); }\n      40% { transform: translate(1px, -1px) rotate(1deg); }\n      50% { transform: translate(-1px, 3px) rotate(-1deg); }\n      60% { transform: translate(-1px, 1px) rotate(0deg); }\n      70% { transform: translate(3px, 1px) rotate(-1deg); }\n      80% { transform: translate(-2px, -1px) rotate(1deg); }\n      90% { transform: translate(2px, 1px) rotate(0deg); }\n      100% { transform: translate(1px, -2px) rotate(-1deg); }\n    }\n\n    .longfazers {\n      position: absolute;\n      width: 100%;\n      height: 100%;\n      overflow: hidden;\n      pointer-events: none;\n    }\n\n    .longfazers span {\n      position: absolute;\n      height: 2px;\n      width: 20%;\n      background: #000;\n      opacity: 0.1;\n    }\n\n    .longfazers span:nth-child(1) {\n      top: 20%;\n      animation: lf 0.6s linear infinite;\n      animation-delay: -5s;\n    }\n\n    .longfazers span:nth-child(2) {\n      top: 40%;\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-hyper-speed-loading-state",
+    "name": "Hyper-Speed Loading State",
+    "description": "Loading animation UI featuring a character-like loader with animated lines, a body made from geometric shapes, and moving horizontal lines across the background. The loader have smooth…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Hyper-Speed Loading State\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`hyper-speed-loading-state`, pinned `6c609069`)\n- **Category:** Components (mapped: `UI Components`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nLoading animation UI featuring a character-like loader with animated lines, a body made from geometric shapes, and moving horizontal lines across the background. The loader have smooth animations with multiple synchronized motion effects including rotation, translation, and opacity fades.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#000`, `#FDFDFD`\n- **Fonts:** `Outfit`, `Space Grotesk` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Hyper-Speed Loading State\n\n> Category: Components  ·  Industry: General\n> Auto-scaffolded from prompt [`hyper-speed-loading-state`](../../prompts/hyper-speed-loading-state/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nLoading animation UI featuring a character-like loader with animated lines, a body made from geometric shapes, and moving horizontal lines across the background. The loader have smooth animations with multiple synchronized motion effects including rotation, translation, and opacity fades.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#000`\n- `#FDFDFD`\n\n## 3. Typography\n\n- `Outfit`\n- `Space Grotesk`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- The loader should have smooth animations with multiple synchronized motion effects including rotation, translation, and opacity fades\n- @view-transition {\n- <iconify-icon icon=\"lucide:zap\" class=\"text-white text-lg group-hover:scale-110 transition-transform\"></iconify-icon>\n- The loader have smooth animations with multiple synchronized motion effects including rotation, translation, and opacity fades\n\n## 8. Voice & Brand\n\nLoading animation UI featuring a character-like loader with animated lines, a body made from geometric shapes, and moving horizontal lines across the background. The loader have smooth animations with multiple synchronized motion effects including rotation, translation, and opacity fades.\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/hyper-speed-loading-state/preview.png",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/hyper-speed-loading-state/preview.png",
+  "tokens": {
+    "colors": [
+      "#000",
+      "#FDFDFD"
+    ],
+    "fonts": [
+      "Outfit",
+      "Space Grotesk"
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "dp-parallax-stars-background",
+  "slug": "parallax-stars-background",
+  "aliases": [
+    "design-prompts/parallax-stars-background"
+  ],
+  "name": "Parallax Stars Background",
+  "shortDescription": "A mesmerizing space-themed background with animated parallax pixel stars and a radial gradient atmosphere. Features three layers of stars moving at different speeds to create depth.",
+  "description": "A mesmerizing space-themed background with animated parallax pixel stars and a radial gradient atmosphere. Features three layers of stars moving at different speeds to create depth.",
+  "section": "backgrounds",
+  "sections": [
+    "backgrounds",
+    "components"
+  ],
+  "category": "Backgrounds",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/parallax-stars-background/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 69,
+  "visualScore": 4,
+  "deslopScore": 4,
+  "dependencies": [],
+  "tags": [
+    "Animations & Backgrounds",
+    "design-prompts",
+    "cc0",
+    "background",
+    "animation"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/parallax-stars-background/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/parallax-stars-background/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "This is a reference implementation of a parallax stars background\n\n~~~/README.md\n# Parallax Stars Background\n\nA mesmerizing space-themed background component with animated parallax pixel stars and a radial gradient atmosphere.\n\n## Features\n- **Pure CSS/JS Animation**: Uses efficient `box-shadow` rendering for thousands of particles.\n- **Parallax Effect**: Three layers of stars moving at different speeds to create depth.\n- **Radial Gradient Atmosphere**: Creates a deep space feel.\n- **Customizable**: Adjustable speed and title text.\n- **Responsive**: Adapts to screen size.\n\n## Usage\n\n```tsx\nimport { ParallaxStarsBackground } from '@/sd-components/a17695b3-944f-4e4b-9d72-b0cfd61b9bb8';\n\nfunction App() {\n  return (\n    <ParallaxStarsBackground \n      title=\"MY AWESOME\\nSPACE APP\" \n      speed={1.5}\n    >\n      <button className=\"px-6 py-2 border border-white text-white hover:bg-white hover:text-black transition-colors rounded-full uppercase tracking-widest text-sm\">\n        Enter the Void\n      </button>\n    </ParallaxStarsBackground>\n  );\n}\n```\n\n## Props\n\n| Prop | Type | Default | Description |\n|------|------|---------|-------------|\n| `title` | `string` | \"PURE CSS\\nPARALLAX PIXEL STARS\" | Main title text. Use `\\n` for line breaks. |\n| `children` | `ReactNode` | undefined | Optional content to render below the title. |\n| `className` | `string` | \"\" | Additional classes for the container. |\n| `speed` | `number` | 1 | Animation speed multiplier. Higher is faster. |\n~~~\n\n~~~/src/App.tsx\nimport React from 'react';\nimport { ParallaxStarsBackground } from './Component';\n\nexport default function App() {\n  return (\n    <div className=\"w-full min-h-screen\">\n      <ParallaxStarsBackground \n        speed={1}\n      />\n    </div>\n  );\n}\n~~~\n\n~~~/package.json\n\n{\n  \"name\": \"parallax-stars-background\",\n  \"version\": \"1.0.0\",\n  \"description\": \"A mesmerizing space-themed background with animated parallax pixel stars and a radial gradient atmosphere.\",\n  \"main\": \"src/Component.tsx\",\n  \"dependencies\": {\n    \"react\": \"^18.2.0\",\n    \"react-dom\": \"^18.2.0\",\n    \"lucide-react\": \"^0.344.0\",\n    \"framer-motion\": \"^11.0.8\",\n    \"clsx\": \"^2.1.0\",\n    \"tailwind-merge\": \"^2.2.1\"\n  }\n}\n~~~\n\n~~~/src/Component.tsx\nimport React, { useMemo } from 'react';\n\n// Types for the component props\nexport interface ParallaxStarsBackgroundProps {\n  /**\n   * Title text to display in the center\n   * @default \"PURE CSS PARALLAX PIXEL STARS\"\n   */\n  title?: string;\n  /**\n   * Subtitle or additional content\n   */\n  children?: React.ReactNode;\n  /**\n   * Class name for the container\n   */\n  className?: string;\n  /**\n   * Speed multiplier for the animation\n   * @default 1\n   */\n  speed?: number;\n}\n\n// Helper to generate random box shadows\nconst generateBoxShadows = (n: number) => {\n  let value = `${Math.floor(Math.random() * 2000)}px ${Math.floor(Math.random() * 2000)}px #FFF`;\n  for (let i = 2; i <= n; i++) {\n    value += `, ${Math.floor(Math.random() * 2000)}px ${Math.floor(Math.random() * 2000)}px #FFF`;\n  }\n  return value;\n};\n\nexport function ParallaxStarsBackground({\n  title = \"PURE CSS\\nPARALLAX PIXEL STARS\",\n  children,\n  className = \"\",\n  speed = 1\n}: ParallaxStarsBackgroundProps) {\n  // Memoize shadows so they don't regenerate on re-renders\n  const shadowsSmall = useMemo(() => generateBoxShadows(700), []);\n  const shadowsMedium = useMemo(() => generateBoxShadows(200), []);\n  const shadowsBig = useMemo(() => generateBoxShadows(100), []);\n\n  return (\n    <div className={`relative w-full h-screen overflow-hidden bg-[#090A0F] font-['Lato'] ${className}`}>\n      {/* Inline styles for the gradient and animations */}\n      <style>{`\n        .bg-radial-space {\n          background: radial-gradient(ellipse at bottom, #1B2735 0%, #090A0F 100%);\n        }\n        @keyframes animStar {\n          from { transform: translateY(0px); }\n          to { transform: translateY(-2000px); }\n        }\n        .text-gradient-clip {\n          background: linear-gradient(to bottom, white 0%, #38495a 100%);\n          -webkit-background-clip: text;\n          -webkit-text-fill-color: transparent;\n        }\n      `}</style>\n\n      {/* Background Gradient */}\n      <div className=\"absolute inset-0 bg-radial-space z-0\" />\n\n      {/* Stars Layer 1 (Small) */}\n      <div \n        className=\"absolute left-0 top-0 w-[1px] h-[1px] bg-transparent z-10 animate-[animStar_50s_linear_infinite]\"\n        style={{ \n          boxShadow: shadowsSmall,\n          animationDuration: `${50 / speed}s`\n        }}\n      >\n        <div \n          className=\"absolute top-[2000px] w-[1px] h-[1px] bg-transparent\"\n          style={{ boxShadow: shadowsSmall }}\n        />\n      </div>\n\n      {/* Stars Layer 2 (Medium) */}\n      <div \n        className=\"absolute left-0 top-0 w-[2px] h-[2px] bg-transparent z-10 animate-[animStar_100s_linear_infinite]\"\n        style={{ \n          boxShadow: shadowsMedium,\n          animationDuration: `${100 / speed}s`\n        }}\n      >\n        <div \n          className=\"absolute to\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-parallax-stars-background",
+    "name": "Parallax Stars Background",
+    "description": "A mesmerizing space-themed background with animated parallax pixel stars and a radial gradient atmosphere. Features three layers of stars moving at different speeds to create depth.",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Parallax Stars Background\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`parallax-stars-background`, pinned `6c609069`)\n- **Category:** Animations & Backgrounds (mapped: `Backgrounds`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA mesmerizing space-themed background with animated parallax pixel stars and a radial gradient atmosphere. Features three layers of stars moving at different speeds to create depth.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#FFF`, `#090A0F`, `#1B2735`, `#38495a`\n- **Fonts:** `PURE CSS PARALLAX PIXEL STARS`, `Lato` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Parallax Stars Background\n\n> Category: Animations & Backgrounds  ·  Industry: General\n> Auto-scaffolded from prompt [`parallax-stars-background`](../../prompts/parallax-stars-background/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nA mesmerizing space-themed background with animated parallax pixel stars and a radial gradient atmosphere. Features three layers of stars moving at different speeds to create depth.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#FFF`\n- `#090A0F`\n- `#1B2735`\n- `#38495a`\n\n## 3. Typography\n\n- `PURE CSS PARALLAX PIXEL STARS`\n- `Lato`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- <button className=\"px-6 py-2 border border-white text-white hover:bg-white hover:text-black transition-colors rounded-full uppercase tracking-widest text-sm\">\n- \"framer-motion\": \"^11\n\n## 8. Voice & Brand\n\nA mesmerizing space-themed background with animated parallax pixel stars and a radial gradient atmosphere. Features three layers of stars moving at different speeds to create depth.\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/parallax-stars-background/preview.mp4",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/parallax-stars-background/preview.mp4",
+  "tokens": {
+    "colors": [
+      "#FFF",
+      "#090A0F",
+      "#1B2735",
+      "#38495a"
+    ],
+    "fonts": [
+      "PURE CSS PARALLAX PIXEL STARS",
+      "Lato"
+    ]
+  }
+}

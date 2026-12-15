@@ -1,0 +1,106 @@
+{
+  "id": "dp-neumorphism",
+  "slug": "neumorphism",
+  "aliases": [
+    "design-prompts/neumorphism"
+  ],
+  "name": "Neumorphism",
+  "shortDescription": "Neumorphism creates the illusion of physical depth through carefully balanced dual shadows",
+  "description": "Neumorphism creates the illusion of physical depth through carefully balanced dual shadows\nSource: designprompts.dev",
+  "section": "design-systems",
+  "sections": [
+    "design-systems",
+    "components"
+  ],
+  "category": "Layouts",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/neumorphism/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 85,
+  "visualScore": 5,
+  "deslopScore": 8,
+  "dependencies": [],
+  "tags": [
+    "Design Systems & Styles",
+    "design-prompts",
+    "cc0",
+    "style"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/neumorphism/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/neumorphism/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "<design-system>\n\n# Neumorphism (Soft UI) Design System\n\n## Design Philosophy\n\n**Core Principles**: Neumorphism creates the illusion of physical depth through carefully balanced dual shadows—one light source from the top-left, one dark shadow falling bottom-right—on monochromatic backgrounds. Elements appear to either extrude from the surface (convex/raised) or be pressed into it (concave/inset). The effect mimics soft, pillowed physical objects with realistic lighting, creating a \"molded from the same material\" aesthetic. Every element feels like it's part of the same continuous surface, either raised or pressed, never flat.\n\n**Vibe**: Tactile, calm, modern, and physically grounded. This is UI that feels like cooler matte plastic or soft ceramic. It is satisfying and tangible. The aesthetic is deliberately restrained, utilizing a cooler grey palette to feel fresh and distinct from \"warm\" legacy neumorphism. The design prioritizes accessibility with WCAG AA compliant contrast ratios while maintaining the soft aesthetic.\n\n**Unique Visual Signatures**:\n\n- **Dual opposing RGB shadows** (top-left light, bottom-right dark) using alpha transparency for smoother, more realistic blending than solid hex shadows.\n\n- **Monochromatic \"Cool Grey\" discipline** `#E0E5EC`) where shadows and highlights do all the visual heavy lifting. No flat backgrounds.\n\n- **Same-surface illusion**: Elements appear to be part of the same material as the background—molded, not placed.\n\n- **Deep Inset States**: Wells for icons and inputs that feel significantly deeper `insetDeep`) than standard pressed states, creating true 3D depth.\n\n- **Soft, Hyper-Rounded Corners**: `32px` for containers and `16px` for smaller elements, reinforcing the pillowed, organic aesthetic.\n\n- **Complex Nested Depth**: Visuals formed by nesting elements (Extruded → Inset → Extruded) to showcase the physics of the system.\n\n- **Smooth Micro-interactions**: 300ms transitions with scale, rotation, and shadow depth changes. Floating animations for ambient motion.\n\n- **Mobile-First Responsive**: Fully responsive with touch-friendly targets (44px minimum), hamburger menu, and maintained neumorphic aesthetic on all screen sizes.\n\n---\n\n## Design Token System (The DNA)\n\n### Colors (Light Mode - Cool Monochromatic)\n\nThe entire palette is built around a single base cool grey. **All visual interest comes from shadow play, not color variety.**\n\n- **Background**: `#E0E5EC` — The base \"cool clay\" surface. Everything is molded from this.\n\n- **Foreground**: `#3D4852` — Dark blue-grey for primary text. Excellent contrast (7.5:1 ratio) for optimal readability.\n\n- **Muted**: `#6B7280` — Cool grey for secondary text with WCAG AA compliant contrast (4.6:1 ratio on the background).\n\n- **Accent**: `#6C63FF` — Soft violet for interactive highlights. Used sparingly for CTAs and focus states.\n\n- **Accent Light**: `#8B84FF` — Lighter violet for gradients and hover states.\n\n- **Accent Secondary**: `#38B2AC` — Teal for success states, checkmarks, and positive indicators.\n\n- **Border**: `transparent` — Neumorphism **never** uses borders; shadows define all edges.\n\n**Shadow Colors** (CRITICAL - RGBA for Smoothness):\n\n- **Shadow Light**: `rgba(255, 255, 255, 0.5-0.6)` — Pure white with transparency for the light-source shadow (top-left).\n\n- **Shadow Dark**: `rgb(163, 177, 198, 0.6-0.7)` — A specific cool blue-grey shadow color that matches the background tone perfectly (bottom-right).\n\n### Typography\n\n- **Display Font**: **\"Plus Jakarta Sans\"** (500, 600, 700, 800) — Modern geometric sans for headlines. Applied via `.font-display` class.\n\n- **Body Font**: **\"DM Sans\"** (400, 500, 700) — Clean, highly legible sans-serif for all body text and UI elements.\n\n- **Weights**:\n\n- Display Headings: `font-extrabold` (800) with `tracking-tight`\n\n- Headings: `font-bold` (700) with `tracking-tight`\n\n- Body: `font-normal` (400) to `font-medium` (500)\n\n- **Colors**:\n\n- Primary: `#3D4852` (excellent contrast)\n\n- Secondary/Muted: `#6B7280` (WCAG AA compliant)\n\n- **Scale**: Responsive scale from `text-sm` (14px) to `text-7xl` (72px) for hero headlines\n\n### Radius\n\n- **Container / Card**: `32px` `rounded-[32px]`) — Very soft, friendly corners.\n\n- **Base / Button**: `16px` `rounded-2xl`).\n\n- **Inner Elements**: `12px` `rounded-xl`) or `9999px` `rounded-full`).\n\n### Shadows & Effects (The Physics)\n\nShadows are defined using `rgba` for a premium, smooth finish.\n\n**Extruded (Standard)** — The default resting state:\n\n~~~css\n\nbox-shadow: 9px 9px 16px rgb(163,177,198,0.6), -9px -9px 16px rgba(255,255,255,0.5);\n~~~\n\n- **Tailwind**: `shadow-[9px_9px_16px_rgb(163,177,198,0.6),-9px_-9px_16px_rgba(255,255,255,0.5)]`\n\n**Extruded Hover (Lifted)** — For hover states:\n\n~~~css\n\nbox-shadow: 12px 12px 20px rgb(163,177,198,0.7), -12px -12px 20px rgba(255,255,255,0.6);\n~~~\n\n- **Tailwind**: `shadow-[12px_12px_20px_rgb(163,177,198,0.7),-12px_-12px_20px_rgba(255,255,255,0.6)]`\n\n**Extruded Small** — For smaller elements:\n\n~~~css\n\nbox-shadow:\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-neumorphism",
+    "name": "Neumorphism",
+    "description": "Neumorphism creates the illusion of physical depth through carefully balanced dual shadows",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Neumorphism\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`neumorphism`, pinned `6c609069`)\n- **Category:** Design Systems & Styles (mapped: `Layouts`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nNeumorphism creates the illusion of physical depth through carefully balanced dual shadows\nSource: designprompts.dev\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#E0E5EC`, `#3D4852`, `#6B7280`, `#6C63FF`, `#8B84FF`, `#38B2AC`, `#A0AEC0`, `#A3B1C6`, `#8B95A5`\n- **Fonts:** `Cool Grey`, `Plus Jakarta Sans`, `DM Sans` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Neumorphism\n\n> Category: Design Systems & Styles  ·  Industry: General\n> Auto-scaffolded from prompt [`neumorphism`](../../prompts/neumorphism/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nNeumorphism creates the illusion of physical depth through carefully balanced dual shadows\nSource: designprompts.dev\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#E0E5EC`\n- `#3D4852`\n- `#6B7280`\n- `#6C63FF`\n- `#8B84FF`\n- `#38B2AC`\n- `#A0AEC0`\n- `#A3B1C6`\n- `#8B95A5`\n\n## 3. Typography\n\n- `Cool Grey`\n- `Plus Jakarta Sans`\n- `DM Sans`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- Floating animations for ambient motion\n- - **Accent Light**: `#8B84FF` — Lighter violet for gradients and hover states\n- **Extruded Hover (Lifted)** — For hover states:\n- - **Transition**: `duration-300 ease-out`\n- - **Hover State**: `translate-y-[-1px]` (slight lift) + `Extruded Hover` shadow\n\n## 8. Voice & Brand\n\nNeumorphism creates the illusion of physical depth through carefully balanced dual shadows\nSource: designprompts.dev\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/neumorphism/preview.png",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/neumorphism/preview.png",
+  "tokens": {
+    "colors": [
+      "#E0E5EC",
+      "#3D4852",
+      "#6B7280",
+      "#6C63FF",
+      "#8B84FF",
+      "#38B2AC",
+      "#A0AEC0",
+      "#A3B1C6",
+      "#8B95A5"
+    ],
+    "fonts": [
+      "Cool Grey",
+      "Plus Jakarta Sans",
+      "DM Sans"
+    ]
+  }
+}

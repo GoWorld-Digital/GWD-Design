@@ -1,0 +1,100 @@
+{
+  "id": "craft-anti-ai-slop",
+  "slug": "craft-anti-ai-slop",
+  "aliases": [
+    "anti-ai-slop-rules"
+  ],
+  "name": "Anti-AI-Slop Craft Rules",
+  "shortDescription": "Actionable P0/P1/P2 design lint criteria eliminating default LLM tells, indigo accents, emoji icons, and fabricated metrics.",
+  "description": "Universal UI craft rulebook adapted from Apache-2.0 OpenDesign craft/anti-ai-slop.md (originally adapted from MIT-licensed referodesign/refero_skill, © Refero Design). Defines seven P0 blocking tells plus P1/P2 craft checks to preserve human authorship and visual distinctiveness.",
+  "section": "ai-design",
+  "sections": [
+    "ai-design",
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind",
+    "react"
+  ],
+  "source": "open-design/craft/anti-ai-slop.md",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/blob/main/craft/anti-ai-slop.md",
+  "license": "Apache-2.0 (adapted from MIT refero_skill)",
+  "licenseStatus": "Apache-2.0 OpenDesign craft rulebook; originally adapted from MIT referodesign/refero_skill (© Refero Design). Attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "ADAPTED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 80,
+  "visualScore": 9,
+  "deslopScore": 10,
+  "dependencies": [],
+  "tags": [
+    "craft",
+    "anti-ai-slop",
+    "open-design",
+    "quality",
+    "lint",
+    "rulebook"
+  ],
+  "install": {
+    "command": "# Reference craft guide — apply rules inside system prompts and review checklists",
+    "imports": "// Guidance rulebook adapted with Apache-2.0 & MIT Refero Design attribution.",
+    "configuration": "Pair with gwd-core-dark or active DesignSystemEntry tokens.",
+    "usage": "// Enforce P0 checks before promoting components to APPROVED or PRODUCTION_READY.",
+    "requirements": [
+      "Preserve attribution to OpenDesign (Apache-2.0) and refero_skill (MIT © Refero Design)"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Apply OpenDesign Anti-AI-Slop P0/P1 rules (Apache-2.0 / MIT Refero Design): forbid default Tailwind indigo (#6366f1), decorative purple-to-blue hero gradients, emojis as UI icons, rounded cards with colored left borders, invented metrics ('10x faster', '99.9% uptime'), and lorem ipsum. Aim for ~80% proven ergonomics + ~20% distinctive intentional typographic or micro-interactive craft.",
+  "aiContext": {
+    "id": "craft-anti-ai-slop",
+    "name": "Anti-AI-Slop Craft Rules",
+    "description": "Universal anti-slop lint checklist adapted from open-design/craft/anti-ai-slop.md.",
+    "source": "open-design/craft/anti-ai-slop.md",
+    "license": "Apache-2.0 (adapted from MIT refero_skill)",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind",
+      "react"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Inject into AI review/authoring prompts and pre-merge visual QA.",
+    "limitations": [
+      "Guidance & lint checklist only; contains no runtime components"
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Works alongside craft-accessibility-baseline."
+    },
+    "responsiveBehaviour": "Applies across mobile, tablet, and desktop layouts.",
+    "relatedIds": [
+      "craft-accessibility-baseline",
+      "craft-typography",
+      "craft-color"
+    ]
+  },
+  "documentationMarkdown": "# Anti-AI-Slop Craft Rules\n\n> **Attribution:** Adapted from `sergiomonteiro-atlas/open-design` (`craft/anti-ai-slop.md`, Apache-2.0), which adapted MIT-licensed [`referodesign/refero_skill`](https://github.com/referodesign/refero_skill) (© Refero Design).\n\n## P0 Blocking Tells\n1. Default Tailwind indigo (`#6366f1`, `#4f46e5`, `#8b5cf6`) used as arbitrary accent.\n2. Two-stop purple/blue/cyan decorative hero gradients.\n3. Emoji characters used inside headings, buttons, or icon slots instead of clean 1.6px monoline SVGs.\n4. Hardcoded sans-serif when design system binds serif display typography.\n5. Rounded cards with thick colored left-border bars.\n6. Fabricated metrics (`10x faster`, `99.9% uptime`).\n7. Placeholder filler copy (`lorem ipsum`, `feature one`).",
+  "relatedIds": [
+    "craft-accessibility-baseline",
+    "craft-typography",
+    "craft-color"
+  ],
+  "tokens": {
+    "colors": [
+      "#090a0d",
+      "#f4f1eb",
+      "#93c5fd"
+    ]
+  }
+}

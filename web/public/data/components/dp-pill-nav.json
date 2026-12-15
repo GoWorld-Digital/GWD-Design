@@ -1,0 +1,103 @@
+{
+  "id": "dp-pill-nav",
+  "slug": "pill-nav",
+  "aliases": [
+    "design-prompts/pill-nav"
+  ],
+  "name": "Pill Nav",
+  "shortDescription": "A premium, minimalist pill-shaped navigation component with GSAP-powered hover effects, rotating logo animation, and responsive mobile menu. Features a unique 'rising circle' background…",
+  "description": "A premium, minimalist pill-shaped navigation component with GSAP-powered hover effects, rotating logo animation, and responsive mobile menu. Features a unique 'rising circle' background effect on hover.",
+  "section": "components",
+  "sections": [
+    "components"
+  ],
+  "category": "UI Components",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/pill-nav/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 68,
+  "visualScore": 4,
+  "deslopScore": 4,
+  "dependencies": [],
+  "tags": [
+    "Components",
+    "design-prompts",
+    "cc0",
+    "ui component",
+    "nav"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/pill-nav/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/pill-nav/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "You are given a task to integrate an existing React component in the codebase\n\n~~~/README.md\n# PillNav Component\n\nA premium, minimalist pill-shaped navigation component built with React, GSAP, and Tailwind CSS. It features distinctive hover animations where a background circle \"rises\" to fill the pill, and a rotating logo interaction.\n\n## Features\n\n- **GSAP Animations**: Fluid, high-performance animations for hover states and entrance.\n- **Responsive**: Fully functional mobile menu with smooth transitions.\n- **Smart Link Handling**: Automatically detects and handles both internal (React Router) and external links.\n- **Customizable**: Control colors, easing, and load animations via props.\n- **Aesthetic**: Minimalist design with high attention to detail.\n\n## Dependencies\n\n- `gsap`: ^3.12.0\n- `react-router-dom`: ^6.28.0\n- `lucide-react`: latest\n- `framer-motion`: latest (optional for additional effects)\n\n## Props\n\n| Prop | Type | Default | Description |\n|------|------|---------|-------------|\n| `logo` | `string` | - | **Required**. URL/path to the logo image. |\n| `items` | `PillNavItem[]` | - | **Required**. Array of navigation items `{ label, href, ariaLabel? }`. |\n| `activeHref` | `string` | - | The href of the current active page. |\n| `logoAlt` | `string` | `\"Logo\"` | Alt text for the logo. |\n| `baseColor` | `string` | `hsl(var(--primary))` | Background color of the main nav containers. |\n| `pillColor` | `string` | `hsl(var(--background))` | Default background color of individual pills. |\n| `pillTextColor` | `string` | `hsl(var(--foreground))` | Default text color of individual pills. |\n| `hoveredPillTextColor`| `string` | `hsl(var(--primary-foreground))` | Text color when a pill is hovered. |\n| `ease` | `string` | `\"power3.out\"` | GSAP easing function for animations. |\n| `initialLoadAnimation`| `boolean`| `true` | Whether to play entrance animation on mount. |\n\n## Usage Example\n\n```tsx\nimport { PillNav } from '@/sd-components/386926b7-61c2-45ee-b7bf-f86e750ca9ca';\n\nconst MyNav = () => {\n  const items = [\n    { label: 'Home', href: '/' },\n    { label: 'Products', href: '/products' },\n    { label: 'About', href: '/about' }\n  ];\n\n  return (\n    <PillNav \n      logo=\"/logo.svg\"\n      items={items}\n      activeHref=\"/\"\n    />\n  );\n};\n```\n~~~\n\n~~~/src/App.tsx\nimport React from 'react';\nimport { HashRouter } from 'react-router-dom';\nimport { PillNav } from './Component';\nimport { Rocket } from 'lucide-react';\n\nexport default function App() {\n  const navItems = [\n    { label: 'Home', href: '/' },\n    { label: 'Collection', href: '/collection' },\n    { label: 'About', href: '/about' },\n    { label: 'Contact', href: '/contact' }\n  ];\n\n  return (\n    <HashRouter>\n      <div className=\"min-h-screen bg-[#F9F9F9] flex flex-col items-center justify-center p-20\">\n        <div className=\"w-full max-w-2xl bg-white/50 backdrop-blur-sm rounded-[40px] shadow-2xl shadow-black/5 p-12 flex items-center justify-center relative overflow-visible\">\n          <PillNav \n            logo={<Rocket size={24} />}\n            items={navItems}\n            activeHref=\"/\"\n            baseColor=\"#1A1A1B\"\n            pillColor=\"#F9F9F9\"\n            hoveredPillTextColor=\"#FFFFFF\"\n            pillTextColor=\"#1A1A1B\"\n          />\n        </div>\n        \n        <div className=\"mt-12 text-center\">\n          <h1 className=\"text-2xl font-medium text-slate-900 tracking-tight\">Pill Navigation</h1>\n          <p className=\"text-slate-500 mt-2 max-w-md mx-auto text-balance\">\n            A premium navigation component with GSAP animations. Hover over the links to see the rising background effect.\n          </p>\n        </div>\n\n        {/* Reply Button (as requested by system prompt) */}\n        <button \n          onClick={() => window.location.reload()}\n          className=\"fixed bottom-8 right-8 px-6 py-3 bg-slate-900 text-white rounded-full font-medium shadow-xl hover:scale-105 active:scale-95 transition-transform flex items-center gap-2\"\n        >\n          <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" strokeWidth=\"2.5\" strokeLinecap=\"round\" strokeLinejoin=\"round\">\n            <path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\" />\n            <path d=\"M3 3v5h5\" />\n          </svg>\n          Replay Animation\n        </button>\n      </div>\n    </HashRouter>\n  );\n}\n~~~\n\n~~~/package.json\n{\n  \"name\": \"pill-nav-showcase\",\n  \"description\": \"A premium pill-shaped navigation with GSAP animations\",\n  \"dependencies\": {\n    \"react\": \"^18.0.0\",\n    \"react-dom\": \"^18.0.0\",\n    \"gsap\": \"^3.12.0\",\n    \"react-router-dom\": \"^6.28.0\",\n    \"lucide-react\": \"latest\",\n    \"framer-motion\": \"latest\",\n    \"clsx\": \"latest\",\n    \"tailwind-merge\": \"latest\"\n  }\n}\n~~~\n\n~~~/src/Component.tsx\n/**\n * PillNav - A premium, GSAP-powered navigation component.\n * Features:\n * - Rising circle background animation on hover\n * - Rotating logo animation\n * - Responsive mobile menu with GSAP transitions\n * - Support for both React Router Link and standar\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-pill-nav",
+    "name": "Pill Nav",
+    "description": "A premium, minimalist pill-shaped navigation component with GSAP-powered hover effects, rotating logo animation, and responsive mobile menu. Features a unique 'rising circle' background…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Pill Nav\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`pill-nav`, pinned `6c609069`)\n- **Category:** Components (mapped: `UI Components`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA premium, minimalist pill-shaped navigation component with GSAP-powered hover effects, rotating logo animation, and responsive mobile menu. Features a unique 'rising circle' background effect on hover.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#F9F9F9`, `#1A1A1B`, `#FFFFFF`\n- **Fonts:** `Logo`, `Home`, `Products`, `About`, `Collection`, `Contact` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Pill Nav\n\n> Category: Components  ·  Industry: General\n> Auto-scaffolded from prompt [`pill-nav`](../../prompts/pill-nav/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nA premium, minimalist pill-shaped navigation component with GSAP-powered hover effects, rotating logo animation, and responsive mobile menu. Features a unique 'rising circle' background effect on hover.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#F9F9F9`\n- `#1A1A1B`\n- `#FFFFFF`\n\n## 3. Typography\n\n- `Logo`\n- `Home`\n- `Products`\n- `About`\n- `Collection`\n- `Contact`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- It features distinctive hover animations where a background circle \"rises\" to fill the pill, and a rotating logo interaction\n- - **GSAP Animations**: Fluid, high-performance animations for hover states and entrance\n- - `framer-motion`: latest (optional for additional effects)\n- | `ease` | `string` | `\"power3\n- Hover over the links to see the rising background effect\n\n## 8. Voice & Brand\n\nA premium, minimalist pill-shaped navigation component with GSAP-powered hover effects, rotating logo animation, and responsive mobile menu. Features a unique 'rising circle' background effect on hover.\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/pill-nav/preview.mp4",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/pill-nav/preview.mp4",
+  "tokens": {
+    "colors": [
+      "#F9F9F9",
+      "#1A1A1B",
+      "#FFFFFF"
+    ],
+    "fonts": [
+      "Logo",
+      "Home",
+      "Products",
+      "About",
+      "Collection",
+      "Contact"
+    ]
+  }
+}

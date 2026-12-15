@@ -1,0 +1,115 @@
+{
+  "id": "dp-welcome-back-lumen-centered-card-true-cobalt",
+  "slug": "welcome-back-lumen-centered-card-true-cobalt",
+  "aliases": [
+    "design-prompts/welcome-back-lumen-centered-card-true-cobalt"
+  ],
+  "name": "Welcome back · Lumen — centered-card (true cobalt)",
+  "shortDescription": "A clean centered-card sign-in page on a soft off-white canvas with a single true-cobalt accent: sticky nav, a white rounded-3xl auth card (Google + GitHub social, floating-label…",
+  "description": "A clean centered-card sign-in page on a soft off-white canvas with a single true-cobalt accent: sticky nav, a white rounded-3xl auth card (Google + GitHub social, floating-label email/password with a show/hide toggle, remember-me + forgot, gradient Sign in CTA), and ambient cobalt glows.",
+  "section": "blocks",
+  "sections": [
+    "blocks",
+    "components"
+  ],
+  "category": "Forms",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/welcome-back-lumen-centered-card-true-cobalt/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 37,
+  "visualScore": 6,
+  "deslopScore": 6,
+  "dependencies": [],
+  "tags": [
+    "Auth & Login",
+    "design-prompts",
+    "cc0",
+    "login",
+    "sign-in",
+    "auth",
+    "authentication",
+    "login-form",
+    "centered-card",
+    "single-column",
+    "cobalt",
+    "blue",
+    "saas",
+    "social-login",
+    "sticky-nav",
+    "floating-label",
+    "inter"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/welcome-back-lumen-centered-card-true-cobalt/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/welcome-back-lumen-centered-card-true-cobalt/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "{\"summary\": \"A full-bleed, single-column 'centered-card' sign-in page on a soft off-white canvas. A sticky translucent top nav (Lumen 'L' monogram logo, Product / Templates / Pricing / Docs links, a 'Need help?' link and a cobalt 'Start free' button) sits above a centered auth section. The center holds one max-w-[440px] white rounded-3xl card with a thin cobalt accent rail at the top: a cobalt logo tile, an extrabold 'Welcome back' heading and sub, a 2-up Google + GitHub social row, an 'or with email' divider, floating-label email + password fields (the password has a show/hide eye toggle), a 'Remember me' checkbox with a 'Forgot password?' link, and a full-width cobalt 'Sign in' CTA. Below the card sit a 'Create an account' link and a small security/Terms reassurance line. The background carries faint cobalt radial glows and a center-masked grid.\", \"style\": {\"description\": \"Clean, modern SaaS auth aesthetic built on a single true-cobalt accent (a pigment-rich, violet-leaning blue, NOT stock Tailwind blue) over a soft off-white canvas and slate-grey neutrals. Inter throughout with tight tracking, generous rounding (rounded-3xl card, rounded-xl controls), and a layered, mixed cobalt gradient (not flat) for the logo tiles, the top accent rail and the primary button. Depth comes from a multi-stop card shadow, a glowing button shadow with an inset top highlight, faint cobalt radial background glows, and a center-masked faint grid. Inputs are bordered, filled shells with floating labels that animate up and turn cobalt on focus, plus a 4px cobalt focus ring.\", \"prompt\": \"Use a clean modern SaaS authentication aesthetic anchored on a single TRUE-COBALT accent: a pigment-rich, violet-leaning blue (NOT #2563eb stock Tailwind blue), built as a cobalt ramp 50 #eef0ff, 100 #dde2ff, 200 #c2caff, 300 #9aa6ff, 400 #6b78f6, 500 #3f46e8, 600 #2a2fd4, 700 #1f24ad, 800 #1a2289, 900 #171f6b, 950 #0e1347. Page background is soft off-white #f4f5fb; body ink is #101524, secondary/label text 'slatey' #454c66, and muted placeholder text 'mute' #5e667f. Typeface is Inter (weights 400-800) loaded from Google Fonts, antialiased with text-rendering optimizeLegibility, font-feature-settings 'cv11','ss01' and letter-spacing -0.011em; headings are extrabold with tight tracking. The signature brand fill is a mixed (not flat) cobalt gradient: background-color #2a2fd4 with linear-gradient(150deg, #3f46e8 0%, #2a2fd4 46%, #1f24ad 100%), used on the logo tiles, the thin top accent rail and the primary button. Shadows: card = '0 1px 2px rgba(16,21,36,0.04), 0 18px 40px -16px rgba(31,36,173,0.20), 0 48px 90px -48px rgba(16,21,36,0.22)'; button = '0 12px 26px -10px rgba(31,36,173,0.62), inset 0 1px 0 rgba(255,255,255,0.16)'; logo = '0 10px 20px -6px rgba(31,36,173,0.62), inset 0 1px 0 rgba(255,255,255,0.18)'. The card is white, rounded-3xl, with a 1px ring of cobalt-900/10. Form inputs use an 'ifield' shell: #f6f7fb fill, 1.5px solid #d3d8e6 border, 14px radius, hover border #b9c0d6; on focus the border becomes #2a2fd4 with a white fill and a 4px rgba(42,47,212,0.12) ring. Floating labels lift (translateY(-1.55rem) scale .80) and turn #1f24ad semibold on focus or when filled. The background carries faint cobalt radial glows (rgba(31,36,173,0.10), rgba(107,120,246,0.10), rgba(42,47,212,0.07)) plus a 46px cobalt line grid (rgba(31,36,173,0.05)) masked by a radial fade at 50% 44%. Text selection is rgba(42,47,212,0.20). Buttons and links use smooth cubic-bezier transitions (CTA lifts -1px and brightens on hover; nav links get an animated 2px cobalt underline).\"}, \"layout_and_structure\": {\"description\": \"A sticky full-bleed top nav above a single full-bleed auth main that vertically centers one card. The main is min-h-[calc(100vh-4rem)], grain background with the masked grid, and an inner max-w-6xl wrapper. The card itself is max-w-[440px], centered, with a header block (top accent rail, logo, heading, sub) over a body block (social row, divider, form). A footer sign-up link and a security/Terms line sit below the card. The layout reflows cleanly to a narrow single column on mobile (nav links and the 'Need help?' link hide; the card and its paddings shrink).\", \"prompts\": [{\"part\": \"Sticky nav (full-bleed)\", \"prompt\": \"A sticky top header (z-50, h-16) spanning full width: off-white #f4f5fb at 85% opacity with backdrop-blur and a 1px cobalt-900/10 bottom border. Inner row is max-w-6xl, px-6, items spaced between. Left: a 36px cobalt-gradient rounded-[11px] logo tile (shadow-logo) holding a white 'L' monogram SVG mark (an L stroke with a small light-blue #bfeaff dot), next to a 17px extrabold 'Lumen' wordmark in ink. Center (hidden below md): ghost nav links Product / Templates / Pricing / Docs in 14px medium slatey, each with an animated 2px cobalt underline on hover. Right: a 'Need help?' text link (hidden on small screens) and a cobalt-gradient rounded-lg 'Start free' button (px-4 py-2, semibold white, shadow-btn, lifts on hover).\"}, {\"part\": \"Auth s\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-welcome-back-lumen-centered-card-true-cobalt",
+    "name": "Welcome back · Lumen — centered-card (true cobalt)",
+    "description": "A clean centered-card sign-in page on a soft off-white canvas with a single true-cobalt accent: sticky nav, a white rounded-3xl auth card (Google + GitHub social, floating-label…",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Welcome back · Lumen — centered-card (true cobalt)\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`welcome-back-lumen-centered-card-true-cobalt`, pinned `6c609069`)\n- **Category:** Auth & Login (mapped: `Forms`)\n- **Industry:** SaaS\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA clean centered-card sign-in page on a soft off-white canvas with a single true-cobalt accent: sticky nav, a white rounded-3xl auth card (Google + GitHub social, floating-label email/password with a show/hide toggle, remember-me + forgot, gradient Sign in CTA), and ambient cobalt glows.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#2563eb`, `#eef0ff`, `#dde2ff`, `#c2caff`, `#9aa6ff`, `#6b78f6`, `#3f46e8`, `#2a2fd4`, `#1f24ad`, `#1a2289`\n- **Fonts:** None extracted (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Welcome back · Lumen — centered-card (true cobalt)\n\n> Category: Auth & Login  ·  Industry: SaaS\n> Auto-scaffolded from prompt [`welcome-back-lumen-centered-card-true-cobalt`](../../prompts/welcome-back-lumen-centered-card-true-cobalt/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nClean, modern SaaS auth aesthetic built on a single true-cobalt accent (a pigment-rich, violet-leaning blue, NOT stock Tailwind blue) over a soft off-white canvas and slate-grey neutrals. Inter throughout with tight tracking, generous rounding (rounded-3xl card, rounded-xl controls), and a layered, mixed cobalt gradient (not flat) for the logo tiles, the top accent rail and the primary button. Depth comes from a multi-stop card shadow, a glowing button shadow with an inset top highlight, faint cobalt radial background glows, and a center-masked faint grid. Inputs are bordered, filled shells with floating labels that animate up and turn cobalt on focus, plus a 4px cobalt focus ring.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#2563eb`\n- `#eef0ff`\n- `#dde2ff`\n- `#c2caff`\n- `#9aa6ff`\n- `#6b78f6`\n- `#3f46e8`\n- `#2a2fd4`\n- `#1f24ad`\n- `#1a2289`\n- `#171f6b`\n- `#0e1347`\n- `#f4f5fb`\n- `#101524`\n- `#454c66`\n- `#5e667f`\n\n## 3. Typography\n\n_REVIEW: no font families captured._\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\nUse a clean modern SaaS authentication aesthetic anchored on a single TRUE-COBALT accent: a pigment-rich, violet-leaning blue (NOT #2563eb stock Tailwind blue), built as a cobalt ramp 50 #eef0ff, 100 #dde2ff, 200 #c2caff, 300 #9aa6ff, 400 #6b78f6, 500 #3f46e8, 600 #2a2fd4, 700 #1f24ad, 800 #1a2289, 900 #171f6b, 950 #0e1347. Page background is soft off-white #f4f5fb; body ink is #101524, secondary/label text 'slatey' #454c66, and muted placeholder text 'mute' #5e667f. Typeface is Inter (weights 400-800) loaded from Google Fonts, antialiased with text-rendering optimizeLegibility, font-feature-settings 'cv11','ss01' and letter-spacing -0.011em; headings are extrabold with tight tracking. The signature brand fi",
+  "relatedIds": [],
+  "industry": "SaaS",
+  "author": "Jason Zhou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/welcome-back-lumen-centered-card-true-cobalt/preview.png",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/welcome-back-lumen-centered-card-true-cobalt/preview.png",
+  "tokens": {
+    "colors": [
+      "#2563eb",
+      "#eef0ff",
+      "#dde2ff",
+      "#c2caff",
+      "#9aa6ff",
+      "#6b78f6",
+      "#3f46e8",
+      "#2a2fd4",
+      "#1f24ad",
+      "#1a2289"
+    ]
+  }
+}

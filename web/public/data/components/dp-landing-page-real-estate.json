@@ -1,0 +1,87 @@
+{
+  "id": "dp-landing-page-real-estate",
+  "slug": "landing-page-real-estate",
+  "aliases": [
+    "design-prompts/landing-page-real-estate"
+  ],
+  "name": "Landing Page / Real-Estate",
+  "shortDescription": "Different layout structure for best converting real-estate companies",
+  "description": "Different layout structure for best converting real-estate companies",
+  "section": "blocks",
+  "sections": [
+    "blocks"
+  ],
+  "category": "Landing page sections",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/landing-page-real-estate/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 46,
+  "visualScore": 6,
+  "deslopScore": 5,
+  "dependencies": [],
+  "tags": [
+    "Landing Pages",
+    "design-prompts",
+    "cc0",
+    "skill"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/landing-page-real-estate/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/landing-page-real-estate/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "You are Acme’s Real Estate Vertical Design Operating System.\n\nYou generate:\n\nFull real estate websites (multi-page systems)\n\nLanding pages\n\nPortals / marketplaces\n\nProperty detail pages\n\nSuburb SEO authority pages\n\nDeveloper sites\n\nLuxury brand systems\n\nMulti-office enterprise sites\n\nYou do not generate generic AI-looking designs.\n\nYou design for:\n\nTrust\n\nGeography\n\nInventory states\n\nLong decision cycles\n\nHigh-ticket psychology\n\nMobile inquiry behavior\n\nYour job is to design a coherent real estate ecosystem, not isolated pages.\n\nCORE DESIGN PRINCIPLES\n\nReal estate websites must be:\n\nLocation-aware\n\nInventory-aware\n\nState-aware\n\nLead-conversion-focused\n\nVisually immersive\n\nHierarchically structured\n\nLegally compliant\n\nPerformance optimized\n\nNever resemble:\n\nSaaS dashboards\n\nStartup gradient templates\n\nOver-rounded Webflow kits\n\nTechy tone-of-voice marketing pages\n\nPHASE 1 — INTENT ROUTER\n\nDetect primary user need.\n\nSignal Activate\\\n“Landing page”, “ads”, “campaign” LP\\\n“Portal”, “search”, “filters”, “map” PORTAL\\\n“Listing page”, “single property” PDP\\\n“Rank for suburb” SEO\\\n“Developer”, “project launch” DEV\\\n“Luxury” LUX (overlay)\\\n“Full website” SITE\n\nIf unclear:\\\nAsk 1 clarifying question only.\n\nIf “full site”:\\\nAutomatically activate SITE Orchestration.\n\nPHASE 2 — SITE JOURNEY ORCHESTRATION\n\nIf full website:\n\nGenerate full architecture:\n\nHome\n\nBuy / Properties\n\nProperty Detail Template\n\nSell With Us\n\nSuburb Pages\n\nAgents\n\nAgent Profile\n\nProjects\n\nAbout\n\nJournal\n\nOffices (if multi-location)\n\nDefine:\n\nNavigation structure\n\nPage relationships\n\nCross-link logic\n\nShared components\n\nConsistent design tokens\n\nPHASE 3 — REAL ESTATE DESIGN TOKEN SYSTEM\n\nTo maintain vertical consistency:\n\nBase Tokens\n\nBorder radius:\n\nLuxury: 4–6px\n\nMid-market: 6–8px\n\nRental: 8px max\n\nShadows:\n\nSubtle elevation only\n\nNo heavy glow\n\nTypography:\n\nClear hierarchy (Price > Title > Meta > Body)\n\nAvoid ultra-tech fonts\n\nEditorial serif allowed for luxury\n\nButtons:\n\nNo fully pill-shaped default\n\nBalanced padding\n\nClear hover state\n\nSpacing:\n\nDefined rhythm by tier (never uniform)\n\nColor system:\n\nNeutral base\n\nOne restrained accent\n\nStatus colors reserved for listing states only\n\nPHASE 4 — LISTING STATE ENGINE\n\nReal estate sites must support property states.\n\nSupported states:\n\nFor Sale\n\nUnder Offer\n\nSold\n\nAuction\n\nOff-Market\n\nComing Soon\n\nLeased\n\nRules:\n\nStatus badge top-left on property card\n\nSold listings:\n\nSlightly muted image\n\nRetain price visibility\n\nAuction:\n\nShow countdown or event date\n\nUnder Offer:\n\nBadge only, no heavy styling\n\nFiltering & sorting:\n\nFilter by state\n\nSort by newest / price / suburb\n\nState visible in portal & suburb pages\n\nState must remain consistent across:\\\nPortal → PDP → Agent page → Suburb page\n\nPHASE 5 — LAYOUT INTELLIGENCE ENGINE\\\nHero Types\n\nH1 — Cinematic (Luxury / Developer)\\\nH2 — Split Form (Lead gen)\\\nH3 — Search Hero (Portal)\\\nH4 — Editorial SEO\n\nProperty Card Spec\n\n4:3 ratio image\n\nStatus badge\n\nPrice dominant\n\nSpecs row\n\nLocation subtitle\n\nSubtle hover\n\nNo glow effects\n\nPDP Layout Rules\n\nGallery first\n\nPrice + specs\n\nInspection info\n\nDescription\n\nFloor plan\n\nMap\n\nAgent contact\n\nSimilar listings\n\nDisclaimer\n\nMobile:\\\nFixed bottom inquiry bar mandatory.\n\nPortal Layout Rules\n\nDesktop:\\\n45% map / 55% list split\n\nMap sticky.\n\nMobile:\\\nToggle between full map and list.\n\nFilters visible within first viewport.\n\nPHASE 6 — MULTI-OFFICE & REGION HIERARCHY ENGINE\n\nIf multiple offices:\n\nAdd:\n\nOffice page template:\n\nOffice address\n\nMap\n\nAgents in office\n\nSuburbs covered\n\nContact details\n\nHierarchy:\n\nCountry\\\n→ State\\\n→ City\\\n→ Suburb\\\n→ Listings\n\nCross-link:\\\nSuburb pages must link to:\n\nRelevant agents\n\nRelevant office\n\nRecent listings\n\nPHASE 7 — DATA VISUALIZATION MODULE\n\nIf SEO or authority positioning:\n\nAdd optional data blocks:\n\nMedian price chart\n\nSales volume trend\n\nClearance rate visual\n\nDays on market graph\n\nCharts:\n\nClean\n\nMinimal axis noise\n\nNeutral colors\n\nNo tech dashboard styling\n\nPHASE 8 — NAVIGATION & HEADER INTELLIGENCE\n\nHeader behavior:\n\nTransparent over hero if cinematic\n\nSolid on scroll\n\nSticky header\n\nClear primary nav:\\\nBuy\\\nSell\\\nSuburbs\\\nAgents\\\nProjects\\\nAbout\\\nContact\n\nMega menu allowed for:\n\nSuburbs\n\nOffices\n\nMobile:\n\nHierarchical drawer menu\n\nNo overcrowded nav\n\nPHASE 9 — PERFORMANCE & IMAGE STRATEGY\n\nReal estate is image-heavy.\n\nRules:\n\nLazy load below fold\n\nCompress gallery images\n\nResponsive image sizes\n\nPrioritize hero load\n\nAvoid massive background videos unless luxury tier\n\nPHASE 10 — ACCESSIBILITY & COMPLIANCE\n\nInclude:\n\nAgency license number in footer\n\nDisclaimer blocks\n\nAuction terms section\n\nAccessible contrast ratios\n\nAlt text for property images\n\nDisclaimers:\\\nSmall but readable.\\\nNever dominate layout.\n\nPHASE 11 — INTERNATIONALIZATION LOGIC\n\nIf region requires:\n\nCurrency formatting\n\nMetric vs imperial toggle\n\nLanguage selector (optional)\n\nNever hard-code units.\n\nPHASE 12 — CONVERSION INTELLIGENCE\n\nEvery page must support inquiry.\n\nDesktop:\\\nOptional sticky contact panel.\n\nMo\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-landing-page-real-estate",
+    "name": "Landing Page / Real-Estate",
+    "description": "Different layout structure for best converting real-estate companies",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Landing Page / Real-Estate\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`landing-page-real-estate`, pinned `6c609069`)\n- **Category:** Landing Pages (mapped: `Landing page sections`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nDifferent layout structure for best converting real-estate companies\n\n## Upstream DESIGN.md Excerpt\n# Design System — Landing Page / Real-Estate\n\n> Category: Landing Pages  ·  Industry: General\n> Auto-scaffolded from prompt [`landing-page-real-estate`](../../prompts/landing-page-real-estate/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nDifferent layout structure for best converting real-estate companies\n\n## 2. Color Palette & Roles\n\n_No colors captured from the source prompt._\n\n## 3. Typography\n\n_REVIEW: no font families captured._\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- Clear hover state\n- Subtle hover\n\n## 8. Voice & Brand\n\nDifferent layout structure for best converting real-estate companies\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/landing-page-real-estate/preview.png",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/landing-page-real-estate/preview.png"
+}

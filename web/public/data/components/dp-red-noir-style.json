@@ -1,0 +1,105 @@
+{
+  "id": "dp-red-noir-style",
+  "slug": "red-noir-style",
+  "aliases": [
+    "design-prompts/red-noir-style"
+  ],
+  "name": "Red Noir Style",
+  "shortDescription": "A bold, dark-themed landing page featuring high-contrast red accents, glassmorphism, and smooth scroll animations. Designed for AI and tech products with a futuristic aesthetic.",
+  "description": "A bold, dark-themed landing page featuring high-contrast red accents, glassmorphism, and smooth scroll animations. Designed for AI and tech products with a futuristic aesthetic.",
+  "section": "design-systems",
+  "sections": [
+    "design-systems",
+    "components"
+  ],
+  "category": "Layouts",
+  "frameworks": [
+    "html",
+    "css",
+    "tailwind"
+  ],
+  "source": "design-prompts",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/design-prompts/blob/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/red-noir-style/README.md",
+  "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+  "licenseStatus": "Prompt prose & DESIGN.md are CC0-1.0; preview.* media is internal reference-only and NOT cleared for commercial redistribution.",
+  "commercialUse": "attribution-required",
+  "status": "REFERENCE",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 91,
+  "visualScore": 7,
+  "deslopScore": 6,
+  "dependencies": [],
+  "tags": [
+    "Design Systems & Styles",
+    "design-prompts",
+    "cc0",
+    "style",
+    "landing page",
+    "page"
+  ],
+  "install": {
+    "command": "# Read pinned CC0 spec locally: sources/design-prompts/prompts/red-noir-style/README.md",
+    "imports": "// Design specification reference only (no bundled runtime package). System: sources/design-prompts/systems/red-noir-style/DESIGN.md",
+    "configuration": "Verify or replace any commercial font names with open OFL fonts; replace reference preview media with GWD-rendered captures.",
+    "usage": "// Feed aiPrompt into a GWD coding agent paired with an approved DesignSystemEntry.",
+    "requirements": [
+      "Implement independently in clean-room code",
+      "Do not redistribute upstream preview.* media in commercial packs"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "This is a reference implementation of red noir style\n\n~~~html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Acme AI | Design Intelligence</title>\n    <script src=\"https://cdn.tailwindcss.com\"></script>\n    <script src=\"https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js\"></script>\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n    <link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Manrope:wght@200;400;600;700;800&display=swap\" rel=\"stylesheet\">\n    <style>\n        :root {\n            --accent-red: #ef233c;\n            --accent-red-glow: rgba(239, 35, 60, 0.5);\n        }\n\n        /* Custom Animations */\n        @keyframes fade-in-up {\n            from { opacity: 0; transform: translateY(20px); }\n            to { opacity: 1; transform: translateY(0); }\n        }\n\n        @keyframes border-spin {\n            from { --gradient-angle: 0deg; }\n            to { --gradient-angle: 360deg; }\n        }\n\n        @keyframes shimmer {\n            from { transform: translate(-50%, -50%) rotate(0deg); }\n            to { transform: translate(-50%, -50%) rotate(360deg); }\n        }\n\n        @keyframes animStar {\n            from { transform: translateY(0px); }\n            to { transform: translateY(-2000px); }\n        }\n\n        @property --gradient-angle { \n            syntax: \"<angle>\"; \n            initial-value: 0deg; \n            inherits: false; \n        }\n\n        .animate-fade-up {\n            animation: fade-in-up 0.8s ease-out forwards;\n        }\n\n        .font-manrope { font-family: 'Manrope', sans-serif; }\n        .font-inter { font-family: 'Inter', sans-serif; }\n\n        /* Shiny CTA Button */\n        .shiny-cta {\n            --gradient-angle: 0deg;\n            position: relative;\n            overflow: hidden;\n            border-radius: 9999px;\n            padding: 1rem 2.5rem;\n            background: linear-gradient(#000000, #000000) padding-box,\n            conic-gradient(from var(--gradient-angle), transparent 0%, #ef233c 5%, #ef233c 15%, #ef233c 30%, transparent 40%, transparent 100%) border-box;\n            border: 2px solid transparent;\n            cursor: pointer;\n            isolation: isolate;\n            animation: border-spin 2.5s linear infinite;\n        }\n\n        .shiny-cta::before {\n            content: '';\n            position: absolute;\n            inset: 0;\n            background: radial-gradient(circle at 50% 50%, white 0.5px, transparent 0);\n            background-size: 4px 4px;\n            opacity: 0.1;\n            z-index: 0;\n        }\n\n        /* Parallax Stars */\n        .stars-1 { box-shadow: 234px 124px #fff, 654px 345px #fff, 876px 12px #fff, 1200px 800px #fff, 400px 1500px #fff, 1800px 200px #fff, 100px 1000px #fff, 900px 1900px #fff, 500px 600px #fff, 1400px 100px #fff, 300px 400px #fff, 1600px 1200px #fff; }\n        .stars-2 { box-shadow: 123px 456px #fff, 789px 234px #fff, 456px 890px #fff, 1100px 300px #fff, 200px 1200px #fff, 1500px 500px #fff, 600px 1700px #fff, 1300px 900px #fff; }\n\n        .gradient-blur {\n            position: fixed;\n            z-index: 40;\n            inset: 0 0 auto 0;\n            height: 120px;\n            pointer-events: none;\n            background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);\n            backdrop-filter: blur(8px);\n            mask-image: linear-gradient(to bottom, black, transparent);\n        }\n\n        .selection-red::selection {\n            background: #ef233c;\n            color: white;\n        }\n\n        .text-stroke {\n            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);\n            color: transparent;\n        }\n    </style>\n</head>\n<body class=\"selection-red\">\n    <div class=\"min-h-screen bg-black text-white font-inter relative overflow-x-hidden\">\n        \n        <!-- Global Background -->\n        <div class=\"fixed inset-0 z-0 pointer-events-none\">\n            <div class=\"absolute inset-0 bg-gradient-to-b from-[#1a0505] to-black\"></div>\n            <div class=\"absolute top-0 left-0 w-[1px] h-[1px] bg-transparent stars-1 animate-[animStar_50s_linear_infinite]\"></div>\n            <div class=\"absolute top-0 left-0 w-[2px] h-[2px] bg-transparent stars-2 animate-[animStar_80s_linear_infinite]\"></div>\n            <div class=\"absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-red-600/5 rounded-full blur-[120px]\"></div>\n            <div class=\"absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:40px_40px] [mask-image:radial-gradient(circle_at_center,black_40%,transparent_80%)]\"></div>\n        </div>\n\n        <!-- Top Blur Header -->\n        <div class=\"gradient-blur\"></div>\n\n        <!-- Navbar -->\n        <header class=\"fixed top-0 left\n\n[Truncated for index; see pinned submodule README.md for full spec]",
+  "aiContext": {
+    "id": "dp-red-noir-style",
+    "name": "Red Noir Style",
+    "description": "A bold, dark-themed landing page featuring high-contrast red accents, glassmorphism, and smooth scroll animations. Designed for AI and tech products with a futuristic aesthetic.",
+    "source": "design-prompts",
+    "license": "CC0-1.0 (prompt spec) / Reference-Only Media",
+    "frameworks": [
+      "html",
+      "css",
+      "tailwind"
+    ],
+    "dependencies": [],
+    "props": [],
+    "usage": "Use as a CC0 visual & structural prompt specification for clean-room implementation.",
+    "limitations": [
+      "Prompt specification reference only — no verified runtime codeVariants",
+      "Preview media is internal reference-only; generate GWD screenshots before commercial delivery",
+      "Verify third-party font licenses named in prompt prose"
+    ],
+    "accessibility": {
+      "reviewed": false,
+      "reducedMotionSupported": false,
+      "keyboardNavigable": false,
+      "notes": "Upstream prompt spec; enforce GWD WCAG 2.2 AA gates during implementation."
+    },
+    "responsiveBehaviour": "Apply 375px, 768px, and 1440px responsive breakpoints during implementation.",
+    "relatedIds": []
+  },
+  "documentationMarkdown": "# Red Noir Style\n\n- **Source:** `sergiomonteiro-atlas/design-prompts` (`red-noir-style`, pinned `6c609069`)\n- **Category:** Design Systems & Styles (mapped: `Layouts`)\n- **Industry:** General\n- **Author:** Jason Zhou\n- **License:** CC0-1.0 (prompt spec & DESIGN.md) / Reference-Only preview media (NOT cleared for commercial media redistribution)\n\n## Description\nA bold, dark-themed landing page featuring high-contrast red accents, glassmorphism, and smooth scroll animations. Designed for AI and tech products with a futuristic aesthetic.\n\n## Extracted System Tokens (Draft — Verify Before Production)\n- **Colors:** `#ef233c`, `#000000`, `#fff`, `#1a0505`, `#3b82f6`\n- **Fonts:** `Manrope`, `Inter`, `M0 5 Q 50 10 100 5`, `Enter your email` (verify font licensing or replace with open OFL fonts)\n\n## Upstream DESIGN.md Excerpt\n# Design System — Red Noir Style\n\n> Category: Design Systems & Styles  ·  Industry: General\n> Auto-scaffolded from prompt [`red-noir-style`](../../prompts/red-noir-style/). Fields marked\n> `REVIEW` were best-effort extracted and should be verified.\n\n## 1. Visual Theme & Atmosphere\n\nA bold, dark-themed landing page featuring high-contrast red accents, glassmorphism, and smooth scroll animations. Designed for AI and tech products with a futuristic aesthetic.\n\n## 2. Color Palette & Roles\n\nColors used in this style (the prompt has their exact roles):\n\n- `#ef233c`\n- `#000000`\n- `#fff`\n- `#1a0505`\n- `#3b82f6`\n\n## 3. Typography\n\n- `Manrope`\n- `Inter`\n- `M0 5 Q 50 10 100 5`\n- `Enter your email`\n\n## 4. Spacing, Radius & Effects\n\n_REVIEW — extracted from the source style prompt:_\n\n_none captured_\n\n## 5. Layout\n\n_REVIEW_\n\n## 6. Components\n\n_REVIEW: no components captured._\n\n## 7. Motion\n\nREVIEW —\n- 8s ease-out forwards;\n- <a href=\"#\" id=\"nav-product-link\" class=\"text-sm font-medium text-zinc-400 hover:text-white transition-colors\">Product</a>\n- <a href=\"#\" id=\"nav-solutions-link\" class=\"text-sm font-medium text-zinc-400 hover:text-white transition-colors\">Solutions</a>\n- <a href=\"#\" id=\"nav-resources-link\" class=\"text-sm font-medium text-zinc-400 hover:text-white transition-colors\">Resources</a>\n- <a href=\"#\" id=\"nav-pricing-link\" class=\"text-sm font-medium text-zinc-400 hover:text-white transition-colors\">Pricing</a>\n\n## 8. Voice & Brand\n\nA bold, dark-themed landing page featuring high-contrast red accents, glassmorphism, and smooth scroll animations. Designed for AI and tech products with a futuristic aesthetic.\n\n## 9. Anti-patterns\n\n_REVIEW: none captured._\n\n---\n*Recombine this system with any [page-type](../../page-types/) to generate a new artifact in this style.*",
+  "relatedIds": [],
+  "industry": "General",
+  "author": "Jason Zhou",
+  "previewMediaUrl": "/repo-assets/sources/design-prompts/prompts/red-noir-style/preview.png",
+  "previewMediaFallbackUrl": "https://raw.githubusercontent.com/sergiomonteiro-atlas/design-prompts/6c60906945208df5aa2187f19f8ddfe9b2948aa0/prompts/red-noir-style/preview.png",
+  "tokens": {
+    "colors": [
+      "#ef233c",
+      "#000000",
+      "#fff",
+      "#1a0505",
+      "#3b82f6"
+    ],
+    "fonts": [
+      "Manrope",
+      "Inter",
+      "M0 5 Q 50 10 100 5",
+      "Enter your email"
+    ]
+  }
+}
