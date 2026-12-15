@@ -1,0 +1,64 @@
+{
+  "id": "dark-emerald-atelier",
+  "name": "Dark Emerald Studio",
+  "description": "Calm editorial dark system alternating deep forest green surfaces (#0d1f17 / #0a1711) with cream typography (#f1ede3), emerald washes (#1f6f4f), and single brass metallic hairlines (#c9a227). Synthesized from CC0 design-prompts (verdance-agency-website-design-studio-dark-emerald, brand-neutralized).",
+  "source": "design-prompts/verdance-agency-website-design-studio-dark-emerald",
+  "license": "CC0-1.0",
+  "status": "REFERENCE",
+  "previewColors": ["#0d1f17", "#0a1711", "#f1ede3", "#1f6f4f", "#c9a227"],
+  "fontStack": ["Inter", "Fraunces"],
+  "tokens": {
+    "colors": {
+      "bg-forest": "#0d1f17",
+      "bg-forest-deep": "#0a1711",
+      "text-cream": "#f1ede3",
+      "text-cream-dim": "#b8b3a6",
+      "accent-emerald": "#1f6f4f",
+      "accent-emerald-soft": "#2c8a63",
+      "accent-brass": "#c9a227",
+      "border-brass": "rgba(201, 162, 39, 0.32)"
+    },
+    "typography": {
+      "font-sans": "'Inter', system-ui, sans-serif",
+      "font-script-serif": "'Fraunces', Georgia, serif (italic accents)",
+      "scale-display": "clamp(2.75rem, 6.5vw, 5.5rem) / 0.92 / -0.045em (700 uppercase)",
+      "scale-editorial": "clamp(1.25rem, 2.2vw, 2rem) / 1.35 / -0.01em",
+      "scale-eyebrow": "0.75rem / 1.4 / 0.1em (uppercase)"
+    },
+    "spacing": {
+      "unit": "4px",
+      "container-max": "1240px",
+      "gutter-mobile": "24px",
+      "gutter-desktop": "40px",
+      "section-py": "clamp(4rem, 7vw, 6.5rem)"
+    },
+    "radii": {
+      "card": "2px",
+      "pill-cta": "9999px"
+    },
+    "shadows": {
+      "none": "none",
+      "emerald-wash": "radial-gradient(circle, rgba(31, 111, 79, 0.25), transparent 70%)"
+    },
+    "borders": {
+      "brass-hairline": "1px solid rgba(201, 162, 39, 0.32)",
+      "brass-grid": "1px solid rgba(201, 162, 39, 0.2)"
+    },
+    "motion": {
+      "underline-grow": "220ms cubic-bezier(0.2, 0, 0, 1)",
+      "marquee": "32s linear infinite (disabled under prefers-reduced-motion)"
+    },
+    "breakpoints": {
+      "mobile": "375px",
+      "tablet": "768px",
+      "desktop": "1240px",
+      "wide": "1440px"
+    },
+    "accessibility": [
+      "Cream #f1ede3 on #0d1f17 yields 14.3:1 contrast; #b8b3a6 yields 8.1:1 contrast",
+      "Strictly avoid mixing extra accent hues beyond emerald and brass",
+      "Disable marquee and smooth-scroll motion under prefers-reduced-motion: reduce"
+    ]
+  },
+  "documentationMarkdown": "# Dark Emerald Studio System\n\nSynthesized and brand-neutralized from CC0 `sources/design-prompts/systems/verdance-agency-website-design-studio-dark-emerald`.\n\n## Signature Pattern\n- **Two alternating forest surfaces** divided by `1px` brass hairlines rather than drop shadows.\n- **Typographic tension:** Tight uppercase `Inter` display headlines paired with italic `Fraunces` accent words."
+}

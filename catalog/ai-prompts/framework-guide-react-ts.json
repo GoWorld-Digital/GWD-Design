@@ -1,0 +1,11 @@
+{
+  "id": "framework-guide-react-ts",
+  "title": "React 19 + TypeScript Implementation Guide",
+  "category": "Framework Guide",
+  "summary": "Conventions for integrating GWD-Design React + TypeScript components with ErrorBoundary isolation, ResizeObserver canvas hooks, and Vitest verification.",
+  "frameworks": ["react", "typescript", "tailwind"],
+  "tags": ["react", "typescript", "hooks", "canvas", "testing"],
+  "license": "MIT",
+  "source": "gwd-original",
+  "prompt": "Implement GWD-Design components cleanly in React + TypeScript:\n\n1. TYPED PROPS & DEFAULTS: Define an explicit exported Props interface with safe default values matching `aiContext.props`. Keep internal animation state in refs (`useRef`) rather than React state (`useState`) to avoid 60fps re-renders.\n2. RESIZE & DPR SAFETY: Wrap `<canvas>` in a `relative h-full w-full overflow-hidden` container observed by `ResizeObserver`. Guard `typeof ResizeObserver !== 'undefined'` for SSR/jsdom test environments.\n3. REDUCED MOTION HOOK: Combine `props.reducedMotion` with `window.matchMedia?.('(prefers-reduced-motion: reduce)').matches` inside a reactive listener so toggling OS or playground reduced motion pauses loops immediately.\n4. ERROR ISOLATION: Wrap interactive Canvas/WebGL views in a React ErrorBoundary so shader or context failures degrade to a crisp dark surface without crashing parent routes.\n5. VERIFICATION: Run `tsc --noEmit` and Vitest (`@testing-library/react`) verifying mount, prop changes, `reducedMotion={true}`, and unmount cleanup."
+}

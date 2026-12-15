@@ -1,0 +1,11 @@
+{
+  "id": "gwd-anti-slop-craft-audit",
+  "title": "UI Craft & Anti-AI-Slop Verification Checklist",
+  "category": "Quality & Craft",
+  "summary": "Pre-release design critique recipe combining GoWorld.Digital quality gates with Apache-2.0 OpenDesign craft rules (typography, color restraint, state coverage, and motion discipline).",
+  "frameworks": ["react", "typescript", "tailwind", "css", "html"],
+  "tags": ["anti-ai-slop", "wcag", "typography", "color", "craft"],
+  "license": "Apache-2.0",
+  "source": "Adapted from open-design/craft (Apache-2.0) & GWD docs/QUALITY.md",
+  "prompt": "Audit the target UI artifact against GWD Quality Gates and OpenDesign Craft Rules (Apache-2.0):\n\n1. ANTI-AI-SLOP P0 GATES:\n   - Reject default Tailwind indigo accents (#6366f1, #4f46e5, #8b5cf6) unless explicitly mandated by brand tokens.\n   - Reject decorative two-stop purple->blue or blue->cyan hero gradients.\n   - Reject emoji characters used as UI icons inside headings, buttons, or feature cards; use crisp 1.5-1.8px monoline SVG icons.\n   - Reject rounded cards with colored left accent borders ('AI dashboard tiles').\n   - Reject placeholder copy ('lorem ipsum', 'feature one') and invented telemetry ('99.9% uptime', '10x faster').\n2. COLOR & CONTRAST:\n   - Maintain 70-90% neutral surfaces, a single primary accent capped at <=2 visible focal anchors per viewport, and semantic colors strictly for status.\n   - Enforce >=4.5:1 normal text contrast, >=3:1 large text & UI component borders, and >=3:1 visible :focus-visible rings.\n3. TYPOGRAPHY:\n   - Set ALL CAPS labels/kickers to letter-spacing >=0.06em; set Latin display headlines >=32px to negative tracking (-0.02em to -0.04em) and tight leading (0.95-1.15).\n   - Limit body reading width to 50-75ch (max-width: 65ch).\n4. STATE COVERAGE & MOTION:\n   - Verify all 5 states exist: Loading, Empty, Error (what happened + why + retry), Populated, and Reduced-Motion.\n   - Keep micro-interactions <=200ms (state confirmation ~150ms, M3 curve cubic-bezier(0.2, 0, 0, 1)) and test zero horizontal overflow at 375px, 768px, and 1440px."
+}

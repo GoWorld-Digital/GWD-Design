@@ -1,0 +1,488 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://goworld.digital/schemas/gwd-design-catalog.schema.json",
+  "title": "GWD-Design Unified Catalog & Resource Schema",
+  "description": "Canonical JSON Schema for GWD-Design components, blocks, design systems, AI recipes, governance-compliant external references, and generated CatalogPayload.",
+  "type": "object",
+  "oneOf": [
+    { "$ref": "#/$defs/CatalogPayload" },
+    { "$ref": "#/$defs/CatalogResource" },
+    { "$ref": "#/$defs/DesignSystemEntry" },
+    { "$ref": "#/$defs/AiRecipeEntry" }
+  ],
+  "$defs": {
+    "ResourceStatus": {
+      "type": "string",
+      "enum": [
+        "REFERENCE",
+        "EVALUATED",
+        "APPROVED",
+        "ADAPTED",
+        "GWD_ORIGINAL",
+        "PRODUCTION_READY",
+        "DEPRECATED",
+        "REQUIRES_REVIEW"
+      ],
+      "description": "8-stage GWD governance lifecycle status."
+    },
+    "ResourceSection": {
+      "type": "string",
+      "enum": [
+        "components",
+        "backgrounds",
+        "blocks",
+        "design-systems",
+        "ai-design",
+        "originals"
+      ]
+    },
+    "CommercialUse": {
+      "type": "string",
+      "enum": [
+        "cleared",
+        "attribution-required",
+        "restricted-no-redistribution",
+        "pending-owner-decision"
+      ],
+      "description": "Commercial distribution clearance level; restricted-no-redistribution enforces empty codeVariants."
+    },
+    "PreviewType": {
+      "type": "string",
+      "enum": [
+        "live-react",
+        "iframe-pilot",
+        "shader-canvas",
+        "reference-media"
+      ]
+    },
+    "PropControlType": {
+      "type": "string",
+      "enum": ["range", "select", "color", "boolean", "text"]
+    },
+    "PlaygroundControlOption": {
+      "type": "object",
+      "required": ["label", "value"],
+      "additionalProperties": false,
+      "properties": {
+        "label": { "type": "string", "minLength": 1 },
+        "value": { "type": "string" }
+      }
+    },
+    "PlaygroundControl": {
+      "type": "object",
+      "required": ["key", "label", "type", "defaultValue"],
+      "additionalProperties": false,
+      "properties": {
+        "key": { "type": "string", "minLength": 1 },
+        "label": { "type": "string", "minLength": 1 },
+        "type": { "$ref": "#/$defs/PropControlType" },
+        "defaultValue": { "type": ["string", "number", "boolean"] },
+        "min": { "type": "number" },
+        "max": { "type": "number" },
+        "step": { "type": "number" },
+        "unit": { "type": "string" },
+        "options": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/PlaygroundControlOption" }
+        },
+        "description": { "type": "string" }
+      }
+    },
+    "CodeLanguage": {
+      "type": "string",
+      "enum": ["tsx", "ts", "jsx", "js", "vue", "solid", "css", "tailwind", "html"]
+    },
+    "CodeVariant": {
+      "type": "object",
+      "required": ["language", "label", "filename", "code", "verified"],
+      "additionalProperties": false,
+      "properties": {
+        "language": { "$ref": "#/$defs/CodeLanguage" },
+        "label": { "type": "string", "minLength": 1 },
+        "filename": { "type": "string", "minLength": 1 },
+        "code": { "type": "string", "minLength": 1 },
+        "verified": { "type": "boolean" }
+      }
+    },
+    "ResourceInstall": {
+      "type": "object",
+      "required": ["command", "imports", "configuration", "usage", "requirements"],
+      "additionalProperties": false,
+      "properties": {
+        "command": { "type": "string" },
+        "imports": { "type": "string" },
+        "configuration": { "type": "string" },
+        "usage": { "type": "string" },
+        "requirements": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "AiPropDoc": {
+      "type": "object",
+      "required": ["name", "type", "default", "description"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "type": { "type": "string", "minLength": 1 },
+        "default": { "type": ["string", "number", "boolean"] },
+        "description": { "type": "string" }
+      }
+    },
+    "AiAccessibilityInfo": {
+      "type": "object",
+      "required": ["reviewed", "reducedMotionSupported", "keyboardNavigable", "notes"],
+      "additionalProperties": false,
+      "properties": {
+        "reviewed": { "type": "boolean" },
+        "reducedMotionSupported": { "type": "boolean" },
+        "keyboardNavigable": { "type": "boolean" },
+        "notes": { "type": "string" }
+      }
+    },
+    "ResourceAiContext": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "description",
+        "source",
+        "license",
+        "frameworks",
+        "dependencies",
+        "props",
+        "usage",
+        "limitations",
+        "accessibility",
+        "responsiveBehaviour",
+        "relatedIds"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "description": { "type": "string" },
+        "source": { "type": "string", "minLength": 1 },
+        "license": { "type": "string", "minLength": 1 },
+        "frameworks": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "dependencies": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "props": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/AiPropDoc" }
+        },
+        "usage": { "type": "string" },
+        "limitations": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "accessibility": { "$ref": "#/$defs/AiAccessibilityInfo" },
+        "responsiveBehaviour": { "type": "string" },
+        "relatedIds": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "ResourceTokens": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "colors": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "fonts": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "CatalogResource": {
+      "type": "object",
+      "required": [
+        "id",
+        "slug",
+        "name",
+        "shortDescription",
+        "description",
+        "section",
+        "sections",
+        "category",
+        "frameworks",
+        "source",
+        "license",
+        "commercialUse",
+        "status",
+        "previewType",
+        "hasLivePreview",
+        "dependencies",
+        "tags",
+        "install",
+        "controls",
+        "codeVariants",
+        "aiPrompt",
+        "aiContext",
+        "relatedIds"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "slug": { "type": "string", "minLength": 1 },
+        "aliases": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "name": { "type": "string", "minLength": 1 },
+        "shortDescription": { "type": "string" },
+        "description": { "type": "string" },
+        "section": { "$ref": "#/$defs/ResourceSection" },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/ResourceSection" }
+        },
+        "category": { "type": "string", "minLength": 1 },
+        "frameworks": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "source": { "type": "string", "minLength": 1 },
+        "sourceUrl": { "type": "string" },
+        "license": { "type": "string", "minLength": 1 },
+        "licenseStatus": { "type": "string" },
+        "commercialUse": { "$ref": "#/$defs/CommercialUse" },
+        "status": { "$ref": "#/$defs/ResourceStatus" },
+        "previewType": { "$ref": "#/$defs/PreviewType" },
+        "previewComponentId": { "type": "string" },
+        "previewMediaUrl": { "type": "string" },
+        "previewMediaFallbackUrl": { "type": "string" },
+        "pilotUrl": { "type": "string" },
+        "hasLivePreview": { "type": "boolean" },
+        "featured": { "type": "boolean" },
+        "isNew": { "type": "boolean" },
+        "popularScore": { "type": "number" },
+        "visualScore": { "type": ["number", "null"] },
+        "deslopScore": { "type": ["number", "null"] },
+        "dependencies": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "install": { "$ref": "#/$defs/ResourceInstall" },
+        "controls": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/PlaygroundControl" }
+        },
+        "codeVariants": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/CodeVariant" }
+        },
+        "aiPrompt": { "type": "string" },
+        "aiContext": { "$ref": "#/$defs/ResourceAiContext" },
+        "documentationMarkdown": { "type": "string" },
+        "relatedIds": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "tokens": { "$ref": "#/$defs/ResourceTokens" },
+        "industry": { "type": "string" },
+        "author": { "type": "string" }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "commercialUse": { "const": "restricted-no-redistribution" }
+            },
+            "required": ["commercialUse"]
+          },
+          "then": {
+            "properties": {
+              "codeVariants": { "maxItems": 0 }
+            }
+          }
+        }
+      ]
+    },
+    "DesignSystemTokens": {
+      "type": "object",
+      "required": [
+        "colors",
+        "typography",
+        "spacing",
+        "radii",
+        "shadows",
+        "borders",
+        "motion",
+        "breakpoints",
+        "accessibility"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "colors": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "typography": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "spacing": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "radii": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "shadows": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "borders": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "motion": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "breakpoints": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        },
+        "accessibility": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "DesignSystemEntry": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "description",
+        "source",
+        "license",
+        "status",
+        "tokens",
+        "previewColors",
+        "fontStack",
+        "documentationMarkdown"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "description": { "type": "string" },
+        "source": { "type": "string" },
+        "license": { "type": "string" },
+        "status": { "$ref": "#/$defs/ResourceStatus" },
+        "tokens": { "$ref": "#/$defs/DesignSystemTokens" },
+        "previewColors": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "fontStack": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "documentationMarkdown": { "type": "string" }
+      }
+    },
+    "AiRecipeEntry": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "category",
+        "summary",
+        "prompt",
+        "frameworks",
+        "tags",
+        "license",
+        "source"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "title": { "type": "string", "minLength": 1 },
+        "category": { "type": "string", "minLength": 1 },
+        "summary": { "type": "string" },
+        "prompt": { "type": "string", "minLength": 1 },
+        "frameworks": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "license": { "type": "string" },
+        "source": { "type": "string" }
+      }
+    },
+    "CollectionEntry": {
+      "type": "object",
+      "required": ["id", "title", "description", "resourceIds"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "title": { "type": "string", "minLength": 1 },
+        "description": { "type": "string" },
+        "resourceIds": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "CatalogPayload": {
+      "type": "object",
+      "required": [
+        "schemaVersion",
+        "generatedAt",
+        "counts",
+        "resources",
+        "designSystems",
+        "aiRecipes",
+        "collections"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "schemaVersion": { "type": "integer", "minimum": 1 },
+        "generatedAt": { "type": "string" },
+        "counts": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        },
+        "resources": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/CatalogResource" }
+        },
+        "designSystems": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DesignSystemEntry" }
+        },
+        "aiRecipes": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/AiRecipeEntry" }
+        },
+        "collections": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/CollectionEntry" }
+        }
+      }
+    }
+  }
+}

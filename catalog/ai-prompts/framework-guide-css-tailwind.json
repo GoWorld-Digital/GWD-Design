@@ -1,0 +1,11 @@
+{
+  "id": "framework-guide-css-tailwind",
+  "title": "CSS Custom Properties & Tailwind Implementation Guide",
+  "category": "Framework Guide",
+  "summary": "Authoring token-driven CSS variables, fluid clamp() typography, accessible focus rings, and reduced-motion safeguards with Tailwind CSS.",
+  "frameworks": ["css", "tailwind", "html"],
+  "tags": ["css", "tailwind", "tokens", "responsive", "reduced-motion"],
+  "license": "MIT",
+  "source": "gwd-original",
+  "prompt": "Apply CSS & Tailwind craft rules across GWD-Design outputs:\n\n1. TOKEN VARIABLES FIRST: Declare `--gwd-bg`, `--gwd-surface`, `--gwd-line`, `--gwd-ink`, `--gwd-muted`, and `--gwd-accent` in `:root` (or theme scope) instead of scattering arbitrary hex colors.\n2. FLUID TYPOGRAPHY & OVERFLOW GUARD: Use `clamp(...)` for display headlines, enforce `overflow-x: hidden` only after ensuring grids collapse cleanly at 375px/768px/1440px, and limit prose to `max-w-[65ch]`.\n3. KEYBOARD FOCUS: Preserve `:focus-visible { outline: 2px solid var(--gwd-accent-strong); outline-offset: 2px; }` — never write `outline: none` without a high-contrast replacement.\n4. REDUCED MOTION BLOCK: Include `@media (prefers-reduced-motion: reduce)` resetting smooth scrolling and neutralizing infinite/transform animations while keeping immediate opacity/color state cues."
+}

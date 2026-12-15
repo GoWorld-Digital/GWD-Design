@@ -1,0 +1,66 @@
+{
+  "id": "craft-color",
+  "slug": "craft-color",
+  "aliases": ["color-craft-rules"],
+  "name": "Color Layering & Accent Discipline Rules",
+  "shortDescription": "4-layer palette discipline (70-90% neutrals, single accent <=2 screen focal anchors), off-black/off-white dark rules, and semantic naming.",
+  "description": "Universal color application rulebook adapted from Apache-2.0 OpenDesign craft/color.md (adapted from MIT refero_skill). Prevents accent overuse, pure #000/#fff eye strain, and arbitrary hue-named CSS variables.",
+  "section": "ai-design",
+  "sections": ["ai-design", "design-systems"],
+  "category": "UI Components",
+  "frameworks": ["css", "tailwind", "react"],
+  "source": "open-design/craft/color.md",
+  "sourceUrl": "https://github.com/sergiomonteiro-atlas/open-design/blob/main/craft/color.md",
+  "license": "Apache-2.0 (adapted from MIT refero_skill)",
+  "licenseStatus": "Apache-2.0 OpenDesign craft rulebook; originally adapted from MIT referodesign/refero_skill (© Refero Design). Attribution preserved.",
+  "commercialUse": "attribution-required",
+  "status": "ADAPTED",
+  "previewType": "reference-media",
+  "hasLivePreview": false,
+  "featured": false,
+  "isNew": false,
+  "popularScore": 75,
+  "visualScore": 9,
+  "deslopScore": 10,
+  "dependencies": [],
+  "tags": ["craft", "color", "tokens", "contrast", "open-design"],
+  "install": {
+    "command": "# Reference color craft rulebook",
+    "imports": "// Guidance rulebook adapted with Apache-2.0 & MIT Refero Design attribution.",
+    "configuration": "Apply to CSS token contracts (--bg, --surface, --fg, --muted, --border, --accent).",
+    "usage": "// Keep neutrals at 70-90% pixels and cap --accent at <=2 visible uses per viewport.",
+    "requirements": [
+      "Preserve OpenDesign (Apache-2.0) and refero_skill (MIT © Refero Design) attribution"
+    ]
+  },
+  "controls": [],
+  "codeVariants": [],
+  "aiPrompt": "Apply OpenDesign Color Craft Rules (Apache-2.0 / MIT Refero Design): allocate 70-90% neutral surfaces, 5-10% single accent (max 2 visible uses per screen), 0-5% semantic (--success/--warn/--danger), <1% effect glows. Avoid pure #000/#fff; use off-black (#090a0d-#0f0f0f) and semi-transparent white hairlines on dark stages. Name tokens by purpose, not hue.",
+  "aiContext": {
+    "id": "craft-color",
+    "name": "Color Layering & Accent Discipline Rules",
+    "description": "Four-layer color rationing and dark-mode surface rules adapted from open-design/craft/color.md.",
+    "source": "open-design/craft/color.md",
+    "license": "Apache-2.0 (adapted from MIT refero_skill)",
+    "frameworks": ["css", "tailwind", "react"],
+    "dependencies": [],
+    "props": [],
+    "usage": "Palette discipline guide for GWD design systems and UIs.",
+    "limitations": [
+      "Craft specification only"
+    ],
+    "accessibility": {
+      "reviewed": true,
+      "reducedMotionSupported": true,
+      "keyboardNavigable": true,
+      "notes": "Enforces 4.5:1 body text and 3:1 component contrast minimums."
+    },
+    "responsiveBehaviour": "Color tokens remain invariant across viewports.",
+    "relatedIds": ["craft-typography", "craft-anti-ai-slop", "gwd-core-dark"]
+  },
+  "documentationMarkdown": "# Color Craft Rules\n\n> **Attribution:** Adapted from `sergiomonteiro-atlas/open-design` (`craft/color.md`, Apache-2.0), originally adapted from MIT [`referodesign/refero_skill`](https://github.com/referodesign/refero_skill) (© Refero Design).\n\n## Palette Discipline\n- **Neutrals:** 70–90% (`--bg`, `--surface`, `--fg`, `--muted`, `--border`).\n- **Accent:** 5–10% (`<=2` visible focal uses per viewport).\n- **Dark Mode:** Off-black canvas + off-white ink + subtle `rgba(255,255,255,0.08)` hairlines.",
+  "relatedIds": ["craft-typography", "craft-anti-ai-slop"],
+  "tokens": {
+    "colors": ["#090a0d", "#111318", "#f4f1eb", "#93c5fd"]
+  }
+}

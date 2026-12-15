@@ -1,0 +1,57 @@
+{
+  "id": "kinetic-signal-orange",
+  "name": "Kinetic Signal Brutalism",
+  "description": "High-energy brutalist system pairing electric signal orange (#FF4D00) with solid black (#000000) and white (#FFFFFF), 2px structural borders, condensed Archivo Black display type, and Space Mono labels. Synthesized from CC0 design-prompts (kinetic-orange-style).",
+  "source": "design-prompts/kinetic-orange-style",
+  "license": "CC0-1.0",
+  "status": "REFERENCE",
+  "previewColors": ["#FF4D00", "#000000", "#FFFFFF"],
+  "fontStack": ["Archivo Black", "Space Mono", "Inter"],
+  "tokens": {
+    "colors": {
+      "brand-orange": "#FF4D00",
+      "ink-black": "#000000",
+      "paper-white": "#FFFFFF",
+      "selection-bg": "#000000",
+      "selection-ink": "#FF4D00"
+    },
+    "typography": {
+      "font-display": "'Archivo Black', system-ui, sans-serif (uppercase, -0.04em tracking, 0.88 line-height)",
+      "font-mono": "'Space Mono', ui-monospace, monospace (-0.02em tracking)",
+      "font-body": "'Inter', system-ui, sans-serif"
+    },
+    "spacing": {
+      "unit": "8px",
+      "section-py": "5rem (80px)",
+      "container-max": "1320px"
+    },
+    "radii": {
+      "surface": "0px",
+      "pill-nav": "9999px"
+    },
+    "shadows": {
+      "none": "none",
+      "nav-depth": "0 8px 24px rgba(0, 0, 0, 0.22)"
+    },
+    "borders": {
+      "structural": "2px solid #000000",
+      "inverse": "2px solid #FFFFFF"
+    },
+    "motion": {
+      "hover-shift": "160ms ease-out (translateX 16px)",
+      "orbit-badge": "12s linear infinite rotation (disabled under reduced-motion)",
+      "marquee": "20s linear infinite (disabled under reduced-motion)"
+    },
+    "breakpoints": {
+      "mobile": "375px",
+      "tablet": "768px",
+      "desktop": "1280px",
+      "wide": "1440px"
+    },
+    "accessibility": [
+      "Use large bold headings or black ink (#000000) on #FF4D00 (orange vs black = 6.2:1 contrast); avoid white text on #FF4D00 for small body copy (3.4:1)",
+      "Pause marquee and rotating circular SVG badges when prefers-reduced-motion: reduce is active"
+    ]
+  },
+  "documentationMarkdown": "# Kinetic Signal Brutalism\n\nSynthesized from CC0 `sources/design-prompts/systems/kinetic-orange-style`.\n\n## Rules\n- **Strict tri-color contrast:** `#FF4D00`, `#000000`, `#FFFFFF` only — no gradients or pastels.\n- **2px solid structural borders** with pill navigation bar."
+}

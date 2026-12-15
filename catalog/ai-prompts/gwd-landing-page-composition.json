@@ -1,0 +1,11 @@
+{
+  "id": "gwd-landing-page-composition",
+  "title": "Modular Landing Page Assembly Recipe",
+  "category": "Page Architecture",
+  "summary": "Compose a high-conversion landing page by pairing a CC0 page-type skeleton with cleared GWD Original blocks, interactive backgrounds, and a chosen DesignSystemEntry.",
+  "frameworks": ["react", "typescript", "tailwind"],
+  "tags": ["landing-page", "blocks", "hero", "pricing", "cc0"],
+  "license": "CC0-1.0 / MIT",
+  "source": "gwd-original + design-prompts/page-types/landing-pages",
+  "prompt": "Assemble a production-grade landing page from GWD-Design cleared assets:\n\n1. STRUCTURE (from CC0 page-types/landing-pages): Sticky/glass navigation -> Statement Hero -> Interactive capability showcase or asymmetric bento grid -> Social proof / client quote rail -> Clear pricing or scope comparison -> Closing conversion band -> Structured multi-column footer.\n2. CLEARED BLOCK SELECTION: Query `search_components(section='blocks', commercialUse='cleared')` to pull `gwd-navbar-glass`, `gwd-hero-lab`, `gwd-features-bento`, `gwd-testimonial-rail`, `gwd-pricing-matrix`, and `gwd-footer-studio`.\n3. ATMOSPHERE LAYER: Mount one subtle GWD Original background (`gwd-particle-field` or `gwd-gradient-motion`) strictly inside the hero container with `reducedMotion` support and >=4.5:1 foreground text legibility.\n4. RHYTHM & DENSITY: Alternate tight data/proof bands with breathing whitespace; avoid repeating identical 3-card rows vertically.\n5. VERIFICATION: Verify 375px, 768px, and 1440px responsive reflow, keyboard tab order across nav/dialogs, and zero invented testimonials or fake client logos."
+}

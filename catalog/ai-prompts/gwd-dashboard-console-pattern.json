@@ -1,0 +1,11 @@
+{
+  "id": "gwd-dashboard-console-pattern",
+  "title": "Technical Telemetry & AI Console Architecture",
+  "category": "Page Architecture",
+  "summary": "Blueprint for dense developer dashboards, system configuration consoles, and observability workspaces using sharp geometry and keyboard-first controls.",
+  "frameworks": ["react", "typescript", "tailwind"],
+  "tags": ["dashboard", "console", "telemetry", "dev-tools", "keyboard"],
+  "license": "CC0-1.0 / MIT",
+  "source": "gwd-original + design-prompts/ai-system-configuration-console",
+  "prompt": "Build an engineering-grade configuration console or telemetry dashboard:\n\n1. DESIGN SYSTEM: Apply `gwd-core-dark` or `gwd-operating-console` tokens (#0f1115 / #090a0d background, 1px hairline borders, JetBrains Mono for IDs/metrics/timestamps).\n2. SPATIAL SPLIT: On desktop (>=1024px), pair a primary system visualization or telemetry grid (~65% width) with a focused inspector/configuration panel (~35% width, max 440px). Collapse cleanly to single-column tabs or stacked sections on 768px and 375px.\n3. CLEARED PRIMITIVES: Combine `gwd-dashboard-telemetry`, `gwd-metric-tile`, `gwd-segmented-tabs`, `gwd-command-palette`, and `gwd-orbit-telemetry` or `gwd-neural-field`.\n4. HONEST DATA RULE: Never render live-looking mock API secrets or unlabelled synthetic logs as real production state; label simulated feeds explicitly (`SYNTHETIC TELEMETRY`) per GWD AGENTS.md.\n5. ACCESSIBILITY: Ensure tablists, switches, sliders, and command dialogs expose full ARIA attributes, keyboard arrow/Escape navigation, and visible focus."
+}

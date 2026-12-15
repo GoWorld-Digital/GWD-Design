@@ -1,0 +1,73 @@
+{
+  "id": "gwd-swiss-monolith",
+  "name": "Swiss High-Contrast Editorial",
+  "description": "High-contrast Swiss typographic design system pairing off-white paper (#f2f2f2) with deep ink (#111111), stacked typographic echo layers, and asymmetrical 12-column editorial grids. Synthesized from CC0 design-prompts (high-contrast-landing-page) with open font substitutes.",
+  "source": "design-prompts/high-contrast-landing-page",
+  "license": "CC0-1.0",
+  "status": "EVALUATED",
+  "previewColors": ["#f2f2f2", "#111111", "#838282", "#bfbfbf", "#d9d9d9"],
+  "fontStack": ["Space Grotesk", "Instrument Serif", "Plus Jakarta Sans"],
+  "tokens": {
+    "colors": {
+      "bg-paper": "#f2f2f2",
+      "bg-surface": "#ffffff",
+      "bg-footer": "#1e1e1e",
+      "text-ink": "#111111",
+      "text-muted": "#5c5b5b",
+      "echo-1": "#bfbfbf",
+      "echo-2": "#c9c9c9",
+      "echo-3": "#d1d1d1",
+      "echo-4": "#d9d9d9",
+      "border-hairline": "rgba(30, 30, 30, 0.14)",
+      "accent-invert": "#111111"
+    },
+    "typography": {
+      "font-display": "'Space Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif (open alternative to Clash Display)",
+      "font-body": "'Plus Jakarta Sans', system-ui, sans-serif (open alternative to Satoshi)",
+      "font-editorial-italic": "'Instrument Serif', Georgia, serif",
+      "scale-hero": "clamp(3rem, 10vw, 8.5rem) / 0.9 / -0.05em",
+      "scale-quote": "clamp(1.75rem, 3.5vw, 3.25rem) / 1.05 / -0.03em",
+      "scale-body": "1rem / 1.6 / 0em"
+    },
+    "spacing": {
+      "unit": "8px",
+      "header-height": "80px",
+      "grid-gap": "32px",
+      "section-pad-y": "clamp(4rem, 8vw, 7.5rem)",
+      "container-max": "1280px"
+    },
+    "radii": {
+      "sharp": "2px",
+      "card": "4px",
+      "pill-showcase": "9999px"
+    },
+    "shadows": {
+      "none": "none",
+      "focus-ring": "0 0 0 2px #f2f2f2, 0 0 0 4px #111111"
+    },
+    "borders": {
+      "hairline": "1px solid rgba(30, 30, 30, 0.14)",
+      "pill-cta": "1px solid #1e1e1e",
+      "footer-top": "1px solid rgba(255, 255, 255, 0.08)"
+    },
+    "motion": {
+      "reveal": "700ms cubic-bezier(0.77, 0, 0.175, 1)",
+      "link-hover": "120ms ease-out",
+      "image-hover": "400ms cubic-bezier(0.2, 0, 0, 1) (scale 1.05)",
+      "reduced-motion": "Disable clip-path and scale transitions; keep static grayscale removal"
+    },
+    "breakpoints": {
+      "mobile": "375px",
+      "tablet": "768px",
+      "desktop": "1280px",
+      "wide": "1440px"
+    },
+    "accessibility": [
+      "Primary ink #111111 on #f2f2f2 achieves 17.0:1 contrast ratio",
+      "Secondary muted text darkened to #5c5b5b (5.7:1) instead of decorative #838282 for readable body copy",
+      "Echo background typography layers MUST carry aria-hidden='true' and pointer-events: none",
+      "Open-licensed OFL fonts replace proprietary Clash Display / Satoshi for commercial redistribution"
+    ]
+  },
+  "documentationMarkdown": "# Swiss High-Contrast Editorial System\n\nEvaluated via `AD-0001` (`pilots/high-contrast-landing-page`).\n\n## Key Techniques\n- **Typographic Echo Stack:** 4 duplicate layers offset in `-0.04em` increments behind primary hero copy (`aria-hidden=\"true\"`).\n- **Editorial Contrast:** One italic serif highlight inside oversized tight sans-serif display sentences.\n- **Font Clearance Note:** Upstream prompt cites Clash Display & Satoshi; GWD ships open-licensed `Space Grotesk`, `Plus Jakarta Sans`, and `Instrument Serif` equivalents unless client provides font licenses."
+}

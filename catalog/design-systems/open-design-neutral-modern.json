@@ -1,0 +1,76 @@
+{
+  "id": "open-design-neutral-modern",
+  "name": "Neutral Modern Starter",
+  "description": "Clean light-mode productivity starter adapted from Apache-2.0 OpenDesign ('default'). Neutral off-white canvas, single crisp blue accent (#2f6feb), M3 standard easing, and strict 4-layer color discipline.",
+  "source": "open-design/design-systems/default (Apache-2.0)",
+  "license": "Apache-2.0",
+  "status": "ADAPTED",
+  "previewColors": ["#fafafa", "#ffffff", "#111111", "#6b6b6b", "#2f6feb"],
+  "fontStack": ["Inter", "JetBrains Mono"],
+  "tokens": {
+    "colors": {
+      "bg": "#fafafa",
+      "surface": "#ffffff",
+      "fg": "#111111",
+      "muted": "#6b6b6b",
+      "border": "#e5e5e5",
+      "accent": "#2f6feb",
+      "accent-on": "#ffffff",
+      "success": "#17a34a",
+      "warn": "#eab308",
+      "danger": "#dc2626"
+    },
+    "typography": {
+      "font-display": "\"Inter\", -apple-system, system-ui, sans-serif",
+      "font-body": "\"Inter\", -apple-system, system-ui, sans-serif",
+      "font-mono": "ui-monospace, \"JetBrains Mono\", monospace",
+      "text-xs": "12px",
+      "text-sm": "14px",
+      "text-base": "16px",
+      "text-lg": "20px",
+      "text-xl": "24px",
+      "text-2xl": "32px"
+    },
+    "spacing": {
+      "unit": "4px",
+      "gutter-phone": "12px",
+      "gutter-tablet": "16px",
+      "gutter-desktop": "24px",
+      "container-max": "1200px"
+    },
+    "radii": {
+      "sm": "6px",
+      "md": "10px",
+      "lg": "16px",
+      "pill": "9999px"
+    },
+    "shadows": {
+      "flat": "none",
+      "ring": "0 0 0 1px #e5e5e5",
+      "raised": "0 12px 32px rgba(17, 17, 17, 0.08)",
+      "focus-ring": "0 0 0 3px rgba(47, 111, 235, 0.35)"
+    },
+    "borders": {
+      "default": "1px solid #e5e5e5",
+      "focus": "2px solid #2f6feb"
+    },
+    "motion": {
+      "fast": "120ms",
+      "base": "200ms",
+      "ease-standard": "cubic-bezier(0.2, 0, 0, 1)"
+    },
+    "breakpoints": {
+      "phone": "375px",
+      "tablet": "768px",
+      "desktop": "1200px",
+      "wide": "1440px"
+    },
+    "accessibility": [
+      "Adapted from OpenDesign Apache-2.0 neutral starter with Craft rulebooks applied",
+      "Primary #111111 on #fafafa yields 18.0:1 contrast; #6b6b6b muted yields 5.1:1 contrast",
+      "Accent #2f6feb capped at <=2 prominent elements per viewport per color craft rules",
+      "Supports prefers-reduced-motion and WCAG 2.2 AA 24x24px minimum target sizing"
+    ]
+  },
+  "documentationMarkdown": "# Neutral Modern Starter\n\n> Attribution: Adapted from `sergiomonteiro-atlas/open-design` (`design-systems/default`, Apache-2.0, Copyright 2026 Open Design contributors).\n\n## Usage\nIdeal baseline for SaaS dashboards, settings pages, and enterprise forms requiring crisp light-mode clarity, semantic status tokens, and zero brand lock-in."
+}

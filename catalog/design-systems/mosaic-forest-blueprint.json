@@ -1,0 +1,63 @@
+{
+  "id": "mosaic-forest-blueprint",
+  "name": "Forest Blueprint Mosaic",
+  "description": "Flat 2D architectural wireframe design system pairing warm off-white paper (#F7F7F5) with deep forest green (#1A3C2B), 1px charcoal gridlines (#3A3A38), and zero box shadows. Synthesized from CC0 design-prompts (mosaic-grid-architecture-style).",
+  "source": "design-prompts/mosaic-grid-architecture-style",
+  "license": "CC0-1.0",
+  "status": "REFERENCE",
+  "previewColors": ["#F7F7F5", "#1A3C2B", "#3A3A38", "#FF8C69", "#9EFFBF"],
+  "fontStack": ["Space Grotesk", "Plus Jakarta Sans", "JetBrains Mono"],
+  "tokens": {
+    "colors": {
+      "bg-paper": "#F7F7F5",
+      "surface-white": "#FFFFFF",
+      "brand-forest": "#1A3C2B",
+      "text-ink": "#1A3C2B",
+      "text-charcoal": "#3A3A38",
+      "border-grid": "rgba(58, 58, 56, 0.2)",
+      "accent-coral": "#FF8C69",
+      "accent-mint": "#9EFFBF",
+      "accent-gold": "#F4D35E"
+    },
+    "typography": {
+      "font-display": "'Space Grotesk', system-ui, sans-serif",
+      "font-body": "'Plus Jakarta Sans', system-ui, sans-serif (open alternative to General Sans)",
+      "font-mono": "'JetBrains Mono', ui-monospace, monospace",
+      "scale-display": "clamp(3rem, 6vw, 6rem) / 0.9 / -0.04em",
+      "scale-label": "0.6875rem / 1.4 / 0.1em (uppercase mono)"
+    },
+    "spacing": {
+      "unit": "4px",
+      "bento-hairline-gap": "1px",
+      "section-pad": "4rem (64px)",
+      "container-max": "1320px"
+    },
+    "radii": {
+      "none": "0px",
+      "sm": "2px"
+    },
+    "shadows": {
+      "none": "none (strictly flat 2D architectural planes)"
+    },
+    "borders": {
+      "divider": "1px solid rgba(58, 58, 56, 0.2)",
+      "forest": "1px solid #1A3C2B"
+    },
+    "motion": {
+      "snappy": "140ms ease-out",
+      "luminosity-hover": "250ms ease-out"
+    },
+    "breakpoints": {
+      "mobile": "375px",
+      "tablet": "768px",
+      "desktop": "1280px",
+      "wide": "1440px"
+    },
+    "accessibility": [
+      "Forest #1A3C2B on #F7F7F5 achieves 11.9:1 contrast ratio",
+      "Use #1A3C2B or dark charcoal text on #9EFFBF / #F4D35E / #FF8C69 semantic tags — never white text on bright pastels",
+      "Replace General Sans reference with OFL Plus Jakarta Sans for clean commercial distribution"
+    ]
+  },
+  "documentationMarkdown": "# Forest Blueprint Mosaic\n\nSynthesized from CC0 `sources/design-prompts/systems/mosaic-grid-architecture-style`.\n\n## Rules\n- **Zero drop shadows or gradients.** Express hierarchy solely via `1px` grid dividers and `0px`/`2px` radii.\n- **Bento Mosaic:** Cells separated by explicit `1px` gaps over a hairline background matrix."
+}
